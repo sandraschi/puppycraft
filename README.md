@@ -21,7 +21,7 @@ PuppyCraft implements the **Pure-Rust ArtCraft** 3-tier containment harness:
 | Layer | Crate | Role |
 |---|---|---|
 | **L1 Core** | `crates/puppycraft-core` | Domain models, 30-breed encyclopedia & matcher, DACH/EU legal & travel guide, SQLite store (`PUPPYCRAFT_DATA`), image editor, local-first LLM client, bundled `SKILL.md` skills, and `dispatch_tool` bus with zero-panic lint walls (`unwrap_used` / `expect_used` / `panic` denied). |
-| **L2 CLI + MCP** | `crates/puppycraft-mcp` | Single native `puppycraft` binary providing `clap` CLI subcommands and a JSON-RPC `2024-11-05` MCP stdio server (`tools/list`, `tools/call`, `resources/list`, `resources/read` for `skill://` URIs) with zero Python/Node runtime dependencies. |
+| **L2 CLI + MCP** | `crates/puppycraft-mcp` | Single native `puppycraft` binary providing `clap` CLI subcommands and a JSON-RPC `2026-07-28` MCP stdio server (`tools/list`, `tools/call`, `resources/list`, `resources/read` for `skill://` URIs) with zero Python/Node runtime dependencies. |
 | **L3 Desktop App** | `crates/puppycraft-app` | Native GPU-rendered `eframe`/`egui` 0.37 workstation with `Ctrl+J` AI Chatbot dock invoking L1 directly in-process. |
 
 **Lineage**: Adapted from the Storytold ArtCraft pattern ([storytold/artcraft](https://github.com/storytold/artcraft)): one workspace, one command bus, headless-first CLI + MCP + native GUI.

@@ -15,7 +15,7 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Cmd {
-    /// Run MCP 2024-11-05 JSON-RPC 2.0 stdio server
+    /// Run MCP 2026-07-28 JSON-RPC 2.0 stdio server
     Mcp,
     /// Manage bundled skills
     Skills {
@@ -173,7 +173,7 @@ fn handle_jsonrpc(store: &PuppyStore, req: &Value) -> Option<Value> {
             "jsonrpc": "2.0",
             "id": id,
             "result": {
-                "protocolVersion": "2024-11-05",
+                "protocolVersion": "2026-07-28",
                 "capabilities": {
                     "tools": { "listChanged": false },
                     "resources": { "listChanged": false }
