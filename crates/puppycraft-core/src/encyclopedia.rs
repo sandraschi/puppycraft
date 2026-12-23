@@ -131,7 +131,7 @@ pub fn all_breeds() -> Vec<Breed> {
             45,
             110,
             "Sanft, anhänglich, ruhig, liebt Kuscheln und moderate Spaziergänge",
-            "MVD (Herzklappen), Syringomyelie — nur vom geprüften Züchter mit Herzschall!",
+            "MVD (Herzklappen), Syringomyelie - nur vom geprüften Züchter mit Herzschall!",
             "Einsame Oldies / Senioren, Innenstadt-Wohnung, ruhige Familien",
             "Ungern lange allein; Erbkrankheiten erfordern seriöse Züchterauswahl",
         ),
@@ -185,7 +185,7 @@ pub fn all_breeds() -> Vec<Breed> {
             "Anhänglich, klug, verspielt, haart nicht",
             "Zahnstein, Patellaluxation, Tränenkanäle",
             "Senioren / Oldies, kleine Stadtwohnung, ruhige Haushalte",
-            "Sehr zart gebaut — nicht ideal für stürmische Kleinkinder ohne Aufsicht",
+            "Sehr zart gebaut - nicht ideal für stürmische Kleinkinder ohne Aufsicht",
         ),
         b(
             "havaneser",
@@ -417,7 +417,7 @@ pub fn all_breeds() -> Vec<Breed> {
             60,
             100,
             "Charakterstark, witzig, mutig, eigener Kopf, starker Jagdtrieb",
-            "Dackellähme (Bandscheibenvorfall) — keine vielen Treppen!",
+            "Dackellähme (Bandscheibenvorfall) - keine vielen Treppen!",
             "Stadt & Land (Erdgeschoss/Lift), humorvolle Menschen mit Konsequenz",
             "Bellfreudig; Jagdtrieb gegenüber Katzen/Kaninchen; Rücken schonen",
         ),
@@ -601,7 +601,7 @@ pub fn all_breeds() -> Vec<Breed> {
             "Überraschend fauler '45-mph Couch Potato', sanftmütig, bellt fast nie",
             "Osteosarkom-Vorsorge, dünne Haut, Kälteempfindlichkeit",
             "Innenstadt-Wohnung mit Aufzug, ruhige Menschen, Tierschutz-Adoptanten",
-            "Starker Sichtjäger — Freilauf nur in eingezäunten Zonen; oft nicht katzenfest",
+            "Starker Sichtjäger - Freilauf nur in eingezäunten Zonen; oft nicht katzenfest",
         ),
         b(
             "chihuahua",
@@ -757,7 +757,7 @@ pub fn all_breeds() -> Vec<Breed> {
             "Wachsam, treu, kein Jagdtrieb (!), klebt an Hof und Familie",
             "Sehr gesund und langlebig; Patellaluxation prüfen",
             "Almöhi / Hofhund ohne Wilderei, auch aktive Senioren auf dem Land",
-            "Meldet zuverlässig jeden Besucher — in hellhörigen Mietshäusern Training nötig",
+            "Meldet zuverlässig jeden Besucher - in hellhörigen Mietshäusern Training nötig",
         ),
         b(
             "sheltie",
@@ -835,7 +835,7 @@ pub fn all_breeds() -> Vec<Breed> {
             "Charakter bereits fertig entwickelt und vom Tierheim eingeschätzt; oft sehr dankbar",
             "Robust durch genetische Vielfalt; vorherigen Tierarztcheck einsehen",
             "Einsame Oldies (älterer Hund!), Familien mit Katze (katzengetestet!), Ersthundehalter",
-            "Vorgeschichte beachten — Kennenlernen & Probespaziergänge im Tierheim nutzen",
+            "Vorgeschichte beachten - Kennenlernen & Probespaziergänge im Tierheim nutzen",
         ),
     ]
 }
@@ -958,7 +958,7 @@ fn score_breed(br: &Breed, p: &MatchProfile) -> MatchResult {
             pros.push("Sehr anfängerfreundlich".into());
         } else if br.beginner_difficulty >= 4 {
             score -= 22;
-            warnings.push("Anspruchsvolle Rasse — eher für Hundeprofis".into());
+            warnings.push("Anspruchsvolle Rasse - eher für Hundeprofis".into());
         }
     }
 
@@ -987,7 +987,7 @@ fn score_breed(br: &Breed, p: &MatchProfile) -> MatchResult {
             pros.push("Ruhige, bellarme Rasse".into());
         } else if br.barking >= 4 {
             score -= 12;
-            warnings.push("Bellfreudig — Ärger mit Nachbarn möglich".into());
+            warnings.push("Bellfreudig - Ärger mit Nachbarn möglich".into());
         }
     }
 

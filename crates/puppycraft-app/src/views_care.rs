@@ -61,7 +61,7 @@ pub fn ui_training_and_trainers(ui: &mut Ui, st: &mut CareState) {
         if !st.show_trainers_tab {
             for g in training_guides() {
                 egui::Frame::group(ui.style()).show(ui, |ui| {
-                    ui.label(RichText::new(format!("{} — {}", g.phase, g.title)).strong().size(15.0));
+                    ui.label(RichText::new(format!("{} - {}", g.phase, g.title)).strong().size(15.0));
                     ui.label(&g.summary);
                     ui.add_space(4.0);
                     for s in &g.steps {
@@ -114,7 +114,7 @@ pub fn ui_legal_and_vaccines(ui: &mut Ui, st: &mut CareState, store: &Arc<PuppyS
             for r in legal_rules() {
                 egui::Frame::group(ui.style()).show(ui, |ui| {
                     ui.label(
-                        RichText::new(format!("{} — {}", r.region, r.topic))
+                        RichText::new(format!("{} - {}", r.region, r.topic))
                             .strong()
                             .size(15.0),
                     );
@@ -175,7 +175,7 @@ pub fn ui_legal_and_vaccines(ui: &mut Ui, st: &mut CareState, store: &Arc<PuppyS
                     egui::Frame::group(ui.style()).show(ui, |ui| {
                         ui.label(
                             RichText::new(format!(
-                                "{} — {} ({})",
+                                "{} - {} ({})",
                                 v.dog_name, v.vaccine_name, v.vet_clinic
                             ))
                             .strong(),
@@ -222,7 +222,7 @@ pub fn ui_travel(ui: &mut Ui) {
                         Color32::WHITE,
                     );
                     ui.label(RichText::new(&d.city_or_country).strong().size(16.0));
-                    ui.label(RichText::new(format!("— {}", d.rating_label)).color(color));
+                    ui.label(RichText::new(format!("- {}", d.rating_label)).color(color));
                 });
                 ui.add_space(4.0);
                 ui.label(RichText::new("Öffis & Transport:").strong());

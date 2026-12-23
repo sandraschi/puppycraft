@@ -502,7 +502,7 @@ pub fn ui_photo_tool(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
             ui.label(RichText::new("Gespeicherte Hundsi-Galerie").strong());
             for p in photos.iter().take(5) {
                 ui.horizontal(|ui| {
-                    ui.label(format!("{} — {} ({})", p.date, p.caption, p.file_path));
+                    ui.label(format!("{} - {} ({})", p.date, p.caption, p.file_path));
                     if ui.small_button("Laden").clicked() {
                         let pb = PathBuf::from(&p.file_path);
                         if let Ok(img) = load_image(&pb) {
@@ -588,7 +588,7 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
                 ui.colored_label(
                     col,
                     format!(
-                        "{} — {:.1} mg Theobromin gesamt ({:.1} mg/kg)",
+                        "{} - {:.1} mg Theobromin gesamt ({:.1} mg/kg)",
                         res.severity, res.total_theobromine_mg, res.mg_per_kg
                     ),
                 );
@@ -597,7 +597,7 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
             ui.add_space(6.0);
             for t in toxic_substances() {
                 egui::Frame::group(ui.style()).show(ui, |ui| {
-                    ui.label(RichText::new(format!("{} — {}", t.name, t.danger_level)).strong());
+                    ui.label(RichText::new(format!("{} - {}", t.name, t.danger_level)).strong());
                     ui.label(format!("Dosis: {}", t.toxic_dose));
                     ui.label(format!("Symptome: {}", t.symptoms));
                     ui.colored_label(Color32::from_rgb(220, 130, 60), t.action);
@@ -642,7 +642,7 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
         }
         ExtraToolTab::StarterKit => {
             for (item, why) in starter_kit_items() {
-                ui.label(format!("• {item} — {why}"));
+                ui.label(format!("• {item} - {why}"));
             }
         }
         ExtraToolTab::BodyLanguage => {
@@ -667,7 +667,7 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
         }
         ExtraToolTab::NameFinder => {
             for (name, style, desc) in dog_names() {
-                ui.label(format!("• {name} [{style}] — {desc}"));
+                ui.label(format!("• {name} [{style}] - {desc}"));
             }
         }
         ExtraToolTab::Quiz => {
@@ -721,7 +721,7 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
                 ui.selectable_value(&mut st.routine_stage, "senior".into(), "Senior");
             });
             for (time, act) in daily_routine(&st.routine_stage) {
-                ui.label(format!("• {time} — {act}"));
+                ui.label(format!("• {time} - {act}"));
             }
         }
         ExtraToolTab::ParksAndVet => {
@@ -762,7 +762,7 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
             if let Ok(parks) = store.list_park_spots() {
                 for p in parks {
                     ui.label(format!(
-                        "• {} ({}) [{}{}] — {}",
+                        "• {} ({}) [{}{}] - {}",
                         p.name,
                         p.city,
                         if p.fenced { "eingezäunt" } else { "offen" },
@@ -816,7 +816,7 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
             if let Ok(visits) = store.list_vet_visits() {
                 for v in visits {
                     ui.label(format!(
-                        "• {} | {} ({}) — {} | {:.2} EUR",
+                        "• {} | {} ({}) - {} | {:.2} EUR",
                         v.date, v.reason, v.clinic, v.diagnosis_meds, v.cost_eur
                     ));
                 }

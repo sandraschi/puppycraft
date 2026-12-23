@@ -7,7 +7,7 @@ use serde::{Deserialize, Serialize};
 pub fn breeders() -> Vec<BreederInfo> {
     vec![
         BreederInfo {
-            name: "ÖKV — Österreichischer Kynologenverband".into(),
+            name: "ÖKV - Österreichischer Kynologenverband".into(),
             region: "Österreich (bundesweit)".into(),
             association: "FCI / ÖKV".into(),
             breeds: "Alle FCI-anerkannten Rassen (Züchtervermittlung pro Rasseclub)".into(),
@@ -16,7 +16,7 @@ pub fn breeders() -> Vec<BreederInfo> {
             notes: "Seriöse Anlaufstelle in Österreich; immer auch den zuständigen Rassezuchtverein kontaktieren.".into(),
         },
         BreederInfo {
-            name: "VDH — Verband für das Deutsche Hundewesen".into(),
+            name: "VDH - Verband für das Deutsche Hundewesen".into(),
             region: "Deutschland (bundesweit)".into(),
             association: "FCI / VDH".into(),
             breeds: "Über 250 Rassen über angeschlossene Mitgliedsvereine".into(),
@@ -25,7 +25,7 @@ pub fn breeders() -> Vec<BreederInfo> {
             notes: "Goldstandard-Suche über 'VDH Welpenvermittlung'. Vorsicht vor nicht-FCI-'Papieren' ohne echte Kontrolle.".into(),
         },
         BreederInfo {
-            name: "SKG — Schweizerische Kynologische Gesellschaft".into(),
+            name: "SKG - Schweizerische Kynologische Gesellschaft".into(),
             region: "Schweiz".into(),
             association: "FCI / SKG".into(),
             breeds: "Alle FCI-Rassen in der Schweiz".into(),
@@ -34,7 +34,7 @@ pub fn breeders() -> Vec<BreederInfo> {
             notes: "Gute Züchter geben Welpen nicht vor der 10.-12. Woche bei Kleinhunden ab.".into(),
         },
         BreederInfo {
-            name: "ÖRC — Österreichischer Retriever Club".into(),
+            name: "ÖRC - Österreichischer Retriever Club".into(),
             region: "Österreich".into(),
             association: "ÖKV / FCI".into(),
             breeds: "Golden Retriever, Labrador, Flat Coated, Toller, Curly, Chesapeake".into(),
@@ -43,7 +43,7 @@ pub fn breeders() -> Vec<BreederInfo> {
             notes: "Wartezeiten von 6-12 Monaten sind bei guten Züchtern normal und ein Qualitätsmerkmal.".into(),
         },
         BreederInfo {
-            name: "ÖCP — Österreichischer Club der Pudelfreunde".into(),
+            name: "ÖCP - Österreichischer Club der Pudelfreunde".into(),
             region: "Österreich".into(),
             association: "ÖKV / FCI".into(),
             breeds: "Toy-, Zwerg-, Klein- und Großpudel".into(),
@@ -69,7 +69,7 @@ pub fn breeder_red_flags() -> Vec<&'static str> {
 pub fn rescue_orgs() -> Vec<RescueOrg> {
     vec![
         RescueOrg {
-            name: "Tierschutz Austria — Tierschutzhaus Vösendorf".into(),
+            name: "Tierschutz Austria - Tierschutzhaus Vösendorf".into(),
             region: "Wien / Niederösterreich".into(),
             focus: "Größtes Tierheim Österreichs; Hunde aller Größen, Seniorenhunde, Listenhunde-Beratung".into(),
             website: "https://www.tierschutz-austria.at".into(),
@@ -108,7 +108,7 @@ pub fn rescue_orgs() -> Vec<RescueOrg> {
 
 pub fn rescue_foreign_checklist() -> Vec<&'static str> {
     vec![
-        "Seriöser Verein mit §11-Erlaubnis (DE) bzw. TRACES-Transportmeldung (EU) — keine Kofferraum-Übergaben",
+        "Seriöser Verein mit §11-Erlaubnis (DE) bzw. TRACES-Transportmeldung (EU) - keine Kofferraum-Übergaben",
         "Mittelmeerkrankheiten-Test (ab 6-12 Monate sinnvoll): Leishmaniose, Ehrlichiose, Babesiose, Anaplasmose, Herzwurm (Dirofilaria)",
         "Tollwutimpfung mindestens 21 Tage vor Einreise + gültiger EU-Heimtierausweis + Mikrochip",
         "Direktadoption vs. Pflegestelle: Für Familien mit Kindern oder Katzen IMMER Hund von einer DACH-Pflegestelle wählen!",
@@ -119,7 +119,7 @@ pub fn rescue_foreign_checklist() -> Vec<&'static str> {
 pub fn trainers() -> Vec<TrainerInfo> {
     vec![
         TrainerInfo {
-            name: "ÖGV — Österreichischer Gebrauchshundesport-Verband (Ortsgruppen)".into(),
+            name: "ÖGV - Österreichischer Gebrauchshundesport-Verband (Ortsgruppen)".into(),
             city: "Wien, NÖ, OÖ, Steiermark, Tirol (100+ Plätze)".into(),
             association: "ÖKV / ÖGV".into(),
             specialties: "Welpenkurs, Junghunde, Begleithundeprüfung (BH-VT), Sachkundenachweis, Agility".into(),
@@ -132,10 +132,10 @@ pub fn trainers() -> Vec<TrainerInfo> {
             association: "Staatlich geprüftes Gütesiegel (BMSGPK / Vetmeduni)".into(),
             specialties: "Alltagstraining, Angst-/Problemhunde, Kind-Hund, Katze-Hund, Einzeltraining".into(),
             methodology: "Streng gewaltfrei, wissenschaftlich fundiert, ohne Einschüchterung.".into(),
-            notes: "Offizielle Liste auf tierschutzqualifiziert.at — beste Empfehlung in Österreich.".into(),
+            notes: "Offizielle Liste auf tierschutzqualifiziert.at - beste Empfehlung in Österreich.".into(),
         },
         TrainerInfo {
-            name: "ÖRV — Österreichischer Rassehundeverein (Abrichteplätze)".into(),
+            name: "ÖRV - Österreichischer Rassehundeverein (Abrichteplätze)".into(),
             city: "Wien (z.B. Prater/Floridsdorf), NÖ, Bundesländer".into(),
             association: "ÖKV / ÖRV".into(),
             specialties: "Welpenspielgruppe, Alltagstraining, Breitensport, Rally Obedience".into(),
@@ -162,7 +162,7 @@ pub fn training_guides() -> Vec<TrainingGuide> {
             steps: vec![
                 "Nach jedem Aufwachen, Fressen und Spielen sofort ruhig zur selben Pipi-Stelle tragen.".into(),
                 "Draußen ruhig loben + Mini-Leckerli; drinnen kommentarlos wegwischen (kein Schimpfen!).".into(),
-                "Welpen brauchen 18-20 Stunden Schlaf pro Tag — Überdrehen ('Zoomies') heißt oft: zu wenig Ruhe!".into(),
+                "Welpen brauchen 18-20 Stunden Schlaf pro Tag - Überdrehen ('Zoomies') heißt oft: zu wenig Ruhe!".into(),
                 "Name positiv verknüpfen: Name sagen -> Blickkontakt -> Keks.".into(),
             ],
             common_mistakes: "Nase ins Malheur drücken (zerstört Vertrauen!), 1-Stunden-Spaziergänge mit einem 10-Wochen-Welpen (Regel: ca. 5 Min pro Lebensmonat am Stück).".into(),
@@ -174,7 +174,7 @@ pub fn training_guides() -> Vec<TrainingGuide> {
             steps: vec![
                 "Kurze Ausflüge: U-Bahn-Eingang beobachten, Kinderwagen, Regenschirm, verschiedene Untergründe.".into(),
                 "Bei Welpenzähnchen: 'Autsch', Spiel 10 Sekunden unterbrechen, weiches Kauspielzeug anbieten.".into(),
-                "Ruhe üben: Café-Decke mit Kauartikel — Nicht jeder Passant muss den Welpen streicheln!".into(),
+                "Ruhe üben: Café-Decke mit Kauartikel - Nicht jeder Passant muss den Welpen streicheln!".into(),
             ],
             common_mistakes: "Welpen auf der Hundewiese von 10 wilden Junghunden überrennen lassen (macht ängstlich oder rüpelig).".into(),
         },
@@ -197,9 +197,9 @@ pub fn training_guides() -> Vec<TrainingGuide> {
                 "Tabuzone Hundekörbchen: Kinder dürfen den Hund dort NIEMALS stören oder umarmen.".into(),
                 "Katzen-Fluchtwege nach oben (Kratzbaum) + Kindergitter als hundefreie Katzenzone.".into(),
                 "Geruchstausch in den ersten Tagen; ruhiges Betrachten der Katze beim Hund hochwertig belohnen.".into(),
-                "Jagd-/Hüteversuche sofort freundlich umlenken — niemals unkontrolliert hinterherrennen lassen.".into(),
+                "Jagd-/Hüteversuche sofort freundlich umlenken - niemals unkontrolliert hinterherrennen lassen.".into(),
             ],
-            common_mistakes: "Glauben 'die machen sich das schon aus' — das endet für Katze oder Kind gefährlich.".into(),
+            common_mistakes: "Glauben 'die machen sich das schon aus' - das endet für Katze oder Kind gefährlich.".into(),
         },
     ]
 }
@@ -253,7 +253,7 @@ pub fn travel_destinations() -> Vec<TravelDestination> {
             transit_rules: "U-Bahn, JR-Züge und Shinkansen: Hunde dürfen NICHT an der Leine mitfahren! Nur komplett unsichtbar in einer geschlossenen Box/Tasche (Gesamtgewicht meist max. 10 kg inkl. Box, Kantenlänge begrenzt) + Gepäckticket.".into(),
             restaurants_shops: "In Tokio kommt der Hund fast NIRGENDS rein: Normale Restaurants, Cafés, Supermärkte, Tempelanlagen und Museen verbieten Hunde strikt. Nur wenige spezielle 'Dog Cafés' oder Outdoor-Terrassen in Vierteln wie Daikanyama/Odaiba.".into(),
             entry_requirements: "EXTREM STRENG (min. 7 Monate Vorlauf!): 1) ISO-Mikrochip, 2) 2x Tollwutimpfung, 3) Blut-Titertest (FAVN) in anerkanntem Labor, 4) danach 180 TAGE Wartezeit vor Einreise! Sonst bis zu 180 Tage Quarantäne am Flughafen Narita/Haneda.".into(),
-            local_tips: "Für Urlaub mit Hund ist Japan/Tokio meist ungeeignet — lieber gute Betreuung über den PuppyCraft Verleih-Kalender in der Heimat organisieren!".into(),
+            local_tips: "Für Urlaub mit Hund ist Japan/Tokio meist ungeeignet - lieber gute Betreuung über den PuppyCraft Verleih-Kalender in der Heimat organisieren!".into(),
         },
         TravelDestination {
             id: "deutschland".into(),
@@ -360,7 +360,7 @@ pub fn toxic_substances() -> Vec<ToxicSubstance> {
             danger_level: "EXTREM HOCH (schmeckt leider süß!)".into(),
             toxic_dose: "Wenige Milliliter reichen für tödliches Nierenversagen.".into(),
             symptoms: "'Betrunkener' Gang, Erbrechen, starker Durst, dann Nierenversagen.".into(),
-            action: "SOFORTIGER NOTFALL — jede Minute zählt für das Gegenmittel!".into(),
+            action: "SOFORTIGER NOTFALL - jede Minute zählt für das Gegenmittel!".into(),
         },
         ToxicSubstance {
             name: "Gekochte Geflügel-/Schweineknochen".into(),
@@ -403,17 +403,17 @@ pub fn calculate_chocolate_toxicity(
         )
     } else if per_kg < 40.0 {
         (
-            "Mittel — Tierarzt anrufen!".into(),
+            "Mittel - Tierarzt anrufen!".into(),
             "Magen-Darm- & Herz-Kreislauf-Symptome wahrscheinlich. Sofort Tierarzt kontaktieren (ggf. Erbrechen auslösen).".into(),
         )
     } else if per_kg < 60.0 {
         (
-            "HOCH — Sofort in die Tierklinik!".into(),
+            "HOCH - Sofort in die Tierklinik!".into(),
             "Schwere Vergiftung (Herzrhythmusstörungen, Zittern). Unverzüglich Notdienst aufsuchen!".into(),
         )
     } else {
         (
-            "AKUTE LEBENSGEFAHR — SOFORT NOTDIENST!".into(),
+            "AKUTE LEBENSGEFAHR - SOFORT NOTDIENST!".into(),
             "Potenziell tödliche Dosis! Keine Zeit verlieren, sofort Tierklinik anrufen und losfahren!".into(),
         )
     };
@@ -486,7 +486,7 @@ pub fn starter_kit_items() -> Vec<(&'static str, &'static str)> {
         ),
         (
             "Ruhiger Schlafplatz / Körbchen",
-            "An zugfreiem, ruhigem Ort — Tabuzone für Kinder!",
+            "An zugfreiem, ruhigem Ort - Tabuzone für Kinder!",
         ),
         (
             "2x Edelstahlnapf + rutschfeste Matte",
@@ -502,7 +502,7 @@ pub fn starter_kit_items() -> Vec<(&'static str, &'static str)> {
         ),
         (
             "Maulkorb (bequem, hechel-fähig!)",
-            "Mit Leberwurst positiv trainieren — Pflicht für Öffis & Notfälle",
+            "Mit Leberwurst positiv trainieren - Pflicht für Öffis & Notfälle",
         ),
         (
             "Geprüfte Transportbox / Autogurt",
@@ -531,7 +531,7 @@ pub fn body_language_signals() -> Vec<(&'static str, &'static str)> {
         ),
         (
             "Einfrieren ('Freeze') + starrer Blick",
-            "WARNSTUFE! Direkt vor möglichem Abschnappen — Situation sofort entschärfen!",
+            "WARNSTUFE! Direkt vor möglichem Abschnappen - Situation sofort entschärfen!",
         ),
         (
             "Walauge (Weißes im Auge sichtbar)",
@@ -539,7 +539,7 @@ pub fn body_language_signals() -> Vec<(&'static str, &'static str)> {
         ),
         (
             "Rute hoch & steif + schnelles kleines Wedeln",
-            "Aufregung/Anspannung — NICHT automatisch 'freundlich'!",
+            "Aufregung/Anspannung - NICHT automatisch 'freundlich'!",
         ),
         (
             "Vorderkörpertiefstellung ('Play Bow')",
@@ -547,14 +547,14 @@ pub fn body_language_signals() -> Vec<(&'static str, &'static str)> {
         ),
         (
             "Sich schütteln nach Begegnung",
-            "Stress abschütteln — gutes Zeichen der Entspannung danach",
+            "Stress abschütteln - gutes Zeichen der Entspannung danach",
         ),
     ]
 }
 
 pub fn first_aid_guides() -> Vec<(&'static str, &'static str)> {
     vec![
-        ("Magendrehung (NOTFALL!)", "Symptome: Aufgeblähter harter Bauch, erfolgloses Würgen, Unruhe, Speicheln. SOFORT Tierklinik anrufen & losfahren — jede Viertelstunde zählt!"),
+        ("Magendrehung (NOTFALL!)", "Symptome: Aufgeblähter harter Bauch, erfolgloses Würgen, Unruhe, Speicheln. SOFORT Tierklinik anrufen & losfahren - jede Viertelstunde zählt!"),
         ("Hitzschlag (Sommer / Auto)", "Nie im parkenden Auto lassen! Bei Taumeln/dunkelroten Schleimhäuten: Hund in Schatten, mit kühlem (nicht eiskaltem!) Wasser an Pfoten & Bauch kühlen, sofort Tierarzt."),
         ("Zecke entfernen", "Zeckenhaken/Pinzette direkt an der Haut ansetzen, langsam gerade herausziehen (kein Öl/Kleber!). Stelle desinfizieren."),
         ("Pfotenverletzung / Schnitt", "Mit sauberem Wasser spülen, desinfizieren, zwischen den Zehen abpolstern, lockeren Verband + Socke, Tierarzt bei tiefem Schnitt."),
@@ -703,7 +703,7 @@ pub fn separation_training_plan() -> Vec<(&'static str, &'static str)> {
     vec![
         (
             "Stufe 1: Jacke & Schlüssel (0 Min)",
-            "Jacke anziehen, Schlüssel nehmen, sofort wieder hinsetzen — Reiz entkoppeln!",
+            "Jacke anziehen, Schlüssel nehmen, sofort wieder hinsetzen - Reiz entkoppeln!",
         ),
         (
             "Stufe 2: Zimmer-Tür (10-60 Sek)",
@@ -752,7 +752,7 @@ pub fn insurance_checklist() -> Vec<(&'static str, &'static str)> {
     vec![
         ("Hundehalter-Haftpflicht (PFLICHT!)", "Mind. 3-5 Mio. EUR Deckung; wichtig: Mietsachschäden & Fremdbetreuung (Partner/Oma!) einschließen."),
         ("OP-Kosten-Versicherung", "Übernimmt teure Operationen (Kreuzbandriss, Magendrehung, Fremdkörper: oft 2.000-6.000 EUR)."),
-        ("Voll-Krankenversicherung", "Deckt auch Diagnostik/Medikamente — auf Wartezeiten (1-3 Monate), Rasse-Ausschlüsse und Kündigungsrecht im Schadensfall achten!"),
+        ("Voll-Krankenversicherung", "Deckt auch Diagnostik/Medikamente - auf Wartezeiten (1-3 Monate), Rasse-Ausschlüsse und Kündigungsrecht im Schadensfall achten!"),
     ]
 }
 
@@ -776,9 +776,9 @@ pub fn medical_problems() -> Vec<MedicalProblem> {
         MedicalProblem {
             name: "Schliafhansel (Mäusegerste / Grannen)".into(),
             affected_breeds: "Alle Rassen (besonders Schlappohren & langhaarige Pfoten im Sommer in Wien/NÖ)".into(),
-            urgency: "HOCH — wandert täglich tiefer ins Gewebe!".into(),
+            urgency: "HOCH - wandert täglich tiefer ins Gewebe!".into(),
             symptoms: "Plötzliches heftiges Kopfschütteln nach Wiesenlauf, Niesen mit Nasenbluten, geschwollene/beleckte Stelle zwischen den Zehen, zugekniffenes Auge.".into(),
-            prevention_and_action: "Nach jedem Sommerspaziergang Pfotenzwischenräume & Ohren kontrollieren, Pfotenfell kurz halten. Bei Verdacht SOFORT zum Tierarzt (nicht mit Pinzette abreißen — Rest wandert weiter!).".into(),
+            prevention_and_action: "Nach jedem Sommerspaziergang Pfotenzwischenräume & Ohren kontrollieren, Pfotenfell kurz halten. Bei Verdacht SOFORT zum Tierarzt (nicht mit Pinzette abreißen - Rest wandert weiter!).".into(),
         },
         MedicalProblem {
             name: "Allergien (Futterallergie & Umwelt-Atopie)".into(),
@@ -797,7 +797,7 @@ pub fn medical_problems() -> Vec<MedicalProblem> {
         MedicalProblem {
             name: "Magendrehung (Torsio ventriculi)".into(),
             affected_breeds: "Großpudel, Deutscher Schäferhund, Leonberger, Berner, Dogge, Boxer".into(),
-            urgency: "AKUTER NOTFALL — Lebensgefahr binnen Stunden!".into(),
+            urgency: "AKUTER NOTFALL - Lebensgefahr binnen Stunden!".into(),
             symptoms: "Aufgeblähter, trommelharter Bauch, erfolgloses Würgen (nur weißer Schaum), starke Unruhe, Hecheln, Kreislaufkollaps.".into(),
             prevention_and_action: "Nach dem Fressen mind. 60-90 Min Ruhe! 2-3 kleinere Mahlzeiten statt 1 Riesenportion. Bei Symptomen SOFORT ins nächste 24/7-Tierspital fahren!".into(),
         },
@@ -889,7 +889,7 @@ pub fn vet_clinics() -> Vec<VetClinicInfo> {
             when_to_go: "Wenn dein Haustierarzt gezielt an einen Spezialisten überweist oder komplexe Diagnostik (MRT, Spezial-OP) nötig ist.".into(),
         },
         VetClinicInfo {
-            name: "Vetmeduni Wien — Tierspital (Universitätsklinik für Kleintiere)".into(),
+            name: "Vetmeduni Wien - Tierspital (Universitätsklinik für Kleintiere)".into(),
             tier_type: "3. Ebene: Tierspital (24/7 Notdienst)".into(),
             region: "Wien (21. Bezirk, Veterinärplatz 1)".into(),
             specialties: "24/7 Notfallambulanz, Intensivstation, Chirurgie, Innere Medizin, Neurologie, Onkologie, Blutbank".into(),
@@ -950,7 +950,7 @@ pub fn senior_dog_sections() -> Vec<SeniorSection> {
             tips: vec![
                 "Großes Blutbild + Nieren-/Leberwerte + Schilddrüse.".into(),
                 "Herz abhören (besonders bei Cavalier, Dackel, Pudel) & Blutdruck messen.".into(),
-                "Zahnstein/Schmerzen prüfen — entzündete Zähne belasten Herz und Nieren!".into(),
+                "Zahnstein/Schmerzen prüfen - entzündete Zähne belasten Herz und Nieren!".into(),
             ],
         },
         SeniorSection {
