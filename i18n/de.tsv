@@ -1,0 +1,78 @@
+@id	language.name	Deutsch
+@id	puppycraft.status	PuppyCraft-Status anzeigen
+@id	puppycraft.breed_info	Rassen-Info nachschlagen
+@id	puppycraft.match_breeds	Hunderassen matchen
+@id	puppycraft.travel_guide	Reiseführer mit Hund
+@id	puppycraft.legal_guide	Rechtliches und Rasseverbote
+@id	puppycraft.toxic_check	Gift- und Schokoladenrechner
+@id	puppycraft.diary_list	Hundsi-Tagebuch auflisten
+@id	puppycraft.diary_add	Tagebuch-Eintrag hinzufügen
+@id	puppycraft.calendar_list	Verleih-Kalender auflisten
+@id	puppycraft.calendar_add	Sitter-Termin hinzufügen
+@id	puppycraft.vaccine_list	Impfpass auflisten
+@id	puppycraft.vaccine_add	Impfung eintragen
+@id	puppycraft.vet_list	Tierarztbesuche auflisten
+@id	puppycraft.vet_add	Tierarztbesuch eintragen
+@id	puppycraft.parks_list	Hundezonen auflisten
+@id	puppycraft.skill_read	Integrierte Skills lesen
+ui	.into(), 	.into(), 
+ui	1. Lokale LLMs & Env-Keys	1. Lokale LLMs & Env-Keys
+ui	2. Aktiver Provider & BYOK	2. Aktiver Provider & BYOK
+ui	3. Coop mit Agentic DE (MCP)	3. Coop mit Agentic DE (MCP)
+ui	90 Grad drehen	90 Grad drehen
+ui	About PuppyCraft	About PuppyCraft
+ui	Allow once	Allow once
+ui	Berater & Match	Berater & Match
+ui	Besuch speichern	Besuch speichern
+ui	Betreuung eintragen	Betreuung eintragen
+ui	Bundled Skills	Bundled Skills
+ui	Chat (Ctrl+J)	Chat (Ctrl+J)
+ui	Command Palette... (Ctrl+K)	Command Palette... (Ctrl+K)
+ui	Ctrl+0 - Reset Zoom (100%)	Ctrl+0 - Reset Zoom (100%)
+ui	Ctrl+0 - Zoom auf 100% zurücksetzen	Ctrl+0 - Zoom auf 100% zurücksetzen
+ui	Ctrl+J - Hund-Berater Chat Dock	Ctrl+J - Hund-Berater Chat Dock
+ui	Ctrl+K - Command Palette	Ctrl+K - Command Palette
+ui	Dunkel (~50%)	Dunkel (~50%)
+ui	Einsamer Oldie	Einsamer Oldie
+ui	Einstellungen speichern	Einstellungen speichern
+ui	Eintrag speichern	Eintrag speichern
+ui	Enzyklopädie (30 Rassen)	Enzyklopädie (30 Rassen)
+ui	Erste Hilfe	Erste Hilfe
+ui	F1 - Handbuch & Kurzanleitung	F1 - Handbuch & Kurzanleitung
+ui	Familie mit 3 Kids & Katze	Familie mit 3 Kids & Katze
+ui	Futter- & Kostenrechner	Futter- & Kostenrechner
+ui	Gespeicherte Hundsi-Galerie	Gespeicherte Hundsi-Galerie
+ui	Gespeicherte Impfungen	Gespeicherte Impfungen
+ui	Gewichtskurve (kg)	Gewichtskurve (kg)
+ui	Gift-Lexikon & Schoko-Rechner	Gift-Lexikon & Schoko-Rechner
+ui	Hund-Berater Chat	Hund-Berater Chat
+ui	Hundezone speichern	Hundezone speichern
+ui	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)
+ui	Impfung speichern	Impfung speichern
+ui	In Zwischenablage kopieren	In Zwischenablage kopieren
+ui	Katze(n) vorhanden	Katze(n) vorhanden
+ui	Kinder im Haushalt	Kinder im Haushalt
+ui	LLM & Settings	LLM & Settings
+ui	License: MIT OR Apache-2.0	License: MIT OR Apache-2.0
+ui	Neu: Tagebuch-Eintrag	Neu: Tagebuch-Eintrag
+ui	Neu: Verleih-Termin	Neu: Verleih-Termin
+ui	Neue Impfung eintragen	Neue Impfung eintragen
+ui	Neuer Tagebuch-Eintrag	Neuer Tagebuch-Eintrag
+ui	Phototool für Hundsiphotos	Phototool für Hundsiphotos
+ui	Rasse A	Rasse A
+ui	Rasse B	Rasse B
+ui	Recht & Impfungen	Recht & Impfungen
+ui	Rechtliches & Gesetze	Rechtliches & Gesetze
+ui	Reset Layout	Reset Layout
+ui	Reset Zoom 100% (Ctrl+0)	Reset Zoom 100% (Ctrl+0)
+ui	Schokoladen-Notfallrechner (Theobromin)	Schokoladen-Notfallrechner (Theobromin)
+ui	Tool-Calling im Chat aktivieren	Tool-Calling im Chat aktivieren
+ui	View prompt	View prompt
+ui	Welpe (bis 4 Mo)	Welpe (bis 4 Mo)
+ui	Welpenerziehung & Phasen	Welpenerziehung & Phasen
+ui	Welpenerziehung & Trainer	Welpenerziehung & Trainer
+ui	Welpenerziehung, Hundetrainer & Abrichteplätze	Welpenerziehung, Hundetrainer & Abrichteplätze
+ui	Willkommen bei PuppyCraft	Willkommen bei PuppyCraft
+ui	Zartbitter 70%+	Zartbitter 70%+
+ui	Züchter & Rettungshunde	Züchter & Rettungshunde
+ui	Züchterübersicht & Rettungshunde (Woher nehmen?)	Züchterübersicht & Rettungshunde (Woher nehmen?)
