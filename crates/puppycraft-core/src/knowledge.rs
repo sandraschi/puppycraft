@@ -226,9 +226,15 @@ pub fn legal_rules() -> Vec<LegalRule> {
         },
         LegalRule {
             region: "Schweiz".into(),
-            topic: "AMICUS, Haftpflicht & kantonale Kurse".into(),
-            summary: "Obligatorische Registrierung in AMICUS; kantonal unterschiedliche Pflichtkurse (z.B. Zürich).".into(),
-            details: "1) Mikrochip + Registrierung in AMICUS durch Tierarzt innerhalb 10 Tagen nach Übernahme.\n2) Kantone wie Zürich/Genf/Tessin verlangen praktische Ausbildungskurse bzw. Rassebewilligungen.\n3) Privathaftpflicht mit Hundedeckung dringend empfohlen/oft Pflicht.".into(),
+            topic: "AMICUS, Haftpflicht, kantonale Kurse & Rasseverbote".into(),
+            summary: "Obligatorische Registrierung in AMICUS; strenge kantonale Rasseverbote (z.B. Zürich, Genf, Wallis, Freiburg).".into(),
+            details: "1) Mikrochip + Registrierung in AMICUS durch Tierarzt innerhalb 10 Tagen nach Übernahme.\n2) Kantonale Rasseverbote (z.B. Zürich Rassetypenliste II, Genf, Wallis): Haltung, Zucht und Zuzug von Pitbull, American Staffordshire, Bullterrier, StaffBull und deren Mischlingen (inkl. XL Bully / 'Bully XXL') sind verboten oder streng bewilligungspflichtig.\n3) Privathaftpflicht mit Hundedeckung dringend empfohlen/oft Pflicht.".into(),
+        },
+        LegalRule {
+            region: "Europa & UK -- Warnung: XL Bully ('Bully XXL') & Rasseverbote".into(),
+            topic: "XL Bully ('Bully XXL'), Szene-Hunde & strenge Verbote".into(),
+            summary: "Finger weg vom extrem überzüchteten 'XL Bully' ('Bully XXL'): beliebter Status-/Einschüchterungshund in kriminellen Gang-Milieus und bei verantwortungslosen Haltern -- in UK & Irland strikt verboten, in DE/DK/NO/HR als Pitbull-Mix von Einfuhrverboten betroffen.".into(),
+            details: "1) Was ist der 'XL Bully' ('Bully XXL')? Keine FCI-anerkannte Rasse, sondern eine extrem massige, auf Einschüchterung und enorme Beißkraft überzüchtete Variante aus American-Bully-/Pitbull-/Molosser-Linien (oft 50-65+ kg). Er wird gezielt in Gang- und kriminellen Szenen sowie von profilierungssüchtigen, verantwortungslosen Haltern als Statussymbol genutzt und war in UK/Irland überproportional an tödlichen Beißvorfällen beteiligt.\n2) Strenge gesetzliche Verbote: Vollständiges Zucht-, Verkaufs-, Weitergabe- und Einfuhrverbot in England & Wales (seit 2023/2024), Schottland (2024), Nordirland (2024) sowie in der Republik Irland (Einfuhr-/Verkaufsverbot seit Okt. 2024, Besitzverbot ab Feb. 2025 ohne Ausnahmegenehmigung).\n3) DACH & EU: Auch wo 'XL Bully' nicht wörtlich im Gesetz steht, greifen Phänotyp- und Mischlingsklauseln für Pitbull/AmStaff -> Einfuhrverbote in Deutschland (bei Aufenthalt > 4 Wochen), Dänemark, Norwegen und Kroatien (ohne FCI-Papiere), sowie strikte Maulkorb-/Leinen- und Hundeführscheinpflicht in Wien und Schweizer Kantonen.\n4) Klare Empfehlung: Niemals einen 'Bully XXL' / XL Bully oder ungeprüfte Hinterhof-Bully-Mixe anschaffen.".into(),
         },
     ]
 }
@@ -242,7 +248,7 @@ pub fn travel_destinations() -> Vec<TravelDestination> {
             rating_label: "Extrem hundefreundlich (Paradies)".into(),
             transit_rules: "Wiener Linien (U-Bahn, Tram, Bus): Hunde erlaubt mit Leine UND Maulkorb (oder geschlossener Tasche). ÖBB-Züge: Maulkorb+Leine, Halbpreisticket.".into(),
             restaurants_shops: "Fast alle Cafés, Beisln, Heurige und Gastgärten heißen Hunde herzlich willkommen (oft gibt es sofort ein Wasserschüsserl). Lebensmittelgeschäfte (Supermärkte) sind aus Hygienegründen tabu; Einkaufszentren oft erlaubt.".into(),
-            entry_requirements: "EU-Heimtierausweis, Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt bei Erstimpfung).".into(),
+            entry_requirements: "EU-Heimtierausweis, Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt bei Erstimpfung). RASSELISTEN-HINWEIS: Für Wiener Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc. sowie XL-Bully-/Pitbull-Mixe) gelten überall im öffentlichen Raum strenge Maulkorb- UND Leinenpflicht (auch für Touristen!).".into(),
             local_tips: "Über 200 Hundezonen (z.B. Prater-Hundezone, Donauinsel, Wienerberg). Achtung: Schlosspark Schönbrunn & Tiergarten sind für Hunde gesperrt (Ausnahme Assistenzhunde).".into(),
         },
         TravelDestination {
@@ -252,7 +258,7 @@ pub fn travel_destinations() -> Vec<TravelDestination> {
             rating_label: "Extrem restriktiv & aufwendig".into(),
             transit_rules: "U-Bahn, JR-Züge und Shinkansen: Hunde dürfen NICHT an der Leine mitfahren! Nur komplett unsichtbar in einer geschlossenen Box/Tasche (Gesamtgewicht meist max. 10 kg inkl. Box, Kantenlänge begrenzt) + Gepäckticket.".into(),
             restaurants_shops: "In Tokio kommt der Hund fast NIRGENDS rein: Normale Restaurants, Cafés, Supermärkte, Tempelanlagen und Museen verbieten Hunde strikt. Nur wenige spezielle 'Dog Cafés' oder Outdoor-Terrassen in Vierteln wie Daikanyama/Odaiba.".into(),
-            entry_requirements: "EXTREM STRENG (min. 7 Monate Vorlauf!): 1) ISO-Mikrochip, 2) 2x Tollwutimpfung, 3) Blut-Titertest (FAVN) in anerkanntem Labor, 4) danach 180 TAGE Wartezeit vor Einreise! Sonst bis zu 180 Tage Quarantäne am Flughafen Narita/Haneda.".into(),
+            entry_requirements: "EXTREM STRENG (min. 7 Monate Vorlauf!): 1) ISO-Mikrochip, 2) 2x Tollwutimpfung, 3) Blut-Titertest (FAVN) in anerkanntem Labor, 4) danach 180 TAGE Wartezeit vor Einreise! Sonst bis zu 180 Tage Quarantäne am Flughafen Narita/Haneda. Kein nationales Rasseverbot, aber einzelne Präfekturen regeln 'Tokutei-Ken' (Tosa, Pitbull, Rottweiler, Mastiff) streng.".into(),
             local_tips: "Für Urlaub mit Hund ist Japan/Tokio meist ungeeignet - lieber gute Betreuung über den PuppyCraft Verleih-Kalender in der Heimat organisieren!".into(),
         },
         TravelDestination {
@@ -262,7 +268,7 @@ pub fn travel_destinations() -> Vec<TravelDestination> {
             rating_label: "Sehr hundefreundlich".into(),
             transit_rules: "DB Fernverkehr: Kleine Hunde in Box kostenlos, größere mit Maulkorb+Leine zum halben Fahrpreis. S-/U-Bahn regional teils ohne Maulkorb-Pflicht, Maulkorb aber immer mitführen.".into(),
             restaurants_shops: "In Restaurants/Biergärten meist willkommen; viele Hundestrände an Nord- und Ostsee.".into(),
-            entry_requirements: "EU-Heimtierausweis, Chip, gültige Tollwutimpfung. Achtung: Einfuhrverbot für bestimmte Listenhunde (Pitbull, AmStaff, StaffBull, Bullterrier) bei längerem Aufenthalt über 4 Wochen!".into(),
+            entry_requirements: "EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES EINFUHRVERBOT (HundVerbrEinfG): Pitbull-Terrier, American Staffordshire-Terrier, Staffordshire-Bullterrier, Bullterrier UND deren Kreuzungen (inkl. XL Bully / 'Bully XXL' Phänotypen!) dürfen NICHT dauerhaft eingeführt werden (nur max. 4 Wochen Urlaub mit strengen Landes-Auflagen wie Maulkorb/Leine!).".into(),
             local_tips: "In Wäldern zur Brut- und Setzzeit (Frühjahr/Sommer) regionale Leinenpflicht beachten.".into(),
         },
         TravelDestination {
@@ -272,7 +278,7 @@ pub fn travel_destinations() -> Vec<TravelDestination> {
             rating_label: "Hundefreundlich (Maulkorb mitführen)".into(),
             transit_rules: "Öffis & Fähren verlangen Leine und mitgeführten (teils angelegten) Maulkorb.".into(),
             restaurants_shops: "Hunde in Trattorien und auf Terrassen meist gern gesehen; viele ausgewiesene 'Bau Beach' Hundestrände.".into(),
-            entry_requirements: "EU-Heimtierausweis, Chip, Tollwutimpfung.".into(),
+            entry_requirements: "EU-Heimtierausweis, Chip, Tollwutimpfung. RASSEVERBOTE: Italien hat die nationale Rasseliste 2009 abgeschafft (volle Halterhaftung gilt stattdessen); im öffentlichen Raum sind Leine (max. 1,5 m) und mitgeführter Maulkorb für alle Hunde Pflicht.".into(),
             local_tips: "Im Sommer Sandmücken-Prophylaxe (Leishmaniose-Schutz, z.B. Spot-on/Halsband) mit dem Tierarzt besprechen!".into(),
         },
         TravelDestination {
@@ -282,27 +288,27 @@ pub fn travel_destinations() -> Vec<TravelDestination> {
             rating_label: "Gut (mit Hitze- und Sandmückenschutz)".into(),
             transit_rules: "Fähren (Jadrolinija): Hunde auf Außendecks mit Leine & Maulkorb; Busse teils restriktiv.".into(),
             restaurants_shops: "Auf Restaurant-Terrassen fast überall erlaubt.".into(),
-            entry_requirements: "EU-Heimtierausweis, Chip, gültige Tollwutimpfung.".into(),
+            entry_requirements: "EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES RASSEVERBOT: Pitbull-Terrier sowie Bullterrier-/Staffordshire-/XL-Bully-Mischlinge OHNE offizielle FCI-Ahnentafel haben striktes Einreise- und Durchreiseverbot! (FCI-registrierte AmStaff/StaffBull/Bullterrier nur mit Original-Papieren + Maulkorb).".into(),
             local_tips: "Viele schöne Hundestrände in Istrien (Rovinj, Porec, Krk). Sandmücken- & Herzwurm-Prophylaxe wichtig.".into(),
         },
         TravelDestination {
             id: "uk-irland".into(),
             city_or_country: "Großbritannien & Irland (UK & Irland)".into(),
             dog_friendliness_score: 68,
-            rating_label: "Vor Ort sehr hundefreundlich, aber strenge Einreise".into(),
+            rating_label: "Vor Ort sehr hundefreundlich, aber strenge Einreise & Rasseverbote".into(),
             transit_rules: "UK: London Tube, Busse und Züge sehr hundefreundlich (kurze Leine, auf Rolltreppen tragen!). Eurotunnel (LeShuttle) & Autofähren mit Hund im eigenen Pkw unkompliziert. Irland: Busse/Züge teils strenger (kleine Hunde in Box, große Hunde nur in ausgewählten Zügen).".into(),
             restaurants_shops: "Britische und irische Pubs sind legendär hundefreundlich (oft Wassernapf & Leckerlis an der Bar); in gehobenen Restaurants vorher kurz fragen.".into(),
-            entry_requirements: "PFLICHT (UK & Irland): ISO-Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt) UND tierärztlich dokumentierte Bandwurm-Behandlung (Echinococcus / Praziquantel) 24-120 Stunden (1-5 Tage) VOR Einreise! Für Irland & Nordirland reicht der EU-Heimtierausweis; für Großbritannien zusätzlich GB-Gesundheitszeugnis (AHC) beachten. UK-Listenhunde-Verbote (u.a. XL Bully, Pitbull) strikt prüfen!".into(),
+            entry_requirements: "PFLICHT (UK & Irland): ISO-Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt) UND tierärztlich dokumentierte Bandwurm-Behandlung (Echinococcus / Praziquantel) 24-120 Stunden (1-5 Tage) VOR Einreise! Für Irland & Nordirland reicht der EU-Heimtierausweis; für Großbritannien zusätzlich GB-Gesundheitszeugnis (AHC) beachten. STRIKTE RASSEVERBOTE: In ganz UK (England, Wales, Schottland, Nordirland) UND Irland herrscht ein TOTALVERBOT für den gefährlichen XL Bully ('Bully XXL'), zudem in UK für Pit Bull Terrier, Japanese Tosa, Dogo Argentino & Fila Brasileiro (Einreise führt zu Beschlagnahme!). In Irland zusätzlich Maulkorb-/Kurzleinenpflicht für 11 'Restricted Breeds'.".into(),
             local_tips: "Auf Schafweiden (Public Footpaths) Hund IMMER anleinen -- Farmer dürfen frei laufende Hunde bei Gefahr für Nutztiere streng maßregeln.".into(),
         },
         TravelDestination {
             id: "skandinavien".into(),
             city_or_country: "Skandinavien (Schweden, Norwegen, Dänemark, Finnland)".into(),
             dog_friendliness_score: 64,
-            rating_label: "Tolle Natur, aber je nach Land unterschiedliche Einreise- & Leinenregeln".into(),
+            rating_label: "Tolle Natur, aber strenge Rasseverbote (DK/NO) & Einreiseregeln".into(),
             transit_rules: "Züge (SJ, Vy, DSB, VR) und Fähren (Color Line, DFDS, Stena Line) bieten eigene Tierabteile und Hundekabinen (frühzeitig buchen!).".into(),
             restaurants_shops: "In Skandinavien sind Hunde im Innenbereich von Restaurants meist nicht erlaubt; Außenterrassen oft möglich (vorher fragen).".into(),
-            entry_requirements: "Alle 4 Länder: EU-Heimtierausweis, ISO-Mikrochip, gültige Tollwutimpfung (21 Tage). PFLICHT Bandwurm-Behandlung (Echinococcus / Praziquantel, 24-120h vor Einreise) für NORWEGEN und FINNLAND (Schweden und Dänemark verlangen aus der EU keine Bandwurm-Behandlung). Bei Einreise nach Norwegen am Zoll die rote Spur ('Goods to declare') nutzen; Dänemark verbietet 13 Listenhund-Rassen und deren Mischlinge strikt!".into(),
+            entry_requirements: "Alle 4 Länder: EU-Heimtierausweis, ISO-Mikrochip, gültige Tollwutimpfung (21 Tage). PFLICHT Bandwurm-Behandlung (Echinococcus / Praziquantel, 24-120h vor Einreise) für NORWEGEN und FINNLAND (Schweden und Dänemark verlangen aus der EU keine Bandwurm-Behandlung). Bei Einreise nach Norwegen am Zoll rote Spur ('Goods to declare') nutzen! STRIKTE RASSEVERBOTE: Dänemark verbietet 13 Rassen + Mischlinge (Pitbull, Tosa, AmStaff, Fila, Dogo Argentino, American Bulldog, Boerboel, Kangal, Ovcharkas, Tornjak, Sarplaninac -- inkl. XL Bully / 'Bully XXL', Beschlagnahme/Einschläferungsrisiko!); Norwegen verbietet 6 Rassen + Mischlinge (Pitbull, AmStaff, Fila, Tosa, Dogo Argentino, Tschechoslowakischer Wolfhund, inkl. XL-Bully-Phänotypen). Schweden & Finnland haben keine nationale Rasseliste.".into(),
             local_tips: "Strenge Wildschutz-Leinenpflicht beachten: Norwegen 1. April bis 20. August, Schweden 1. März bis 20. August (Hund muss wie an unsichtbarer Leine bei Fuß bleiben).".into(),
         },
     ]
