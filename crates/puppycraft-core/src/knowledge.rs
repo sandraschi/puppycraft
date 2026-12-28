@@ -1158,3 +1158,206 @@ pub fn cuddly_trap_breeds() -> Vec<CuddlyTrapBreed> {
         },
     ]
 }
+
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+pub struct BehaviorProblem {
+    pub title: String,
+    pub severity: String,
+    pub symptoms: String,
+    pub why_it_happens: String,
+    pub management_and_solution: String,
+}
+
+pub fn behavior_problems() -> Vec<BehaviorProblem> {
+    vec![
+        BehaviorProblem {
+            title: "Angst, Geräuschpanik & Angstbeißen (Fearfulness)".into(),
+            severity: "HOCH (Lebensqualität & Beißrisiko)".into(),
+            symptoms: "Zittern, eingeklemmte Rute, Fluchtversuche bei Silvester/Gewitter/Verkehr, Erstarren oder plötzliches Abschnappen nach vorne, wenn bedrängt.".into(),
+            why_it_happens: "Mangelnde Sozialisierung (Deprivationssyndrom bei Vermehrer-/Straßenhunden), Genetik oder traumatische Erlebnisse. WICHTIG: Angst schnappt oft nach vorne -- ein verängstigter Hund in der Ecke beißt aus Selbstschutz!".into(),
+            management_and_solution: "Sicherheitsgeschirr (Panikgeschirr mit zweitem Bauchgurt!), Rückzugsort bieten, niemals zwingen ('er muss da durch' macht Panik schlimmer). Bei Silvester rechtzeitig Tierarzt wegen echter Angstlöser (z.B. Sileo, Imepitoin) fragen -- kein Acepromazin! Langsame Desensibilisierung mit positivem Trainer.".into(),
+        },
+        BehaviorProblem {
+            title: "Artgenossen-Aggression (Dog-on-Dog Aggression)".into(),
+            severity: "SEHR HOCH (Verletzungs- & Tötungsrisiko)".into(),
+            symptoms: "Steifes Fixieren, Bürste, tiefes Knurren, gezieltes Losstürmen auf fremde Hunde (oft gleichgeschlechtlich oder gegen deutlich kleinere Hunde).".into(),
+            why_it_happens: "Genetische Veranlagung (besonders bei Kampfhunde-Rassen wie AmStaff/Pitbull/XL Bully sowie manchen Terrier- und Urtyp-Rassen), schlechte Erfahrungen oder Ressourcenkonkurrenz.".into(),
+            management_and_solution: "Kein Schönreden: Ein unverträglicher Hund gehört NICHT in Hundezonen! Konsequenter gut sitzender Draht-/Baskerville-Maulkorb (positiv auftrainiert), vorausschauendes Ausweichen und professionelles Einzeltraining. Halter kleiner Hunde: Abstand halten, niemals 'Hallo sagen' zulassen.".into(),
+        },
+        BehaviorProblem {
+            title: "Leinenaggression (Leash Reactivity / Leinenpöbeln)".into(),
+            severity: "HOCH (Alltagsstress)".into(),
+            symptoms: "Bellen, Knurren, in die Leine springen und Zähne fletschen sobald ein anderer Hund auftaucht -- im Freilauf oft völlig friedlich, an der Leine ein 'Monster'.".into(),
+            why_it_happens: "Die Leine verhindert natürliche Hundekommunikation (Bogen laufen, Ausweichen). Dazu kommen Frust ('ich will hin!'), Unsicherheit und oft unbewusste Anspannung des Halters am anderen Ende der Leine.".into(),
+            management_and_solution: "Abstand vergrößern (unter der Reizschwelle bleiben!), große Bögen laufen, Blickkontakt zum Halter hochwertig belohnen ('Zeigen & Benennen'), niemals an der Leine rucken oder anschreien (das bestätigt dem Hund nur, dass der andere Hund 'Gefahr' bedeutet).".into(),
+        },
+        BehaviorProblem {
+            title: "Territorialaggression ('Monster hinterm Zaun', Postbote & Besucher)".into(),
+            severity: "HOCH (Beißgefahr für Postboten & Gäste)".into(),
+            symptoms: "Tobendes Rasen am Gartenzaun, Zähnefletschen gegen Passanten, Angriffe auf Briefträger, Paketboten oder Handwerker an der Haustür.".into(),
+            why_it_happens: "Extrem selbstbelohnendes Verhalten! Der Hund brüllt den Postboten an -- der Postbote geht nach 10 Sekunden weg -> der Hund lernt jeden Tag: 'Mein Ausrasten hat den Eindringling erfolgreich vertrieben!'".into(),
+            management_and_solution: "Hund NICHT unbeaufsichtigt am offenen Zaun lassen (Sichtschutz oder doppelter Vorgarten-Zaun!). Briefkasten außen am Zaun anbringen. Bei Klingeln: Hund per Deckentraining in sicheren Nebenraum schicken, bevor die Tür aufgeht. Bei Besuchern keine Zwangs-Begrüßung.".into(),
+        },
+        BehaviorProblem {
+            title: "Ressourcenverteidigung (Futter, Knochen, Sofa, Mensch)".into(),
+            severity: "HOCH (häufiger Grund für Bisse in der Familie)".into(),
+            symptoms: "Erstarren über dem Napf, tiefes Knurren, Lefzen hochziehen oder Schnappen, wenn sich Mensch oder Kind Futter, Kauknochen, Spielzeug oder Liegeplatz nähern.".into(),
+            why_it_happens: "Normales hündisches Sicherungsverhalten, oft verstärkt durch Konkurrenz im Wurf, Straßenerfahrung oder falsche 'Ich bin der Chef und nehme dir alles weg'-Übungen.".into(),
+            management_and_solution: "NIEMALS dem Hund einfach etwas gewaltsam wegnehmen oder beim Fressen stören! Kinder konsequent fernhalten. Über Tauschgeschäfte arbeiten (Super-Leckerli anbieten im Tausch gegen Objekt) und im Vorbeigehen Leckerlis in den Napf fallen lassen -> Nähe bedeutet Gewinn statt Verlust.".into(),
+        },
+        BehaviorProblem {
+            title: "Trennungsstress & Zerstörungswut (Separation Anxiety)".into(),
+            severity: "MITTEL BIS HOCH".into(),
+            symptoms: "Stundenlanges Jaulen/Bellen, Zerkratzen von Türen, Zerstören von Möbeln, Hecheln, Speicheln oder Urinieren sobald der Halter die Wohnung verlässt.".into(),
+            why_it_happens: "Echte Panik (kein 'Trotz' und keine 'Rache'!). Hunde sind hochsoziale Rudeltiere; plötzliches Alleinlassen überfordert besonders Welpen und Tierheimhunde massiv.".into(),
+            management_and_solution: "Training in winzigen Schritten (erst 1 Minute, 3 Minuten, 5 Minuten...) mit Kamera überwachen. Vorher ausreichend auslasten, ruhiger Abschied ohne Drama. Während der Trainingsphase Übergangs-Betreuung (Verleih-Kalender / Sitter) nutzen, damit der Hund nie in Panik fällt.".into(),
+        },
+        BehaviorProblem {
+            title: "Jagdtrieb & Rückruf-Versagen".into(),
+            severity: "HOCH (Gefahr für Wildtiere & Straßenverkehr)".into(),
+            symptoms: "Hund schaltet auf Durchzug sobald ein Hase, Reh, Vogel, Jogger oder Radfahrer auftaucht und hetzt unkontrollierbar hinterher.".into(),
+            why_it_happens: "Jagdverhalten ist genetisch fest verankert (besonders bei Windhunden, Terriern, Jagd- und Schlittenhunden) und schüttet beim Hetzen massive Glückshormone aus.".into(),
+            management_and_solution: "Sichere 10-Meter-Schleppleine am Brustgeschirr (niemals am Halsband!), gezieltes Antijagdtraining, Impulskontrolle, 'Super-Rückruf' mit Jackpot-Belohnung und artgerechte Ersatzbeschäftigung (Fährte, Dummyarbeit).".into(),
+        },
+    ]
+}
+
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+pub struct TrainingTopic {
+    pub title: String,
+    pub category: String,
+    pub summary: String,
+    pub key_points: Vec<String>,
+}
+
+pub fn training_deep_dive() -> Vec<TrainingTopic> {
+    vec![
+        TrainingTopic {
+            title: "Stubenreinheit (Housebreaking)".into(),
+            category: "Basis".into(),
+            summary: "Welpen können ihre Blase erst ab ca. 4-5 Monaten zuverlässig kontrollieren -- Geduld und Taktung sind alles.".into(),
+            key_points: vec![
+                "Faustregel: Alle 2 Stunden raus UND sofort nach jedem Schlafen, Fressen, Trinken und Spielen.".into(),
+                "Draußen beim Lösen sofort ruhig loben + Leckerli ('Party feiern').".into(),
+                "Missgeschick drinnen? Niemals schimpfen oder Nase hineindrücken! Wortlos aufwischen und Stelle mit Enzymreiniger (kein Ammoniak) entduften.".into(),
+                "Nachts Welpen in offener Box/Körbchen neben dem Bett schlafen lassen -- du hörst sofort, wenn er unruhig wird.".into(),
+            ],
+        },
+        TrainingTopic {
+            title: "Grundkommandos (Basic Commands)".into(),
+            category: "Basis".into(),
+            summary: "Wenige, aber bombensicher sitzende Signale machen den Alltag entspannt und sicher.".into(),
+            key_points: vec![
+                "Rückruf ('Hier!' / Pfeife): Das wichtigste Kommando überhaupt -- Lebensversicherung im Notfall. Immer hochwertig belohnen, niemals zum Schimpfen oder sofortigen Anleinen rufen.".into(),
+                "Leinenführigkeit: Ziehen bringt den Hund niemals vorwärts (stehen bleiben / Richtungswechsel); lockere Leine wird konsequent belohnt.".into(),
+                "Sitz, Platz & Bleib: Impulskontrolle an Straßen, im Café und bei Besuch.".into(),
+                "Aus / Nein / Deckentraining: Gefährliche Fundstücke sofort ausspucken und auf Kommando ruhig auf dem eigenen Platz warten.".into(),
+            ],
+        },
+        TrainingTopic {
+            title: "Hundeschulen & Gruppenkurse".into(),
+            category: "Praxis".into(),
+            summary: "Gut für Sozialisierung und Alltagstraining unter Ablenkung -- aber Qualität schwankt extrem!".into(),
+            key_points: vec![
+                "Gute Welpengruppe: Kleine Gruppen (max. 6 Welpen), nach Größe/Temperament getrennt, kurze Spielphasen mit Ruhe-Pausen, Trainer greift bei Mobbing sofort ein.".into(),
+                "Warnsignale schlechter Schulen: 'Die machen sich das schon aus', Leinenruck, Alphawurf, Anschreien oder 20 Hunde gleichzeitig im Chaos.".into(),
+                "Folgekurse: Junghundekurs (Pubertät!), Alltagstraining in der Stadt, Begleithundeprüfung (BH/VT).".into(),
+            ],
+        },
+        TrainingTopic {
+            title: "Einzeltrainer (One-on-One Trainers)".into(),
+            category: "Praxis".into(),
+            summary: "Bei echten Verhaltensproblemen (Aggression, Angst, Leinenpöbeln, Besuch) ist Einzeltraining Gruppenkursen haushoch überlegen.".into(),
+            key_points: vec![
+                "Findet dort statt, wo das Problem wirklich auftritt: bei dir zu Hause, am Gartenzaun oder auf deiner normalen Gassi-Runde.".into(),
+                "Qualifikation prüfen: In Österreich 'Tierschutzqualifizierte Hundetrainerin' (Messerli-Institut), in Deutschland §11-Erlaubnis + zertifizierte Verbände (IBH, Trainieren statt Dominieren, BHV).".into(),
+                "Kosten realistisch einplanen: ca. 60-110 EUR pro Einzelstunde; oft reichen 3-5 gezielte Termine plus konsequentes eigenes Üben.".into(),
+            ],
+        },
+        TrainingTopic {
+            title: "Trainingsschulen & Philosophien (Schools of Thought)".into(),
+            category: "Methodik".into(),
+            summary: "Die Hundewelt streitet heftig über Methoden -- was die moderne Verhaltensforschung wirklich sagt:".into(),
+            key_points: vec![
+                "Positiv / Marker- & Clickertraining (R+ / Force-Free): Belohnt erwünschtes Verhalten präzise, baut Vertrauen auf, wissenschaftlich erste Wahl besonders bei Angst & Aggression.".into(),
+                "Fair & klar begrenzt ('Balanced' im modernen Sinn): Belohnung als Basis plus ruhiges, faires Management und klare Grenzen -- OHNE Schmerz, Angst oder Gewalt.".into(),
+                "Achtung Gesetz (AT/DE): Stachelhalsbänder, Strom-/Teletakt-Geräte, Zughalsbänder ohne Stopp und Schmerzreize sind gesetzlich STRENG VERBOTEN!".into(),
+                "Veraltete 'Dominanz-/Alphawurf'-Mythen (aus den 1970ern): Wissenschaftlich längst widerlegt; Rudelführer-Gewalt zerstört Vertrauen und erzeugt Angstbeißen.".into(),
+            ],
+        },
+        TrainingTopic {
+            title: "Verhaltensänderung bei älteren Hunden (Schwierig, aber machbar!)".into(),
+            category: "Fortgeschritten".into(),
+            summary: "Ja, ein alter Hund kann noch lernen -- aber tief eingeschliffene Verhaltensmuster umzubauen ist ungleich schwerer als bei Welpen.".into(),
+            key_points: vec![
+                "Warum es schwer ist: 6 Jahre Zaun-Pöbeln oder Leinenaggression sind tausendfach eingeübte Nervenbahnen -- das verschwindet nicht in 2 Wochen.".into(),
+                "Realistische Zielsetzung: Management (Maulkorb, Distanz, Sichtschutz, feste Routinen) löst oft 70% des Alltagsrisikos sofort.".into(),
+                "Gegenkonditionierung: Reiz (z.B. fremder Hund in 30 m Abstand) Schritt für Schritt neu mit Ruhe und Futter verknüpfen -- Monate statt Tage einplanen!".into(),
+                "Immer zuerst Tierarzt-Check! Plötzliche Reizbarkeit bei älteren Hunden hat extrem oft versteckte Schmerzen (Arthrose, Zähne, Schilddrüse) als Ursache.".into(),
+            ],
+        },
+    ]
+}
+
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+pub struct WorkingDogRole {
+    pub role_name: String,
+    pub typical_breeds: String,
+    pub photo_breed_id: String,
+    pub what_they_do: String,
+    pub family_reality_check: String,
+}
+
+pub fn working_dog_roles() -> Vec<WorkingDogRole> {
+    vec![
+        WorkingDogRole {
+            role_name: "Hüte- & Treibhunde (Herding Dogs)".into(),
+            typical_breeds: "Border Collie, Australian Shepherd, Sheltie, Welsh Corgi, Altdeutscher Hütehund".into(),
+            photo_breed_id: "border-collie".into(),
+            what_they_do: "Lenken Schaf-, Ziegen- oder Rinderherden über weite Flächen durch Blickkontakt ('Auge'), blitzschnelle Manöver und enge Zusammenarbeit mit dem Schäfer.".into(),
+            family_reality_check: "Enorm intelligent und arbeitsgeil -- brauchen im Privathaushalt gezielte Kopfarbeit (Agility, Obedience, Tricks, Nasenarbeit) UND gelernte Ruhephasen, sonst hüten sie Autos, Jogger oder Kinder.".into(),
+        },
+        WorkingDogRole {
+            role_name: "Jagdhunde (Hunting Dogs)".into(),
+            typical_breeds: "Dackel (Baujagd), Magyar Vizsla & Deutsch Kurzhaar (Vorstehen), Labrador & Golden (Apportieren), Beagle (Meute), Terrier".into(),
+            photo_breed_id: "vizsla".into(),
+            what_they_do: "Stöbern, Vorstehen, Schweißarbeit (Nachsuche auf verletztes Wild), Baujagd auf Fuchs/Dachs oder sanftes Apportieren aus Wasser und Dickicht.".into(),
+            family_reality_check: "Nasen- und Beutetrieb sind extrem ausgeprägt! Dummytraining, Fährtenarbeit und Mantrailing sind perfekte Ersatzjobs für nicht-jagende Halter.".into(),
+        },
+        WorkingDogRole {
+            role_name: "Rettungs-, Lawinen- & Wasserrettungshunde (Search & Rescue)".into(),
+            typical_breeds: "Labrador Retriever, Golden Retriever, Deutscher Schäferhund, Border Collie, Leonberger / Neufundländer".into(),
+            photo_breed_id: "labrador-retriever".into(),
+            what_they_do: "Suchen vermisste Menschen in Erdbebentrümmern, Lawinen, dichten Wäldern (Flächensuche / Mantrailing) oder retten Ertrinkende aus dem Wasser.".into(),
+            family_reality_check: "Rettungshundestaffeln (z.B. ÖRHB, Rotes Kreuz, BRH) nehmen motivierte Privathunde mit geeignetem Wesen auf -- ein wunderbares, sinnstiftendes Hobby!".into(),
+        },
+        WorkingDogRole {
+            role_name: "Polizei-, Zoll- & Diensthunde (Police & Detection)".into(),
+            typical_breeds: "Belgischer Schäferhund (Malinois), Deutscher Schäferhund, Riesenschnauzer, Labrador (Spürhund)".into(),
+            photo_breed_id: "deutscher-schaeferhund".into(),
+            what_they_do: "Spüren Drogen, Sprengstoff, Bargeld, Datenträger oder Vermisste auf und unterstützen Einsatzkräfte im Schutzdienst.".into(),
+            family_reality_check: "Hochtriebige Leistungszucht-Linien (besonders Malinois!) gehören in erfahrene Dienst- oder Hundesport-Hände, nicht in normale Familien-Anfängerhaushalte.".into(),
+        },
+        WorkingDogRole {
+            role_name: "Assistenz-, Blindenführ- & Therapiehunde (Service & Therapy)".into(),
+            typical_breeds: "Labrador Retriever, Golden Retriever, Großpudel, Havaneser / Bichon (Therapie)".into(),
+            photo_breed_id: "grosspudel".into(),
+            what_they_do: "Führen blinde Menschen sicher durch den Verkehr, warnen Diabetiker vor Unterzuckerung oder Epileptiker vor Anfällen, begleiten PTBS-Betroffene und besuchen Schulen & Altenheime.".into(),
+            family_reality_check: "Müssen extrem nervenstark, freundlich und menschenbezogen sein. Assistenzhunde haben gesetzliche Zutrittsrechte (auch in Supermärkten, Öffis und Spitälern) -- niemals im Dienst streicheln oder ablenken!".into(),
+        },
+        WorkingDogRole {
+            role_name: "Herdenschutzhunde (Livestock Guardians)".into(),
+            typical_breeds: "Kangal, Pyrenäenberghund, Maremmano, Kuvasz, Leonberger (historisch)".into(),
+            photo_breed_id: "leonberger".into(),
+            what_they_do: "Leben rund um die Uhr selbstständig bei der Herde und verteidigen Schafe gegen Wölfe, Bären und Diebe -- ohne auf menschliche Befehle zu warten.".into(),
+            family_reality_check: "WARNUNG: Extreme Eigenständigkeit und kompromissloser Territorialschutz! In normalen Wohngebieten und Städten entstehen fast immer schwere Konflikte mit Nachbarn und Besuchern.".into(),
+        },
+        WorkingDogRole {
+            role_name: "Schlitten- & Zughunde (Sled & Draft Dogs)".into(),
+            typical_breeds: "Siberian Husky, Alaskan Malamute, Samojede, Berner Sennenhund (historischer Karrenhund)".into(),
+            photo_breed_id: "samojede".into(),
+            what_they_do: "Ziehen Schlitten oder Lasten über extreme Distanzen bei Minusgraden mit phänomenaler Ausdauer und Teamgeist.".into(),
+            family_reality_check: "Brauchen Zugsport (Canicross, Bikejöring, Dogscooting) und kühles Wetter -- bei reinen 30-Minuten-Spaziergängen völlig unterfordert.".into(),
+        },
+    ]
+}

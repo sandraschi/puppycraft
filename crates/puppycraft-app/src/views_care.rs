@@ -1,10 +1,10 @@
 use crate::theme::{card_frame, hero_header, palette, pill_badge};
-use crate::views_advisor::{render_photo_banner, PortraitCache};
+use crate::views_advisor::{render_breed_photo_card, render_photo_banner, PortraitCache};
 use egui::{Color32, RichText, ScrollArea, Ui};
 use puppycraft_core::knowledge::{
-    insurance_providers, legal_rules, medical_problems, senior_dog_sections, trainers,
-    training_guides, travel_destinations, travel_packing_list, vaccine_schedule_template,
-    vet_clinics,
+    behavior_problems, insurance_providers, legal_rules, medical_problems, senior_dog_sections,
+    trainers, training_deep_dive, training_guides, travel_destinations, travel_packing_list,
+    vaccine_schedule_template, vet_clinics, working_dog_roles,
 };
 use puppycraft_core::store::PuppyStore;
 use std::sync::Arc;
@@ -71,6 +71,41 @@ pub fn ui_training_and_trainers(ui: &mut Ui, st: &mut CareState, cache: &mut Por
 
     ScrollArea::vertical().show(ui, |ui| {
         if !st.show_trainers_tab {
+            let dark = ui.visuals().dark_mode;
+            let pal = palette(dark);
+            ui.label(
+                RichText::new("Grundlagen, Schulen, Einzeltrainer, Methoden & ältere Hunde")
+                    .strong()
+                    .size(16.0)
+                    .color(pal.accent),
+            );
+            ui.add_space(4.0);
+            for topic in training_deep_dive() {
+                card_frame(ui, dark).show(ui, |ui| {
+                    ui.horizontal_wrapped(|ui| {
+                        pill_badge(ui, &topic.category, pal.accent_soft, pal.accent);
+                        ui.label(
+                            RichText::new(&topic.title)
+                                .strong()
+                                .size(15.5)
+                                .color(pal.text_primary),
+                        );
+                    });
+                    ui.label(&topic.summary);
+                    ui.add_space(3.0);
+                    for pt in &topic.key_points {
+                        ui.label(format!("• {pt}"));
+                    }
+                });
+                ui.add_space(5.0);
+            }
+            ui.separator();
+            ui.label(
+                RichText::new("Welpen- & Junghundephasen")
+                    .strong()
+                    .size(15.5)
+                    .color(pal.accent),
+            );
             for g in training_guides() {
                 egui::Frame::group(ui.style()).show(ui, |ui| {
                     ui.label(RichText::new(format!("{} - {}", g.phase, g.title)).strong().size(15.0));
@@ -445,6 +480,112 @@ pub fn ui_medical_and_insurance(ui: &mut Ui, st: &mut CareState, cache: &mut Por
                 });
                 ui.add_space(5.0);
             }
+        }
+    });
+}
+
+pub fn ui_behavior_problems(ui: &mut Ui, cache: &mut PortraitCache) {
+    let dark = ui.visuals().dark_mode;
+    let pal = palette(dark);
+    hero_header(
+        ui,
+        dark,
+        "Hunde-Probleme ohne Beschönigung",
+        "Angst, Artgenossen- & Leinenaggression, 'Monster hinterm Zaun', Ressourcenverteidigung & Jagdtrieb",
+    );
+    render_photo_banner(
+        ui,
+        cache,
+        &[
+            (
+                "deutscher-schaeferhund",
+                false,
+                "Territorial & Zaun-Management",
+            ),
+            ("jack-russell", false, "Jagdtrieb & Leinenpöbeln"),
+            (
+                "mischling-tierheim",
+                false,
+                "Angsthunde & Sicherheitsgeschirr",
+            ),
+        ],
+        235.0,
+        170.0,
+    );
+
+    ScrollArea::vertical().show(ui, |ui| {
+        for prob in behavior_problems() {
+            card_frame(ui, dark).show(ui, |ui| {
+                ui.horizontal_wrapped(|ui| {
+                    pill_badge(ui, &prob.severity, pal.danger, Color32::WHITE);
+                    ui.label(
+                        RichText::new(&prob.title)
+                            .strong()
+                            .size(16.0)
+                            .color(pal.text_primary),
+                    );
+                });
+                ui.add_space(4.0);
+                ui.label(RichText::new("Typische Anzeichen:").strong());
+                ui.label(&prob.symptoms);
+                ui.label(RichText::new("Warum es passiert:").strong());
+                ui.label(&prob.why_it_happens);
+                ui.colored_label(
+                    pal.good,
+                    format!("Management & Lösung: {}", prob.management_and_solution),
+                );
+            });
+            ui.add_space(6.0);
+        }
+    });
+}
+
+pub fn ui_working_dogs(ui: &mut Ui, cache: &mut PortraitCache) {
+    let dark = ui.visuals().dark_mode;
+    let pal = palette(dark);
+    hero_header(
+        ui,
+        dark,
+        "Arbeitshunde & Gebrauchshunde (Working Dogs)",
+        "Hütehunde, Jagdhunde, Rettungshunde, Polizei, Assistenz, Herdenschutz & Schlittenhunde",
+    );
+
+    ScrollArea::vertical().show(ui, |ui| {
+        for role in working_dog_roles() {
+            card_frame(ui, dark).show(ui, |ui| {
+                ui.horizontal(|ui| {
+                    render_breed_photo_card(
+                        ui,
+                        cache,
+                        &role.photo_breed_id,
+                        false,
+                        245.0,
+                        180.0,
+                        None,
+                    );
+                    ui.add_space(12.0);
+                    ui.vertical(|ui| {
+                        ui.label(
+                            RichText::new(&role.role_name)
+                                .strong()
+                                .size(17.0)
+                                .color(pal.text_primary),
+                        );
+                        ui.label(
+                            RichText::new(format!("Typische Rassen: {}", role.typical_breeds))
+                                .color(pal.accent),
+                        );
+                        ui.add_space(4.0);
+                        ui.label(&role.what_they_do);
+                        ui.add_space(4.0);
+                        ui.colored_label(
+                            pal.warn,
+                            format!("Alltags-Check: {}", role.family_reality_check),
+                        );
+                    });
+                });
+            });
+            ui.add_space(6.0);
         }
     });
 }

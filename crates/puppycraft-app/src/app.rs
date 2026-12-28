@@ -5,8 +5,8 @@ use crate::views_advisor::{
     ui_breeders_and_rescue, ui_dogs_in_media, ui_encyclopedia, ui_matcher, AdvisorState,
 };
 use crate::views_care::{
-    ui_legal_and_vaccines, ui_medical_and_insurance, ui_senior_dogs, ui_training_and_trainers,
-    ui_travel, CareState,
+    ui_behavior_problems, ui_legal_and_vaccines, ui_medical_and_insurance, ui_senior_dogs,
+    ui_training_and_trainers, ui_travel, ui_working_dogs, CareState,
 };
 use crate::views_life::{
     ui_calendar, ui_diary, ui_extra_tools, ui_photo_tool, ExtraToolTab, LifeState,
@@ -22,6 +22,8 @@ pub enum ActiveView {
     Encyclopedia,
     BreedersAndRescue,
     TrainingAndTrainers,
+    BehaviorProblems,
+    WorkingDogs,
     SeniorDogs,
     MedicalAndInsurance,
     LegalAndVaccines,
@@ -41,6 +43,8 @@ impl ActiveView {
             Self::Encyclopedia => "Enzyklopädie",
             Self::BreedersAndRescue => "Züchter & Rettung",
             Self::TrainingAndTrainers => "Erziehung & Trainer",
+            Self::BehaviorProblems => "Probleme (Angst & Aggression)",
+            Self::WorkingDogs => "Arbeitshunde",
             Self::SeniorDogs => "Alte Hunde (Senioren)",
             Self::MedicalAndInsurance => "Medizin, Spitäler & Vers.",
             Self::LegalAndVaccines => "Recht & Impfungen",
@@ -381,6 +385,8 @@ impl eframe::App for PuppyCraftApp {
                     ActiveView::Encyclopedia,
                     ActiveView::BreedersAndRescue,
                     ActiveView::TrainingAndTrainers,
+                    ActiveView::BehaviorProblems,
+                    ActiveView::WorkingDogs,
                     ActiveView::SeniorDogs,
                     ActiveView::MedicalAndInsurance,
                     ActiveView::LegalAndVaccines,
@@ -422,6 +428,10 @@ impl eframe::App for PuppyCraftApp {
             ActiveView::TrainingAndTrainers => {
                 ui_training_and_trainers(ui, &mut self.care, &mut self.advisor.portrait_cache)
             }
+            ActiveView::BehaviorProblems => {
+                ui_behavior_problems(ui, &mut self.advisor.portrait_cache)
+            }
+            ActiveView::WorkingDogs => ui_working_dogs(ui, &mut self.advisor.portrait_cache),
             ActiveView::SeniorDogs => ui_senior_dogs(ui, &mut self.advisor.portrait_cache),
             ActiveView::MedicalAndInsurance => {
                 ui_medical_and_insurance(ui, &mut self.care, &mut self.advisor.portrait_cache)

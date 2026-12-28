@@ -337,4 +337,25 @@ mod tests {
         assert!(listed.to_string().contains("puppycraft"));
         Ok(())
     }
+
+    #[test]
+    fn behavior_problems_training_and_working_dogs_are_comprehensive() {
+        let probs = crate::knowledge::behavior_problems();
+        assert!(probs.len() >= 7);
+        assert!(probs.iter().any(|p| p.title.contains("Angst")));
+        assert!(probs.iter().any(|p| p.title.contains("Leinenaggression")));
+        assert!(probs
+            .iter()
+            .any(|p| p.title.contains("Territorialaggression")));
+
+        let train = crate::knowledge::training_deep_dive();
+        assert!(train.len() >= 6);
+        assert!(train.iter().any(|t| t.title.contains("Stubenreinheit")));
+        assert!(train.iter().any(|t| t.title.contains("älteren Hunden")));
+
+        let work = crate::knowledge::working_dog_roles();
+        assert!(work.len() >= 7);
+        assert!(work.iter().any(|w| w.role_name.contains("Hüte-")));
+        assert!(work.iter().any(|w| w.role_name.contains("Rettungs-")));
+    }
 }
