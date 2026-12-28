@@ -1,3 +1,5 @@
+use crate::i18n::t;
+use craft_biz_ui::skins::{self, SkinPalette};
 use egui::{Color32, CornerRadius, Frame, Margin, Pos2, RichText, Stroke, Ui, Vec2};
 
 #[derive(Clone, Copy)]
@@ -16,97 +18,39 @@ pub struct Palette {
     pub danger: Color32,
 }
 
-pub fn palette(dark: bool) -> Palette {
-    if dark {
-        Palette {
-            bg_canvas: Color32::from_rgb(20, 18, 17),
-            bg_card: Color32::from_rgb(31, 28, 26),
-            bg_card_alt: Color32::from_rgb(40, 36, 33),
-            border: Color32::from_rgb(62, 55, 50),
-            text_primary: Color32::from_rgb(242, 236, 228),
-            text_muted: Color32::from_rgb(168, 158, 148),
-            accent: Color32::from_rgb(232, 158, 66),
-            accent_soft: Color32::from_rgba_unmultiplied(232, 158, 66, 36),
-            good: Color32::from_rgb(88, 194, 132),
-            warn: Color32::from_rgb(235, 176, 68),
-            danger: Color32::from_rgb(226, 94, 94),
-        }
-    } else {
-        Palette {
-            bg_canvas: Color32::from_rgb(249, 245, 238),
-            bg_card: Color32::from_rgb(255, 253, 249),
-            bg_card_alt: Color32::from_rgb(242, 235, 224),
-            border: Color32::from_rgb(219, 208, 193),
-            text_primary: Color32::from_rgb(38, 32, 28),
-            text_muted: Color32::from_rgb(112, 100, 90),
-            accent: Color32::from_rgb(198, 108, 34),
-            accent_soft: Color32::from_rgba_unmultiplied(198, 108, 34, 28),
-            good: Color32::from_rgb(42, 146, 88),
-            warn: Color32::from_rgb(196, 128, 22),
-            danger: Color32::from_rgb(198, 56, 56),
-        }
+pub fn palette_from_skin(p: &SkinPalette) -> Palette {
+    let alpha = if p.is_light { 34 } else { 42 };
+    Palette {
+        bg_canvas: p.canvas,
+        bg_card: p.card_fill,
+        bg_card_alt: p.chassis,
+        border: p.card_border,
+        text_primary: p.text_primary,
+        text_muted: p.text_secondary,
+        accent: p.accent_a,
+        accent_soft: Color32::from_rgba_unmultiplied(
+            p.accent_a.r(),
+            p.accent_a.g(),
+            p.accent_a.b(),
+            alpha,
+        ),
+        good: p.accent_ok,
+        warn: p.accent_warn,
+        danger: p.accent_b,
     }
 }
 
-#[allow(dead_code)]
-pub fn apply_theme(ctx: &egui::Context, dark: bool) {
-    let pal = palette(dark);
-    let theme = if dark {
-        egui::Theme::Dark
+pub fn on_badge(bg: Color32) -> Color32 {
+    let luma = 0.299 * f32::from(bg.r()) + 0.587 * f32::from(bg.g()) + 0.114 * f32::from(bg.b());
+    if luma > 155.0 {
+        Color32::BLACK
     } else {
-        egui::Theme::Light
-    };
-    ctx.set_theme(theme);
-    let mut visuals = if dark {
-        egui::Visuals::dark()
-    } else {
-        egui::Visuals::light()
-    };
-    visuals.override_text_color = Some(pal.text_primary);
-    visuals.weak_text_color = Some(pal.text_muted);
-    visuals.panel_fill = pal.bg_canvas;
-    visuals.window_fill = pal.bg_card;
-    visuals.extreme_bg_color = pal.bg_card_alt;
-    visuals.faint_bg_color = pal.bg_card_alt;
-    visuals.selection.bg_fill = pal.accent_soft;
-    visuals.selection.stroke = Stroke::new(1.0, pal.accent);
-    visuals.widgets.noninteractive.fg_stroke = Stroke::new(1.0, pal.text_primary);
-    visuals.widgets.noninteractive.bg_fill = pal.bg_card;
-    visuals.widgets.noninteractive.bg_stroke = Stroke::new(1.0, pal.border);
-    visuals.widgets.noninteractive.corner_radius = CornerRadius::same(8);
-    visuals.widgets.inactive.fg_stroke = Stroke::new(1.0, pal.text_primary);
-    visuals.widgets.inactive.bg_fill = pal.bg_card_alt;
-    visuals.widgets.inactive.bg_stroke = Stroke::new(1.0, pal.border);
-    visuals.widgets.inactive.corner_radius = CornerRadius::same(7);
-    visuals.widgets.hovered.fg_stroke = Stroke::new(1.5, pal.text_primary);
-    visuals.widgets.hovered.bg_fill = pal.accent_soft;
-    visuals.widgets.hovered.bg_stroke = Stroke::new(1.0, pal.accent);
-    visuals.widgets.hovered.corner_radius = CornerRadius::same(7);
-    visuals.widgets.active.fg_stroke = Stroke::new(1.5, pal.text_primary);
-    visuals.widgets.active.bg_fill = pal.accent;
-    visuals.widgets.active.corner_radius = CornerRadius::same(7);
-    visuals.window_corner_radius = CornerRadius::same(12);
-    visuals.window_stroke = Stroke::new(1.0, pal.border);
-    ctx.set_visuals_of(theme, visuals);
-
-    let mut style = (*ctx.style_of(theme)).clone();
-    style.spacing.item_spacing = Vec2::new(8.0, 7.0);
-    style.spacing.button_padding = Vec2::new(11.0, 6.0);
-    style.spacing.window_margin = Margin::same(14);
-    ctx.set_style_of(theme, style);
+        Color32::WHITE
+    }
 }
 
-pub fn card_frame(_ui: &Ui, dark: bool) -> Frame {
-    let pal = palette(dark);
-    Frame::new()
-        .fill(pal.bg_card)
-        .stroke(Stroke::new(1.0, pal.border))
-        .corner_radius(CornerRadius::same(10))
-        .inner_margin(Margin::same(12))
-}
-
-pub fn hero_header(ui: &mut Ui, dark: bool, title: &str, subtitle: &str) {
-    let pal = palette(dark);
+pub fn hero_header(ui: &mut Ui, skin_pal: &SkinPalette, title: &str, subtitle: &str) {
+    let pal = palette_from_skin(skin_pal);
     ui.horizontal(|ui| {
         let (rect, _) = ui.allocate_exact_size(Vec2::new(4.0, 36.0), egui::Sense::hover());
         ui.painter()
@@ -134,8 +78,15 @@ pub fn pill_badge(ui: &mut Ui, text: &str, bg: Color32, fg: Color32) {
         });
 }
 
-pub fn stat_bar(ui: &mut Ui, dark: bool, label: &str, value: u8, max: u8, color: Color32) {
-    let pal = palette(dark);
+pub fn stat_bar(
+    ui: &mut Ui,
+    skin_pal: &SkinPalette,
+    label: &str,
+    value: u8,
+    max: u8,
+    color: Color32,
+) {
+    let pal = palette_from_skin(skin_pal);
     ui.horizontal(|ui| {
         ui.allocate_ui_with_layout(
             Vec2::new(145.0, 18.0),
@@ -249,10 +200,10 @@ fn breed_visual_style(breed_id: &str) -> (Color32, Color32, EarStyle) {
 }
 
 /// GPU-rendered breed portrait card showing Puppy ("Welpe") or Adult ("Erwachsen")
-pub fn draw_breed_portrait(ui: &mut Ui, dark: bool, breed_id: &str, is_puppy: bool) {
-    let pal = palette(dark);
+pub fn draw_breed_portrait(ui: &mut Ui, skin_pal: &SkinPalette, breed_id: &str, is_puppy: bool) {
+    let pal = palette_from_skin(skin_pal);
     let (coat, accent, ears) = breed_visual_style(breed_id);
-    card_frame(ui, dark).show(ui, |ui| {
+    skins::skin_card(ui, skin_pal, |ui| {
         ui.vertical_centered(|ui| {
             let (rect, _) = ui.allocate_exact_size(Vec2::new(132.0, 106.0), egui::Sense::hover());
             let p = ui.painter();
@@ -369,7 +320,7 @@ pub fn draw_breed_portrait(ui: &mut Ui, dark: bool, breed_id: &str, is_puppy: bo
 
             ui.add_space(4.0);
             ui.label(
-                RichText::new(if is_puppy { "Welpe" } else { "Erwachsen" })
+                RichText::new(if is_puppy { t("Welpe") } else { t("Erwachsen") })
                     .strong()
                     .size(12.5)
                     .color(if is_puppy {

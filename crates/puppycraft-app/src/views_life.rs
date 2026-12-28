@@ -1,5 +1,8 @@
+use crate::i18n::{t, tf};
+use crate::theme::palette_from_skin;
 use chrono::Local;
-use egui::{Color32, ColorImage, RichText, ScrollArea, TextureHandle, TextureOptions, Ui};
+use craft_biz_ui::skins::{self, SkinPalette};
+use egui::{ColorImage, RichText, ScrollArea, TextureHandle, TextureOptions, Ui};
 use image::DynamicImage;
 use puppycraft_core::knowledge::{
     body_language_signals, calculate_chocolate_toxicity, calculate_daily_food, calculate_tco,
@@ -136,32 +139,33 @@ impl Default for LifeState {
     }
 }
 
-pub fn ui_diary(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
-    ui.heading("Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)");
+pub fn ui_diary(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>, skin_pal: &SkinPalette) {
+    let pal = palette_from_skin(skin_pal);
+    ui.heading(t("Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)"));
 
-    egui::Frame::group(ui.style()).show(ui, |ui| {
-        ui.label(RichText::new("Neuer Tagebuch-Eintrag").strong());
+    skins::skin_card(ui, skin_pal, |ui| {
+        ui.label(RichText::new(t("Neuer Tagebuch-Eintrag")).strong());
         egui::Grid::new("diary_form").num_columns(2).show(ui, |ui| {
-            ui.label("Hund:");
+            ui.label(t("Hund:"));
             ui.text_edit_singleline(&mut st.diary_dog);
             ui.end_row();
-            ui.label("Titel:");
+            ui.label(t("Titel:"));
             ui.text_edit_singleline(&mut st.diary_title);
             ui.end_row();
-            ui.label("Stimmung / Tag:");
+            ui.label(t("Stimmung / Tag:"));
             ui.horizontal(|ui| {
                 ui.text_edit_singleline(&mut st.diary_mood);
                 ui.text_edit_singleline(&mut st.diary_tag);
             });
             ui.end_row();
-            ui.label("Gewicht (kg, optional):");
+            ui.label(t("Gewicht (kg, optional):"));
             ui.text_edit_singleline(&mut st.diary_weight);
             ui.end_row();
-            ui.label("Notiz:");
+            ui.label(t("Notiz:"));
             ui.text_edit_multiline(&mut st.diary_note);
             ui.end_row();
         });
-        if ui.button("Eintrag speichern").clicked() {
+        if ui.button(t("Eintrag speichern")).clicked() {
             let today = Local::now().format("%Y-%m-%d").to_string();
             let weight = st.diary_weight.trim().replace(',', ".").parse::<f32>().ok();
             match store.add_diary(
@@ -175,19 +179,19 @@ pub fn ui_diary(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
                 None,
             ) {
                 Ok(_) => {
-                    st.diary_msg = "Tagebuch-Eintrag gespeichert!".into();
+                    st.diary_msg = t("Tagebuch-Eintrag gespeichert!");
                     st.diary_title.clear();
                     st.diary_note.clear();
                 }
-                Err(e) => st.diary_msg = format!("Fehler: {e}"),
+                Err(e) => st.diary_msg = tf("Fehler: {err}", &[("err", &e.to_string())]),
             }
         }
         if !st.diary_msg.is_empty() {
-            ui.label(&st.diary_msg);
+            ui.label(RichText::new(&st.diary_msg).color(pal.good));
         }
     });
 
-    ui.separator();
+    ui.add_space(6.0);
     if let Ok(entries) = store.list_diary(50) {
         let weights: Vec<(String, f32)> = entries
             .iter()
@@ -195,8 +199,8 @@ pub fn ui_diary(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
             .filter_map(|e| e.weight_kg.map(|w| (e.date.clone(), w)))
             .collect();
         if weights.len() >= 2 {
-            egui::Frame::group(ui.style()).show(ui, |ui| {
-                ui.label(RichText::new("Gewichtskurve (kg)").strong());
+            skins::skin_card(ui, skin_pal, |ui| {
+                ui.label(RichText::new(t("Gewichtskurve (kg)")).strong());
                 let (rect, _) = ui.allocate_exact_size(
                     egui::vec2(ui.available_width().min(500.0), 64.0),
                     egui::Sense::hover(),
@@ -212,8 +216,8 @@ pub fn ui_diary(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
                     .iter()
                     .enumerate()
                     .map(|(i, (_, w))| {
-                        let t = i as f32 / (weights.len() - 1) as f32;
-                        let x = rect.left() + 8.0 + t * (rect.width() - 16.0);
+                        let frac = i as f32 / (weights.len() - 1) as f32;
+                        let x = rect.left() + 8.0 + frac * (rect.width() - 16.0);
                         let y =
                             rect.bottom() - 8.0 - ((*w - min_w) / span) * (rect.height() - 16.0);
                         egui::pos2(x, y)
@@ -222,18 +226,19 @@ pub fn ui_diary(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
                 let painter = ui.painter();
                 painter.add(egui::Shape::line(
                     pts.clone(),
-                    egui::Stroke::new(2.0, Color32::from_rgb(80, 185, 130)),
+                    egui::Stroke::new(2.0, pal.good),
                 ));
                 for pt in pts {
-                    painter.circle_filled(pt, 3.5, Color32::from_rgb(240, 190, 80));
+                    painter.circle_filled(pt, 3.5, pal.accent);
                 }
             });
+            ui.add_space(4.0);
         }
         ScrollArea::vertical().show(ui, |ui| {
             for e in entries {
-                egui::Frame::group(ui.style()).show(ui, |ui| {
+                skins::skin_card(ui, skin_pal, |ui| {
                     ui.horizontal(|ui| {
-                        ui.label(RichText::new(&e.date).weak());
+                        ui.label(RichText::new(&e.date).color(pal.text_muted));
                         ui.label(RichText::new(&e.title).strong());
                         ui.label(format!("[{} | {}]", e.tag, e.mood));
                         if let Some(w) = e.weight_kg {
@@ -242,44 +247,53 @@ pub fn ui_diary(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
                     });
                     ui.label(&e.note);
                 });
+                ui.add_space(4.0);
             }
         });
     }
 }
 
-pub fn ui_calendar(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
-    ui.heading("Kalender für Hundsi-Verleih (Partner, Oma & Verwandte)");
-    ui.label("Plane Betreuungszeiten und generiere mit einem Klick einen Übergabe-Steckbrief.");
+pub fn ui_calendar(
+    ui: &mut Ui,
+    st: &mut LifeState,
+    store: &Arc<PuppyStore>,
+    skin_pal: &SkinPalette,
+) {
+    let pal = palette_from_skin(skin_pal);
+    ui.heading(t("Kalender für Hundsi-Verleih (Partner, Oma & Verwandte)"));
+    ui.label(t(
+        "Plane Betreuungszeiten und generiere mit einem Klick einen Übergabe-Steckbrief.",
+    ));
 
-    egui::Frame::group(ui.style()).show(ui, |ui| {
+    skins::skin_card(ui, skin_pal, |ui| {
         egui::Grid::new("cal_form").num_columns(2).show(ui, |ui| {
-            ui.label("Hund:");
+            ui.label(t("Hund:"));
             ui.text_edit_singleline(&mut st.sit_dog);
             ui.end_row();
-            ui.label("Betreuer*in (Name):");
+            ui.label(t("Betreuer*in (Name):"));
             ui.text_edit_singleline(&mut st.sit_name);
             ui.end_row();
-            ui.label("Beziehung:");
+            ui.label(t("Beziehung:"));
             ui.text_edit_singleline(&mut st.sit_relation);
             ui.end_row();
-            ui.label("Von / Bis (YYYY-MM-DD):");
+            ui.label(t("Von / Bis (YYYY-MM-DD):"));
             ui.horizontal(|ui| {
                 ui.text_edit_singleline(&mut st.sit_start);
-                ui.label("bis");
+                ui.label(t("bis"));
                 ui.text_edit_singleline(&mut st.sit_end);
             });
             ui.end_row();
-            ui.label("Fütterung:");
+            ui.label(t("Fütterung:"));
             ui.text_edit_singleline(&mut st.sit_feeding);
             ui.end_row();
-            ui.label("Gassi-Hinweise:");
+            ui.label(t("Gassi-Hinweise:"));
             ui.text_edit_singleline(&mut st.sit_walk);
             ui.end_row();
-            ui.label("Notfall-Kontakt:");
+            ui.label(t("Notfall-Kontakt:"));
             ui.text_edit_singleline(&mut st.sit_emergency);
             ui.end_row();
         });
-        if ui.button("Betreuung eintragen").clicked() {
+        if ui.button(t("Betreuung eintragen")).clicked() {
             match store.add_sitter_event(
                 &st.sit_dog,
                 &st.sit_name,
@@ -291,69 +305,79 @@ pub fn ui_calendar(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
                 &st.sit_emergency,
             ) {
                 Ok(_) => {
-                    st.sit_msg = "Betreuung eingetragen!".into();
+                    st.sit_msg = t("Betreuung eingetragen!");
                     st.sit_name.clear();
                 }
-                Err(e) => st.sit_msg = format!("Fehler: {e}"),
+                Err(e) => st.sit_msg = tf("Fehler: {err}", &[("err", &e.to_string())]),
             }
         }
         if !st.sit_msg.is_empty() {
-            ui.label(&st.sit_msg);
+            ui.label(RichText::new(&st.sit_msg).color(pal.good));
         }
     });
 
-    ui.separator();
+    ui.add_space(6.0);
     ScrollArea::vertical().show(ui, |ui| {
         if let Ok(events) = store.list_sitter_events() {
             for ev in events {
-                egui::Frame::group(ui.style()).show(ui, |ui| {
-                    ui.horizontal(|ui| {
+                skins::skin_card(ui, skin_pal, |ui| {
+                    ui.horizontal_wrapped(|ui| {
                         ui.label(
                             RichText::new(format!(
                                 "{} -> {} | {} ({}) [{}]",
-                                ev.start_date, ev.end_date, ev.sitter_name, ev.relation, ev.status
+                                ev.start_date,
+                                ev.end_date,
+                                ev.sitter_name,
+                                ev.relation,
+                                t(&ev.status)
                             ))
                             .strong(),
                         );
-                        if ui.small_button("Bestätigen").clicked() {
+                        if ui.small_button(t("Bestätigen")).clicked() {
                             let _ = store.update_sitter_status(ev.id, "Bestätigt");
                         }
-                        if ui.small_button("Erledigt").clicked() {
+                        if ui.small_button(t("Erledigt")).clicked() {
                             let _ = store.update_sitter_status(ev.id, "Abgeschlossen");
                         }
-                        if ui.small_button("Löschen").clicked() {
+                        if ui.small_button(t("Löschen")).clicked() {
                             let _ = store.delete_sitter_event(ev.id);
                         }
-                        if ui.small_button("Übergabe-Steckbrief").clicked() {
-                            st.handoff_preview = Some(format!(
-                                "# Hundsi Übergabe-Steckbrief: {}\n\n- **Betreuer*in:** {} ({})\n- **Zeitraum:** {} bis {}\n- **Fütterung:** {}\n- **Gassi & Besonderheiten:** {}\n- **Tierarzt / Notfall:** {}\n\n*Hinweis: Keine Weintrauben, keine Schokolade, kein Xylit füttern!*",
-                                ev.dog_name,
-                                ev.sitter_name,
-                                ev.relation,
-                                ev.start_date,
-                                ev.end_date,
-                                ev.feeding_notes,
-                                ev.walk_notes,
-                                ev.emergency_contact
+                        if ui.small_button(t("Übergabe-Steckbrief")).clicked() {
+                            st.handoff_preview = Some(tf(
+                                "# Hundsi Übergabe-Steckbrief: {dog}\n\n- **Betreuer*in:** {sitter} ({rel})\n- **Zeitraum:** {start} bis {end}\n- **Fütterung:** {feed}\n- **Gassi & Besonderheiten:** {walk}\n- **Tierarzt / Notfall:** {emerg}\n\n*Hinweis: Keine Weintrauben, keine Schokolade, kein Xylit füttern!*",
+                                &[
+                                    ("dog", &ev.dog_name),
+                                    ("sitter", &ev.sitter_name),
+                                    ("rel", &ev.relation),
+                                    ("start", &ev.start_date),
+                                    ("end", &ev.end_date),
+                                    ("feed", &ev.feeding_notes),
+                                    ("walk", &ev.walk_notes),
+                                    ("emerg", &ev.emergency_contact),
+                                ],
                             ));
                         }
                     });
-                    ui.label(format!("Futter: {}", ev.feeding_notes));
-                    ui.label(format!("Gassi: {}", ev.walk_notes));
-                    ui.label(RichText::new(format!("Notfall: {}", ev.emergency_contact)).weak());
+                    ui.label(tf("Futter: {text}", &[("text", &ev.feeding_notes)]));
+                    ui.label(tf("Gassi: {text}", &[("text", &ev.walk_notes)]));
+                    ui.label(
+                        RichText::new(tf("Notfall: {text}", &[("text", &ev.emergency_contact)]))
+                            .color(pal.text_muted),
+                    );
                 });
+                ui.add_space(4.0);
             }
         }
     });
 
     if let Some(txt) = st.handoff_preview.clone() {
         let mut open = true;
-        egui::Window::new("Übergabe-Steckbrief für Partner/Verwandte")
+        egui::Window::new(t("Übergabe-Steckbrief für Partner/Verwandte"))
             .open(&mut open)
             .default_width(520.0)
             .show(ui.ctx(), |ui| {
                 ui.monospace(&txt);
-                if ui.button("In Zwischenablage kopieren").clicked() {
+                if ui.button(t("In Zwischenablage kopieren")).clicked() {
                     ui.ctx().copy_text(txt.clone());
                 }
             });
@@ -374,104 +398,130 @@ fn refresh_photo_texture(ctx: &egui::Context, st: &mut LifeState) {
     st.photo_texture = Some(ctx.load_texture("hundsi_photo", color_img, TextureOptions::LINEAR));
 }
 
-pub fn ui_photo_tool(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
-    ui.heading("Phototool für Hundsiphotos");
-    ui.label(
+pub fn ui_photo_tool(
+    ui: &mut Ui,
+    st: &mut LifeState,
+    store: &Arc<PuppyStore>,
+    skin_pal: &SkinPalette,
+) {
+    let pal = palette_from_skin(skin_pal);
+    ui.heading(t("Phototool für Hundsiphotos"));
+    ui.label(t(
         "Lade ein Foto von deinem Hund, passe Licht/Wärme/Drehung/Zuschnitt an und speichere es.",
-    );
+    ));
 
     let mut dirty = false;
-    ui.horizontal_wrapped(|ui| {
-        if ui.button("Foto öffnen...").clicked() {
-            if let Some(path) = rfd::FileDialog::new()
-                .add_filter("Bilder", &["png", "jpg", "jpeg", "webp", "bmp"])
-                .pick_file()
-            {
-                match load_image(&path) {
-                    Ok(img) => {
-                        st.photo_src_path = Some(path);
-                        st.photo_raw = Some(img);
-                        st.photo_params = PhotoEditParams::default();
-                        dirty = true;
-                        st.photo_msg = "Foto geladen.".into();
-                    }
-                    Err(e) => st.photo_msg = format!("Fehler beim Laden: {e}"),
-                }
-            }
-        }
-        if ui.button("90 Grad drehen").clicked() {
-            st.photo_params.rotate_deg = (st.photo_params.rotate_deg + 90) % 360;
-            dirty = true;
-        }
-        if ui.button("Zurücksetzen").clicked() {
-            st.photo_params = PhotoEditParams::default();
-            dirty = true;
-        }
-        if st.photo_raw.is_some() && ui.button("Bearbeitetes Foto speichern...").clicked() {
-            if let Some(dest) = rfd::FileDialog::new()
-                .add_filter("PNG", &["png"])
-                .add_filter("JPEG", &["jpg", "jpeg"])
-                .set_file_name("hundsi_bearbeitet.png")
-                .save_file()
-            {
-                if let Some(raw) = st.photo_raw.as_ref() {
-                    match save_edited_image(raw, &st.photo_params, &dest) {
-                        Ok(()) => {
-                            let today = Local::now().format("%Y-%m-%d").to_string();
-                            let _ = store.add_photo(
-                                &st.diary_dog,
-                                &dest.display().to_string(),
-                                &st.photo_caption,
-                                &today,
-                            );
-                            st.photo_msg = format!("Gespeichert: {}", dest.display());
+    skins::skin_card(ui, skin_pal, |ui| {
+        ui.horizontal_wrapped(|ui| {
+            if ui.button(t("Foto öffnen...")).clicked() {
+                if let Some(path) = rfd::FileDialog::new()
+                    .add_filter(t("Bilder"), &["png", "jpg", "jpeg", "webp", "bmp"])
+                    .pick_file()
+                {
+                    match load_image(&path) {
+                        Ok(img) => {
+                            st.photo_src_path = Some(path);
+                            st.photo_raw = Some(img);
+                            st.photo_params = PhotoEditParams::default();
+                            dirty = true;
+                            st.photo_msg = t("Foto geladen.");
                         }
-                        Err(e) => st.photo_msg = format!("Speicherfehler: {e}"),
+                        Err(e) => {
+                            st.photo_msg =
+                                tf("Fehler beim Laden: {err}", &[("err", &e.to_string())])
+                        }
                     }
                 }
             }
-        }
-    });
+            if ui.button(t("90 Grad drehen")).clicked() {
+                st.photo_params.rotate_deg = (st.photo_params.rotate_deg + 90) % 360;
+                dirty = true;
+            }
+            if ui.button(t("Zurücksetzen")).clicked() {
+                st.photo_params = PhotoEditParams::default();
+                dirty = true;
+            }
+            if st.photo_raw.is_some() && ui.button(t("Bearbeitetes Foto speichern...")).clicked() {
+                if let Some(dest) = rfd::FileDialog::new()
+                    .add_filter("PNG", &["png"])
+                    .add_filter("JPEG", &["jpg", "jpeg"])
+                    .set_file_name("hundsi_bearbeitet.png")
+                    .save_file()
+                {
+                    if let Some(raw) = st.photo_raw.as_ref() {
+                        match save_edited_image(raw, &st.photo_params, &dest) {
+                            Ok(()) => {
+                                let today = Local::now().format("%Y-%m-%d").to_string();
+                                let _ = store.add_photo(
+                                    &st.diary_dog,
+                                    &dest.display().to_string(),
+                                    &st.photo_caption,
+                                    &today,
+                                );
+                                st.photo_msg = tf(
+                                    "Gespeichert: {path}",
+                                    &[("path", &dest.display().to_string())],
+                                );
+                            }
+                            Err(e) => {
+                                st.photo_msg =
+                                    tf("Speicherfehler: {err}", &[("err", &e.to_string())])
+                            }
+                        }
+                    }
+                }
+            }
+        });
 
-    ui.horizontal_wrapped(|ui| {
-        if ui
-            .add(egui::Slider::new(&mut st.photo_params.brightness, -50..=50).text("Helligkeit"))
-            .changed()
-        {
-            dirty = true;
-        }
-        if ui
-            .add(egui::Slider::new(&mut st.photo_params.contrast, -40.0..=40.0).text("Kontrast"))
-            .changed()
-        {
-            dirty = true;
-        }
-        if ui
-            .add(
-                egui::Slider::new(&mut st.photo_params.warmth, -30..=30)
-                    .text("Wärme (Golden Glow)"),
-            )
-            .changed()
-        {
-            dirty = true;
-        }
-        if ui
-            .add(egui::Slider::new(&mut st.photo_params.crop_scale, 0.4..=1.0).text("Zoom/Crop"))
-            .changed()
-        {
-            dirty = true;
-        }
-        if ui
-            .checkbox(&mut st.photo_params.polaroid_frame, "Polaroid-Rahmen")
-            .changed()
-        {
-            dirty = true;
-        }
-    });
+        ui.horizontal_wrapped(|ui| {
+            if ui
+                .add(
+                    egui::Slider::new(&mut st.photo_params.brightness, -50..=50)
+                        .text(t("Helligkeit")),
+                )
+                .changed()
+            {
+                dirty = true;
+            }
+            if ui
+                .add(
+                    egui::Slider::new(&mut st.photo_params.contrast, -40.0..=40.0)
+                        .text(t("Kontrast")),
+                )
+                .changed()
+            {
+                dirty = true;
+            }
+            if ui
+                .add(
+                    egui::Slider::new(&mut st.photo_params.warmth, -30..=30)
+                        .text(t("Wärme (Golden Glow)")),
+                )
+                .changed()
+            {
+                dirty = true;
+            }
+            if ui
+                .add(
+                    egui::Slider::new(&mut st.photo_params.crop_scale, 0.4..=1.0)
+                        .text(t("Zoom/Crop")),
+                )
+                .changed()
+            {
+                dirty = true;
+            }
+            if ui
+                .checkbox(&mut st.photo_params.polaroid_frame, t("Polaroid-Rahmen"))
+                .changed()
+            {
+                dirty = true;
+            }
+        });
 
-    ui.horizontal(|ui| {
-        ui.label("Bildunterschrift:");
-        ui.text_edit_singleline(&mut st.photo_caption);
+        ui.horizontal(|ui| {
+            ui.label(t("Bildunterschrift:"));
+            ui.text_edit_singleline(&mut st.photo_caption);
+        });
     });
 
     if dirty {
@@ -479,7 +529,7 @@ pub fn ui_photo_tool(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
     }
 
     if !st.photo_msg.is_empty() {
-        ui.label(&st.photo_msg);
+        ui.label(RichText::new(&st.photo_msg).color(pal.good));
     }
 
     ui.separator();
@@ -492,86 +542,117 @@ pub fn ui_photo_tool(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
         ui.image((tex.id(), tex_size * scale));
     } else {
         ui.label(
-            RichText::new("Noch kein Foto geöffnet. Klicke oben auf 'Foto öffnen...'.").weak(),
+            RichText::new(t(
+                "Noch kein Foto geöffnet. Klicke oben auf 'Foto öffnen...'.",
+            ))
+            .color(pal.text_muted),
         );
     }
 
     if let Ok(photos) = store.list_photos() {
         if !photos.is_empty() {
             ui.separator();
-            ui.label(RichText::new("Gespeicherte Hundsi-Galerie").strong());
-            for p in photos.iter().take(5) {
-                ui.horizontal(|ui| {
-                    ui.label(format!("{} - {} ({})", p.date, p.caption, p.file_path));
-                    if ui.small_button("Laden").clicked() {
-                        let pb = PathBuf::from(&p.file_path);
-                        if let Ok(img) = load_image(&pb) {
-                            st.photo_src_path = Some(pb);
-                            st.photo_raw = Some(img);
-                            st.photo_params = PhotoEditParams::default();
-                            refresh_photo_texture(ui.ctx(), st);
+            skins::skin_card(ui, skin_pal, |ui| {
+                ui.label(RichText::new(t("Gespeicherte Hundsi-Galerie")).strong());
+                for p in photos.iter().take(5) {
+                    ui.horizontal(|ui| {
+                        ui.label(format!("{} - {} ({})", p.date, p.caption, p.file_path));
+                        if ui.small_button(t("Laden")).clicked() {
+                            let pb = PathBuf::from(&p.file_path);
+                            if let Ok(img) = load_image(&pb) {
+                                st.photo_src_path = Some(pb);
+                                st.photo_raw = Some(img);
+                                st.photo_params = PhotoEditParams::default();
+                                refresh_photo_texture(ui.ctx(), st);
+                            }
                         }
-                    }
-                });
-            }
+                    });
+                }
+            });
         }
     }
 }
 
-pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) {
-    ui.heading("Mehr Hundsi-Werkzeuge (20+ Features für Alltag & Vorbereitung)");
+fn sel_str(ui: &mut Ui, current: &mut String, value: &str, label: &str) {
+    ui.selectable_value(current, value.to_string(), t(label));
+}
+
+pub fn ui_extra_tools(
+    ui: &mut Ui,
+    st: &mut LifeState,
+    store: &Arc<PuppyStore>,
+    skin_pal: &SkinPalette,
+) {
+    let pal = palette_from_skin(skin_pal);
+    ui.heading(t(
+        "Mehr Hundsi-Werkzeuge (20+ Features für Alltag & Vorbereitung)",
+    ));
     ui.horizontal_wrapped(|ui| {
         ui.selectable_value(
             &mut st.extra_tab,
             ExtraToolTab::ToxicAndChoco,
-            "Gift-Lexikon & Schoko",
+            t("Gift-Lexikon & Schoko"),
         );
-        ui.selectable_value(&mut st.extra_tab, ExtraToolTab::FoodCalc, "Futter-Rechner");
-        ui.selectable_value(&mut st.extra_tab, ExtraToolTab::CostCalc, "Kosten-Rechner");
+        ui.selectable_value(
+            &mut st.extra_tab,
+            ExtraToolTab::FoodCalc,
+            t("Futter-Rechner"),
+        );
+        ui.selectable_value(
+            &mut st.extra_tab,
+            ExtraToolTab::CostCalc,
+            t("Kosten-Rechner"),
+        );
         ui.selectable_value(
             &mut st.extra_tab,
             ExtraToolTab::StarterKit,
-            "Erstausstattung",
+            t("Erstausstattung"),
         );
         ui.selectable_value(
             &mut st.extra_tab,
             ExtraToolTab::BodyLanguage,
-            "Körpersprache",
+            t("Körpersprache"),
         );
-        ui.selectable_value(&mut st.extra_tab, ExtraToolTab::FirstAid, "Erste Hilfe");
-        ui.selectable_value(&mut st.extra_tab, ExtraToolTab::NameFinder, "Namen-Finder");
-        ui.selectable_value(&mut st.extra_tab, ExtraToolTab::Quiz, "Sachkunde-Quiz");
+        ui.selectable_value(&mut st.extra_tab, ExtraToolTab::FirstAid, t("Erste Hilfe"));
+        ui.selectable_value(
+            &mut st.extra_tab,
+            ExtraToolTab::NameFinder,
+            t("Namen-Finder"),
+        );
+        ui.selectable_value(&mut st.extra_tab, ExtraToolTab::Quiz, t("Sachkunde-Quiz"));
         ui.selectable_value(
             &mut st.extra_tab,
             ExtraToolTab::SeparationAndRoutine,
-            "Alleinbleiben & Routine",
+            t("Alleinbleiben & Routine"),
         );
         ui.selectable_value(
             &mut st.extra_tab,
             ExtraToolTab::ParksAndVet,
-            "Hundezonen & Tierarzt",
+            t("Hundezonen & Tierarzt"),
         );
         ui.selectable_value(
             &mut st.extra_tab,
             ExtraToolTab::InsuranceAndSenior,
-            "Versicherung & Senioren",
+            t("Versicherung & Senioren"),
         );
     });
     ui.separator();
 
     ScrollArea::vertical().show(ui, |ui| match st.extra_tab {
         ExtraToolTab::ToxicAndChoco => {
-            egui::Frame::group(ui.style()).show(ui, |ui| {
-                ui.label(RichText::new("Schokoladen-Notfallrechner (Theobromin)").strong());
+            skins::skin_card(ui, skin_pal, |ui| {
+                ui.label(RichText::new(t("Schokoladen-Notfallrechner (Theobromin)")).strong());
                 ui.horizontal_wrapped(|ui| {
-                    ui.add(egui::Slider::new(&mut st.choco_weight_kg, 1.5..=60.0).text("Hund kg"));
                     ui.add(
-                        egui::Slider::new(&mut st.choco_grams, 1.0..=300.0).text("Schokolade g"),
+                        egui::Slider::new(&mut st.choco_weight_kg, 1.5..=60.0).text(t("Hund kg")),
                     );
-                    ui.selectable_value(&mut st.choco_type, "milk".into(), "Vollmilch");
-                    ui.selectable_value(&mut st.choco_type, "dark".into(), "Dunkel (~50%)");
-                    ui.selectable_value(&mut st.choco_type, "dark_70".into(), "Zartbitter 70%+");
-                    ui.selectable_value(&mut st.choco_type, "baking".into(), "Backkakao");
+                    ui.add(
+                        egui::Slider::new(&mut st.choco_grams, 1.0..=300.0).text(t("Schokolade g")),
+                    );
+                    sel_str(ui, &mut st.choco_type, "milk", "Vollmilch");
+                    sel_str(ui, &mut st.choco_type, "dark", "Dunkel (~50%)");
+                    sel_str(ui, &mut st.choco_type, "dark_70", "Zartbitter 70%+");
+                    sel_str(ui, &mut st.choco_type, "baking", "Backkakao");
                 });
                 let res = calculate_chocolate_toxicity(
                     st.choco_weight_kg,
@@ -579,170 +660,209 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
                     &st.choco_type,
                 );
                 let col = if res.mg_per_kg >= 40.0 {
-                    Color32::from_rgb(225, 70, 70)
+                    pal.danger
                 } else if res.mg_per_kg >= 15.0 {
-                    Color32::from_rgb(225, 165, 55)
+                    pal.warn
                 } else {
-                    Color32::from_rgb(80, 190, 110)
+                    pal.good
                 };
-                ui.colored_label(
-                    col,
-                    format!(
-                        "{} - {:.1} mg Theobromin gesamt ({:.1} mg/kg)",
-                        res.severity, res.total_theobromine_mg, res.mg_per_kg
-                    ),
-                );
-                ui.label(&res.advice);
+                ui.horizontal_wrapped(|ui| {
+                    skins::status_led(ui, col);
+                    ui.colored_label(
+                        col,
+                        tf(
+                            "{sev} - {total} mg Theobromin gesamt ({per_kg} mg/kg)",
+                            &[
+                                ("sev", &t(&res.severity)),
+                                ("total", &format!("{:.1}", res.total_theobromine_mg)),
+                                ("per_kg", &format!("{:.1}", res.mg_per_kg)),
+                            ],
+                        ),
+                    );
+                });
+                ui.label(t(&res.advice));
             });
             ui.add_space(6.0);
-            for t in toxic_substances() {
-                egui::Frame::group(ui.style()).show(ui, |ui| {
-                    ui.label(RichText::new(format!("{} - {}", t.name, t.danger_level)).strong());
-                    ui.label(format!("Dosis: {}", t.toxic_dose));
-                    ui.label(format!("Symptome: {}", t.symptoms));
-                    ui.colored_label(Color32::from_rgb(220, 130, 60), t.action);
+            for tox in toxic_substances() {
+                skins::skin_card(ui, skin_pal, |ui| {
+                    ui.label(
+                        RichText::new(format!("{} - {}", t(&tox.name), t(&tox.danger_level)))
+                            .strong(),
+                    );
+                    ui.label(tf("Dosis: {dose}", &[("dose", &t(&tox.toxic_dose))]));
+                    ui.label(tf("Symptome: {sym}", &[("sym", &t(&tox.symptoms))]));
+                    ui.colored_label(pal.warn, t(&tox.action));
                 });
+                ui.add_space(4.0);
             }
         }
         ExtraToolTab::FoodCalc => {
-            ui.horizontal_wrapped(|ui| {
-                ui.add(egui::Slider::new(&mut st.food_weight_kg, 1.5..=70.0).text("Gewicht kg"));
-                ui.selectable_value(&mut st.food_stage, "puppy_young".into(), "Welpe (bis 4 Mo)");
-                ui.selectable_value(
-                    &mut st.food_stage,
-                    "puppy_older".into(),
-                    "Junghund (4-12 Mo)",
+            skins::skin_card(ui, skin_pal, |ui| {
+                ui.horizontal_wrapped(|ui| {
+                    ui.add(
+                        egui::Slider::new(&mut st.food_weight_kg, 1.5..=70.0)
+                            .text(t("Gewicht kg")),
+                    );
+                    sel_str(ui, &mut st.food_stage, "puppy_young", "Welpe (bis 4 Mo)");
+                    sel_str(ui, &mut st.food_stage, "puppy_older", "Junghund (4-12 Mo)");
+                    sel_str(ui, &mut st.food_stage, "adult", "Erwachsen");
+                    sel_str(ui, &mut st.food_stage, "senior", "Senior");
+                    sel_str(ui, &mut st.food_activity, "low", "Ruhig");
+                    sel_str(ui, &mut st.food_activity, "normal", "Normal");
+                    sel_str(ui, &mut st.food_activity, "high", "Sportlich");
+                });
+                let (kcal, dry_g, _note) =
+                    calculate_daily_food(st.food_weight_kg, &st.food_stage, &st.food_activity);
+                let w = f64::from(st.food_weight_kg.max(1.0));
+                let barf_g = match st.food_stage.as_str() {
+                    "puppy_young" | "puppy_older" => (w * 50.0).round() as u16,
+                    _ => (w * 25.0).round() as u16,
+                };
+                ui.add_space(6.0);
+                ui.label(
+                    RichText::new(tf(
+                        "Richtwert ca. {kcal} kcal/Tag (~{dry} g Trockenfutter ODER ~{barf} g Frischfutter/BARF). Leckerlis abziehen!",
+                        &[
+                            ("kcal", &kcal.to_string()),
+                            ("dry", &dry_g.to_string()),
+                            ("barf", &barf_g.to_string()),
+                        ],
+                    ))
+                    .strong()
+                    .size(15.0),
                 );
-                ui.selectable_value(&mut st.food_stage, "adult".into(), "Erwachsen");
-                ui.selectable_value(&mut st.food_stage, "senior".into(), "Senior");
-                ui.selectable_value(&mut st.food_activity, "low".into(), "Ruhig");
-                ui.selectable_value(&mut st.food_activity, "normal".into(), "Normal");
-                ui.selectable_value(&mut st.food_activity, "high".into(), "Sportlich");
             });
-            let (_kcal, _dry, note) =
-                calculate_daily_food(st.food_weight_kg, &st.food_stage, &st.food_activity);
-            ui.label(RichText::new(note).strong().size(15.0));
         }
         ExtraToolTab::CostCalc => {
-            ui.horizontal_wrapped(|ui| {
-                ui.selectable_value(&mut st.tco_size, DogSize::Small, "Klein");
-                ui.selectable_value(&mut st.tco_size, DogSize::Medium, "Mittel");
-                ui.selectable_value(&mut st.tco_size, DogSize::Large, "Groß");
-                ui.selectable_value(&mut st.tco_size, DogSize::Giant, "Riese");
-                ui.checkbox(&mut st.tco_insurance, "Inkl. OP-/Krankenversicherung");
+            skins::skin_card(ui, skin_pal, |ui| {
+                ui.horizontal_wrapped(|ui| {
+                    ui.selectable_value(&mut st.tco_size, DogSize::Small, t("Klein"));
+                    ui.selectable_value(&mut st.tco_size, DogSize::Medium, t("Mittel"));
+                    ui.selectable_value(&mut st.tco_size, DogSize::Large, t("Groß"));
+                    ui.selectable_value(&mut st.tco_size, DogSize::Giant, t("Riese"));
+                    ui.checkbox(&mut st.tco_insurance, t("Inkl. OP-/Krankenversicherung"));
+                });
+                let (setup, monthly, buf) = calculate_tco(st.tco_size, st.tco_insurance);
+                ui.add_space(4.0);
+                ui.label(tf(
+                    "Erstausstattung (einmalig): ~{eur} EUR",
+                    &[("eur", &setup.to_string())],
+                ));
+                ui.label(tf(
+                    "Laufende Kosten pro Monat: ~{eur} EUR (Futter, Steuer, Haftpflicht, Rücklage)",
+                    &[("eur", &monthly.to_string())],
+                ));
+                ui.label(tf(
+                    "Empfohlener Notfall-Puffer (Tierklinik): {eur} EUR",
+                    &[("eur", &buf.to_string())],
+                ));
             });
-            let (setup, monthly, buf) = calculate_tco(st.tco_size, st.tco_insurance);
-            ui.label(format!("Erstausstattung (einmalig): ~{setup} EUR"));
-            ui.label(format!(
-                "Laufende Kosten pro Monat: ~{monthly} EUR (Futter, Steuer, Haftpflicht, Rücklage)"
-            ));
-            ui.label(format!(
-                "Empfohlener Notfall-Puffer (Tierklinik): {buf} EUR"
-            ));
         }
         ExtraToolTab::StarterKit => {
-            for (item, why) in starter_kit_items() {
-                ui.label(format!("• {item} - {why}"));
-            }
+            skins::skin_card(ui, skin_pal, |ui| {
+                for (item, why) in starter_kit_items() {
+                    ui.label(format!("- {} - {}", t(item), t(why)));
+                }
+            });
         }
         ExtraToolTab::BodyLanguage => {
             for (sig, meaning) in body_language_signals() {
-                egui::Frame::group(ui.style()).show(ui, |ui| {
-                    ui.label(RichText::new(sig).strong());
-                    ui.label(meaning);
+                skins::skin_card(ui, skin_pal, |ui| {
+                    ui.label(RichText::new(t(sig)).strong());
+                    ui.label(t(meaning));
                 });
+                ui.add_space(4.0);
             }
         }
         ExtraToolTab::FirstAid => {
             for (title, guide) in first_aid_guides() {
-                egui::Frame::group(ui.style()).show(ui, |ui| {
-                    ui.label(
-                        RichText::new(title)
-                            .strong()
-                            .color(Color32::from_rgb(225, 110, 70)),
-                    );
-                    ui.label(guide);
+                skins::skin_card(ui, skin_pal, |ui| {
+                    ui.label(RichText::new(t(title)).strong().color(pal.danger));
+                    ui.label(t(guide));
                 });
+                ui.add_space(4.0);
             }
         }
         ExtraToolTab::NameFinder => {
-            for (name, style, desc) in dog_names() {
-                ui.label(format!("• {name} [{style}] - {desc}"));
-            }
+            skins::skin_card(ui, skin_pal, |ui| {
+                for (name, style, desc) in dog_names() {
+                    ui.label(format!("- {} [{}] - {}", name, t(style), t(desc)));
+                }
+            });
         }
         ExtraToolTab::Quiz => {
             let qs = quiz_questions();
             for (qi, (q, opts, correct, expl)) in qs.iter().enumerate() {
-                egui::Frame::group(ui.style()).show(ui, |ui| {
-                    ui.label(RichText::new(format!("{}. {q}", qi + 1)).strong());
+                skins::skin_card(ui, skin_pal, |ui| {
+                    ui.label(RichText::new(format!("{}. {}", qi + 1, t(q))).strong());
                     for (oi, opt) in opts.iter().enumerate() {
                         let chosen = st.quiz_answers[qi] == Some(oi);
-                        if ui.radio(chosen, *opt).clicked() {
+                        if ui.radio(chosen, t(opt)).clicked() {
                             st.quiz_answers[qi] = Some(oi);
                         }
                     }
                     if let Some(ans) = st.quiz_answers[qi] {
                         if ans == *correct {
                             ui.colored_label(
-                                Color32::from_rgb(80, 190, 110),
-                                format!("Richtig! {expl}"),
+                                pal.good,
+                                tf("Richtig! {expl}", &[("expl", &t(expl))]),
                             );
                         } else {
                             ui.colored_label(
-                                Color32::from_rgb(220, 90, 80),
-                                format!("Nicht ganz: {expl}"),
+                                pal.danger,
+                                tf("Nicht ganz: {expl}", &[("expl", &t(expl))]),
                             );
                         }
                     }
                 });
+                ui.add_space(4.0);
             }
         }
         ExtraToolTab::SeparationAndRoutine => {
             ui.label(
-                RichText::new("Alleinbleib-Trainingsplan (5 Stufen)")
+                RichText::new(t("Alleinbleib-Trainingsplan (5 Stufen)"))
                     .strong()
                     .size(15.0),
             );
             for (step, desc) in separation_training_plan() {
-                egui::Frame::group(ui.style()).show(ui, |ui| {
-                    ui.label(RichText::new(step).strong());
-                    ui.label(desc);
+                skins::skin_card(ui, skin_pal, |ui| {
+                    ui.label(RichText::new(t(step)).strong());
+                    ui.label(t(desc));
                 });
+                ui.add_space(4.0);
             }
             ui.separator();
-            ui.horizontal(|ui| {
-                ui.label(RichText::new("Tagesroutine:").strong());
-                ui.selectable_value(
-                    &mut st.routine_stage,
-                    "puppy".into(),
-                    "Welpe (18-20h Schlaf)",
-                );
-                ui.selectable_value(&mut st.routine_stage, "adult".into(), "Erwachsen");
-                ui.selectable_value(&mut st.routine_stage, "senior".into(), "Senior");
+            skins::skin_card(ui, skin_pal, |ui| {
+                ui.horizontal(|ui| {
+                    ui.label(RichText::new(t("Tagesroutine:")).strong());
+                    sel_str(ui, &mut st.routine_stage, "puppy", "Welpe (18-20h Schlaf)");
+                    sel_str(ui, &mut st.routine_stage, "adult", "Erwachsen");
+                    sel_str(ui, &mut st.routine_stage, "senior", "Senior");
+                });
+                for (time, act) in daily_routine(&st.routine_stage) {
+                    ui.label(format!("- {} - {}", time, t(act)));
+                }
             });
-            for (time, act) in daily_routine(&st.routine_stage) {
-                ui.label(format!("• {time} - {act}"));
-            }
         }
         ExtraToolTab::ParksAndVet => {
             ui.label(
-                RichText::new("Hundezonen & Auslauf-Merkliste")
+                RichText::new(t("Hundezonen & Auslauf-Merkliste"))
                     .strong()
                     .size(15.0),
             );
-            egui::Frame::group(ui.style()).show(ui, |ui| {
+            skins::skin_card(ui, skin_pal, |ui| {
                 ui.horizontal_wrapped(|ui| {
-                    ui.label("Name:");
+                    ui.label(t("Name:"));
                     ui.text_edit_singleline(&mut st.park_name);
-                    ui.label("Ort:");
+                    ui.label(t("Ort:"));
                     ui.text_edit_singleline(&mut st.park_city);
-                    ui.checkbox(&mut st.park_fenced, "Eingezäunt");
-                    ui.checkbox(&mut st.park_water, "Wasser");
+                    ui.checkbox(&mut st.park_fenced, t("Eingezäunt"));
+                    ui.checkbox(&mut st.park_water, t("Wasser"));
                 });
                 ui.horizontal(|ui| {
-                    ui.label("Notiz:");
+                    ui.label(t("Notiz:"));
                     ui.text_edit_singleline(&mut st.park_notes);
-                    if ui.button("Hundezone speichern").clicked()
+                    if ui.button(t("Hundezone speichern")).clicked()
                         && store
                             .add_park_spot(
                                 &st.park_name,
@@ -761,34 +881,40 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
             });
             if let Ok(parks) = store.list_park_spots() {
                 for p in parks {
+                    let fence = if p.fenced {
+                        t("eingezäunt")
+                    } else {
+                        t("offen")
+                    };
+                    let water = if p.water_nearby {
+                        format!(", {}", t("Wasser"))
+                    } else {
+                        String::new()
+                    };
                     ui.label(format!(
-                        "• {} ({}) [{}{}] - {}",
-                        p.name,
-                        p.city,
-                        if p.fenced { "eingezäunt" } else { "offen" },
-                        if p.water_nearby { ", Wasser" } else { "" },
-                        p.notes
+                        "- {} ({}) [{}{}] - {}",
+                        p.name, p.city, fence, water, p.notes
                     ));
                 }
             }
 
             ui.separator();
             ui.label(
-                RichText::new("Tierarzt- & Medikamenten-Akte")
+                RichText::new(t("Tierarzt- & Medikamenten-Akte"))
                     .strong()
                     .size(15.0),
             );
-            egui::Frame::group(ui.style()).show(ui, |ui| {
+            skins::skin_card(ui, skin_pal, |ui| {
                 ui.horizontal_wrapped(|ui| {
-                    ui.label("Klinik:");
+                    ui.label(t("Klinik:"));
                     ui.text_edit_singleline(&mut st.vet_clinic);
-                    ui.label("Grund:");
+                    ui.label(t("Grund:"));
                     ui.text_edit_singleline(&mut st.vet_reason);
-                    ui.label("Befund/Meds:");
+                    ui.label(t("Befund/Meds:"));
                     ui.text_edit_singleline(&mut st.vet_meds);
                     ui.label("EUR:");
                     ui.text_edit_singleline(&mut st.vet_cost);
-                    if ui.button("Besuch speichern").clicked() {
+                    if ui.button(t("Besuch speichern")).clicked() {
                         let today = Local::now().format("%Y-%m-%d").to_string();
                         let cost = st
                             .vet_cost
@@ -816,7 +942,7 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
             if let Ok(visits) = store.list_vet_visits() {
                 for v in visits {
                     ui.label(format!(
-                        "• {} | {} ({}) - {} | {:.2} EUR",
+                        "- {} | {} ({}) - {} | {:.2} EUR",
                         v.date, v.reason, v.clinic, v.diagnosis_meds, v.cost_eur
                     ));
                 }
@@ -824,27 +950,29 @@ pub fn ui_extra_tools(ui: &mut Ui, st: &mut LifeState, store: &Arc<PuppyStore>) 
         }
         ExtraToolTab::InsuranceAndSenior => {
             ui.label(
-                RichText::new("Versicherungs-Checkliste")
+                RichText::new(t("Versicherungs-Checkliste"))
                     .strong()
                     .size(15.0),
             );
             for (title, desc) in insurance_checklist() {
-                egui::Frame::group(ui.style()).show(ui, |ui| {
-                    ui.label(RichText::new(title).strong());
-                    ui.label(desc);
+                skins::skin_card(ui, skin_pal, |ui| {
+                    ui.label(RichText::new(t(title)).strong());
+                    ui.label(t(desc));
                 });
+                ui.add_space(4.0);
             }
             ui.add_space(6.0);
             ui.label(
-                RichText::new("Seniorenhund-Pflege (für Oldies)")
+                RichText::new(t("Seniorenhund-Pflege (für Oldies)"))
                     .strong()
                     .size(15.0),
             );
             for (title, desc) in senior_care_tips() {
-                egui::Frame::group(ui.style()).show(ui, |ui| {
-                    ui.label(RichText::new(title).strong());
-                    ui.label(desc);
+                skins::skin_card(ui, skin_pal, |ui| {
+                    ui.label(RichText::new(t(title)).strong());
+                    ui.label(t(desc));
                 });
+                ui.add_space(4.0);
             }
         }
     });

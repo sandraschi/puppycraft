@@ -1,5 +1,6 @@
 mod app;
 mod chat_dock;
+mod i18n;
 mod settings_view;
 mod theme;
 mod views_advisor;
