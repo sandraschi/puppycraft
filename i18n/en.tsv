@@ -15,65 +15,1282 @@
 @id	puppycraft.vet_add	Add Veterinary Visit
 @id	puppycraft.parks_list	List Dog Parks
 @id	puppycraft.skill_read	Read Bundled Skills
-ui	.into(), 	.into(), 
-ui	1. Lokale LLMs & Env-Keys	1. Lokale LLMs & Env-Keys
-ui	2. Aktiver Provider & BYOK	2. Aktiver Provider & BYOK
-ui	3. Coop mit Agentic DE (MCP)	3. Coop mit Agentic DE (MCP)
-ui	90 Grad drehen	90 Grad drehen
+ui	# Hundsi Übergabe-Steckbrief: {dog}\n\n- **Betreuer*in:** {sitter} ({rel})\n- **Zeitraum:** {start} bis {end}\n- **Fütterung:** {feed}\n- **Gassi & Besonderheiten:** {walk}\n- **Tierarzt / Notfall:** {emerg}\n\n*Hinweis: Keine Weintrauben, keine Schokolade, kein Xylit füttern!*	# Pup Handover Profile: {dog}\n\n- **Caretaker:** {sitter} ({rel})\n- **Period:** {start} to {end}\n- **Feeding:** {feed}\n- **Walks & Special Notes:** {walk}\n- **Vet / Emergency:** {emerg}\n\n*Note: Never feed grapes, chocolate, or xylitol!*
+ui	'Betrunkener' Gang, Erbrechen, starker Durst, dann Nierenversagen.	'Drunken' gait, vomiting, intense thirst, followed by kidney failure.
+ui	({size}, {min}-{max} kg, ~{eur} EUR/Monat)	({size}, {min}-{max} kg, ~{eur} EUR/month)
+ui	1 - 3 Monate	1 - 3 months
+ui	1) Lebensgefahr für kleine Hunde: Kampfhunde-Rassen wie American Staffordshire Terrier (AmStaff), Pitbull-Terrier und deren Mischlinge wurden historisch auf Hundekampf (Gameness / Artgenossen-Aggression) selektiert und fallen kleine Hunde immer wieder völlig unvermittelt und ohne jede Provokation tödlich an. Mit Kleinhund IMMER großen Abstand halten und niemals 'Hallo sagen' lassen!\n2) Was ist der 'XL Bully' ('Bully XXL')? Keine FCI-anerkannte Rasse, sondern eine extrem massige, auf Einschüchterung und enorme Beißkraft überzüchtete Variante aus American-Bully-/Pitbull-/Molosser-Linien (oft 50-65+ kg). Er wird gezielt in Gang- und kriminellen Szenen sowie von profilierungssüchtigen, verantwortungslosen Haltern als Statussymbol genutzt und war in UK/Irland überproportional an tödlichen Beißvorfällen beteiligt.\n3) Strenge gesetzliche Verbote: Vollständiges Zucht-, Verkaufs-, Weitergabe- und Einfuhrverbot für den XL Bully in England & Wales (seit 2023/2024), Schottland (2024), Nordirland (2024) sowie in der Republik Irland (Einfuhr-/Verkaufsverbot seit Okt. 2024, Besitzverbot ab Feb. 2025 ohne Ausnahmegenehmigung).\n4) DACH & EU: Auch wo 'XL Bully' nicht wörtlich im Gesetz steht, greifen Phänotyp- und Mischlingsklauseln für Pitbull/AmStaff -> Einfuhrverbote in Deutschland (bei Aufenthalt > 4 Wochen), Dänemark, Norwegen und Kroatien (ohne FCI-Papiere), sowie strikte Maulkorb-/Leinen- und Hundeführscheinpflicht in Wien und Schweizer Kantonen.\n5) Klare Empfehlung: Niemals einen 'Bully XXL' / XL Bully oder ungeprüfte Hinterhof-Bully-/Kampfhund-Mixe anschaffen.	1) Fatal danger for small dogs: Fighting breeds such as the American Staffordshire Terrier (AmStaff), Pit Bull Terrier, and their mixes were historically bred for dog fighting (gameness / dog-on-dog aggression) and repeatedly attack small dogs suddenly and without any provocation, often fatally. With a small dog, ALWAYS keep a large distance and never allow 'saying hello'!\n2) What is the 'XL Bully' ('Bully XXL')? Not an FCI-recognized breed, but an extremely massive variant overbred for intimidation and enormous bite force from American Bully, Pit Bull, and Molosser lines (often 50-65+ kg). It is deliberately used as a status symbol in gang and criminal scenes as well as by irresponsible owners seeking attention, and has been disproportionately involved in fatal bite incidents in the UK and Ireland.\n3) Strict legal bans: Complete ban on breeding, selling, rehoming, and importing the XL Bully in England & Wales (since 2023/2024), Scotland (2024), Northern Ireland (2024), as well as the Republic of Ireland (import/sale ban since Oct. 2024, ownership ban from Feb. 2025 without an exemption certificate).\n4) DACH & EU: Even where 'XL Bully' is not named verbatim in law, phenotype and mixed-breed clauses for Pit Bull/AmStaff apply -> import bans in Germany (for stays > 4 weeks), Denmark, Norway, and Croatia (without FCI papers), as well as strict muzzle, leash, and dog-license requirements in Vienna and Swiss cantons.\n5) Clear recommendation: Never acquire a 'Bully XXL' / XL Bully or unvetted backyard bully/fighting-breed mixes.
+ui	1) Mikrochip + Registrierung in AMICUS durch Tierarzt innerhalb 10 Tagen nach Übernahme.\n2) Kantonale Rasseverbote (z.B. Zürich Rassetypenliste II, Genf, Wallis): Haltung, Zucht und Zuzug von Pitbull, American Staffordshire, Bullterrier, StaffBull und deren Mischlingen (inkl. XL Bully / 'Bully XXL') sind verboten oder streng bewilligungspflichtig.\n3) Privathaftpflicht mit Hundedeckung dringend empfohlen/oft Pflicht.	1) Microchip + registration in AMICUS by a veterinarian within 10 days of acquisition.\n2) Cantonal breed bans (e.g., Zurich Breed List II, Geneva, Valais): Keeping, breeding, and moving in with Pit Bull, American Staffordshire, Bull Terrier, StaffBull, and their mixes (incl. XL Bully / 'Bully XXL') are banned or require strict permits.\n3) Personal liability insurance with dog coverage strongly recommended/often mandatory.
+ui	1) NÖ Sachkundenachweis (Theoriekurs 3h bei Tierarzt + Hundetrainer) innerhalb von 6 Monaten.\n2) Max. 5 Hunde pro Haushalt ohne Sonderbewilligung.\n3) Verpflichtende Haftpflichtversicherung (mind. 725.000 EUR).\n4) In Ortschaften Leinen- ODER Maulkorbpflicht; in Öffis/Veranstaltungen beides.	1) Lower Austria (NOe) competence certificate (3-hour theory course with vet + dog trainer) within 6 months.\n2) Max. 5 dogs per household without special permit.\n3) Mandatory liability insurance (at least 725,000 EUR).\n4) Inside built-up areas: leash OR muzzle mandatory; on public transit and at events: both.
+ui	1) Seit 2019: 4-stündiger Sachkundenachweis vor Anschaffung für alle, die in den letzten 2 Jahren keinen Hund hatten.\n2) Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc.): Verpflichtender Hundeführschein mit Praxisprüfung, 0,5 Promille-Grenze, Maulkorb+Leine im öffentlichen Raum.\n3) Wiener Hundezonen: Eingezäunte Hundezonen sind für freies Spiel OHNE Leine und OHNE Maulkorb gedacht -- Hunde, die einen Maulkorb brauchen (beißgefährliche Hunde / Listenhunde mit Maulkorbpflicht), dürfen dort schlicht NICHT hinein! Halter kleiner Hunde sollten bei Kampfhunde-Rassen (z.B. AmStaff, Pitbull, XL Bully) in der Nähe besonders wachsam sein.\n4) Sackerl fürs Gackerl: In Wien stehen kostenlose Kotbeutel-Spender praktisch an jeder zweiten Straßenecke und an allen Parks/Hundezonen -- Liegenlassen kostet ab 50 EUR Organmandat.\n5) Wiener Linien (U-Bahn, Bim, Bus): Leine UND Maulkorb Pflicht (ausgenommen geschlossene Transportbox); Chip + Heimtierdatenbank binnen 1 Monat; Hundesteuer Wien ca. 72 EUR/Jahr (1. Hund), Haftpflicht mind. 725.000 EUR.	1) Since 2019: 4-hour competence course before acquiring a dog for anyone who has not owned a dog in the past 2 years.\n2) Listed breeds (Bull Terrier, Staff, AmStaff, Pit Bull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff, etc.): Mandatory dog handling license (Hundefuehrschein) with practical exam, 0.5 per mille alcohol limit, muzzle + leash in public spaces.\n3) Vienna dog zones: Fenced dog zones are meant for free play WITHOUT a leash and WITHOUT a muzzle -- dogs that require a muzzle (aggressive dogs / listed breeds under muzzle obligation) are simply NOT allowed inside! Small-dog owners should be especially vigilant around fighting breeds (e.g., AmStaff, Pit Bull, XL Bully).\n4) 'Sackerl fuers Gackerl': In Vienna, free poop-bag dispensers are available on practically every second street corner and at all parks/dog zones -- leaving waste behind incurs an on-the-spot fine starting at 50 EUR.\n5) Wiener Linien (U-Bahn, tram, bus): Leash AND muzzle mandatory (unless in a closed carrier); microchip + national pet registry within 1 month; Vienna dog tax approx. 72 EUR/year (1st dog), liability insurance at least 725,000 EUR.
+ui	1) Tierschutz-Hundeverordnung: Mind. 2x täglich Auslauf (insg. 1h), Verbot von Stachelhalsbändern, Erziehungsgeräten mit Strom/Reiz, Ausstellungsverbot für Qualzuchten & kupierte Hunde.\n2) Niedersachsen: Verpflichtender Sachkundenachweis (Theorie vor Anschaffung + Praxis im 1. Jahr) für Ersthundehalter.\n3) NRW: Sachkundenachweis + Versicherung + Chip für Hunde > 20 kg oder > 40 cm Widerrist.\n4) Berlin/Hamburg: Leinenpflicht mit Ausnahmen/Hundeführerschein.	1) German Animal Welfare Dog Ordinance (Tierschutz-Hundeverordnung): At least 2x daily outdoor exercise (1h total), ban on prong collars, electric/shock training devices, and exhibition ban for extreme harmful breeding (Qualzucht) & cropped/docked dogs.\n2) Lower Saxony: Mandatory competence certificate (theory before acquisition + practical exam in year 1) for first-time owners.\n3) North Rhine-Westphalia (NRW): Competence certificate + insurance + microchip for dogs > 20 kg or > 40 cm shoulder height.\n4) Berlin/Hamburg: Leash mandate with exemptions via dog license.
+ui	1. Berater & Match: Wohnort (Almöhi vs. Innenstadt), Familienstand (Single, Kinder, Katze), Erfahrung und Zeitbudget wählen -> Top-Rassen mit Welpen- & Erwachsenenbildern.	1. Advisor & Match: Choose your living situation (rural farm vs. city center), household setup (single, kids, cat), experience, and time budget -> top breeds with puppy & adult photos.
+ui	1. Ebene: Kleine Veterinärpraxis	Tier 1: Small Veterinary Practice
+ui	1. Jahres-Booster schließt Grundimmunisierung ab	1st annual booster completes primary immunization
+ui	1. Lokale LLMs & Env-Keys	1. Local LLMs & Env Keys
+ui	10 Min letzte Löserunde	10 min final potty walk
+ui	100% belohnungsbasiert, keine Leinenrucke, keine Schreckreize.	100% reward-based, no leash jerks, no startle/aversive stimuli.
+ui	101 Dalmatiner, Benji & Boomer (Modehund-Warnung)	101 Dalmatians, Benji & Boomer (Trend-Breed Warning)
+ui	11 offizielle Craft-Skins, 7 Flotten-Sprachen (en/de/fr/es/ja/ko/zh), lokale LLM-Discovery (Ollama/LM Studio), BYOK & Agentic DE Coop.	11 official Craft skins, 7 fleet languages (en/de/fr/es/ja/ko/zh), local LLM discovery (Ollama/LM Studio), BYOK & Agentic DE Coop.
+ui	12-14 Stunden	12-14 hours
+ui	18 - 70 EUR/Monat	18 - 70 EUR/month
+ui	18-20 Stunden	18-20 hours
+ui	180-Tage-Titer-Vorlauf + Hunde fast überall in Öffis/Restaurants verboten	180-day titer wait + dogs banned almost everywhere in transit/restaurants
+ui	1918 als Welpe aus einem zerbombten Zwinger in Lothringen gerettet, drehte Rin Tin Tin 27 Hollywood-Filme, rettete Warner Bros. vor dem Bankrott, erhielt tausende Fanbriefe pro Woche und hat einen Stern auf dem Walk of Fame.	Rescued as a puppy in 1918 from a bombed kennel in Lorraine, Rin Tin Tin starred in 27 Hollywood films, saved Warner Bros. from bankruptcy, received thousands of fan letters a week, and has a star on the Walk of Fame.
+ui	1922-1932 | Hollywood-Stummfilm & frühe Tonfilme	1922-1932 | Hollywood Silent & Early Sound Era
+ui	1923-1935 (Tokio) | Wahre Geschichte & Film (2009)	1923-1935 (Tokyo) | True Story & Film (2009)
+ui	1925 (Alaska) | Wahre Geschichte & Filme ('Balto', 'Togo')	1925 (Alaska) | True Story & Films ('Balto', 'Togo')
+ui	1955 | Disney-Zeichentrickklassiker	1955 | Disney Animated Classic
+ui	1961-1996 | Disney & TV-Serien	1961-1996 | Disney & TV Series
+ui	1992 | Hollywood-Familienkomödie	1992 | Hollywood Family Comedy
+ui	1994-2004 (Wien) | Kult-Krimiserie aus Österreich	1994-2004 (Vienna) | Cult Crime Series from Austria
+ui	2. Aktiver Provider & BYOK	2. Active Provider & BYOK
+ui	2. Ebene: Überweisungspraxis	Tier 2: Referral Practice
+ui	2. Enzyklopädie: 30 Rassen durchsuchen und Welpen- vs. Erwachsenen-Porträt direkt vergleichen.	2. Encyclopedia: Browse 30 breeds and directly compare puppy vs. adult portraits.
+ui	20 - 58 EUR/Monat	20 - 58 EUR/month
+ui	20 Min Mittagspause / Schnüffelrunde + Kopfarbeit	20 min midday break / sniffing walk + mental enrichment
+ui	20 Tage (Unfälle sofort)	20 days (accidents immediately)
+ui	2008 | Buch & Kinofilm nach wahrer Geschichte	2008 | Book & Feature Film Based on a True Story
+ui	22 - 55 EUR/Monat	22 - 55 EUR/month
+ui	24/7 Notfallambulanz, Intensivstation, Chirurgie, Innere Medizin, Neurologie, Onkologie, Blutbank	24/7 emergency room, ICU, surgery, internal medicine, neurology, oncology, blood bank
+ui	25 - 65 EUR/Monat (je nach Rasse, Alter & Selbstbehalt)	25 - 65 EUR/month (depending on breed, age & deductible)
+ui	2m Führleine + 5-10m Schleppleine	2m standard leash + 5-10m long training line
+ui	2x Edelstahlnapf + rutschfeste Matte	2x stainless steel bowls + non-slip mat
+ui	3 Monate (Unfälle meist 24h)	3 months (accidents usually 24h)
+ui	3. Coop mit Agentic DE (MCP)	3. Coop with Agentic DE (MCP)
+ui	3. Ebene: Regionale Tierklinik	Tier 3: Regional Veterinary Clinic
+ui	3. Ebene: Tierspital (24/7 Notdienst)	Tier 3: Veterinary Teaching Hospital (24/7 Emergency)
+ui	3. Ebene: Uni-Tierspital (DE / CH)	Tier 3: University Veterinary Hospital (DE / CH)
+ui	3. Züchter, Rettung, Erziehung & Senioren: FCI/ÖKV-Checkliste, Tierschutz, Trainingspläne und Pflege im Alter.	3. Breeders, Rescue, Training & Seniors: FCI/OEKV checklist, animal welfare, training plans, and senior care.
+ui	30 Min Morgenrunde + Frühstück	30 min morning walk + breakfast
+ui	30 Tage (Unfall sofort, spezielle Gelenk-OPs teils länger)	30 days (accidents immediate; specialized joint surgeries sometimes longer)
+ui	4. Medizin, Spitäler & Versicherung: Rasse-Krankheiten (HD, Schliafhansl, Allergien), Notfall-Spitäler (Vetmeduni Wien, Hofheim etc.) und Haftpflicht-/OP-Versicherungen.	4. Medicine, Hospitals & Insurance: Breed diseases (HD, foxtails, allergies), emergency hospitals (Vetmeduni Vienna, Hofheim, etc.) and liability/surgery insurance.
+ui	45-60 Min Hauptspaziergang (Freilauf/Schleppleine/Training) + Abendessen	45-60 min main walk (off-leash/long line/training) + dinner
+ui	5 - 12 EUR/Monat (oder in Privathaftpflicht je nach Tarif)	5 - 12 EUR/month (or included in personal liability depending on policy)
+ui	5. Recht, Impfungen & Reisen: EU-Heimtierausweis, Chippflicht, Wien vs. Tokio Regeln.	5. Law, Vaccines & Travel: EU Pet Passport, microchip mandate, Vienna vs. Tokyo rules.
+ui	6. Hundsi-Tagebuch, Verleih-Kalender & Phototool: Gewicht, Impfungen, Sitter-Termine und Fotopresets.	6. Pup Diary, Sharing Calendar & Photo Tool: Weight, vaccinations, sitter schedules, and photo presets.
+ui	7. AI Berater-Chat (Ctrl+J): Fragen zu Rassen, Erziehung oder Notfällen (z.B. Schoko-Rechner) direkt mit den gebündelten Skills stellen.	7. AI Advisor Chat (Ctrl+J): Ask questions about breeds, training, or emergencies (e.g., chocolate calculator) directly with bundled skills.
+ui	8-10 Stunden	8-10 hours
+ui	8-10 Wochen strikte Ausschlussdiät (z.B. Pferd/Insekt/Känguru, keine fremden Leckerlis!) oder Dermatologie-Abklärung (Cytopoint/Apoquel/Desensibilisierung).	8-10 weeks strict elimination diet (e.g., horse/insect/kangaroo, zero outside treats!) or dermatology workup (Cytopoint/Apoquel/desensitization).
+ui	90 Grad drehen	Rotate 90 degrees
+ui	ACHTUNG Qualzucht-Risiko: Brachycephalie (Atemnot), Wirbelsäule, Allergien, Hitzeintoleranz	WARNING Extreme breeding risk: Brachycephaly (breathing distress), spine issues, allergies, heat intolerance
+ui	ACHTUNG: Standard-Mops oft Atemnot (BOAS) & Augenprobleme; nur Retro-Zucht wählen!	WARNING: Standard Pugs often suffer severe breathing distress (BOAS) & eye issues; choose Retro Pug breeding lines only!
+ui	AKUTE LEBENSGEFAHR - SOFORT NOTDIENST!	ACUTE LIFE-THREATENING EMERGENCY - GO TO VET ER IMMEDIATELY!
+ui	AKUTER NOTFALL - Lebensgefahr binnen Stunden!	ACUTE EMERGENCY - Life-threatening within hours!
+ui	AMICUS, Haftpflicht, kantonale Kurse & Rasseverbote	AMICUS, Liability, Cantonal Courses & Breed Bans
+ui	API Key (BYOK):	API Key (BYOK):
+ui	Ab 7-8 Jahren (Riesenrassen ab 6): Blutbild, Herz abhören, Zähne und Nierenwerte prüfen lassen.	From age 7-8 (giant breeds from 6): Check blood panel, heart auscultation, teeth, and kidney values.
+ui	Ab ca. 2 g/kg Körpergewicht.	From approx. 2 g/kg body weight.
+ui	Ab ca. 20 mg Theobromin/kg Körpergewicht Symptome; ab 100 mg/kg tödlich. Zartbitter/Backkakao ist 10x giftiger als Vollmilch!	Symptoms from approx. 20 mg theobromine/kg body weight; fatal from 100 mg/kg. Dark/baking chocolate is 10x more toxic than milk chocolate!
+ui	Ab ca. 5 g Zwiebel/kg (roh, gekocht oder als Pulver in Essensresten!).	From approx. 5 g onion/kg (raw, cooked, or as powder in table scraps!).
+ui	Ab dem Seniorenalter empfiehlt sich alle 6 Monate ein geriatrischer Check beim Haustierarzt.	Once a dog reaches senior age, a geriatric checkup at your primary vet every 6 months is recommended.
+ui	Abenteuer in Europa	Adventures in Europe
+ui	Abgabehunde aus Familien oder Ex-Renn/Jagdhunde auf privaten Pflegestellen	Owner-surrender dogs from families or ex-racing/hunting dogs in private foster homes
+ui	Abgeschlossen	Completed
 ui	About PuppyCraft	About PuppyCraft
+ui	Abschluss Grundimmunisierung gegen maternale Antikörper-Lücke	Completes primary immunization to close the maternal antibody gap
+ui	Abstand vergrößern (unter der Reizschwelle bleiben!), große Bögen laufen, Blickkontakt zum Halter hochwertig belohnen ('Zeigen & Benennen'), niemals an der Leine rucken oder anschreien (das bestätigt dem Hund nur, dass der andere Hund 'Gefahr' bedeutet).	Increase distance (stay below threshold!), walk wide arcs, reward checking in with the owner generously ('Look at That' / Engage-Disengage), never jerk the leash or yell (that only confirms to the dog that the other dog means 'danger').
+ui	Abteilung Alte Hunde (Senioren-Betreuung)	Senior Dogs Department (Oldies Care)
+ui	Achtung Gesetz (AT/DE): Stachelhalsbänder, Strom-/Teletakt-Geräte, Zughalsbänder ohne Stopp und Schmerzreize sind gesetzlich STRENG VERBOTEN!	Legal warning (AT/DE): Prong collars, shock/e-collars, choke chains without a stop, and painful stimuli are STRICTLY PROHIBITED by law!
+ui	Achtung Teddybär-Falle: Rassen, die kuschelig aussehen, es aber NICHT sind!	Beware the Teddy Bear Trap: Breeds that look cuddly, but are NOT!
+ui	Achtung: {text}	Warning: {text}
+ui	Adressmarke + Chip-Registrierung	ID tag + microchip registration
+ui	Agria Tierversicherung (AT / DE)	Agria Pet Insurance (AT / DE)
+ui	Akita Inu & Shiba Inu	Akita Inu & Shiba Inu
+ui	Akita Inu (Foto: Shiba Inu / Japan-Spitz-Verwandter)	Akita Inu (Photo: Shiba Inu / Japanese Spitz relative)
+ui	Aktive Familien mit Kindern	Active families with children
+ui	Aktive Familien mit Kindern, Allergiker, Hundesport	Active families with children, allergy sufferers, dog sports
+ui	Aktive Familien mit Kindern, Anfänger, Apportier-Fans	Active families with children, beginners, fetch enthusiasts
+ui	Aktive Outdoor-Menschen, Almöhi, erfahrene Familien	Active outdoor people, rural/mountain living, experienced families
+ui	Alle 3 Jahre	Every 3 years
+ui	Alle 3 Monate (oder gezielte Kotuntersuchung) je nach Jagd-/Fressverhalten	Every 3 months (or targeted fecal testing) depending on hunting/scavenging behavior
+ui	Alle 4 Länder: EU-Heimtierausweis, ISO-Mikrochip, gültige Tollwutimpfung (21 Tage). PFLICHT Bandwurm-Behandlung (Echinococcus / Praziquantel, 24-120h vor Einreise) für NORWEGEN und FINNLAND (Schweden und Dänemark verlangen aus der EU keine Bandwurm-Behandlung). Bei Einreise nach Norwegen am Zoll rote Spur ('Goods to declare') nutzen! STRIKTE RASSEVERBOTE: Dänemark verbietet 13 Rassen + Mischlinge (Pitbull, Tosa, AmStaff, Fila, Dogo Argentino, American Bulldog, Boerboel, Kangal, Ovcharkas, Tornjak, Sarplaninac -- inkl. XL Bully / 'Bully XXL', Beschlagnahme/Einschläferungsrisiko!); Norwegen verbietet 6 Rassen + Mischlinge (Pitbull, AmStaff, Fila, Tosa, Dogo Argentino, Tschechoslowakischer Wolfhund, inkl. XL-Bully-Phänotypen). Schweden & Finnland haben keine nationale Rasseliste.	All 4 countries: EU Pet Passport, ISO microchip, valid rabies vaccination (21 days). MANDATORY tapeworm treatment (Echinococcus / Praziquantel, 24-120h before entry) for NORWAY and FINLAND (Sweden and Denmark do not require tapeworm treatment from the EU). When entering Norway, use the red customs lane ('Goods to declare')! STRICT BREED BANS: Denmark bans 13 breeds + mixes (Pit Bull, Tosa, AmStaff, Fila, Dogo Argentino, American Bulldog, Boerboel, Kangal, Ovcharkas, Tornjak, Sarplaninac -- incl. XL Bully / 'Bully XXL', risk of seizure/euthanasia!); Norway bans 6 breeds + mixes (Pit Bull, AmStaff, Fila, Tosa, Dogo Argentino, Czechoslovakian Wolfdog, incl. XL Bully phenotypes). Sweden & Finland have no national breed list.
+ui	Alle 6-8 Wochen Hundefriseur einplanen	Schedule a dog groomer every 6-8 weeks
+ui	Alle FCI-Rassen in der Schweiz	All FCI breeds in Switzerland
+ui	Alle FCI-anerkannten Rassen (Züchtervermittlung pro Rasseclub)	All FCI-recognized breeds (breeder referrals per breed club)
+ui	Alle Rassen (besonders Schlappohren & langhaarige Pfoten im Sommer in Wien/NÖ)	All breeds (especially floppy-eared dogs & hairy paws in summer in Vienna/Lower Austria)
+ui	Alleinbleib-Trainingsplan (5 Stufen)	Alone-Time Training Plan (5 Stages)
+ui	Alleinbleiben & Routine	Being Left Alone & Routine
+ui	Alleinbleiben in Sekunden/Minuten aufbauen: Tür kurz schließen, reinkommen bevor der Hund jammert.	Build alone time in seconds/minutes: close the door briefly, re-enter before the dog whines.
+ui	Alleinbleiben, Rückruf & Leinenführigkeit	Being Left Alone, Recall & Leash Manners
+ui	Allergien (Futterallergie & Umwelt-Atopie)	Allergies (Food Allergy & Environmental Atopy)
+ui	Allergien, Patellaluxation, Glaukom	Allergies, patellar luxation, glaucoma
+ui	Allgemeine Sachkunde für ALLE neuen Hundehalter in NÖ + Haftpflicht + Meldepflicht bei Gemeinde.	General competence course for ALL new dog owners in Lower Austria + liability insurance + municipal registration.
+ui	Allgemeiner Sachkundenachweis für Neuhundehalter; Pflicht-Hundeführschein für Listenhunde; Hundezonen ohne Maulkorb; Sackerl-Spender an fast jeder zweiten Ecke.	General competence course for new dog owners; mandatory dog license for listed breeds; leash/muzzle-free dog zones; poop-bag dispensers on nearly every other corner.
 ui	Allow once	Allow once
-ui	Berater & Match	Berater & Match
-ui	Besuch speichern	Besuch speichern
-ui	Betreuung eintragen	Betreuung eintragen
+ui	Alltag & Wiener Hundezonen	Everyday Life & Vienna Dog Zones
+ui	Alltag + sicheres Rückruftraining ohne Flexileinen-Unfälle	Everyday life + safe recall training without retractable leash accidents
+ui	Alltags-Check: {text}	Daily Life Check: {text}
+ui	Alltagstraining, Angst-/Problemhunde, Kind-Hund, Katze-Hund, Einzeltraining	Everyday training, fearful/reactive dogs, kid-dog, cat-dog, private 1-on-1 training
+ui	Alm/Land-Eignung	Rural / Mountain Suitability
+ui	Almöhi / Alleinlage	Rural / Secluded Property
+ui	Almöhi / Bergbauer	Alpine / Mountain Farm
+ui	Almöhi / Bergbauer / Alleinlage	Alpine / Mountain Farm / Secluded Property
+ui	Almöhi / Bergbauer, Haus mit großem Garten, Familien auf dem Land	Alpine / mountain farm, house with large yard, rural families
+ui	Almöhi / Haus mit Grundstück, Hundesportler mit Erfahrung	Rural / house with acreage, experienced dog-sport handlers
+ui	Almöhi / Hof mit Schafen, sehr sportliche erfahrene Hundesportler	Mountain farm / sheep farm, very athletic experienced dog-sport handlers
+ui	Almöhi / Hofhund ohne Wilderei, auch aktive Senioren auf dem Land	Rural / farm dog without poaching, also active rural seniors
+ui	Almöhi / großes Grundstück, erfahrene Familien mit viel Platz	Rural / large property, experienced families with plenty of space
+ui	Almöhi / kühle Regionen, sehr aktive Familien	Mountain / cool regions, very active families
+ui	Alpin / Almöhi	Alpine / Mountain Farm
+ui	Alte Hunde (Senioren)	Old Dogs (Seniors)
+ui	An zugfreiem, ruhigem Ort - Tabuzone für Kinder!	In a draft-free, quiet spot - strictly off-limits for children!
+ui	Anfänger-Anspruch	Beginner Difficulty
+ui	Anfänger-Schwierigkeit	Beginner Challenge
+ui	Angst, Artgenossen- & Leinenaggression, 'Monster hinterm Zaun', Ressourcenverteidigung & Jagdtrieb	Fear, dog-on-dog & leash reactivity, 'barrier frustration', resource guarding & prey drive
+ui	Angst, Geräuschpanik & Angstbeißen (Fearfulness)	Fear, Noise Phobia & Fear Biting
+ui	Angsthunde & Sicherheitsgeschirr	Fearful Dogs & Escape-Proof Safety Harness
+ui	Anhänglich, klug, verspielt, haart nicht	Affectionate, clever, playful, non-shedding
+ui	Anspruchsvolle Rasse - eher für Hundeprofis	Demanding breed - better suited for experienced handlers
+ui	Anzahl Kids	Number of Kids
+ui	App-basierte OP- & Vollkrankenversicherung	App-based surgery & full health insurance
+ui	Arbeitsfreudig, wachsam, eng gebunden, Schutztrieb möglich	Eager to work, alert, closely bonded, protective drive possible
+ui	Arbeitshunde	Working Dogs
+ui	Arbeitshunde & Gebrauchshunde (Working Dogs)	Working & Utility Dogs
+ui	Arche Noah Graz	Arche Noah Graz
+ui	Artgenossen-Aggression (Dog-on-Dog Aggression)	Dog-on-Dog Aggression
+ui	Arthrose, Hunde-Demenz (CCD), Herz/Nieren-Check, Ernährung & würdevoller Abschied	Osteoarthritis, canine dementia (CCD), heart/kidney check, nutrition & dignified farewell
+ui	Assistenz-, Blindenführ- & Therapiehunde (Service & Therapy)	Assistance, Guide & Therapy Dogs
+ui	Atemwege & OP-Versicherung	Airways & Surgery Insurance
+ui	Auf Restaurant-Terrassen fast überall erlaubt.	Allowed almost everywhere on restaurant patios.
+ui	Auf Schafweiden (Public Footpaths) Hund IMMER anleinen -- Farmer dürfen frei laufende Hunde bei Gefahr für Nutztiere streng maßregeln.	On sheep pastures (Public Footpaths) ALWAYS keep your dog on a leash -- farmers are legally permitted to take strict action against loose dogs endangering livestock.
+ui	Aufgeblähter, trommelharter Bauch, erfolgloses Würgen (nur weißer Schaum), starke Unruhe, Hecheln, Kreislaufkollaps.	Bloated drum-tight abdomen, unproductive retching (only white foam), severe restlessness, panting, circulatory collapse.
+ui	Aufjaulen beim Hochheben, gekrümmter Rücken, Überköten der Hinterpfoten, unsicherer Gang bis Lähmung.	Yelping when picked up, arched back, knuckling of hind paws, wobbly gait up to paralysis.
+ui	Aufregung/Anspannung - NICHT automatisch 'freundlich'!	Arousal/tension - NOT automatically 'friendly'!
+ui	Aus / Nein / Deckentraining: Gefährliche Fundstücke sofort ausspucken und auf Kommando ruhig auf dem eigenen Platz warten.	Drop it / Leave it / Place training: Immediately spit out dangerous scavenged items and wait calmly on their mat on cue.
+ui	Auslauf/Tag	Exercise/Day
+ui	Australian Shepherd	Australian Shepherd
+ui	Australian Shepherd & Border Collie	Australian Shepherd & Border Collie
+ui	Auto / Settings...	Auto / Settings...
+ui	BYOK-Key eingetragen.	BYOK key entered.
+ui	Backkakao	Baking Cocoa
+ui	Ballungsräume (Wien, Graz, München, Berlin, Zürich)	Urban areas (Vienna, Graz, Munich, Berlin, Zurich)
+ui	Balto & Togo (Serum Run 1925)	Balto & Togo (1925 Serum Run)
+ui	Bandscheibenvorfall / Dackellähme (IVDD)	Intervertebral Disc Disease (IVDD / 'Dachshund Paralysis')
+ui	Barmenia / HanseMerkur / Uelzener (DE & teils AT)	Barmenia / HanseMerkur / Uelzener (DE & partly AT)
+ui	Barmenia/HanseMerkur bieten starke OP- und Volltarife bis 100% Erstattung; Uelzener ist Klassiker für Mehrhundehalter.	Barmenia/HanseMerkur offer strong surgery and full plans up to 100% reimbursement; Uelzener is a classic choice for multi-dog households.
+ui	Base URL:	Base URL:
+ui	Basis	Basic
+ui	Beagle	Beagle
+ui	Bearbeitetes Foto speichern...	Save edited photo...
+ui	Beethoven	Beethoven
+ui	Befund/Meds:	Findings/Meds:
+ui	Begleitet Reporter Tim rund um den Globus (bis zum Mond!), rettet ihn unzählige Male aus Lebensgefahr und kämpft dabei tapfer gegen seine Schwäche für Knochen und Whisky.	Accompanies reporter Tintin around the globe (even to the Moon!), saves him countless times from mortal danger, and bravely battles his weakness for bones and whisky.
+ui	Bei Verschlucken von Splittern sofort Tierarzt fragen (Sauerkraut-Trick nur nach Rücksprache).	If splinters are swallowed, call your vet immediately (use the sauerkraut trick only after consulting a vet).
+ui	Bei Welpenzähnchen: 'Autsch', Spiel 10 Sekunden unterbrechen, weiches Kauspielzeug anbieten.	For puppy nipping: say 'Ouch', pause play for 10 seconds, offer a soft chew toy.
+ui	Bei akuten Lebensgefahren (Magendrehung, Vergiftung, Atemnot, schwerer Unfall) oder komplexen Fällen nachts/am Wochenende.	For acute life-threatening emergencies (bloat/GDV, poisoning, respiratory distress, severe trauma) or complex cases at night/on weekends.
+ui	Bei echten Verhaltensproblemen (Aggression, Angst, Leinenpöbeln, Besuch) ist Einzeltraining Gruppenkursen haushoch überlegen.	For real behavioral issues (aggression, fear, leash reactivity, guests), 1-on-1 training is far superior to group classes.
+ui	Belgischer Schäferhund (Malinois), Deutscher Schäferhund, Riesenschnauzer, Labrador (Spürhund)	Belgian Shepherd (Malinois), German Shepherd, Giant Schnauzer, Labrador (detection dog)
+ui	Beliebt, weicher Klang, perfekt für den Rückruf	Popular, soft sound, great for recall
+ui	Bellen, Knurren, in die Leine springen und Zähne fletschen sobald ein anderer Hund auftaucht -- im Freilauf oft völlig friedlich, an der Leine ein 'Monster'.	Barking, growling, lunging on the leash, and baring teeth as soon as another dog appears -- often completely peaceful off-leash, a 'monster' on leash.
+ui	Bellfreudig - Ärger mit Nachbarn möglich	Vocal / prone to barking - neighbor conflicts possible
+ui	Bellfreudig; Jagdtrieb gegenüber Katzen/Kaninchen; Rücken schonen	Vocal; prey drive toward cats/rabbits; protect the spine
+ui	Bellneigung	Barking Tendency
+ui	Berater & Match	Advisor & Match
+ui	Bereits kleine Mengen (ca. 10-30 g Trauben/kg oder noch weniger Rosinen) können tödliches Nierenversagen auslösen.	Even small amounts (approx. 10-30 g grapes/kg or even fewer raisins) can trigger fatal kidney failure.
+ui	Berlin / Brandenburg	Berlin / Brandenburg
+ui	Berner Sennenhund	Bernese Mountain Dog
+ui	Bernhardiner (Foto: Berner Sennenhund / Molosser-Typ)	Saint Bernard (Photo: Bernese Mountain Dog / Molosser type)
+ui	Beschwichtigungssignal ('Calming Signal'): 'Ich bin gestresst / bitte Abstand'	Calming signal: 'I am stressed / please give me space'
+ui	Bestätigen	Confirm
+ui	Bestätigt	Confirmed
+ui	Besuch speichern	Save Visit
+ui	Betreuer*in (Name):	Caretaker (Name):
+ui	Betreuung eingetragen!	Care schedule saved!
+ui	Betreuung eintragen	Add Care Schedule
+ui	Beziehung:	Relationship:
+ui	Bichon Frisé	Bichon Frise
+ui	Bietet auch Patenschaften und Probespaziergänge.	Also offers sponsorships and trial walks.
+ui	Bilder	Photos
+ui	Bildunterschrift:	Caption:
+ui	Blasse Schleimhäute, Schwäche, dunkler Urin, beschleunigte Atmung (oft 1-3 Tage verzögert).	Pale gums, weakness, dark urine, rapid breathing (often delayed by 1-3 days).
+ui	Blutiges Erbrechen, schwarzer Kot, Bauchschmerz, Apathie.	Bloody vomiting, black tarry stool, abdominal pain, lethargy.
+ui	Blüht auf Hof / Alm / im ländlichen Raum richtig auf	Thrives on a farm / mountain pasture / in rural areas
+ui	Border Collie	Border Collie
+ui	Border Collie, Australian Shepherd, Sheltie, Collie, Bobtail	Border Collie, Australian Shepherd, Sheltie, Collie, Old English Sheepdog
+ui	Border Collie, Australian Shepherd, Sheltie, Welsh Corgi, Altdeutscher Hütehund	Border Collie, Australian Shepherd, Sheltie, Welsh Corgi, Old German Herding Dog
+ui	Brachycephales Syndrom (BOAS / Atemnot)	Brachycephalic Syndrome (BOAS / Respiratory Distress)
+ui	Brauchen Zugsport (Canicross, Bikejöring, Dogscooting) und kühles Wetter -- bei reinen 30-Minuten-Spaziergängen völlig unterfordert.	Need pulling sports (canicross, bikejoring, dogscootering) and cool weather -- completely understimulated on plain 30-minute walks.
+ui	Braucht Kopfarbeit, sonst erfindet er eigene Aufgaben	Needs mental work, otherwise it invents its own jobs
+ui	Braucht ca. {min} Min/Tag Auslauf (mehr als angegeben)	Needs approx. {min} min/day exercise (more than specified)
+ui	Braucht konsequente Ausbildung; in manchen Städten/Mietwohnungen Vorbehalte	Needs consistent training; restrictions/bias in some cities & rentals
+ui	Britische und irische Pubs sind legendär hundefreundlich (oft Wassernapf & Leckerlis an der Bar); in gehobenen Restaurants vorher kurz fragen.	British and Irish pubs are famously dog-friendly (often water bowls & treats at the bar); ask briefly beforehand in upscale restaurants.
 ui	Bundled Skills	Bundled Skills
+ui	CT/MRT, Kreuzband-OP (TPLO), Herzultraschall (MVD/Cavalier), Bandscheiben-OP, Allergie-Dermatologie, ECVO-Augen	CT/MRI, cruciate surgery (TPLO), cardiac ultrasound (MVD/Cavalier), spinal disc surgery, allergy dermatology, ECVO eye exams
+ui	Cavalier King Charles Spaniel	Cavalier King Charles Spaniel
+ui	Charakter bereits fertig entwickelt und vom Tierheim eingeschätzt; oft sehr dankbar	Personality already mature and assessed by the shelter; often very grateful
+ui	Charakterstark, witzig, mutig, eigener Kopf, starker Jagdtrieb	Strong-willed, witty, brave, independent mind, strong prey drive
 ui	Chat (Ctrl+J)	Chat (Ctrl+J)
+ui	Chat Preprompt (Skills + Live Status)	Chat Preprompt (Skills + Live Status)
+ui	Chat-Transkripte lokal speichern (.jsonl)	Save chat transcripts locally (.jsonl)
+ui	Chat: AN	Chat: ON
+ui	Chat: AUS	Chat: OFF
+ui	Checkliste Auslandstierschutz & Mittelmeerkrankheiten	Checklist: Foreign Rescue & Mediterranean Diseases
+ui	Chihuahua	Chihuahua
+ui	China / UK	China / UK
+ui	Chow-Chow	Chow Chow
+ui	Clear	Clear
+ui	Clown, extrem freundlich, kaum Jagdtrieb, haart kaum	Clownish, extremely friendly, low prey drive, barely sheds
+ui	Clownig, menschenbezogen, bellt kaum, mag kurze Runden	Goofy, people-oriented, rarely barks, enjoys short walks
+ui	Cocker Spaniel, Golden Retriever, Pudel, Beagle, Basset	Cocker Spaniel, Golden Retriever, Poodle, Beagle, Basset Hound
+ui	Cockerspaniel & Straßen-Mischling	Cocker Spaniel & Street Mix
+ui	Cockerspaniels sind fröhliche Familienhunde, brauchen aber gründliche Ohren- und Fellpflege und haben überraschend viel Jagd- und Stöbertrieb.	Cocker Spaniels are cheerful family dogs, but need thorough ear and coat care and have a surprisingly strong hunting and flushing drive.
+ui	Command Palette	Command Palette
 ui	Command Palette... (Ctrl+K)	Command Palette... (Ctrl+K)
 ui	Ctrl+0 - Reset Zoom (100%)	Ctrl+0 - Reset Zoom (100%)
-ui	Ctrl+0 - Zoom auf 100% zurücksetzen	Ctrl+0 - Zoom auf 100% zurücksetzen
-ui	Ctrl+J - Hund-Berater Chat Dock	Ctrl+J - Hund-Berater Chat Dock
+ui	Ctrl+0 - Zoom auf 100% zurücksetzen	Ctrl+0 - Reset zoom to 100%
+ui	Ctrl+J - Hund-Berater Chat Dock	Ctrl+J - Dog Advisor Chat Dock
+ui	Ctrl+J - Hund-Berater Chat Dock ein-/ausblenden	Ctrl+J - Toggle Dog Advisor Chat Dock
 ui	Ctrl+K - Command Palette	Ctrl+K - Command Palette
-ui	Dunkel (~50%)	Dunkel (~50%)
-ui	Einsamer Oldie	Einsamer Oldie
-ui	Einstellungen speichern	Einstellungen speichern
-ui	Einstellungen: Darstellung, Skins, Sprache & LLM	Einstellungen: Darstellung, Skins, Sprache & LLM
-ui	Eintrag speichern	Eintrag speichern
-ui	Enzyklopädie (30 Rassen)	Enzyklopädie (30 Rassen)
-ui	Erste Hilfe	Erste Hilfe
-ui	F1 - Handbuch & Kurzanleitung	F1 - Handbuch & Kurzanleitung
-ui	Familie mit 3 Kids & Katze	Familie mit 3 Kids & Katze
-ui	Futter- & Kostenrechner	Futter- & Kostenrechner
-ui	Gespeicherte Hundsi-Galerie	Gespeicherte Hundsi-Galerie
-ui	Gespeicherte Impfungen	Gespeicherte Impfungen
-ui	Gewichtskurve (kg)	Gewichtskurve (kg)
-ui	Gift-Lexikon & Schoko-Rechner	Gift-Lexikon & Schoko-Rechner
-ui	Hund-Berater Chat	Hund-Berater Chat
-ui	Hundezone speichern	Hundezone speichern
-ui	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)
-ui	Impfung speichern	Impfung speichern
-ui	In Zwischenablage kopieren	In Zwischenablage kopieren
-ui	Katze(n) vorhanden	Katze(n) vorhanden
-ui	Kinder im Haushalt	Kinder im Haushalt
+ui	Ctrl+Mausrad / Ctrl+= / Ctrl+- - UI Zoom rein/raus	Ctrl+Wheel / Ctrl+= / Ctrl+- - UI Zoom In/Out
+ui	Ctrl+Wheel / Ctrl+= / Ctrl+- - Zoom In / Out	Ctrl+Wheel / Ctrl+= / Ctrl+- - Zoom In / Out
+ui	Ctrl+Wheel / Ctrl+= / Ctrl+- / Klick = Reset 100%	Ctrl+Wheel / Ctrl+= / Ctrl+- / Click = Reset 100%
+ui	DACH-weit (Pflegestellen)	DACH-wide (Foster Homes)
+ui	DB Fernverkehr: Kleine Hunde in Box kostenlos, größere mit Maulkorb+Leine zum halben Fahrpreis. S-/U-Bahn regional teils ohne Maulkorb-Pflicht, Maulkorb aber immer mitführen.	DB long-distance trains: Small dogs in a carrier ride free; larger dogs require a muzzle + leash at half fare. Regional S-/U-Bahn rules vary on muzzles, but always carry one.
+ui	Dackel (Baujagd), Magyar Vizsla & Deutsch Kurzhaar (Vorstehen), Labrador & Golden (Apportieren), Beagle (Meute), Terrier	Dachshund (earthwork), Vizsla & German Shorthaired Pointer (pointing), Labrador & Golden (retrieving), Beagle (scenthound), Terrier
+ui	Dackel (Teckel)	Dachshund
+ui	Dackel, Französische Bulldogge, Beagle, Corgi	Dachshund, French Bulldog, Beagle, Corgi
+ui	Dackel-Rücken verträgt tägliches Treppensteigen schlecht	Dachshund backs do not tolerate daily stair climbing well
+ui	Dackellähme (Bandscheibenvorfall) - keine vielen Treppen!	IVDD (slipped disc / spinal issues) - avoid frequent stairs!
+ui	Dalmatiner & Tierheim-Mischlinge	Dalmatians & Shelter Mixes
+ui	Das berühmte 'Samojeden-Lächeln', freundlich zu allen, gesprächig	The famous 'Samoyed smile', friendly to everyone, talkative
+ui	Datum (YYYY-MM-DD):	Date (YYYY-MM-DD):
+ui	Deckt auch Diagnostik/Medikamente - auf Wartezeiten (1-3 Monate), Rasse-Ausschlüsse und Kündigungsrecht im Schadensfall achten!	Also covers diagnostics/medications - watch for waiting periods (1-3 months), breed exclusions, and insurer cancellation rights after a claim!
+ui	Deckung: {cov}	Coverage: {cov}
+ui	Denke nach...	Thinking...
+ui	Deny	Deny
+ui	Der 'Lassie- & 101-Dalmatiner-Effekt': Filmhunde sind Profis!	The 'Lassie & 101 Dalmatians Effect': Movie dogs are professionals!
+ui	Der 'schlimmste Hund der Welt' -- zerlegt Sofas, fällt durch die Hundeschule, wächst mit der Familie durch Höhen und Tiefen und zeigt am Ende ehrlich und bewegend den Abschied im Alter.	The 'world's worst dog' -- shreds couches, fails obedience school, grows with the family through ups and downs, and honestly and movingly depicts saying goodbye in old age.
+ui	Der berühmteste Wurstsemmel-Dieb der Wiener Mordkommission (gespielt u.a. von Reginald von Ravenhorst & Rhett Butler). Weltweit in über 100 Länder verkauft und ein liebevolles Denkmal für das hundefreundliche Wien.	Vienna Homicide's most famous sausage-roll thief (played by Reginald von Ravenhorst & Rhett Butler, among others). Sold in over 100 countries worldwide and a loving tribute to dog-friendly Vienna.
+ui	Der klassische 'Lassie-Effekt': Collies & Shelties sind sensibel, klug und recht bellfreudig -- Film-Tricks entstehen durch jahrelanges Profi-Training, nicht von selbst.	The classic 'Lassie Effect': Collies & Shelties are sensitive, clever, and quite vocal -- movie tricks are the result of years of professional training, not automatic.
+ui	Dermoid Sinus, HD/ED, Schilddrüse	Dermoid sinus, HD/ED, thyroid
+ui	Desinfektion, Verbandsmaterial, Kohletabletten (nach Tierarztrücksprache)	Antiseptic, bandaging material, activated charcoal tablets (after vet consultation)
+ui	Detailansicht	Detail View
+ui	Deutscher Boxer	Boxer
+ui	Deutscher Mittelspitz	German Mittelspitz
+ui	Deutscher Schäferhund	German Shepherd
+ui	Deutscher Schäferhund, Golden/Labrador Retriever, Berner Sennenhund, Leonberger, Boxer	German Shepherd, Golden/Labrador Retriever, Bernese Mountain Dog, Leonberger, Boxer
+ui	Deutschland	Germany
+ui	Deutschland & Schweiz	Germany & Switzerland
+ui	Deutschland (Bund & Länder)	Germany (Federal & States)
+ui	Deutschland (bundesweit)	Germany (nationwide)
+ui	Deutschland (z.B. München, Berlin, Nordsee)	Germany (e.g., Munich, Berlin, North Sea)
+ui	Deutschland, Österreich, Schweiz	Germany, Austria, Switzerland
+ui	Die HHHHHMM-Skala hilft objektiv zu bewerten: Hurt (Schmerz), Hunger, Hydration, Hygiene, Happiness, Mobility, More good days than bad.	The HHHHHMM scale helps evaluate objectively: Hurt, Hunger, Hydration, Hygiene, Happiness, Mobility, More good days than bad.
+ui	Die Hundewelt streitet heftig über Methoden -- was die moderne Verhaltensforschung wirklich sagt:	The dog world argues fiercely over methods -- what modern behavioral science actually says:
+ui	Die Leine verhindert natürliche Hundekommunikation (Bogen laufen, Ausweichen). Dazu kommen Frust ('ich will hin!'), Unsicherheit und oft unbewusste Anspannung des Halters am anderen Ende der Leine.	The leash prevents natural canine communication (curving, yielding). Add frustration ('I want to go say hi!'), insecurity, and often unconscious tension from the owner at the other end of the leash.
+ui	Die vornehme Cockerspaniel-Dame Susi verliebt sich in den charmanten Streuner Strolch -- die Spaghetti-Szene bei 'Tony's' gehört zu den ikonischsten Momenten der Filmgeschichte.	Refined Cocker Spaniel Lady falls in love with charming stray Tramp -- the spaghetti scene at 'Tony's' is one of the most iconic moments in film history.
+ui	Direktadoption vs. Pflegestelle: Für Familien mit Kindern oder Katzen IMMER Hund von einer DACH-Pflegestelle wählen!	Direct adoption vs. foster home: For families with kids or cats, ALWAYS choose a dog already living in a DACH foster home!
+ui	Dosis: {dose}	Dose: {dose}
+ui	Drahthaar-Foxterrier (Foto: Jack Russell Terrier)	Wire Fox Terrier (Photo: Jack Russell Terrier)
+ui	Draußen beim Lösen sofort ruhig loben + Leckerli ('Party feiern').	Praise calmly + give a treat right when they potty outside ('quiet party').
+ui	Draußen ruhig loben + Mini-Leckerli; drinnen kommentarlos wegwischen (kein Schimpfen!).	Calm praise + mini treat outside; wipe up indoors without comment (no scolding!).
+ui	Drinnen ein ruhiger Couch-Dekorations-Hund, draußen ein 55 km/h Sprinter	A quiet couch-ornament indoors, a 55 km/h sprinter outdoors
+ui	Du	You
+ui	Dunkel (~50%)	Dark (~50%)
+ui	EU-Heimtierausweis (inkl. Chipnummer, aktueller Tollwutimpfung & ggf. Titertest)	EU Pet Passport (incl. microchip number, current rabies shot & titer test if applicable)
+ui	EU-Heimtierausweis, Chip, Tollwutimpfung. RASSEVERBOTE: Italien hat die nationale Rasseliste 2009 abgeschafft (volle Halterhaftung gilt stattdessen); im öffentlichen Raum sind Leine (max. 1,5 m) und mitgeführter Maulkorb für alle Hunde Pflicht.	EU Pet Passport, microchip, rabies vaccination. BREED BANS: Italy abolished its national breed list in 2009 (full owner liability applies instead); in public spaces, a leash (max. 1.5 m) and carrying a muzzle are mandatory for all dogs.
+ui	EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES EINFUHRVERBOT (HundVerbrEinfG): Pitbull-Terrier, American Staffordshire-Terrier, Staffordshire-Bullterrier, Bullterrier UND deren Kreuzungen (inkl. XL Bully / 'Bully XXL' Phänotypen!) dürfen NICHT dauerhaft eingeführt werden (nur max. 4 Wochen Urlaub mit strengen Landes-Auflagen wie Maulkorb/Leine!).	EU Pet Passport, microchip, valid rabies vaccination. STRICT IMPORT BAN (HundVerbrEinfG): Pit Bull Terrier, American Staffordshire Terrier, Staffordshire Bull Terrier, Bull Terrier AND their crosses (incl. XL Bully / 'Bully XXL' phenotypes!) may NOT be permanently imported (only max. 4-week holiday with strict state rules like muzzle/leash!).
+ui	EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES RASSEVERBOT: Pitbull-Terrier sowie Bullterrier-/Staffordshire-/XL-Bully-Mischlinge OHNE offizielle FCI-Ahnentafel haben striktes Einreise- und Durchreiseverbot! (FCI-registrierte AmStaff/StaffBull/Bullterrier nur mit Original-Papieren + Maulkorb).	EU Pet Passport, microchip, valid rabies vaccination. STRICT BREED BAN: Pit Bull Terriers as well as Bull Terrier / Staffordshire / XL Bully mixes WITHOUT official FCI pedigree papers face a strict entry and transit ban! (FCI-registered AmStaff/StaffBull/Bull Terrier only with original papers + muzzle).
+ui	EU-Heimtierausweis, Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt bei Erstimpfung). RASSELISTEN-HINWEIS: Für Wiener Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc. sowie XL-Bully-/Pitbull-Mixe) gelten überall im öffentlichen Raum strenge Maulkorb- UND Leinenpflicht (auch für Touristen!).	EU Pet Passport, microchip, valid rabies vaccination (at least 21 days old for primary shot). BREED LIST NOTICE: For Vienna listed breeds (Bull Terrier, Staff, AmStaff, Pit Bull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff, etc., as well as XL Bully / Pit Bull mixes), strict muzzle AND leash rules apply everywhere in public (including for tourists!).
+ui	EXTREM HOCH	EXTREMELY HIGH
+ui	EXTREM HOCH (akute Lebensgefahr!)	EXTREMELY HIGH (acute life-threatening danger!)
+ui	EXTREM HOCH (schmeckt leider süß!)	EXTREMELY HIGH (unfortunately tastes sweet!)
+ui	EXTREM STRENG (min. 7 Monate Vorlauf!): 1) ISO-Mikrochip, 2) 2x Tollwutimpfung, 3) Blut-Titertest (FAVN) in anerkanntem Labor, 4) danach 180 TAGE Wartezeit vor Einreise! Sonst bis zu 180 Tage Quarantäne am Flughafen Narita/Haneda. Kein nationales Rasseverbot, aber einzelne Präfekturen regeln 'Tokutei-Ken' (Tosa, Pitbull, Rottweiler, Mastiff) streng.	EXTREMELY STRICT (min. 7 months lead time!): 1) ISO microchip, 2) 2x rabies vaccinations, 3) Blood titer test (FAVN) at an approved lab, 4) then 180 DAYS waiting period before entry! Otherwise up to 180 days quarantine at Narita/Haneda airport. No national breed ban, though individual prefectures strictly regulate 'Tokutei-Ken' (Tosa, Pit Bull, Rottweiler, Mastiff).
+ui	EXTREM UNKUSCHELIG für Fremde! Der Chow-Chow ist ein stolzer, katzenartig-distanzierter, stark territorialer Wachhund mit niedrigem 'Will-to-Please'. Er hasst ungefragtes Umarmen/Knuddeln, misstraut Fremden und kann bei Bedrängung ernsthaft zubeißen -- keinesfalls ein Kinder-Kuschelhund!	EXTREMELY UN-CUDDLY with strangers! The Chow Chow is a proud, cat-like, aloof, strongly territorial guard dog with low 'will-to-please'. It hates unsolicited hugging/cuddling, distrusts strangers, and can bite seriously if cornered -- definitely not a cuddly kids' dog!
+ui	Echte Beagles sind freundliche Meutehunde, aber verfressen und extrem nasengesteuert: Ohne Schleppleine und Rückruftraining verschwinden sie blitzschnell auf einer Fährte.	Real Beagles are friendly pack hounds, but food-obsessed and overwhelmingly nose-driven: Without a long line and solid recall training, they vanish on a scent trail in seconds.
+ui	Echte Panik (kein 'Trotz' und keine 'Rache'!). Hunde sind hochsoziale Rudeltiere; plötzliches Alleinlassen überfordert besonders Welpen und Tierheimhunde massiv.	Genuine panic (not 'spite' and not 'revenge'!). Dogs are deeply social pack animals; sudden isolation overwhelms puppies and rescue dogs massively.
+ui	Edit	Edit
+ui	Eigenständige japanische Urtyp-Rassen: sehr stolz, oft unverträglich mit fremden Hunden, mögen kein aufdringliches Durchknuddeln und sind schwer ohne Leine zu führen.	Independent Japanese primitive breeds: very proud, often intolerant of unfamiliar dogs, dislike intrusive petting, and hard to trust off-leash.
+ui	Ein knallharter, durchsetzungsstarker Rinder-Treibhund! Neigt bei Unterforderung zum Hackenzwicken (auch bei rennenden Kindern), ist bellfreudig und sehr dickköpfig.	A tough, assertive cattle drover! Prone to heel-nipping when understimulated (including running children), vocal, and very stubborn.
+ui	Ein tollpatschiger, 85 kg schwerer Familien-Bernhardiner, der das Haus der Familie Newton auf den Kopf stellt und die Herzen der Kinder im Sturm erobert.	A goofy, 85 kg family Saint Bernard who turns the Newton household upside down and wins the children's hearts by storm.
+ui	Eindeutige Spielaufforderung: 'Alles was folgt ist Spaß!'	Clear play invitation: 'Everything that follows is just fun!'
+ui	Eines der größten Tierheime Europas; detaillierte Charakterprofile	One of Europe's largest animal shelters; detailed personality profiles
+ui	Einfrieren ('Freeze') + starrer Blick	Freezing + hard stare
+ui	Eingezäunt	Fenced
+ui	Einmaligen MDR1-Gentest machen und Ergebnis im EU-Heimtierausweis + Sitter-Steckbrief vermerken!	Run a one-time MDR1 genetic test and record the result in the EU Pet Passport + sitter handover sheet!
+ui	Einreisebestimmungen:	Entry Requirements:
+ui	Einsame Oldies (älterer Hund!), Familien mit Katze (katzengetestet!), Ersthundehalter	Seniors living alone (older dog!), families with cats (cat-tested!), first-time owners
+ui	Einsame Oldies / Senioren, Innenstadt-Wohnung, ruhige Familien	Seniors living alone, city apartments, calm families
+ui	Einsame Oldies, Allergiker-freundlich, Innenstadt-Wohnung, Familien	Seniors living alone, allergy-friendly, city apartments, families
+ui	Einsamer Oldie	Senior Living Alone
+ui	Einstellungen speichern	Save Settings
+ui	Einstellungen: Darstellung, Skins, Sprache & LLM	Settings: Appearance, Skins, Language & LLM
+ui	Eintrag speichern	Save Entry
+ui	Einzeltrainer (One-on-One Trainers)	Private Trainers (1-on-1)
+ui	Eleganter Allrounder, hochintelligent, kaum Haarausfall, sensibel	Elegant all-rounder, highly intelligent, minimal shedding, sensitive
+ui	Empfohlen jährlich	Recommended annually
+ui	Empfohlener Notfall-Puffer (Tierklinik): {eur} EUR	Recommended Emergency Buffer (Vet Clinic): {eur} EUR
+ui	Energie	Energy
+ui	Energiebündel im Kleinformat, furchtlos, schlau, jagdpassionierter Terrier	Compact bundle of energy, fearless, smart, hunting-driven terrier
+ui	English Cocker Spaniel	English Cocker Spaniel
+ui	Enorm intelligent und arbeitsgeil -- brauchen im Privathaushalt gezielte Kopfarbeit (Agility, Obedience, Tricks, Nasenarbeit) UND gelernte Ruhephasen, sonst hüten sie Autos, Jogger oder Kinder.	Enormously intelligent and driven to work -- in a pet home they need targeted mental work (agility, obedience, tricks, scentwork) AND taught settle/rest phases, or they will herd cars, joggers, or kids.
+ui	Entspannte Abendrunde (kein Ballhetzen!) -> leicht verdauliches Abendessen	Relaxed evening walk (no frantic ball chasing!) -> easily digestible dinner
+ui	Entwurmung / Kotprobe	Deworming / Fecal Test
+ui	Env-Key automatisch erkannt (leer lassen ok).	Env key auto-detected (leaving blank is ok).
+ui	Environment API-Keys:	Environment API Keys:
+ui	Enzyklopädie	Encyclopedia
+ui	Enzyklopädie (30 Rassen)	Encyclopedia (30 Breeds)
+ui	Er fragt nach deiner Wohnsituation	Asks about your living situation
+ui	Erbrechen, Durchfall, Unruhe, Hecheln, Herzrasen, Zittern, Krampfanfälle (oft nach 2-6 Stunden).	Vomiting, diarrhea, restlessness, panting, racing heart, tremors, seizures (often after 2-6 hours).
+ui	Erbrechen, Lethargie, Bauchschmerzen, verminderter/ausbleibender Urinabsatz.	Vomiting, lethargy, abdominal pain, reduced or absent urination.
+ui	Erfahrene Einzelpersonen/Paare, die keinen 'Will-to-please'-Hund wollen	Experienced singles/couples who don't want a 'will-to-please' dog
+ui	Erfahrene, ruhige aber konsequente Menschen mit Platz	Experienced, calm yet consistent people with space
+ui	Erfrischend realistisches Porträt eines jungen Labradors: Junghunde sind chaotisch, fressen alles an und kosten Nerven, bevor sie die ruhigen Traumhunde werden.	Refreshingly realistic portrait of a young Labrador: Adolescent dogs are chaotic, chew everything, and test your patience before becoming calm dream dogs.
+ui	Erledigt	Done
+ui	Erstarren über dem Napf, tiefes Knurren, Lefzen hochziehen oder Schnappen, wenn sich Mensch oder Kind Futter, Kauknochen, Spielzeug oder Liegeplatz nähern.	Freezing over the food bowl, low growling, lifting the lip, or snapping when a person or child approaches food, chews, toys, or resting spots.
+ui	Erstattung bis 4-facher GOT-Satz, Vorsorgebudget (Impfung/Zahnstein) im Top-Tarif, Rabatt für abgeschlossene App-Kurse.	Reimbursement up to 4x GOT veterinary fee schedule, preventive care budget (vaccines/dental) in top plan, discount for completed app courses.
+ui	Erstausstattung	Starter Kit
+ui	Erstausstattung (einmalig): ~{eur} EUR	Starter Gear (one-time): ~{eur} EUR
+ui	Erste Hilfe	First Aid
+ui	Erste-Hilfe-Set + Zeckenzange	First-aid kit + tick remover
+ui	Ersthundebesitzer	First-Time Owners
+ui	Erwachsen	Adult
+ui	Erziehung & Trainer	Training & Trainers
+ui	Es gibt dort kein Hundefutter	There is no dog food there
+ui	Europa & UK -- Warnung: XL Bully ('Bully XXL') & Kampfhunde-Rassen	Europe & UK -- Warning: XL Bully ('Bully XXL') & Fighting Breeds
+ui	Extra System-Hinweis:	Extra System Prompt:
+ui	Extrem hundefreundlich (Paradies)	Extremely dog-friendly (paradise)
+ui	Extrem intelligent, reaktionsschnell, braucht echte Aufgabe & Ruhe-Training	Extremely intelligent, quick to react, needs a real job & settle training
+ui	Extrem restriktiv & aufwendig	Extremely restrictive & complex
+ui	Extrem selbstbelohnendes Verhalten! Der Hund brüllt den Postboten an -- der Postbote geht nach 10 Sekunden weg -> der Hund lernt jeden Tag: 'Mein Ausrasten hat den Eindringling erfolgreich vertrieben!'	Extremely self-reinforcing behavior! The dog barks furiously at the mail carrier -- the mail carrier walks away after 10 seconds -> every day the dog learns: 'My explosion successfully chased off the intruder!'
+ui	Extremes Haaren und viel Bellen/Singen; nicht gern allein	Heavy shedding and lots of barking/singing; dislikes being alone
+ui	F1 - Handbuch & Kurzanleitung	F1 - Manual & Quick Start
+ui	F1 - Handbuch & Kurzanleitung öffnen/schließen	F1 - Open/close Manual & Quick Start
+ui	FCI / SKG	FCI / SKG
+ui	FCI / VDH	FCI / VDH
+ui	FCI / ÖKV	FCI / OEKV
+ui	FCI 1 (Hütehunde)	FCI Group 1 (Herding Dogs)
+ui	FCI 1 (Schäferhunde)	FCI Group 1 (Sheepdogs)
+ui	FCI 10 (Windhunde)	FCI Group 10 (Sighthounds)
+ui	FCI 2 (Molossoide)	FCI Group 2 (Molossoids)
+ui	FCI 2 (Sennenhunde)	FCI Group 2 (Swiss Mountain Dogs)
+ui	FCI 3 (Terrier)	FCI Group 3 (Terriers)
+ui	FCI 4 (Dachshunde)	FCI Group 4 (Dachshunds)
+ui	FCI 5 (Nordische Schlittenhunde)	FCI Group 5 (Nordic Sled Dogs)
+ui	FCI 5 (Spitze & Urtyp)	FCI Group 5 (Spitz & Primitive Types)
+ui	FCI 5 (Spitze)	FCI Group 5 (Spitz)
+ui	FCI 6 (Laufhunde)	FCI Group 6 (Scenthounds)
+ui	FCI 6 (Schweißhunde)	FCI Group 6 (Leash/Tracking Hounds)
+ui	FCI 7 (Vorstehhunde)	FCI Group 7 (Pointing Dogs)
+ui	FCI 8 (Apportierhunde)	FCI Group 8 (Retrievers)
+ui	FCI 8 (Stöberhunde)	FCI Group 8 (Flushing Dogs)
+ui	FCI 9 (Gesellschaftshunde)	FCI Group 9 (Companion & Toy Dogs)
+ui	Fair & klar begrenzt ('Balanced' im modernen Sinn): Belohnung als Basis plus ruhiges, faires Management und klare Grenzen -- OHNE Schmerz, Angst oder Gewalt.	Fair & clearly structured (modern 'balanced' approach): Reward as the foundation plus calm, fair management and clear boundaries -- WITHOUT pain, fear, or force.
+ui	Faltbarer Wassernapf + ausreichend Trinkwasser für unterwegs	Collapsible water bowl + plenty of drinking water on the go
+ui	Familie mit 3 Kids & Katze	Family with 3 Kids & Cat
+ui	Familien mit Kindern & Katze, Ersthundebesitzer, Therapie-/Familienhund	Families with kids & cat, first-time owners, therapy/family dog
+ui	Familien mit Kindern & Katze, Senioren, Ersthundebesitzer, Innenstadt	Families with kids & cat, seniors, first-time owners, city center
+ui	Familien mit Kindern & Katze, aktive Senioren, Agility-Einsteiger	Families with kids & cat, active seniors, agility beginners
+ui	Familien mit Kindern, aktive Oldies, Stadt & Land	Families with kids, active seniors, city & country
+ui	Familien-, Wohnort- & Alltagsmatching (von Einsamer Oldie bis Almöhi)	Family, housing & lifestyle matching (from Senior Living Alone to Alpine Farm)
+ui	Fast alle Cafés, Beisln, Heurige und Gastgärten heißen Hunde herzlich willkommen (oft gibt es sofort ein Wasserschüsserl). Lebensmittelgeschäfte (Supermärkte) sind aus Hygienegründen tabu; Einkaufszentren oft erlaubt.	Almost all cafes, pubs (Beisln), wine taverns (Heurige), and beer gardens warmly welcome dogs (often bringing a water bowl right away). Grocery stores (supermarkets) are off-limits for hygiene reasons; shopping malls are often allowed.
+ui	Fast alle: Familien mit Kids & Katze, aktive Senioren, Stadt & Land	Almost anyone: families with kids & cat, active seniors, city & country
+ui	Faustregel: Alle 2 Stunden raus UND sofort nach jedem Schlafen, Fressen, Trinken und Spielen.	Rule of thumb: Go out every 2 hours AND immediately after every nap, meal, drink, and play session.
+ui	Fehler beim Laden: {err}	Error loading: {err}
+ui	Fehler: {err}	Error: {err}
+ui	Feste Routinen beibehalten, nachts kleines Nachtlicht, sanfte Nasenarbeit hält das Gehirn fit.	Keep fixed daily routines, leave a small nightlight on, gentle nosework keeps the brain sharp.
+ui	Feste Tagesabläufe und Möbel nicht ständig umstellen.	Keep fixed daily schedules and avoid constantly rearranging furniture.
+ui	File	File
+ui	Findet dort statt, wo das Problem wirklich auftritt: bei dir zu Hause, am Gartenzaun oder auf deiner normalen Gassi-Runde.	Takes place where the problem actually happens: at your home, at the garden fence, or on your regular walking route.
+ui	Finger weg von Trainern mit Stachelhalsband, Leinenruck, Alphawurf oder Wasserflasche!	Stay away from trainers using prong collars, leash jerks, alpha rolls, or spray bottles!
+ui	Flauschiges Fell und niedliche Gesichter täuschen Anfänger oft: Rassen wie der Chow-Chow, Akita, Shar-Pei oder Corgi wirken wie Plüschtiere, sind im Wesen aber distanziert, territorial oder anspruchsvolle Arbeitshunde.	Fluffy coats and cute faces often fool beginners: Breeds like the Chow Chow, Akita, Shar-Pei, or Corgi look like plush toys, but are aloof, territorial, or demanding working dogs at heart.
+ui	Flexible Bausteine (OP, Heilbehandlung, Medikamente, Physio), lebenslange Deckung ohne Kündigung im Alter.	Flexible modules (surgery, medical treatment, medications, physio), lifelong coverage without cancellation in old age.
+ui	Folgekurse: Junghundekurs (Pubertät!), Alltagstraining in der Stadt, Begleithundeprüfung (BH/VT).	Follow-up courses: Adolescent class (puberty!), urban everyday training, Companion Dog Test (BH/VT).
+ui	Fortgeschritten	Intermediate
+ui	Foto geladen.	Photo loaded.
+ui	Foto öffnen...	Open Photo...
+ui	Frage zum Hund, Rasse, Erziehung, Tokio/Wien...	Ask about dogs, breeds, training, Tokyo/Vienna...
+ui	Frankreich	France
+ui	Frankreich / Belgien	France / Belgium
+ui	Frankreich / Deutschland	France / Germany
+ui	Französische Bulldogge	French Bulldog
+ui	Französische Bulldogge, Westie, Golden/Labrador, Boxer, Schäferhund, Shar Pei	French Bulldog, Westie, Golden/Labrador, Boxer, German Shepherd, Shar-Pei
+ui	Freundlich, geduldig, menschenbezogen, leicht erziehbar, liebt Wasser	Friendly, patient, people-oriented, easy to train, loves water
+ui	Frostschutzmittel (Ethylenglykol)	Antifreeze (Ethylene Glycol)
+ui	Fröhlich, unkompliziert, haart kaum, verspielt aber anpassungsfähig	Cheerful, easygoing, barely sheds, playful yet adaptable
+ui	Fröhlich, verfressen, extrem sozial, arbeitsfreudig	Cheerful, food-motivated, extremely social, eager to work
+ui	Fröhlich, wedelnd, verschmust, handliche Mittelgröße	Cheerful, tail-wagging, affectionate, handy medium size
+ui	Früh abschließen (am besten als Welpe), denn Vorerkrankungen werden bei jedem Anbieter ausgeschlossen!	Sign up early (ideally as a puppy), because pre-existing conditions are excluded by every insurer!
+ui	Furchtlose Baujagdhunde mit riesigem Ego und Jagdtrieb: Im kleinen Körper steckt ein kompromissloser Arbeitshund, der klare Führung braucht.	Fearless earth-hunting dogs with a massive ego and prey drive: Inside a small body sits an uncompromising working dog that needs clear leadership.
+ui	Futter- & Kostenrechner	Food & Cost Calculator
+ui	Futter-Rechner	Food Calculator
+ui	Futter: {text}	Food: {text}
+ui	Fähren (Jadrolinija): Hunde auf Außendecks mit Leine & Maulkorb; Busse teils restriktiv.	Ferries (Jadrolinija): Dogs allowed on outer decks with leash & muzzle; buses sometimes restrictive.
+ui	Führen blinde Menschen sicher durch den Verkehr, warnen Diabetiker vor Unterzuckerung oder Epileptiker vor Anfällen, begleiten PTBS-Betroffene und besuchen Schulen & Altenheime.	Guide blind people safely through traffic, alert diabetics to low blood sugar or epileptics to seizures, support people with PTSD, and visit schools & nursing homes.
+ui	Für 90% aller Routine- und Alltagsprobleme. Persönliche Beziehung zum Haustierarzt spart Stress und Geld!	For 90% of all routine and everyday issues. A personal relationship with your primary vet saves stress and money!
+ui	Für Hundeschule, Hundepension oder Ausstellungen	For dog school, boarding kennel, or shows
+ui	Für Samojeden, Shelties oder selbstbewusste Hündinnen	For Samoyeds, Shelties, or confident female dogs
+ui	Für Urlaub mit Hund ist Japan/Tokio meist ungeeignet - lieber gute Betreuung über den PuppyCraft Verleih-Kalender in der Heimat organisieren!	For a vacation with a dog, Japan/Tokyo is mostly unsuitable -- better to arrange good care at home via the PuppyCraft Sharing Calendar!
+ui	Für echte Berg- und Hofhunde	For true mountain and farm dogs
+ui	Für elegante Hundedamen mit eigenem Kopf	For elegant female dogs with a mind of their own
+ui	Für energiegeladene Welpen	For high-energy puppies
+ui	Für gemütliche Rüden oder Sennenhunde	For easygoing males or Swiss mountain dogs
+ui	Für große Hirten- und Berghunde	For big livestock guardian and mountain dogs
+ui	Für kleine goldene oder lockige Wirbelwinde	For little golden or curly whirlwinds
+ui	Fütterung:	Feeding:
+ui	Ganz Österreich (inkl. Wien, Graz, Linz, Salzburg, Alm/Land)	All of Austria (incl. Vienna, Graz, Linz, Salzburg, rural/mountain)
+ui	Gar nichts bei kleinen Hunden	None at all for small dogs
+ui	Gassi-Hinweise:	Walk Notes:
+ui	Gassi: {text}	Walks: {text}
+ui	Gegenkonditionierung: Reiz (z.B. fremder Hund in 30 m Abstand) Schritt für Schritt neu mit Ruhe und Futter verknüpfen -- Monate statt Tage einplanen!	Counter-conditioning: Gradually pair the trigger (e.g., an unfamiliar dog 30 m away) with calmness and food -- plan for months rather than days!
+ui	Geimpft: {given} | Nächste fällig: {due}	Vaccinated: {given} | Next due: {due}
+ui	Gekochte Geflügel-/Schweineknochen	Cooked poultry/pork bones
+ui	Gekochte Knochen splittern messerscharf; rohes Schweinefleisch kann das tödliche Aujeszky-Virus übertragen.	Cooked bones splinter razor-sharp; raw pork can transmit the fatal Aujeszky's disease (pseudorabies) virus.
+ui	Gelenke & Rutschfestigkeit	Joints & Non-Slip Flooring
+ui	Gelenke, Arthrose & Mobilität	Joints, Osteoarthritis & Mobility
+ui	Gelenkschutz & Komfort	Joint Protection & Comfort
+ui	Gemini Modelle:	Gemini Models:
+ui	Gemütlich	Easygoing
+ui	Gemütlich, charmant, friedlich mit Kindern & Katzen	Easygoing, charming, peaceful with kids & cats
+ui	Gemütliche Schnüffelrunde (20 Min, weicher Untergrund) -> Frühstück + Gelenkzusatz	Gentle sniffing walk (20 min, soft ground) -> breakfast + joint supplement
+ui	Genetische Veranlagung (besonders bei Kampfhunde-Rassen wie AmStaff/Pitbull/XL Bully sowie manchen Terrier- und Urtyp-Rassen), schlechte Erfahrungen oder Ressourcenkonkurrenz.	Genetic predisposition (especially in fighting breeds like AmStaff/Pit Bull/XL Bully as well as some terrier and primitive breeds), bad experiences, or resource competition.
+ui	Geplant	Planned
+ui	Geprüfte Autobox / Crash-getestetes Sicherheitsgeschirr für die Fahrt	Crash-tested car crate / crash-tested safety harness for travel
+ui	Geprüfte Transportbox / Autogurt	Certified travel crate / car seatbelt harness
+ui	Gering (beobachten)	Low (monitor)
+ui	Geruchstausch in den ersten Tagen; ruhiges Betrachten der Katze beim Hund hochwertig belohnen.	Scent swapping in the first days; richly reward the dog for calmly looking at the cat.
+ui	Gesetzliche Ladungssicherung im Auto	Legal cargo securing in the car
+ui	Gespeichert (ID {id})	Saved (ID {id})
+ui	Gespeichert.	Saved.
+ui	Gespeichert: {path}	Saved: {path}
+ui	Gespeicherte Hundsi-Galerie	Saved Pup Gallery
+ui	Gespeicherte Impfungen	Saved Vaccinations
+ui	Gespielt von Rüde 'Pal' und seinen Nachkommen über Generationen: die kluge, treue Collie-Hündin, die Kinder aus Brunnen rettet und quer durch das Land nach Hause läuft. Eine der langlebigsten Tier-Ikonen der TV-Geschichte.	Played by male dog 'Pal' and his descendants across generations: the clever, loyal Collie who rescues kids from wells and journeys across the country back home. One of the longest-running animal icons in TV history.
+ui	Gesundheit & Vorsorge:	Health & Preventive Care:
+ui	Gesundheitschecks: {checks}	Health Checks: {checks}
+ui	Gesundheitsgeprüfte Elterntiere	Health-tested parent dogs
+ui	Gewaltfreie Trainerverbände	Force-Free Trainer Associations
+ui	Gewicht	Weight
+ui	Gewicht (kg, optional):	Weight (kg, optional):
+ui	Gewicht kg	Weight kg
+ui	Gewichtskurve (kg)	Weight Curve (kg)
+ui	Gewohntes Futter für alle Reisetage (Futterumstellung stresst den Magen)	Usual food for all travel days (sudden diet changes upset the stomach)
+ui	Gift-Lexikon & Schoko	Toxin Guide & Chocolate
+ui	Gift-Lexikon & Schoko-Rechner	Toxin Guide & Chocolate Calculator
+ui	Glauben 'die machen sich das schon aus' - das endet für Katze oder Kind gefährlich.	Believing 'they'll sort it out themselves' -- that ends dangerously for the cat or child.
+ui	Golden Retriever	Golden Retriever
+ui	Golden Retriever, Labrador, Flat Coated, Toller, Curly, Chesapeake	Golden Retriever, Labrador, Flat-Coated, Toller, Curly, Chesapeake
+ui	Goldstandard-Suche über 'VDH Welpenvermittlung'. Vorsicht vor nicht-FCI-'Papieren' ohne echte Kontrolle.	Gold-standard search via 'VDH Welpenvermittlung'. Beware of non-FCI 'papers' without real oversight.
+ui	Greyhound (auch Ex-Racer Rescue)	Greyhound (incl. Ex-Racer Rescue)
+ui	Groß	Large
+ui	Groß (25-45 kg)	Large (25-45 kg)
+ui	Großbritannien	United Kingdom
+ui	Großbritannien & Irland (UK & Irland)	United Kingdom & Ireland (UK & Ireland)
+ui	Großbritannien / Australien	United Kingdom / Australia
+ui	Große & Riesenrassen (>25 kg): Senior ab ca. 6-7 Jahren.	Large & giant breeds (>25 kg): senior from approx. 6-7 years.
+ui	Große Kraft, Jagdtrieb, braucht echte Souveränität	Great strength, prey drive, needs genuine calm leadership
+ui	Großer Vorteil: Agria verzichtet meist auf das einseitige Kündigungsrecht nach einem Schadensfall.	Big advantage: Agria usually waives the unilateral right to cancel after a claim.
+ui	Großes Blutbild + Nieren-/Leberwerte + Schilddrüse.	Complete blood count + kidney/liver panel + thyroid.
+ui	Großpudel (Königspudel)	Standard Poodle
+ui	Großpudel, Deutscher Schäferhund, Leonberger, Berner, Dogge, Boxer	Standard Poodle, German Shepherd, Leonberger, Bernese, Great Dane, Boxer
+ui	Grund:	Reason:
+ui	Grundimmunisierung 1: Staupe, Hepatitis, Parvovirose, Parainfluenza, Leptospirose	Primary vaccination 1: Distemper, Hepatitis, Parvovirus, Parainfluenza, Leptospirosis
+ui	Grundimmunisierung 2 + Tollwut (ab 12 Wochen, für Reisen 21 Tage Wartezeit!)	Primary vaccination 2 + Rabies (from 12 weeks; 21-day wait before travel!)
+ui	Grundkommandos (Basic Commands)	Basic Commands
+ui	Grundlagen, Schulen, Einzeltrainer, Methoden & ältere Hunde	Basics, schools, private trainers, methods & older dogs
+ui	Größe	Size
+ui	Größer als gewünscht ({size})	Larger than desired ({size})
+ui	Größtes Tierheim Österreichs; Hunde aller Größen, Seniorenhunde, Listenhunde-Beratung	Austria's largest shelter; dogs of all sizes, senior dogs, listed-breed guidance
+ui	Gut (mit Hitze- und Sandmückenschutz)	Good (with heat and sandfly protection)
+ui	Gut für Sozialisierung und Alltagstraining unter Ablenkung -- aber Qualität schwankt extrem!	Good for socialization and everyday training around distractions -- but quality varies wildly!
+ui	Gut sitzender Maulkorb (Pflicht in ÖBB, Wiener Linien, italienischen Öffis)	Well-fitting muzzle (mandatory on OEBB, Wiener Linien, Italian public transit)
+ui	Gute Beratung für Stadthunde-Haltung und Wiener Hundeführschein.	Good guidance on city dog ownership and the Vienna dog handling license.
+ui	Gute Verträglichkeit mit Katzen	Good compatibility with cats
+ui	Gute Welpengruppe: Kleine Gruppen (max. 6 Welpen), nach Größe/Temperament getrennt, kurze Spielphasen mit Ruhe-Pausen, Trainer greift bei Mobbing sofort ein.	Good puppy class: Small groups (max. 6 puppies), separated by size/temperament, short play bursts with rest breaks, trainer intervenes immediately if bullying starts.
+ui	Gute Züchter geben Welpen nicht vor der 10.-12. Woche bei Kleinhunden ab.	Good breeders do not let small-breed puppies leave before 10-12 weeks of age.
+ui	Gute lokale Ansprechpartner in Österreich; auf jährliche Höchstgrenze achten.	Good local contacts in Austria; check the annual payout cap.
+ui	Gutmütig, ruhig, wachsam ohne Aggression, liebt Kälte und Berge	Good-natured, calm, watchful without aggression, loves cold and mountains
+ui	Gähnen (wenn nicht müde)	Yawning (when not tired)
+ui	Günstige Vereinsbeiträge, eingezäunte Abrichteplätze.	Affordable club dues, fenced training grounds.
+ui	HD & ED (Hüft- und Ellbogendysplasie)	HD & ED (Hip and Elbow Dysplasia)
+ui	HD, Allergien, Kälteempfindlichkeit im Winter	HD, allergies, sensitivity to winter cold
+ui	HD, Diabetes, Nieren; leidet im Hochsommer	HD, diabetes, kidneys; suffers in midsummer heat
+ui	HD/ED, Cauda Equina, DM (Degenerative Myelopathie)	HD/ED, Cauda Equina, DM (Degenerative Myelopathy)
+ui	HD/ED, EIC, Adipositas-Neigung (Futter abwiegen!)	HD/ED, EIC, obesity tendency (weigh food portions!)
+ui	HD/ED, LPN1/2 (Polyneuropathie), Magendrehung	HD/ED, LPN1/2 (polyneuropathy), bloat (GDV)
+ui	HD/ED, PRA (Augen), Neigung zu Übergewicht & Tumoren im Alter	HD/ED, PRA (eyes), tendency toward obesity & tumors in old age
+ui	HD/ED-Auswertung, Augenuntersuchung, Wesenstest, EIC/PRA-Gentests	HD/ED screening, eye exam, temperament test, EIC/PRA genetic tests
+ui	HD/ED-Check & Spitäler	HD/ED Checks & Hospitals
+ui	HOCH (Alltagsstress)	HIGH (daily stress)
+ui	HOCH (Beißgefahr für Postboten & Gäste)	HIGH (bite risk for mail carriers & guests)
+ui	HOCH (Gefahr für Wildtiere & Straßenverkehr)	HIGH (danger to wildlife & road traffic)
+ui	HOCH (Lebensqualität & Beißrisiko)	HIGH (quality of life & bite risk)
+ui	HOCH (Splittern + Aujeszky bei rohem Schwein!)	HIGH (splintering + Aujeszky's disease in raw pork!)
+ui	HOCH (Zerstörung roter Blutkörperchen)	HIGH (destruction of red blood cells)
+ui	HOCH (bei Ausfällen innerhalb 24h zum Neuro-Spezialisten!)	HIGH (if neurological deficits appear, see a neurologist within 24h!)
+ui	HOCH (häufiger Grund für Bisse in der Familie)	HIGH (common cause of bites within the family)
+ui	HOCH (lebensbedrohlich bei dunkler Schokolade)	HIGH (life-threatening with dark chocolate)
+ui	HOCH - Sofort in die Tierklinik!	HIGH - Go to the veterinary clinic immediately!
+ui	HOCH - wandert täglich tiefer ins Gewebe!	HIGH - migrates deeper into tissue every day!
+ui	Haaren	Shedding
+ui	Haart kaum / allergikerfreundlicher	Barely sheds / more allergy-friendly
+ui	Haart stark im Fellwechsel; braucht täglich geistige und körperliche Auslastung	Sheds heavily during coat blow; needs daily mental and physical outlet
+ui	Hachiko	Hachiko
+ui	Haftpflicht & Krankenversicherung	Liability & Health Insurance
+ui	Haftpflicht (PFLICHT in Wien/NÖ/vielen DE-Ländern)	Liability Insurance (MANDATORY in Vienna/Lower Austria/many German states)
+ui	Haftpflicht, Chip & Impfpass	Liability, Microchip & Vaccination Passport
+ui	Halbjährlicher Senior-Check	Semi-Annual Senior Checkup
+ui	Hallo! Ich bin der PuppyCraft-Berater (mit Hund-Skill). Frag mich z.B.:\n- 'Welcher Hund passt zu einem einsamen Oldie in Wien?'\n- 'Familie mit 3 Kids und Katze - worauf achten?'\n- 'Darf mein Hund in Tokio in die U-Bahn oder ins Restaurant?'\n- 'Mein 10 kg Hund hat 40g Zartbitterschokolade gefressen!'	Hello! I am the PuppyCraft Advisor (with dog skill). Ask me e.g.:\n- 'Which dog suits a senior living alone in Vienna?'\n- 'Family with 3 kids and a cat - what should we watch for?'\n- 'Can my dog ride the subway or enter restaurants in Tokyo?'\n- 'My 10 kg dog ate 40g of dark chocolate!'
+ui	Handbuch & Kurzanleitung (F1)...	Manual & Quick Start (F1)...
+ui	Handliche Größe & entspanntes Tempo für Senioren	Handy size & relaxed pace for seniors
+ui	Haus mit Garten	House with Garden
+ui	Haus mit Garten / Stadtrand	House with Garden / Suburbs
+ui	Havaneser	Havanese
+ui	Helligkeit	Brightness
+ui	Help	Help
+ui	Helvetia PetCare / GRAWE (Österreich-Fokus)	Helvetia PetCare / GRAWE (Austria Focus)
+ui	Herdenschutzhunde (Livestock Guardians)	Livestock Guardian Dogs
+ui	Herz abhören (besonders bei Cavalier, Dackel, Pudel) & Blutdruck messen.	Auscultate heart (especially Cavalier, Dachshund, Poodle) & measure blood pressure.
+ui	Herz, Nieren, Zähne & Vorsorge-Check	Heart, Kidneys, Teeth & Preventive Check
+ui	Herzerkrankungen (Aortenstenose), Tumore, leichte Kurzköpfigkeit	Heart disease (aortic stenosis), tumors, mild brachycephaly
+ui	Hinweis: Chat sendet App-Daten an {provider}.	Note: Chat sends app data to {provider}.
+ui	Hitzschlag (Sommer / Auto)	Heatstroke (Summer / Car)
+ui	Hochintelligent, gelehrig, sportlich und doch wohnungstauglich, haart nicht	Highly intelligent, eager to learn, athletic yet apartment-friendly, non-shedding
+ui	Hochleistungs-Schlittenhunde mit enormem Bewegungs- und Freiheitsdrang, starkem Jagdtrieb, Ausbruchstalent und lautem Heulen -- keine gemütlichen Sofa-Kuschelbären.	High-performance sled dogs with enormous drive to run and roam, strong prey drive, escape artistry, and loud howling -- not laid-back couch potatoes.
+ui	Hochspezialisierte Arbeitshunde: Bei reiner Familien-Gassirunde ohne echte Kopfarbeit entstehen oft Nervosität, Hüte-Schnappen nach Kindern/Radfahrern und Zerstörungswut.	Highly specialized working dogs: Plain family walks without real mental work often lead to nervousness, nipping at kids/cyclists, and destructiveness.
+ui	Hochspezialisierte Universitätsmedizin, 24/7 Intensivstation, MRT/CT, Kardiologie, Neurochirurgie	Highly specialized university medicine, 24/7 ICU, MRI/CT, cardiology, neurosurgery
+ui	Hochtriebige Leistungszucht-Linien (besonders Malinois!) gehören in erfahrene Dienst- oder Hundesport-Hände, nicht in normale Familien-Anfängerhaushalte.	High-drive working-line dogs (especially Malinois!) belong in experienced service or dog-sport hands, not typical first-time family homes.
+ui	Hohe Futter- & Tierarztkosten, sabbert & haart stark	High food & vet costs, drools & sheds heavily
+ui	Hohe Tierarztkosten; bei Hitze über 24 Grad extrem gefährdet	High vet bills; extremely vulnerable in heat above 24 C
+ui	Hund	Dog
+ui	Hund NICHT unbeaufsichtigt am offenen Zaun lassen (Sichtschutz oder doppelter Vorgarten-Zaun!). Briefkasten außen am Zaun anbringen. Bei Klingeln: Hund per Deckentraining in sicheren Nebenraum schicken, bevor die Tür aufgeht. Bei Besuchern keine Zwangs-Begrüßung.	Do NOT leave the dog unattended at an open fence (install privacy screening or a double front-yard fence!). Mount the mailbox outside the fence. When the bell rings: send the dog via place training to a safe side room before opening the door. No forced greetings with visitors.
+ui	Hund kg	Dog kg
+ui	Hund schaltet auf Durchzug sobald ein Hase, Reh, Vogel, Jogger oder Radfahrer auftaucht und hetzt unkontrollierbar hinterher.	Dog tunes everything out as soon as a hare, deer, bird, jogger, or cyclist appears and chases uncontrollably.
+ui	Hund-Berater Chat	Dog Advisor Chat
+ui	Hund:	Dog:
+ui	Hunde dürfen dort nicht bellen	Dogs are not allowed to bark there
+ui	Hunde in Medien & Film	Dogs in Media & Film
+ui	Hunde in Medien, Film & Popkultur	Dogs in Media, Film & Pop Culture
+ui	Hunde in Trattorien und auf Terrassen meist gern gesehen; viele ausgewiesene 'Bau Beach' Hundestrände.	Dogs are mostly welcome in trattorias and on patios; many designated 'Bau Beach' dog beaches.
+ui	Hunde, Katzen, Kleintiere; aktive Vermittlung und Trainerbegleitung	Dogs, cats, small pets; active rehoming and trainer support
+ui	Hunde-Demenz (Kognitive Dysfunktion / CCD)	Canine Dementia (Cognitive Dysfunction / CCD)
+ui	Hunde-Probleme ohne Beschönigung	Dog Issues Without Sugarcoating
+ui	Hundeberatung & Alltag	Dog Advice & Daily Life
+ui	Hundedecke (vertrauter Geruch gibt Sicherheit im Hotel)	Dog blanket (familiar scent gives security in hotels)
+ui	Hundeenzyklopädie (30 Rassen, Vergleich & Teddybär-Falle)	Dog Encyclopedia (30 Breeds, Comparison & Teddy Bear Trap)
+ui	Hundefreundlich (Maulkorb mitführen)	Dog-friendly (carry a muzzle)
+ui	Hundeführschein, Sachkunde, Hundezonen & Öffis	Dog License, Competence Course, Dog Zones & Transit
+ui	Hundehalter-Haftpflicht (PFLICHT!)	Dog Owner Liability Insurance (MANDATORY!)
+ui	Hundehalter-Haftpflicht (z.B. Allianz, Wiener Städtische, UNIQA, Generali, VHV)	Dog Owner Liability (e.g., Allianz, Wiener Staedtische, UNIQA, Generali, VHV)
+ui	Hunderampe fürs Auto oder Tragegeschirr (z.B. Help-Em-Up) bei Treppen nutzen.	Use a car ramp or support sling (e.g., Help 'Em Up) for stairs.
+ui	Hundeschulen & Gruppenkurse	Dog Schools & Group Classes
+ui	Hundesteuer, §11, Sachkunde & Listenhunde	Dog Tax, Sec. 11, Competence & Listed Breeds
+ui	Hundetrainer & Abrichteplätze	Dog Trainers & Training Grounds
+ui	Hundezone speichern	Save Dog Zone
+ui	Hundezonen & Auslauf-Merkliste	Dog Zones & Off-Leash Watchlist
+ui	Hundezonen & Tierarzt	Dog Zones & Vet
+ui	Hundsi-Phototool	Pup Photo Tool
+ui	Hundsi-Tagebuch	Pup Diary
+ui	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)	Pup Diary (Milestones, Weight & Daily Life)
+ui	Hygienisch und spülmaschinenfest	Hygienic and dishwasher-safe
+ui	Häufig betroffen: {breeds}	Commonly affected: {breeds}
+ui	Häufige Fehler: {text}	Common Mistakes: {text}
+ui	Höfliche Deeskalation: 'Ich will keinen Konflikt'	Polite de-escalation: 'I don't want conflict'
+ui	Hüte- & Treibhunde (Herding Dogs)	Herding & Droving Dogs
+ui	Hütehunde, Jagdhunde, Rettungshunde, Polizei, Assistenz, Herdenschutz & Schlittenhunde	Herding, hunting, rescue, police, assistance, livestock guardian & sled dogs
+ui	Hütet sonst Kinder, Autos oder Katzen! Kein Couch- oder Stadtanfängerhund	Otherwise herds kids, cars, or cats! Not a couch or city-beginner dog
+ui	IBH / Trainieren statt Dominieren / CUM CANIS Netzwerk	IBH / Trainieren statt Dominieren / CUM CANIS Network
+ui	Ibuprofen / Paracetamol / Diclofenac (Menschen-Schmerzmittel)	Ibuprofen / Paracetamol / Diclofenac (human painkillers)
+ui	Ideal für Allergiker-Haushalte und Familien.	Ideal for allergy-sensitive households and families.
+ui	Ideal für sensible Rassen, Tierschutzhunde und Familien mit Kindern.	Ideal for sensitive breeds, rescue dogs, and families with children.
+ui	Ideal für:	Ideal for:
+ui	Idefix (Asterix & Obelix)	Dogmatix (Idefix - Asterix & Obelix)
+ui	Im Sommer Sandmücken-Prophylaxe (Leishmaniose-Schutz, z.B. Spot-on/Halsband) mit dem Tierarzt besprechen!	In summer, discuss sandfly prophylaxis (leishmaniasis protection, e.g., spot-on/collar) with your vet!
+ui	Im Sommer nur früh morgens/spät abends raus, Brustgeschirr statt Halsband. Ggf. spezialisierte Gaumensegel-/Nasenloch-OP.	In summer walk only early morning/late evening, use a harness instead of a collar. Consider specialized soft-palate/nostril surgery if needed.
+ui	Immer fröhlich, robust, extrem sozial mit Kindern und Hunden	Always cheerful, sturdy, extremely social with kids and dogs
+ui	Immer mindestens 3 Stück in jeder Jacke	Always keep at least 3 in every jacket
+ui	Immer zuerst Tierarzt-Check! Plötzliche Reizbarkeit bei älteren Hunden hat extrem oft versteckte Schmerzen (Arthrose, Zähne, Schilddrüse) als Ursache.	Always get a vet check first! Sudden irritability in older dogs is very often caused by hidden pain (arthritis, teeth, thyroid).
+ui	Impfung speichern	Save Vaccination
+ui	Impfung:	Vaccine:
+ui	Impfungen & Persönlicher Impfpass	Vaccinations & Personal Vaccination Record
+ui	Impfungen, Chip, Schliafhansel-Erstcheck, Durchfall, kleine Wunden, Blutbild, Senior-Vorsorge	Vaccines, microchip, initial foxtail check, diarrhea, minor wounds, bloodwork, senior care
+ui	In Restaurants/Biergärten meist willkommen; viele Hundestrände an Nord- und Ostsee.	Mostly welcome in restaurants/beer gardens; many dog beaches on the North and Baltic Seas.
+ui	In Skandinavien sind Hunde im Innenbereich von Restaurants meist nicht erlaubt; Außenterrassen oft möglich (vorher fragen).	In Scandinavia, dogs are usually not allowed indoors at restaurants; outdoor patios are often possible (ask beforehand).
+ui	In Tokio kommt der Hund fast NIRGENDS rein: Normale Restaurants, Cafés, Supermärkte, Tempelanlagen und Museen verbieten Hunde strikt. Nur wenige spezielle 'Dog Cafés' oder Outdoor-Terrassen in Vierteln wie Daikanyama/Odaiba.	In Tokyo, dogs are barred almost EVERYWHERE: regular restaurants, cafes, supermarkets, temple grounds, and museums strictly ban dogs. Only a few specialty 'Dog Cafes' or outdoor terraces in districts like Daikanyama/Odaiba allow them.
+ui	In Wien gilt in allen öffentlichen Verkehrsmitteln ausnahmslos Leinen- UND Maulkorbpflicht (oder geschlossene Transportbox).	In Vienna, a leash AND muzzle (or closed carrier) are mandatory without exception on all public transit.
+ui	In Wäldern zur Brut- und Setzzeit (Frühjahr/Sommer) regionale Leinenpflicht beachten.	Observe regional leash mandates in forests during wildlife breeding/fawning season (spring/summer).
+ui	In Zwischenablage kopieren	Copy to Clipboard
+ui	In deinem Bezirk / Ort	In your district / town
+ui	Inkl. OP-/Krankenversicherung	Incl. surgery/health insurance
+ui	Innenstadt-Single	City-Center Single
+ui	Innenstadt-Wohnung	City-Center Apartment
+ui	Innenstadt-Wohnung mit Aufzug, ruhige Menschen, Tierschutz-Adoptanten	City apartment with elevator, calm people, rescue adopters
+ui	Innenstadt-Wohnung, ruhige Familien, Oldies mit Sprintmöglichkeit	City apartment, calm families, seniors with a place to sprint
+ui	Innerhalb 15-60 Min: Schwäche, Taumeln, Zittern, Krämpfe, Koma.	Within 15-60 min: weakness, staggering, tremors, seizures, coma.
+ui	Italien (inkl. Südtirol & Strände)	Italy (incl. South Tyrol & Beaches)
+ui	Ja, ein alter Hund kann noch lernen -- aber tief eingeschliffene Verhaltensmuster umzubauen ist ungleich schwerer als bei Welpen.	Yes, an old dog can still learn -- but rewiring deeply ingrained behavior patterns is far harder than with a puppy.
+ui	Jack Russell Terrier	Jack Russell Terrier
+ui	Jack Russell Terrier & Foxterrier	Jack Russell Terrier & Fox Terrier
+ui	Jacke anziehen, Schlüssel nehmen, sofort wieder hinsetzen - Reiz entkoppeln!	Put on jacket, pick up keys, immediately sit back down - decouple the trigger!
+ui	Jagd-/Hüteversuche sofort freundlich umlenken - niemals unkontrolliert hinterherrennen lassen.	Gently redirect hunting/herding attempts right away - never allow uncontrolled chasing.
+ui	Jagdhunde (Hunting Dogs)	Hunting Dogs
+ui	Jagdtrieb & Leinenpöbeln	Prey Drive & Leash Reactivity
+ui	Jagdtrieb & Rückruf-Versagen	Prey Drive & Recall Failure
+ui	Jagdverhalten ist genetisch fest verankert (besonders bei Windhunden, Terriern, Jagd- und Schlittenhunden) und schüttet beim Hetzen massive Glückshormone aus.	Hunting behavior is genetically hardwired (especially in sighthounds, terriers, gun dogs, and sled dogs) and releases massive feel-good hormones during the chase.
+ui	Japan	Japan
+ui	Japan verlangt 180 Tage Wartezeit nach Blut-Titertest und schließt Hunde aus fast allen Restaurants, Geschäften und normalen Zügen aus.	Japan requires a 180-day wait after a blood titer test and excludes dogs from almost all restaurants, shops, and regular trains.
+ui	Japanisch	Japanese
+ui	Japanische Urtyp-Rassen (Akita, Shiba) sind extrem loyal, aber sehr eigenständig, stolz und oft unverträglich mit fremden Hunden -- nichts für 'Will-to-Please'-Erwartungen.	Japanese primitive breeds (Akita, Shiba) are intensely loyal, yet very independent, proud, and often intolerant of unfamiliar dogs -- not suited for 'will-to-please' expectations.
+ui	Jetzt scannen	Scan Now
+ui	Junghund (4-12 Mo)	Adolescent (4-12 mo)
+ui	Kalender für Hundsi-Verleih (Partner, Oma & Verwandte)	Pup Sharing Calendar (Partner, Grandma & Relatives)
+ui	Kangal, Pyrenäenberghund, Maremmano, Kuvasz, Leonberger (historisch)	Kangal, Pyrenean Mountain Dog, Maremma, Kuvasz, Leonberger (historically)
+ui	Katarakt, Patellaluxation; sehr robuste Kleinrasse	Cataracts, patellar luxation; very sturdy small breed
+ui	Katze(n) vorhanden	Cat(s) in Household
+ui	Katzen-Fluchtwege nach oben (Kratzbaum) + Kindergitter als hundefreie Katzenzone.	High escape routes for cats (cat tree) + baby gate as a dog-free cat zone.
+ui	Katzenhaft unabhängig, sehr sauber, ruhig im Haus, eigenwillig	Cat-like independence, very clean, quiet indoors, strong-willed
+ui	Katzenverträglich	Cat-Friendly
+ui	Kein API-Key gefunden - bitte BYOK eingeben oder Env-Key setzen.	No API key found - please enter a BYOK key or set an env key.
+ui	Kein EU-Heimtierausweis, kein Chip, keine altersgerechte Erstimpfung	No EU Pet Passport, no microchip, no age-appropriate primary vaccination
+ui	Kein Schönreden: Ein unverträglicher Hund gehört NICHT in Hundezonen! Konsequenter gut sitzender Draht-/Baskerville-Maulkorb (positiv auftrainiert), vorausschauendes Ausweichen und professionelles Einzeltraining. Halter kleiner Hunde: Abstand halten, niemals 'Hallo sagen' zulassen.	No sugarcoating: A dog-aggressive dog does NOT belong in dog parks! Consistent well-fitted wire/Baskerville muzzle (positively conditioned), proactive distance management, and professional 1-on-1 training. Small-dog owners: keep distance, never allow 'saying hello'.
+ui	Keine (sofort ab Vertragsbeginn)	None (immediately from policy start)
+ui	Keine Treppen, keine Sprünge von Sofa/Auto (Rampen nutzen!), schlank halten. Bei Lähmungserscheinungen sofort in Überweisungspraxis/Tierspital (CT/MRT).	No stairs, no jumping off sofas/cars (use ramps!), keep lean. If paralysis signs appear, go immediately to a referral practice/vet hospital (CT/MRI).
+ui	Keyboard Shortcuts	Keyboard Shortcuts
+ui	Keyboard Shortcuts...	Keyboard Shortcuts...
+ui	Kind-Hund- & Katze-Hund-Management	Kid-Dog & Cat-Dog Management
+ui	Kinder im Haushalt	Children in Household
+ui	Kinderfreundlich	Kid-Friendly
+ui	Klassisch (2-Silber)	Classic (2-syllable)
+ui	Klassisch / Bodenständig	Classic / Down-to-Earth
+ui	Klassischer Wiener Bub-Name, perfekt für Dackel & Mischlinge	Classic Viennese boy's name, great for Dachshunds & mixes
+ui	Klein	Small
+ui	Klein (4-10 kg)	Small (4-10 kg)
+ui	Kleine Hunde werden oft 14-17 Jahre alt (Senior ab ~9-10 J.), Riesenrassen wie Berner/Leonberger schon ab 6-7 Jahren.	Small dogs often live 14-17 years (senior from ~9-10 yrs), while giant breeds like Bernese/Leonbergers reach senior age as early as 6-7 years.
+ui	Kleine Rassen (<10 kg): Senior ab ca. 9-10 Jahren.	Small breeds (<10 kg): senior from approx. 9-10 years.
+ui	Kleine weiße Begleithunde (Bichon, Malteser, Westie) passen wunderbar in die Wohnung und reisen leicht mit, brauchen aber regelmäßiges Bürsten und echte Erziehung statt Dauer-Tragen.	Small white companion dogs (Bichon, Maltese, Westie) fit wonderfully in apartments and travel easily, but need regular brushing and real training rather than being carried everywhere.
+ui	Kleiner weißer Terrier / Bichon-Typ	Small white terrier / Bichon type
+ui	Kleines Nachtlicht einschalten, wenn Sehkraft nachlässt.	Turn on a small nightlight if eyesight fades.
+ui	Kleinschrittig aufbauen, bevor die Pubertät startet.	Build gradually in small steps before puberty starts.
+ui	Klettenhund ('Velcro Dog'), sensibel, sportlich, kurzhaarig ohne Unterwolle	Velcro dog, sensitive, athletic, short coat without undercoat
+ui	Klicke ein Modell zum Auswählen:	Click a model to select:
+ui	Klinik:	Clinic:
+ui	Knautschiger Falten-Plüschwelpe.	Squishy wrinkled plush puppy.
+ui	Kognitive Dysfunktion (Hunde-Demenz)	Cognitive Dysfunction (Canine Dementia)
+ui	Kommissar Rex	Inspector Rex (Kommissar Rex)
+ui	Kong / Schleckmatte / Kauwurzel	Kong / lick mat / chew root
+ui	Kontrast	Contrast
+ui	Kopf abwenden / Blick abwenden	Turning head away / averting gaze
+ui	Kopfarbeit & Rückruf	Mental Work & Recall
+ui	Kopfschiefhalten, Kratzen am Ohr, braun-schwarzer Belag, süßlicher/übler Geruch.	Head tilting, ear scratching, dark brown/black discharge, sweet or foul odor.
+ui	Kopie der Haftpflichtversicherung (oft in Italien/AT verlangt)	Copy of liability insurance policy (often required in Italy/Austria)
+ui	Kosten realistisch einplanen: ca. 60-110 EUR pro Einzelstunde; oft reichen 3-5 gezielte Termine plus konsequentes eigenes Üben.	Budget realistically: approx. 60-110 EUR per private session; 3-5 targeted sessions plus consistent home practice are often enough.
+ui	Kosten-Rechner	Cost Calculator
+ui	Kosten/Monat	Cost/Month
+ui	Kotbeutel + Reiseapotheke (Zeckenzange, Desinfektion, Kohletabletten, Pfotensalbe)	Poop bags + travel first-aid kit (tick tool, antiseptic, charcoal tablets, paw balm)
+ui	Kotbeutel + Tasche	Poop bags + pouch
+ui	Kranken- & OP-Versicherung	Health & Surgery Insurance
+ui	Kranken- & OP-Versicherung (Spezialist seit 1890)	Health & Surgery Insurance (Specialist since 1890)
+ui	Kroatien (Adria / Istrien / Dalmatien)	Croatia (Adriatic / Istria / Dalmatia)
+ui	Kuba / Westlicher Mittelmeerraum	Cuba / Western Mediterranean
+ui	Kurz ins Nebenzimmer, Tür zu, ruhig wieder rein BEVOR der Hund fiept.	Step into the next room, close door, calmly re-enter BEFORE the dog whines.
+ui	Kurzanleitung	Quick Start
+ui	Kurze Ausflüge: U-Bahn-Eingang beobachten, Kinderwagen, Regenschirm, verschiedene Untergründe.	Short outings: observe subway entrances, strollers, umbrellas, different surfaces.
+ui	Kurze Löserunde -> viel ungestörte Schlafenszeit	Short potty walk -> plenty of undisturbed sleep
+ui	Kurze Nachtrunde, Rampe/Teppiche gegen Rutschen bereithalten	Short night walk; keep ramp/rugs ready to prevent slipping
+ui	Körperlich zu fordernd / schwer zu halten im Alter	Too physically demanding / hard to hold as an older owner
+ui	Körpersprache	Body Language
+ui	LLM & Chat-Einstellungen...	LLM & Chat Settings...
 ui	LLM & Settings	LLM & Settings
+ui	LMU Tierklinik München / FU Berlin Kleintierklinik / Tierspital Zürich (Vetsuisse)	LMU Vet Clinic Munich / FU Berlin Small Animal Clinic / Tierspital Zurich (Vetsuisse)
+ui	Labrador Retriever	Labrador Retriever
+ui	Labrador Retriever, Golden Retriever, Deutscher Schäferhund, Border Collie, Leonberger / Neufundländer	Labrador Retriever, Golden Retriever, German Shepherd, Border Collie, Leonberger / Newfoundland
+ui	Labrador Retriever, Golden Retriever, Großpudel, Havaneser / Bichon (Therapie)	Labrador Retriever, Golden Retriever, Standard Poodle, Havanese / Bichon (therapy)
+ui	Lade ein Foto von deinem Hund, passe Licht/Wärme/Drehung/Zuschnitt an und speichere es.	Load a photo of your dog, adjust lighting/warmth/rotation/crop, and save it.
+ui	Laden	Load
+ui	Langes Fell braucht regelmäßiges Bürsten oder praktischen Kurzhaarschnitt	Long coat needs regular brushing or a practical short trim
+ui	Langhaarcollie (Foto: Sheltie / Collie-Typ)	Rough Collie (Photo: Sheltie / Collie type)
+ui	Langzeit-Auffrischung laut Herstellerbeipackzettel	Long-term booster per manufacturer package insert
+ui	Lassie	Lassie
+ui	Lassie Tierversicherung (AT / DE)	Lassie Pet Insurance (AT / DE)
+ui	Laufende Kosten pro Monat: ~{eur} EUR (Futter, Steuer, Haftpflicht, Rücklage)	Monthly running costs: ~{eur} EUR (food, tax, liability insurance, emergency fund)
+ui	Lautes Schnorcheln schon in Ruhe, Würgen, blaue Zunge bei Hitze oder Aufregung.	Loud snoring even at rest, gagging, blue-tinged tongue in heat or excitement.
+ui	Leben rund um die Uhr selbstständig bei der Herde und verteidigen Schafe gegen Wölfe, Bären und Diebe -- ohne auf menschliche Befehle zu warten.	Live 24/7 independently with the flock and defend sheep against wolves, bears, and thieves -- without waiting for human commands.
+ui	Lebendiger Teddybär / Löwenjunges mit Plüschfell und blauer Zunge.	Living teddy bear / lion cub with plush fur and a blue-black tongue.
+ui	Leider kürzere Lebenserwartung (Krebs, HD/ED); hitzeempfindlich	Unfortunately shorter lifespan (cancer, HD/ED); heat-sensitive
+ui	Leine UND Maulkorb (oder geschlossene Box)	Leash AND muzzle (or closed carrier)
+ui	Leinenaggression (Leash Reactivity / Leinenpöbeln)	Leash Reactivity (Leash Aggression)
+ui	Leinenführigkeit: Ziehen bringt den Hund niemals vorwärts (stehen bleiben / Richtungswechsel); lockere Leine wird konsequent belohnt.	Loose-leash walking: Pulling never moves the dog forward (stop / change direction); a loose leash is consistently rewarded.
+ui	Lenken Schaf-, Ziegen- oder Rinderherden über weite Flächen durch Blickkontakt ('Auge'), blitzschnelle Manöver und enge Zusammenarbeit mit dem Schäfer.	Guide flocks of sheep, goats, or cattle over wide terrain via eye contact ('the eye'), lightning-fast maneuvers, and close teamwork with the shepherd.
+ui	Leonberger	Leonberger
+ui	Leptospirose (jährlich)	Leptospirosis (annual)
+ui	Lernfreudiges Training	Eager-to-learn training
+ui	Letzte ruhige Pipi-Runde vor dem Schlafen (Welpen brauchen 18-20h Schlaf!)	Final calm potty break before bed (puppies need 18-20h of sleep!)
 ui	License: MIT OR Apache-2.0	License: MIT OR Apache-2.0
-ui	Neu: Tagebuch-Eintrag	Neu: Tagebuch-Eintrag
-ui	Neu: Verleih-Termin	Neu: Verleih-Termin
-ui	Neue Impfung eintragen	Neue Impfung eintragen
-ui	Neuer Tagebuch-Eintrag	Neuer Tagebuch-Eintrag
-ui	Phototool für Hundsiphotos	Phototool für Hundsiphotos
-ui	Rasse A	Rasse A
-ui	Rasse B	Rasse B
-ui	Recht & Impfungen	Recht & Impfungen
-ui	Rechtliches & Gesetze	Rechtliches & Gesetze
+ui	Lift / Erdgeschoss	Elevator / Ground Floor
+ui	Lockere Leine: Stehenbleiben wenn Zug drauf ist, jeden Blickkontakt und lockeres Laufen belohnen.	Loose leash: Stop when tension hits the leash; reward every check-in and loose-leash step.
+ui	Lokal - kein API-Key erforderlich.	Local - no API key required.
+ui	Lokal / Tierheim	Local / Shelter
+ui	Lokale Haustierarzt-Praxis (Allgemeinmedizin)	Local Primary Vet Practice (General Medicine)
+ui	Lokale Tipps:	Local Tips:
+ui	Loyal, mutig, arbeitswillig, starker Schutz- und Wachtrieb	Loyal, brave, eager to work, strong protective and guarding drive
+ui	Lustiges kurzbeiniges Plüsch-Kissen ('Queen-Hund').	Funny short-legged plush pillow ('the Queen's dog').
+ui	Lächelnde weiße Schneewolke / flauschiger Kuschelwolf.	Smiling white snow cloud / fluffy cuddle-wolf.
+ui	Läufer, Radfahrer, aktive Familien mit viel Zeit	Runners, cyclists, active families with plenty of time
+ui	Läufer/Teppiche auf Glattböden auslegen; Autorampe statt Sprung aus dem Kofferraum.	Lay runners/rugs on smooth floors; use a car ramp instead of jumping out of the trunk.
+ui	Löschen	Delete
+ui	Löst bis heute Schäferhund-Begeisterung aus: ein genialer Arbeitshund, der aber konsequente Führung, Kopfarbeit und viel Bewegung braucht -- kein reiner Couch-Hund.	Still sparks German Shepherd enthusiasm today: a brilliant working dog that nonetheless needs consistent leadership, mental work, and plenty of exercise -- not a pure couch dog.
+ui	MDR1-Defekt, CEA, regelmäßig kämmen	MDR1 defect, CEA, brush regularly
+ui	MDR1-Defekt, HD/ED, Katarakt	MDR1 defect, HD/ED, cataracts
+ui	MDR1-Gendefekt (Arzneimittel-Überempfindlichkeit)	MDR1 Gene Defect (Drug Sensitivity)
+ui	MDR1-Gendefekt, CEA, Epilepsie	MDR1 gene defect, CEA, epilepsy
+ui	MITTEL BIS HOCH	MEDIUM TO HIGH
+ui	MITTEL-HOCH	MEDIUM-HIGH
+ui	MVD (Herzklappen), Syringomyelie - nur vom geprüften Züchter mit Herzschall!	MVD (heart valves), syringomyelia - buy only from tested breeders with cardiac ultrasound!
+ui	Macadamianüsse	Macadamia Nuts
+ui	Magen-Darm- & Herz-Kreislauf-Symptome wahrscheinlich. Sofort Tierarzt kontaktieren (ggf. Erbrechen auslösen).	GI and cardiovascular symptoms likely. Contact a vet immediately (induce vomiting if advised).
+ui	Magendrehung (NOTFALL!)	Bloat / GDV (EMERGENCY!)
+ui	Magendrehung (Torsio ventriculi)	Bloat / GDV (Gastric Dilatation-Volvulus)
+ui	Magendrehung, HD, Addison-Krankheit	Bloat (GDV), HD, Addison's disease
+ui	Magyar Vizsla	Vizsla (Magyar Vizsla)
+ui	Malteser	Maltese
+ui	Management & Lösung: {text}	Management & Solution: {text}
+ui	Mangelnde Sozialisierung (Deprivationssyndrom bei Vermehrer-/Straßenhunden), Genetik oder traumatische Erlebnisse. WICHTIG: Angst schnappt oft nach vorne -- ein verängstigter Hund in der Ecke beißt aus Selbstschutz!	Lack of socialization (deprivation syndrome in puppy-mill/street dogs), genetics, or traumatic events. IMPORTANT: Fear often snaps forward -- a cornered fearful dog bites in self-defense!
+ui	Marley (Marley & Ich)	Marley (Marley & Me)
+ui	Maulkorb (bequem, hechel-fähig!)	Muzzle (comfortable, pant-friendly!)
+ui	Max	Max
+ui	Max Größe:	Max Size:
+ui	Maximale Tool-Runden (6) erreicht.	Maximum tool rounds (6) reached.
+ui	Medizin, Spitäler & Vers.	Medicine, Hospitals & Ins.
+ui	Medizin, Tierspitäler & Hundeversicherung	Medicine, Vet Hospitals & Pet Insurance
+ui	Mehr Hundsi-Werkzeuge (20+ Features für Alltag & Vorbereitung)	More Pup Tools (20+ features for daily life & prep)
+ui	Mehr Tools (20+)	More Tools (20+)
+ui	Mehrere Kennenlern-Spaziergänge vor Adoption, sehr seriöse Einschätzung (Kinder/Katzen).	Multiple meet-and-greet walks before adoption, very reliable assessment (kids/cats).
+ui	Meist nur leichte Magen-Darm-Reizung. Hund gut beobachten; bei Unsicherheit Tierarzt anrufen.	Usually only mild GI upset. Monitor dog closely; call your vet if unsure.
+ui	Meldet zuverlässig jeden Besucher - in hellhörigen Mietshäusern Training nötig	Reliably announces every visitor - training needed in thin-walled apartments
+ui	Merkmal	Trait
+ui	Methodik	Methodology
+ui	Methodik: {meth}	Methodology: {meth}
+ui	Mexiko	Mexico
+ui	Min. Auslauf/Tag	Min. Exercise/Day
+ui	Mind. 3-5 Mio. EUR Deckung; wichtig: Mietsachschäden & Fremdbetreuung (Partner/Oma!) einschließen.	Choose at least 3-5 million EUR coverage; important: include rental property damage & third-party care (partner/grandma!).
+ui	Minzöl in Spuren	Traces of mint oil
+ui	Missgeschick drinnen? Niemals schimpfen oder Nase hineindrücken! Wortlos aufwischen und Stelle mit Enzymreiniger (kein Ammoniak) entduften.	Indoor accident? Never scold or rub their nose in it! Wipe silently and deodorize with enzymatic cleaner (no ammonia).
+ui	Mit Leberwurst positiv trainieren - Pflicht für Öffis & Notfälle	Condition positively with liverwurst - mandatory for transit & emergencies
+ui	Mit sauberem Wasser spülen, desinfizieren, zwischen den Zehen abpolstern, lockeren Verband + Socke, Tierarzt bei tiefem Schnitt.	Rinse with clean water, disinfect, pad between toes, apply loose bandage + sock; see vet for deep cuts.
+ui	Mittel	Medium
+ui	Mittel (10-25 kg)	Medium (10-25 kg)
+ui	Mittel (chronisch, früh abklären)	Medium (chronic, diagnose early)
+ui	Mittel (quälender Juckreiz)	Medium (tormenting itchiness)
+ui	Mittel - Tierarzt anrufen!	Medium - Call your vet!
+ui	Mittel bis Hoch (Hitzschlag-Gefahr!)	Medium to High (heatstroke risk!)
+ui	Mittel-Hoch (sehr schmerzhaft)	Medium-High (very painful)
+ui	Mittelmeerkrankheiten-Test (ab 6-12 Monate sinnvoll): Leishmaniose, Ehrlichiose, Babesiose, Anaplasmose, Herzwurm (Dirofilaria)	Mediterranean disease panel (sensible from 6-12 months): Leishmaniasis, Ehrlichiosis, Babesiosis, Anaplasmosis, Heartworm (Dirofilaria)
+ui	Mittlere Rassen (10-25 kg): Senior ab ca. 8 Jahren.	Medium breeds (10-25 kg): senior from approx. 8 years.
+ui	Mobile Tierärzte ermöglichen einen ruhigen Abschied zu Hause in vertrauter Umgebung.	Mobile vets allow a peaceful farewell at home in familiar surroundings.
+ui	Model:	Model:
+ui	Moderne Ortsgruppen arbeiten über positive Verstärkung (vorher Probestunde ansehen!).	Modern local clubs work with positive reinforcement (watch a trial session first!).
+ui	Modernes städtisches Tierheim für Fund- und Abgabetiere in Wien	Modern municipal animal shelter for stray and surrendered pets in Vienna
+ui	Monat 4-6 (Grundsignale)	Month 4-6 (Basic Cues)
+ui	Mops (bevorzugt Retromops)	Pug (prefer Retro Pug)
+ui	Mops, Französische Bulldogge, Englische Bulldogge	Pug, French Bulldog, English Bulldog
+ui	Mutig, loyal, extrem handlich (passt in Flugzeugkabine & Tokio-Tasche)	Brave, loyal, ultra-portable (fits in airplane cabin & Tokyo pet bag)
+ui	Muttertier wird nicht gezeigt oder wirkt apathisch / verängstigt	Mother dog is not shown or appears apathetic / fearful
+ui	Müssen extrem nervenstark, freundlich und menschenbezogen sein. Assistenzhunde haben gesetzliche Zutrittsrechte (auch in Supermärkten, Öffis und Spitälern) -- niemals im Dienst streicheln oder ablenken!	Must be extraordinarily steady-nerved, friendly, and people-oriented. Service dogs have legal access rights (including supermarkets, transit, and hospitals) -- never pet or distract them while working!
+ui	NIEMALS dem Hund einfach etwas gewaltsam wegnehmen oder beim Fressen stören! Kinder konsequent fernhalten. Über Tauschgeschäfte arbeiten (Super-Leckerli anbieten im Tausch gegen Objekt) und im Vorbeigehen Leckerlis in den Napf fallen lassen -> Nähe bedeutet Gewinn statt Verlust.	NEVER forcibly take things from the dog or disturb them while eating! Keep kids strictly away. Work via trades (offer a high-value treat in exchange for the object) and toss bonus treats into the bowl while walking past -> proximity means gain instead of loss.
+ui	NOTFALL! Sofort in die Tierklinik fahren, auf dem Weg anrufen!	EMERGENCY! Drive to the veterinary clinic immediately and call ahead on the way!
+ui	Nach dem Fressen mind. 60-90 Min Ruhe! 2-3 kleinere Mahlzeiten statt 1 Riesenportion. Bei Symptomen SOFORT ins nächste 24/7-Tierspital fahren!	Rest at least 60-90 min after meals! 2-3 smaller meals instead of 1 giant portion. At first symptoms, drive IMMEDIATELY to the nearest 24/7 veterinary hospital!
+ui	Nach großen Kinofilmen und TV-Serien explodieren oft die Welpenkäufe genau dieser Rasse -- und Monate später landen überforderte Junghunde im Tierheim. Lass dich inspirieren, aber wähle deine Rasse immer nach deinem echten Alltag!	After hit movies and TV shows, puppy sales of that exact breed surge -- and months later overwhelmed adolescents land in shelters. Get inspired, but always choose your breed for your real daily life!
+ui	Nach guter Auslastung + Schleckmatte; mit Kamera prüfen ob der Hund schläft.	After proper exercise + lick mat; check via camera whether the dog sleeps.
+ui	Nach jedem Aufwachen, Fressen und Spielen sofort ruhig zur selben Pipi-Stelle tragen.	Carry calmly to the same potty spot right after every nap, meal, and play session.
+ui	Nach jedem Sommerspaziergang Pfotenzwischenräume & Ohren kontrollieren, Pfotenfell kurz halten. Bei Verdacht SOFORT zum Tierarzt (nicht mit Pinzette abreißen - Rest wandert weiter!).	Check between toes & ears after every summer meadow walk; keep paw fur trimmed short. If suspected, go IMMEDIATELY to the vet (do not pull with tweezers - fragments keep migrating!).
+ui	Nach jedem großen Kino-Erfolg ('101 Dalmatiner', 'Lassie', 'Kommissar Rex') stiegen die Welpenkäufe dieser Rassen sprunghaft an -- und Monate später füllten sich die Tierheime mit überforderten Junghunden. Serien wie 'Benji' und 'Boomer' zeigten dagegen, wie großartig Tierheim-Mischlinge sind!	After every big cinema hit ('101 Dalmatians', 'Lassie', 'Inspector Rex'), puppy purchases of those breeds spiked -- and months later shelters filled with overwhelmed young dogs. Shows like 'Benji' and 'Boomer', by contrast, proved how wonderful shelter mixes are!
+ui	Nachts Welpen in offener Box/Körbchen neben dem Bett schlafen lassen -- du hörst sofort, wenn er unruhig wird.	At night, let the puppy sleep in an open crate/bed next to your bed -- you'll hear right away when they stir.
+ui	Name positiv verknüpfen: Name sagen -> Blickkontakt -> Keks.	Pair name positively: say name -> eye contact -> treat.
+ui	Name:	Name:
+ui	Namen-Finder	Name Finder
+ui	Nase ins Malheur drücken (zerstört Vertrauen!), 1-Stunden-Spaziergänge mit einem 10-Wochen-Welpen (Regel: ca. 5 Min pro Lebensmonat am Stück).	Rubbing nose in accidents (destroys trust!), 1-hour walks with a 10-week-old puppy (rule: approx. 5 min per month of age at a time).
+ui	Nasen- und Beutetrieb sind extrem ausgeprägt! Dummytraining, Fährtenarbeit und Mantrailing sind perfekte Ersatzjobs für nicht-jagende Halter.	Scent and prey drives are extremely pronounced! Dummy training, tracking, and mantrailing are perfect outlet jobs for non-hunting owners.
+ui	Neigung zu Übergewicht, Ohrenentzündungen, Bandscheiben	Prone to obesity, ear infections, spinal disc issues
+ui	Neu: Tagebuch-Eintrag	New: Diary Entry
+ui	Neu: Verleih-Termin	New: Sharing Schedule
+ui	Neue Impfung eintragen	Log New Vaccination
+ui	Neuer Tagebuch-Eintrag	New Diary Entry
+ui	Neufundland / UK	Newfoundland / UK
+ui	Nicht für Innenstadt-Wohnungen mit Treppen oder heiße Dachgeschosse	Not suited for city apartments with stairs or hot top-floor flats
+ui	Nicht ganz: {expl}	Not quite: {expl}
+ui	Nicht ideal für trubelige Haushalte mit Kindern	Not ideal for chaotic households with children
+ui	Nicht selbst Erbrechen auslösen ohne Tierarzt-Anweisung! Giftrest/Verpackung einpacken und sofort in die Klinik.	Do not induce vomiting yourself without vet instructions! Pack toxin residue/packaging and go to the clinic immediately.
+ui	Nie im parkenden Auto lassen! Bei Taumeln/dunkelroten Schleimhäuten: Hund in Schatten, mit kühlem (nicht eiskaltem!) Wasser an Pfoten & Bauch kühlen, sofort Tierarzt.	Never leave in a parked car! If staggering or dark-red gums: move dog to shade, cool paws & belly with cool (not ice-cold!) water, see vet immediately.
+ui	Niederösterreich / Bundesländer (AT)	Lower Austria / Federal States (AT)
+ui	Niedlicher Plüschfuchs ('Hachiko' / 'Doge'-Meme).	Cute plush fox ('Hachiko' / 'Doge' meme).
+ui	Noch kein Foto geöffnet. Klicke oben auf 'Foto öffnen...'.	No photo opened yet. Click 'Open Photo...' above.
+ui	Nordisch	Nordic
+ui	Nordische Schlittenhunde (Husky, Malamute, Samojede) sind geborene Langstreckenläufer mit starkem Freiheitsdrang -- für Stadtwohnungen ohne enormen Sport-Einsatz völlig ungeeignet.	Nordic sled dogs (Husky, Malamute, Samoyed) are born long-distance runners with intense roaming drive -- completely unsuitable for city apartments without massive athletic outlet.
+ui	Normal	Normal
+ui	Normales hündisches Sicherungsverhalten, oft verstärkt durch Konkurrenz im Wurf, Straßenerfahrung oder falsche 'Ich bin der Chef und nehme dir alles weg'-Übungen.	Normal canine safeguarding behavior, often worsened by littermate competition, street survival, or misguided 'I'm the boss and take everything from you' drills.
+ui	Notdienst, stationäre Aufnahme, Chirurgie, Bildgebung (Röntgen/Ultraschall/CT)	Emergency care, inpatient hospitalization, surgery, imaging (X-ray/ultrasound/CT)
+ui	Notfall-Kontakt:	Emergency Contact:
+ui	Notfall: {text}	Emergency: {text}
+ui	Notfälle & Überweisungen auf Maximalversorger-Niveau in DE/CH.	Emergencies & tertiary referrals at full-care hospital level in DE/CH.
+ui	Notiz:	Note:
+ui	Nur Leine	Leash only
+ui	Nur Welpen von HD/ED-geröntgten Eltern (ÖKV/VDH) kaufen! Welpen im 1. Jahr keine Treppen/hohen Sprünge zumuten, schlank halten, Physiotherapie/Hydrotherapie nutzen.	Buy puppies only from HD/ED X-rayed parents (OEKV/VDH)! Avoid stairs and high jumps during year 1, keep lean, use physiotherapy/hydrotherapy.
+ui	NÖ Hundehaltegesetz (2023-2025)	Lower Austria Dog Ownership Act (2023-2025)
+ui	Nächste fällig:	Next due:
+ui	Nächtliche Unruhe, Starren gegen Wände oder Vergessen der Stubenreinheit können Anzeichen von CCD sein.	Nighttime restlessness, staring at walls, or forgetting house-training can be signs of CCD.
+ui	OFFLINE	OFFLINE
+ui	ONLINE ({count} Modelle)	ONLINE ({count} models)
+ui	OP-Kosten-Versicherung	Surgery-Only Insurance
+ui	OP-Schutz & Vollversicherung	Surgery & Full Health Coverage
+ui	Obelix' winziger, treuer Begleiter, der in Tränen ausbricht, sobald ein Baum gefällt wird -- vermutlich der erste Umweltaktivist unter den Comic-Hunden.	Obelix's tiny, loyal companion who bursts into tears whenever a tree is felled -- likely the first environmental activist among comic-book dogs.
+ui	Obligatorische Registrierung in AMICUS; strenge kantonale Rasseverbote (z.B. Zürich, Genf, Wallis, Freiburg).	Mandatory registration in AMICUS; strict cantonal breed bans (e.g., Zurich, Geneva, Valais, Fribourg).
+ui	Offene Fontanelle, Patellaluxation, Zahnprobleme, Unterkühlung	Open fontanelle, patellar luxation, dental issues, hypothermia
+ui	Offizielle Liste auf tierschutzqualifiziert.at - beste Empfehlung in Österreich.	Official list at tierschutzqualifiziert.at - top recommendation in Austria.
+ui	Ohne Konsequenz und Ruhelernen schnell überdreht und territorial	Without consistency and learning to settle, quickly becomes overaroused and territorial
+ui	Ohren nach dem Schwimmen sanft trocknen. Keine Wattestäbchen verwenden! Tierarzt prüft Trommelfell vor Ohrentropfen.	Gently dry ears after swimming. Never use cotton swabs! Vet checks eardrum before prescribing drops.
+ui	Ohrenentzündung (Otitis externa)	Ear Infection (Otitis Externa)
+ui	Ohrenentzündungen (lange Schlappohren!), PRA, Nierenerkrankung	Ear infections (long floppy ears!), PRA, kidney disease
+ui	Optik-Täuschung: {text}	Visual Illusion: {text}
+ui	Optional / Pension	Optional / Boarding
+ui	Ort:	Location:
+ui	Orte: {city} | Verband: {assoc}	Locations: {city} | Association: {assoc}
+ui	Osteosarkom-Vorsorge, dünne Haut, Kälteempfindlichkeit	Osteosarcoma awareness, thin skin, sensitivity to cold
+ui	PFLICHT (UK & Irland): ISO-Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt) UND tierärztlich dokumentierte Bandwurm-Behandlung (Echinococcus / Praziquantel) 24-120 Stunden (1-5 Tage) VOR Einreise! Für Irland & Nordirland reicht der EU-Heimtierausweis; für Großbritannien zusätzlich GB-Gesundheitszeugnis (AHC) beachten. STRIKTE RASSEVERBOTE: In ganz UK (England, Wales, Schottland, Nordirland) UND Irland herrscht ein TOTALVERBOT für den gefährlichen XL Bully ('Bully XXL'), zudem in UK für Pit Bull Terrier, Japanese Tosa, Dogo Argentino & Fila Brasileiro (Einreise führt zu Beschlagnahme!). In Irland zusätzlich Maulkorb-/Kurzleinenpflicht für 11 'Restricted Breeds'.	MANDATORY (UK & Ireland): ISO microchip, valid rabies shot (at least 21 days old) AND vet-documented tapeworm treatment (Echinococcus / Praziquantel) 24-120 hours (1-5 days) BEFORE entry! EU Pet Passport suffices for Ireland & Northern Ireland; for Great Britain also prepare an Animal Health Certificate (AHC). STRICT BREED BANS: Across all of the UK (England, Wales, Scotland, Northern Ireland) AND Ireland there is a TOTAL BAN on the dangerous XL Bully ('Bully XXL'), plus in the UK on Pit Bull Terrier, Japanese Tosa, Dogo Argentino & Fila Brasileiro (entry leads to seizure!). Ireland also enforces muzzle/short-leash rules for 11 'Restricted Breeds'.
+ui	PRA, Patellaluxation; regelmäßiges Scheren nötig	PRA, patellar luxation; regular clipping needed
+ui	PRA-DNA, Patellaluxation, HD (Großpudel), Katarakt	PRA-DNA, patellar luxation, HD (Standard Poodle), cataracts
+ui	Passend für Shiba Inu oder ruhige Begleiter	Fitting for Shiba Inu or calm companions
+ui	Patellaluxation, Linsenluxation	Patellar luxation, lens luxation
+ui	Patellaluxation, Tränenstein, regelmäßige Fellpflege nötig	Patellar luxation, tear staining, regular grooming needed
+ui	Perfekt für Senioren-Begleiter oder Dackel	Great for senior companions or Dachshunds
+ui	Perfekt für Stadt-Check und ruhige ältere Begleithunde.	Ideal for city life and calm older companion dogs.
+ui	Personen-, Sach- und Vermögensschäden (mind. 3-10 Mio. EUR wählen!), inkl. Mietsachschäden & Fremdbetreuung.	Personal injury, property damage, and financial loss (pick at least 3-10 million EUR!), incl. rental damage & third-party care.
+ui	Pflegeaufwand beim Fell; braucht klare, sanfte Führung	High coat-care effort; needs clear, gentle guidance
+ui	Pflicht-Core	Mandatory Core
+ui	Pflicht-Gesundheitsuntersuchungen je Rasse (HD/ED, Augen PRA, Herz, DNA), Wurfabnahme durch Zuchtwart	Mandatory breed-specific health clearances (HD/ED, PRA eyes, heart, DNA), litter inspection by breed warden
+ui	Pfotenverletzung / Schnitt	Paw Injury / Cut
+ui	Phototool für Hundsiphotos	Photo Tool for Pup Photos
+ui	Pipi-Wiese -> 10 Min Umwelttraining / Sozialisierung -> Schlafen	Potty lawn -> 10 min environmental training / socialization -> sleep
+ui	Pipi-Wiese -> Mittagessen -> Kauartikel -> 2-3 Std Mittagsruhe	Potty lawn -> lunch -> chew item -> 2-3h midday nap
+ui	Pipi-Wiese -> kurzes Rückrufspiel -> Abendessen -> Kuscheln	Potty lawn -> short recall game -> dinner -> cuddling
+ui	Plane Betreuungszeiten und generiere mit einem Klick einen Übergabe-Steckbrief.	Plan sitting schedules and generate a handover profile in one click.
+ui	Plötzliches heftiges Kopfschütteln nach Wiesenlauf, Niesen mit Nasenbluten, geschwollene/beleckte Stelle zwischen den Zehen, zugekniffenes Auge.	Sudden frantic head shaking after walking in tall grass, sneezing with nosebleed, swollen/licked spot between toes, squinted eye.
+ui	Polaroid-Rahmen	Polaroid Frame
+ui	Polizei-, Zoll- & Diensthunde (Police & Detection)	Police, Customs & Service Dogs
+ui	Port 1234 nicht aktiv ({err})	Port 1234 not active ({err})
+ui	Positiv / Marker- & Clickertraining (R+ / Force-Free): Belohnt erwünschtes Verhalten präzise, baut Vertrauen auf, wissenschaftlich erste Wahl besonders bei Angst & Aggression.	Positive / Marker & Clicker Training (R+ / Force-Free): Precisely rewards desired behavior, builds trust, scientifically first choice especially for fear & aggression.
+ui	Potenziell tödliche Dosis! Keine Zeit verlieren, sofort Tierklinik anrufen und losfahren!	Potentially fatal dose! Lose no time, call the vet clinic and head there immediately!
+ui	Praxen, Überweisung & Tierspitäler	Practices, Referrals & Vet Hospitals
+ui	Praxis	Practice
+ui	Presets:	Presets:
+ui	Probleme (Angst & Aggression)	Issues (Fear & Aggression)
+ui	Project Files & Docs (Skills)...	Project Files & Docs (Skills)...
+ui	PuppyCraft Handbuch, Docs & Bundled Skills	PuppyCraft Manual, Docs & Bundled Skills
+ui	PuppyCraft bringt einen vollständigen stdio MCP-Server mit (Tools + Bundled Skills als MCP Resources). In Antigravity / Claude / Cursor ist kein separater API-Key nötig:	PuppyCraft includes a full stdio MCP server (Tools + Bundled Skills as MCP Resources). In Antigravity / Claude / Cursor, no separate API key is required:
+ui	PuppyCraft v{ver}	PuppyCraft v{ver}
+ui	Pure-Rust ArtCraft Workstation für Hundeberatung, Enzyklopädie, Erziehung, Recht, Reisen, Hundsi-Tagebuch, Verleih-Kalender & Phototool.	Pure-Rust ArtCraft workstation for dog advice, encyclopedia, training, law, travel, pup diary, sharing calendar & photo tool.
+ui	Qualifikation prüfen: In Österreich 'Tierschutzqualifizierte Hundetrainerin' (Messerli-Institut), in Deutschland §11-Erlaubnis + zertifizierte Verbände (IBH, Trainieren statt Dominieren, BHV).	Check credentials: In Austria 'Tierschutzqualifizierte Hundetrainerin' (Messerli Institute); in Germany Sec. 11 permit + certified associations (IBH, Trainieren statt Dominieren, BHV).
+ui	Qualität vor Quantität: Umweltreize positiv kennenlernen, sanftes Maulspiel lernen.	Quality over quantity: introduce environmental stimuli positively, teach gentle bite inhibition.
+ui	Quartalsweise	Quarterly
+ui	Quit	Quit
+ui	Rasse A	Breed A
+ui	Rasse B	Breed B
+ui	Rasse-Vergleich (A vs. B)	Breed Comparison (A vs. B)
+ui	Rasse-in-Not Vereine (z.B. Retriever in Not, Greyhound/Galgo-Hilfe)	Breed-specific rescue clubs (e.g., Retriever Rescue, Greyhound/Galgo Aid)
+ui	Rassen: {breeds}	Breeds: {breeds}
+ui	Realistische Zielsetzung: Management (Maulkorb, Distanz, Sichtschutz, feste Routinen) löst oft 70% des Alltagsrisikos sofort.	Realistic goal setting: Management (muzzle, distance, visual barriers, fixed routines) often solves 70% of daily risk immediately.
+ui	Realität: {text}	Reality: {text}
+ui	Realitäts-Check: {text}	Reality Check: {text}
+ui	Recht & Impfungen	Law & Vaccines
+ui	Rechtliches & Gesetze	Law & Regulations
+ui	Rechtliches (AT/DE/CH) & Impfungen	Law (AT/DE/CH) & Vaccinations
+ui	Rechtzeitig mit dem Haustierarzt über Palliativplan und Notfall-Telefonnummer sprechen.	Discuss a palliative care plan and emergency phone number with your primary vet in good time.
+ui	Regelmäßiger Herz-Check	Regular heart checkup
+ui	Region: {region} | Fokus: {focus}	Region: {region} | Focus: {focus}
+ui	Region: {region} | Schwerpunkte: {spec}	Region: {region} | Specialties: {spec}
+ui	Region: {region} | Verband: {assoc}	Region: {region} | Association: {assoc}
+ui	Reise-Packliste für den Hund	Dog Travel Packing List
+ui	Reisen (Wien / Tokio)	Travel (Vienna / Tokyo)
+ui	Reisen mit Hund	Traveling with a Dog
+ui	Reisen mit Hund (Wien vs. Tokio & Europa)	Traveling with a Dog (Vienna vs. Tokyo & Europe)
+ui	Reisen mit Kleinhund	Traveling with a small dog
 ui	Reset Layout	Reset Layout
 ui	Reset Zoom 100% (Ctrl+0)	Reset Zoom 100% (Ctrl+0)
-ui	Schokoladen-Notfallrechner (Theobromin)	Schokoladen-Notfallrechner (Theobromin)
-ui	Tool-Calling im Chat aktivieren	Tool-Calling im Chat aktivieren
+ui	Ressourcenverteidigung (Futter, Knochen, Sofa, Mensch)	Resource Guarding (Food, Bones, Sofa, Owner)
+ui	Restaurants & Geschäfte:	Restaurants & Shops:
+ui	Retry	Retry
+ui	Retteten im eisigen Schneesturm von 1925 die Stadt Nome in Alaska vor einer Diphtherie-Epidemie, indem sie das lebensrettende Serum über 1.085 km transportierten (Togo lief die gefährlichste Langstrecke, Balto die Schlussetappe).	Saved the town of Nome, Alaska from a diphtheria epidemic during the freezing 1925 blizzard by relaying life-saving serum over 1,085 km (Togo ran the longest, deadliest leg; Balto ran the final stretch).
+ui	Rettungs-, Lawinen- & Wasserrettungshunde (Search & Rescue)	Search & Rescue, Avalanche & Water Rescue Dogs
+ui	Rettungshunde, Tierheime & Auslandstierschutz	Rescue Dogs, Shelters & Foreign Adoption
+ui	Rettungshundestaffeln (z.B. ÖRHB, Rotes Kreuz, BRH) nehmen motivierte Privathunde mit geeignetem Wesen auf -- ein wunderbares, sinnstiftendes Hobby!	Rescue dog teams (e.g., OERHB, Red Cross, BRH) welcome motivated pet dogs with suitable temperament -- a wonderful, meaningful hobby!
+ui	Rex war ein top ausgebildeter Filmhund aus der Tiertrainer-Schule -- echte Polizeihunde und Schäferhunde verlangen tägliche Auslastung und klare Regeln.	Rex was a top-trained movie dog from an animal-actor school -- real police dogs and German Shepherds demand daily mental/physical work and clear rules.
+ui	Rhodesian Ridgeback	Rhodesian Ridgeback
+ui	Richtig! {expl}	Correct! {expl}
+ui	Richtwert ca. {kcal} kcal/Tag (~{dry} g Trockenfutter ODER ~{barf} g Frischfutter/BARF). Leckerlis abziehen!	Guideline approx. {kcal} kcal/day (~{dry} g dry kibble OR ~{barf} g fresh/raw food). Subtract treats!
+ui	Riese	Giant
+ui	Riesenrassen wie Bernhardiner, Leonberger & Berner Sennenhund sabbern kräftig, kosten ein Vermögen bei Futter/Tierarzt und haben leider oft nur 7-9 Jahre Lebenserwartung.	Giant breeds like Saint Bernards, Leonbergers & Bernese Mountain Dogs drool heavily, cost a fortune in food/vet care, and sadly often live only 7-9 years.
+ui	Riesenvorteil: Pflegestelle kennt Alltag, Stubenreinheit, Alleinbleiben und Katzenverträglichkeit!	Huge advantage: A foster home knows daily habits, house-training, alone-time tolerance, and cat compatibility!
+ui	Rin Tin Tin	Rin Tin Tin
+ui	Robust durch genetische Vielfalt; vorherigen Tierarztcheck einsehen	Hardy thanks to genetic diversity; check prior vet exam
+ui	Ruhe üben: Café-Decke mit Kauartikel - Nicht jeder Passant muss den Welpen streicheln!	Practice settling: cafe mat with a chew - not every passerby needs to pet the puppy!
+ui	Ruhig	Calm
+ui	Ruhige Einzelpersonen, Reisende, Stadtwohnung ohne kleine Kinder	Calm singles, travelers, city apartment without small children
+ui	Ruhige Haushalte (nur mit nachgewiesener Nasenlänge/Freiatmung)	Calm households (only from proven open-airway / longer-muzzle breeding)
+ui	Ruhige Nachbarn nötig	Quiet neighbors required
+ui	Ruhige, bellarme Rasse	Quiet, low-barking breed
+ui	Ruhiger Schlafplatz / Körbchen	Quiet sleeping spot / dog bed
+ui	Ruhiger Tierheim-Mischling (Adult)	Calm Shelter Mix (Adult)
+ui	Rute hoch & steif + schnelles kleines Wedeln	Tail held high & stiff + fast tiny wag
+ui	Rutschfeste Teppichläufer auf Parkett/Fliesen auslegen.	Lay non-slip carpet runners over hardwood/tile floors.
+ui	Räumliche Trennung am Anfang schützt alle Beteiligten.	Spatial separation at the beginning protects everyone involved.
+ui	Rückruf ('Hier!' / Pfeife): Das wichtigste Kommando überhaupt -- Lebensversicherung im Notfall. Immer hochwertig belohnen, niemals zum Schimpfen oder sofortigen Anleinen rufen.	Recall ('Here!' / whistle): The single most important cue -- life insurance in an emergency. Always reward richly; never call to scold or immediately snap the leash on.
+ui	Rückruf-Jackpot: Besonderes Superleckerli (Leberwurst/Käse) NUR für den Rückruf.	Recall jackpot: Special super-treat (liverwurst/cheese) ONLY for recall.
+ui	SEHR HOCH (Verletzungs- & Tötungsrisiko)	VERY HIGH (risk of injury & fatality)
+ui	SEHR HOCH (akutes Nierenversagen!)	VERY HIGH (acute kidney failure!)
+ui	SHP / Tollwut (alle 3 Jahre)	DHPP / Rabies (every 3 years)
+ui	SHPPiL (16 Wochen)	DHPPiL (16 weeks)
+ui	SHPPiL (8 Wochen)	DHPPiL (8 weeks)
+ui	SHPPiL + Tollwut (12 Wochen)	DHPPiL + Rabies (12 weeks)
+ui	SHPPiL + Tollwut (15 Monate)	DHPPiL + Rabies (15 months)
+ui	SKG - Schweizerische Kynologische Gesellschaft	SKG - Swiss Cynological Society
+ui	SOFORT Tierarzt anrufen (Gewicht des Hundes + Schokoladensorte + Gramm bereithalten)!	Call a vet IMMEDIATELY (have dog's weight + chocolate type + grams ready)!
+ui	SOFORT Tierklinik + Packung mitnehmen!	Vet clinic IMMEDIATELY + bring the packaging!
+ui	SOFORT zum Tierarzt / Notdienst (Erbrechen auslösen innerhalb 2h + Infusion)!	Go to the vet / emergency clinic IMMEDIATELY (induce vomiting within 2h + IV fluids)!
+ui	SOFORTIGER NOTFALL - jede Minute zählt für das Gegenmittel!	IMMEDIATE EMERGENCY - every minute counts for the antidote!
+ui	Sachkunde-Quiz	Competence Quiz
+ui	Samojede	Samoyed
+ui	Samojede & Siberian Husky	Samoyed & Siberian Husky
+ui	Sanft, anhänglich, ruhig, liebt Kuscheln und moderate Spaziergänge	Gentle, affectionate, calm, loves cuddling and moderate walks
+ui	Sanfte Schnüffelspiele halten das Gehirn aktiv ohne die Gelenke zu überlasten.	Gentle sniffing games keep the brain active without overloading joints.
+ui	Sanfter Mini-Collie, sehr gelehrig, kinder- und katzenlieb	Gentle mini Collie, very eager to learn, loves kids and cats
+ui	Sanfter Riese, gelassen, familienlieb, beeindruckende Erscheinung	Gentle giant, serene, family-loving, impressive appearance
+ui	Scanne...	Scanning...
+ui	Schliafhansel (Mäusegerste / Grannen)	Foxtails / Grass Awns (Schliafhansl)
+ui	Schlitten- & Zughunde (Sled & Draft Dogs)	Sled & Draft Dogs
+ui	Schläft auf dem Dach seiner Hundehütte, tippt Romane auf der Schreibmaschine und bekämpft als 'Fliegerass' den Roten Baron -- der philosophischste Beagle der Welt.	Sleeps on top of his doghouse, types novels on a typewriter, and battles the Red Baron as a 'Flying Ace' -- the most philosophical Beagle in the world.
+ui	Schnarcht, haart überraschend viel, Hitzeempfindlichkeit	Snores, sheds surprisingly heavily, heat-sensitive
+ui	Schnelle Klinik-Versorgung in Wien/NÖ; vor der Fahrt IMMER kurz telefonisch ankündigen!	Fast clinic care in Vienna/Lower Austria; ALWAYS call ahead briefly before driving in!
+ui	Schokolade / Kakao (Theobromin)	Chocolate / Cocoa (Theobromine)
+ui	Schokolade g	Chocolate g
+ui	Schokoladen-Notfallrechner (Theobromin)	Chocolate Emergency Calculator (Theobromine)
+ui	Schon 0,1 g/kg verursacht schweren Unterzucker; 0,5 g/kg akutes Leberversagen! Oft in zuckerfreien Kaugummis, Bonbons, Backwaren, Erdnussbutter.	As little as 0.1 g/kg causes severe hypoglycemia; 0.5 g/kg acute liver failure! Often in sugar-free gum, candies, baked goods, peanut butter.
+ui	Schon eine einzige Tablette kann bei kleinen Hunden Magenbluten und Nieren-/Leberversagen auslösen.	Even a single tablet can cause stomach bleeding and kidney/liver failure in small dogs.
+ui	Schont Halswirbelsäule & Luftröhre im Vergleich zum Halsband	Protects the cervical spine & windpipe compared to a collar
+ui	Schottland (Shetlandinseln)	Scotland (Shetland Islands)
+ui	Schottland / UK	Scotland / UK
+ui	Schreib-Aktion bestätigen: {name}	Confirm write action: {name}
+ui	Schutz vor Wasserpfützen-/Nager-Bakterien (nur 12 Monate wirksam!)	Protection against puddle/rodent bacteria (effective for 12 months only!)
+ui	Schweiz	Switzerland
+ui	Schwer zu tragen bei Treppen ohne Lift (Gelenke/Alter)	Hard to carry on stairs without an elevator (joints/old age)
+ui	Schwere Vergiftung (Herzrhythmusstörungen, Zittern). Unverzüglich Notdienst aufsuchen!	Severe poisoning (heart arrhythmias, tremors). Seek emergency vet care immediately!
+ui	Schwere neurologische Vergiftung durch bestimmte Antiparasitika (z.B. Ivermectin, Doramectin) oder Narkosemittel.	Severe neurological poisoning from certain antiparasitics (e.g., ivermectin, doramectin) or anesthetics.
+ui	Schwerpunkte: {spec}	Specialties: {spec}
+ui	Schwieriger Rückruf, 'Shiba Scream', mag oft keine fremden Hunde	Difficult recall, 'Shiba scream', often dislikes unfamiliar dogs
+ui	Schwäche der Hinterbeine, Zittern, Fieber, Erbrechen.	Hind-leg weakness, tremors, fever, vomiting.
+ui	Sehr anfängerfreundlich	Very beginner-friendly
+ui	Sehr gesund und langlebig; Patellaluxation prüfen	Very healthy and long-lived; check patellar luxation
+ui	Sehr gesund; dünne Haut (Wintermantel nötig!), narkoseempfindlich	Very healthy; thin skin (winter coat needed!), sensitive to anesthesia
+ui	Sehr groß (45+ kg)	Very Large (45+ kg)
+ui	Sehr gut für Innenstadt-Wohnung geeignet	Very well suited for city-center apartments
+ui	Sehr gut rufbar, freundlich und zeitlos	Very easy to call, friendly and timeless
+ui	Sehr hundefreundlich	Very dog-friendly
+ui	Sehr kinderfreundlich und geduldig	Very kid-friendly and patient
+ui	Sehr klein (bis 4 kg)	Toy / Very Small (up to 4 kg)
+ui	Sehr stürmisch in den ersten 2 Jahren; frisst auf Spaziergängen alles	Very boisterous in the first 2 years; scavenges everything on walks
+ui	Sehr transparente App-Einreichung per Foto der Tierarztrechnung.	Very transparent app claim submission via photo of the vet invoice.
+ui	Sehr zart gebaut - nicht ideal für stürmische Kleinkinder ohne Aufsicht	Very delicately built - not ideal for rowdy toddlers without supervision
+ui	Sehr zart/kälteempfindlich für raues Landleben	Too delicate/cold-sensitive for rough rural living
+ui	Sehr zerbrechlich bei 3 Kindern	Very fragile around 3 kids
+ui	Senden	Send
+ui	Senior	Senior
+ui	Senior / Oldie	Senior / Oldie
+ui	Senioren / Oldies, kleine Stadtwohnung, ruhige Haushalte	Seniors / oldies, small city apartment, calm households
+ui	Seniorenhund-Pflege (für Oldies)	Senior Dog Care (for Oldies)
+ui	Sensibel und teils bellfreudig bei Aufregung	Sensitive and sometimes vocal when excited
+ui	Seriöse Anlaufstelle in Österreich; immer auch den zuständigen Rassezuchtverein kontaktieren.	Reputable point of contact in Austria; always contact the respective breed club as well.
+ui	Seriöse Verbände, Abrichteplätze & Qualitätskriterien	Reputable Associations, Training Grounds & Quality Criteria
+ui	Seriöse Welpenaufzucht	Responsible Puppy Rearing
+ui	Seriöse Zuchtverbände (DACH)	Reputable Kennel Clubs (DACH)
+ui	Seriöse Züchter & Red Flags	Reputable Breeders & Red Flags
+ui	Seriöse Züchter zeigen immer Muttertier und Aufzuchtort und fragen kritisch nach deinem Alltag.	Reputable breeders always show the mother and rearing environment and ask critical questions about your daily life.
+ui	Seriöser Verein mit §11-Erlaubnis (DE) bzw. TRACES-Transportmeldung (EU) - keine Kofferraum-Übergaben	Reputable rescue with Sec. 11 permit (DE) or TRACES transport certificate (EU) - no car-trunk handovers
+ui	Shar-Pei	Shar-Pei
+ui	Shetland Sheepdog (Sheltie)	Shetland Sheepdog (Sheltie)
+ui	Shiba Inu	Shiba Inu
+ui	Siberian Husky / Schlittenhund (Foto: Samojede / Nordischer Typ)	Siberian Husky / Sled Dog (Photo: Samoyed / Nordic type)
+ui	Siberian Husky, Alaskan Malamute, Samojede, Berner Sennenhund (historischer Karrenhund)	Siberian Husky, Alaskan Malamute, Samoyed, Bernese Mountain Dog (historical cart dog)
+ui	Sibirien / Russland	Siberia / Russia
+ui	Sich schütteln nach Begegnung	Shaking off after an encounter
+ui	Sichere 10-Meter-Schleppleine am Brustgeschirr (niemals am Halsband!), gezieltes Antijagdtraining, Impulskontrolle, 'Super-Rückruf' mit Jackpot-Belohnung und artgerechte Ersatzbeschäftigung (Fährte, Dummyarbeit).	Secure 10-meter long line on a chest harness (never on a collar!), targeted anti-hunting training, impulse control, 'super recall' with jackpot reward, and species-appropriate outlet activities (tracking, dummy work).
+ui	Sicherheitsgeschirr (Panikgeschirr mit 2. Bauchgurt) + doppelte Leine in den ersten 4-8 Wochen Pflicht	Escape-proof safety harness (with 2nd belly strap) + double leash mandatory for the first 4-8 weeks
+ui	Sicherheitsgeschirr (Panikgeschirr mit zweitem Bauchgurt!), Rückzugsort bieten, niemals zwingen ('er muss da durch' macht Panik schlimmer). Bei Silvester rechtzeitig Tierarzt wegen echter Angstlöser (z.B. Sileo, Imepitoin) fragen -- kein Acepromazin! Langsame Desensibilisierung mit positivem Trainer.	Safety harness (panic harness with second belly strap!), offer a safe retreat, never force ('they have to push through it' worsens panic). Before New Year's Eve, ask your vet in time for genuine anxiolytics (e.g., Sileo, imepitoin) -- NO acepromazine! Gradual desensitization with a positive trainer.
+ui	Sichtjäger: Katze im Freien wird gejagt, im Haus meist akzeptiert	Sighthunter: chases cats outdoors, usually accepts them indoors
+ui	Sitz, Platz & Bleib: Impulskontrolle an Straßen, im Café und bei Besuch.	Sit, Down & Stay: Impulse control near streets, in cafes, and with visitors.
+ui	Skandinavien & Natur	Scandinavia & Nature
+ui	Skandinavien (Schweden, Norwegen, Dänemark, Finnland)	Scandinavia (Sweden, Norway, Denmark, Finland)
+ui	Snoopy (Peanuts)	Snoopy (Peanuts)
+ui	Sofort 3 Stunden allein lassen oder Rückruf rufen, wenn man weiß, dass der Hund nicht kommt (verbrennt das Signal).	Leaving alone for 3 hours right away, or calling recall when you know the dog won't come (poisons the cue).
+ui	Sofort kurz Pipi-Wiese -> Frühstück -> 10 Min ruhiges Spiel -> Schlafen	Quick potty lawn -> breakfast -> 10 min calm play -> sleep
+ui	Speicherfehler: {err}	Save error: {err}
+ui	Spezial: Familie mit Kindern & Katze	Special: Family with Kids & Cat
+ui	Sportler / Outdoor	Athlete / Outdoor
+ui	Sportlich	Athletic
+ui	Sportliche Familien mit älteren Kindern	Active families with older children
+ui	Sportliche Menschen, Reiterhof / Almöhi	Athletic people, equestrian farm / mountain farm
+ui	Sprache / Locale (7 Fleet Locales):	Language / Locale (7 Fleet Locales):
+ui	Spüren Drogen, Sprengstoff, Bargeld, Datenträger oder Vermisste auf und unterstützen Einsatzkräfte im Schutzdienst.	Detect drugs, explosives, cash, data storage, or missing persons and assist emergency services in protection work.
+ui	Staatlich geprüftes Gütesiegel (BMSGPK / Vetmeduni)	Government-verified quality seal (BMSGPK / Vetmeduni)
+ui	Stadt & Land (Erdgeschoss/Lift), humorvolle Menschen mit Konsequenz	City & country (ground floor/elevator), humorous people with consistency
+ui	Stadtbewohner, wenn aus seriöser Freiatmungs-Zucht (besser: Retromops/Boston/Bichon)	City dwellers, if from reputable open-breathing lines (better: Retro Pug/Boston/Bichon)
+ui	Standard-Impfschema (WSAVA / StIKo Vet)	Standard Vaccination Schedule (WSAVA / StIKo Vet)
+ui	Stark föderal geregelt: Hundesteuer je Kommune, Niedersachsen Hundeführerschein, NRW 20/40-Regel.	Heavily regulated at state level: municipal dog tax, Lower Saxony dog license, NRW 20/40 rule.
+ui	Starke Anspannung / Überforderung (oft bei Kinder-Umarmungen)	High tension / overwhelm (often during hugs from children)
+ui	Starker Jagd-/Hütetrieb gegenüber Katzen!	Strong hunting/herding drive toward cats!
+ui	Starker Nasen- & Jagdtrieb (Freilauf schwierig), lautstarkes Heulen	Strong scent & prey drive (off-leash tricky), loud howling/baying
+ui	Starker Sichtjäger - Freilauf nur in eingezäunten Zonen; oft nicht katzenfest	Strong sighthunter - off-leash only in fenced areas; often not cat-safe
+ui	Starkes Haaren	Heavy shedding
+ui	Stationäre & ambulante Heilbehandlung, OPs, teils inkl. Haftpflicht-Kombination.	Inpatient & outpatient medical treatment, surgeries, partly incl. liability bundle.
+ui	Std. allein/Tag	Hours Alone/Day
+ui	Steiermark	Styria
+ui	Steifes Aufstehen nach Ruhe, 'Hasenhoppeln' beim Laufen, Unlust beim Treppensteigen oder Springen.	Stiff rising after rest, 'bunny hopping' when running, reluctance to climb stairs or jump.
+ui	Steifes Fixieren, Bürste, tiefes Knurren, gezieltes Losstürmen auf fremde Hunde (oft gleichgeschlechtlich oder gegen deutlich kleinere Hunde).	Stiff staring, raised hackles, deep growling, targeted charging at unfamiliar dogs (often same-sex or against much smaller dogs).
+ui	Steigern nur wenn Stufe 4 völlig entspannt war. Welpen unter 6 Monaten max. 2-3 Std!	Only increase if Stage 4 was completely relaxed. Puppies under 6 months max. 2-3 hours!
+ui	Stimmung / Tag:	Mood / Tag:
+ui	Stolz, ruhig im Haus, bellt kaum, spätreif (erst mit 3 Jahren erwachsen)	Proud, quiet indoors, rarely barks, late-maturing (adult only at 3 years)
+ui	Streng gewaltfrei, wissenschaftlich fundiert, ohne Einschüchterung.	Strictly force-free, science-based, without intimidation.
+ui	Strenge Schweizer Tierschutzverordnung, Zuchtstättenkontrolle, Wesenstest	Strict Swiss Animal Welfare Ordinance, kennel inspections, temperament test
+ui	Strenge Wildschutz-Leinenpflicht beachten: Norwegen 1. April bis 20. August, Schweden 1. März bis 20. August (Hund muss wie an unsichtbarer Leine bei Fuß bleiben).	Observe strict wildlife-protection leash mandates: Norway Apr 1 to Aug 20, Sweden Mar 1 to Aug 20 (dog must stay at heel as if on an invisible leash).
+ui	Stress abschütteln - gutes Zeichen der Entspannung danach	Shaking off stress - a good sign of release afterward
+ui	Stressabbau durch Kauen und Schlecken	Stress relief through chewing and licking
+ui	Stressabbau oder Unwohlsein in angespannter Situation	Stress relief or discomfort in a tense situation
+ui	Struppi (Milou / Snowy -- Tim und Struppi)	Snowy (Milou / Struppi -- The Adventures of Tintin)
+ui	Stubenreinheit & 18-20h Schlaf	House-Training & 18-20h Sleep
+ui	Stubenreinheit (Housebreaking)	House-Training (Potty Training)
+ui	Stufe 1: Jacke & Schlüssel (0 Min)	Stage 1: Jacket & Keys (0 min)
+ui	Stufe 2: Zimmer-Tür (10-60 Sek)	Stage 2: Room Door (10-60 sec)
+ui	Stufe 3: Haustür (2-5 Min)	Stage 3: Front Door (2-5 min)
+ui	Stufe 4: Kurzer Einkauf (15-30 Min)	Stage 4: Quick Errand (15-30 min)
+ui	Stufe 5: Alltag (1-4 Std)	Stage 5: Everyday Routine (1-4 hrs)
+ui	Stundenlanges Jaulen/Bellen, Zerkratzen von Türen, Zerstören von Möbeln, Hecheln, Speicheln oder Urinieren sobald der Halter die Wohnung verlässt.	Hours of howling/barking, scratching doors, destroying furniture, panting, drooling, or urinating as soon as the owner leaves the apartment.
+ui	Ständiges Pfotenlecken (braun verfärbtes Fell), wiederkehrende Ohrenentzündungen, Kratzen an Bauch/Achseln, weicher Kot.	Constant paw licking (brown-stained fur), recurring ear infections, scratching belly/armpits, soft stool.
+ui	Stöbern, Vorstehen, Schweißarbeit (Nachsuche auf verletztes Wild), Baujagd auf Fuchs/Dachs oder sanftes Apportieren aus Wasser und Dickicht.	Flushing, pointing, blood-tracking wounded game, earthwork on fox/badger, or soft-mouth retrieving from water and thickets.
+ui	Stöbert gern im Gebüsch; Ohren regelmäßig kontrollieren	Loves rooting through bushes; check ears regularly
+ui	Stürmisch (wirft Kleinkinder vor Freude um), hitzeempfindlich	Boisterous (knocks toddlers over with joy), heat-sensitive
+ui	Suche lokale Modelle und Environment-Keys...	Scanning local models and environment keys...
+ui	Suche:	Search:
+ui	Suchen vermisste Menschen in Erdbebentrümmern, Lawinen, dichten Wäldern (Flächensuche / Mantrailing) oder retten Ertrinkende aus dem Wasser.	Search for missing people in earthquake rubble, avalanches, dense forests (area search / mantrailing), or rescue drowning victims from water.
+ui	Susi & Strolch (Lady and the Tramp)	Lady and the Tramp
+ui	Symptome:	Symptoms:
+ui	Symptome: Aufgeblähter harter Bauch, erfolgloses Würgen, Unruhe, Speicheln. SOFORT Tierklinik anrufen & losfahren - jede Viertelstunde zählt!	Symptoms: Bloated hard abdomen, unproductive retching, restlessness, drooling. Call the vet clinic IMMEDIATELY & drive there - every 15 minutes counts!
+ui	Symptome: {sym}	Symptoms: {sym}
+ui	Südliches Afrika	Southern Africa
+ui	TASSO (DE) / Animaldata / Heimtierdatenbank (AT) / AMICUS (CH)	TASSO (DE) / Animaldata / Heimtierdatenbank (AT) / AMICUS (CH)
+ui	Tabuzone Hundekörbchen: Kinder dürfen den Hund dort NIEMALS stören oder umarmen.	Dog-bed off-limits zone: Children must NEVER disturb or hug the dog there.
+ui	Tagebuch-Eintrag gespeichert!	Diary entry saved!
+ui	Tagesroutine:	Daily Routine:
+ui	Tastenkürzel	Keyboard Shortcuts
+ui	Teddybär-Falle (Chow-Chow & Co.)	Teddy Bear Trap (Chow Chow & Co.)
+ui	Terrier (Foxterrier, Jack Russell) sind mutige, blitzgescheite Energiebündel mit enormem Jagdtrieb -- im kleinen Körper steckt ein großer Arbeitshund.	Terriers (Fox Terrier, Jack Russell) are brave, razor-sharp bundles of energy with huge prey drive -- inside a small body lives a big working dog.
+ui	Territorial & Zaun-Management	Territorial & Fence Management
+ui	Territorialaggression ('Monster hinterm Zaun', Postbote & Besucher)	Territorial Aggression ('Barrier Monster', Mail Carrier & Visitors)
+ui	Test fehlgeschlagen: {err}	Test failed: {err}
+ui	Teste...	Testing...
+ui	TierQuarTier Wien	TierQuarTier Vienna
+ui	Tierarzt / Klinik:	Vet / Clinic:
+ui	Tierarzt kontaktieren, Menge und Zeitpunkt angeben.	Contact vet, provide amount ingested and time.
+ui	Tierarzt kontaktieren.	Contact vet.
+ui	Tierarzt- & Medikamenten-Akte	Vet & Medication Record
+ui	Tierheim Berlin (Tierschutzverein für Berlin)	Tierheim Berlin (Berlin Animal Welfare Association)
+ui	Tierheim- & Rettungshunde	Shelter & Rescue Dogs
+ui	Tierheime & Rettungshunde-Organisationen	Shelters & Rescue Organizations
+ui	Tierklinik Korneuburg / Tierklinik Strebersdorf / Tierklinik Aspern	Vet Clinic Korneuburg / Vet Clinic Strebersdorf / Vet Clinic Aspern
+ui	Tierschutz / Mischling	Rescue / Mixed Breed
+ui	Tierschutz Austria - Tierschutzhaus Vösendorf	Tierschutz Austria - Voesendorf Animal Shelter
+ui	Tierschutzqualifizierte Hundetrainer*innen (Messerli-Institut / Vetmeduni Wien)	Animal Welfare Certified Dog Trainers (Messerli Institute / Vetmeduni Vienna)
+ui	Tierärztliche Schmerztherapie (z.B. Librela-Antikörper, NSAIDs, Physio) schenkt enorme Lebensqualität!	Veterinary pain therapy (e.g., Librela antibodies, NSAIDs, physio) restores enormous quality of life!
+ui	Titel:	Title:
+ui	Tobendes Rasen am Gartenzaun, Zähnefletschen gegen Passanten, Angriffe auf Briefträger, Paketboten oder Handwerker an der Haustür.	Frenzied charging along the garden fence, baring teeth at passersby, lunging at mail carriers, parcel couriers, or repair workers at the front door.
+ui	Tokio / Japan	Tokyo / Japan
+ui	Tolle Natur, aber strenge Rasseverbote (DK/NO) & Einreiseregeln	Great nature, but strict breed bans (DK/NO) & entry rules
+ui	Tollwutimpfung mindestens 21 Tage vor Einreise + gültiger EU-Heimtierausweis + Mikrochip	Rabies vaccination at least 21 days before entry + valid EU Pet Passport + microchip
+ui	Tool	Tool
+ui	Tool-Calling im Chat aktivieren	Enable Tool-Calling in Chat
+ui	Tools	Tools
+ui	Toy-, Zwerg-, Klein- und Großpudel	Toy, Miniature, Medium, and Standard Poodles
+ui	Training in winzigen Schritten (erst 1 Minute, 3 Minuten, 5 Minuten...) mit Kamera überwachen. Vorher ausreichend auslasten, ruhiger Abschied ohne Drama. Während der Trainingsphase Übergangs-Betreuung (Verleih-Kalender / Sitter) nutzen, damit der Hund nie in Panik fällt.	Train in tiny increments (first 1 minute, 3 minutes, 5 minutes...) and monitor via camera. Exercise sufficiently beforehand, leave calmly without drama. During training, use interim care (Sharing Calendar / sitter) so the dog never panics.
+ui	Trainingsschulen & Philosophien (Schools of Thought)	Training Schools & Philosophies
+ui	Trennungsstress & Zerstörungswut (Separation Anxiety)	Separation Anxiety & Destructiveness
+ui	Typische Anzeichen:	Typical Signs:
+ui	Typische Probleme (HD, Schliafhansel, Allergien)	Common Issues (HD, Foxtails, Allergies)
+ui	Typische Probleme (HD, Schliafhansel, Allergien), Praxen/Tierspitäler & Haftpflicht/Gesundheit	Common Issues (HD, Foxtails, Allergies), Clinics/Vet Hospitals & Liability/Health
+ui	Typische Rassen: {breeds}	Typical Breeds: {breeds}
+ui	U-Bahn, JR-Züge und Shinkansen: Hunde dürfen NICHT an der Leine mitfahren! Nur komplett unsichtbar in einer geschlossenen Box/Tasche (Gesamtgewicht meist max. 10 kg inkl. Box, Kantenlänge begrenzt) + Gepäckticket.	Subway, JR trains, and Shinkansen: Dogs may NOT ride on a leash! Only completely concealed inside a closed carrier/bag (total weight usually max. 10 kg incl. carrier, size limits apply) + luggage ticket.
+ui	UK: London Tube, Busse und Züge sehr hundefreundlich (kurze Leine, auf Rolltreppen tragen!). Eurotunnel (LeShuttle) & Autofähren mit Hund im eigenen Pkw unkompliziert. Irland: Busse/Züge teils strenger (kleine Hunde in Box, große Hunde nur in ausgewählten Zügen).	UK: London Tube, buses, and trains are very dog-friendly (short leash, carry on escalators!). Eurotunnel (LeShuttle) & car ferries are easy with your dog in your own car. Ireland: buses/trains partly stricter (small dogs in carrier, large dogs only on select trains).
+ui	USA	USA
+ui	Unbedingt prüfen, ob 'Fremdhüten' (Partner, Oma, Freunde beim Hundsi-Verleih) und unangeleintes Laufen in Hundezonen gedeckt sind!	Be sure to verify that 'guest care' (partner, grandma, friends via Pup Sharing) and off-leash running in dog parks are covered!
+ui	Ungarn	Hungary
+ui	Ungern lange allein; Erbkrankheiten erfordern seriöse Züchterauswahl	Dislikes long hours alone; hereditary diseases require careful breeder selection
+ui	Unterschätzter Powerhund; starker Jagdtrieb gegen Katzen/Kleintiere	Underestimated powerhouse; strong prey drive toward cats/small pets
+ui	Ursprünglich chinesischer Wach- und Kampfhund: sehr reserviert gegenüber Fremden, starker Schutztrieb, teils scharf gegenüber Artgenossen, zudem anfällig für Hautfalten- und Augenprobleme.	Originally a Chinese guard and fighting dog: very aloof with strangers, strong protective drive, sometimes sharp with other dogs, plus prone to skin-fold and eye issues.
+ui	VDH - Verband für das Deutsche Hundewesen	VDH - German Kennel Club (Verband fuer das Deutsche Hundewesen)
+ui	Veraltete 'Dominanz-/Alphawurf'-Mythen (aus den 1970ern): Wissenschaftlich längst widerlegt; Rudelführer-Gewalt zerstört Vertrauen und erzeugt Angstbeißen.	Outdated 'dominance / alpha roll' myths (from the 1970s): Long debunked by science; pack-leader force destroys trust and creates fear-biters.
+ui	Verbindung testen	Test Connection
+ui	Verdächtig niedriger Preis ('Schnäppchen-Welpe' für 400 EUR ohne Papiere)	Suspiciously low price ('bargain puppy' for 400 EUR without papers)
+ui	Vereinssport und Alltagskurse auf eigenen Abrichteplätzen.	Club dog sports and everyday obedience courses on dedicated training grounds.
+ui	Vergiftung	Poisoning
+ui	Verhaltensänderung bei älteren Hunden (Schwierig, aber machbar!)	Behavior Modification in Older Dogs (Hard, but doable!)
+ui	Verkraftet längeres Alleinsein schlecht	Handles long hours alone poorly
+ui	Verkraftet wenig Alleinsein und harte Erziehung überhaupt nicht	Handles being alone and harsh training very poorly
+ui	Verleih-Kalender	Sharing Calendar
+ui	Versicherung & Senioren	Insurance & Seniors
+ui	Versicherungs-Checkliste	Insurance Checklist
+ui	Verspielter Kindskopf bis ins Alter, extrem kinderlieb, wachsam	Playful kid-at-heart into old age, loves children, alert
+ui	Vertrauen aufbauen, feste Ruhezeiten, alle 2h und nach Schlaf/Spiel/Fressen kurz raus.	Build trust, keep fixed rest times, quick potty break every 2h and after sleep/play/meals.
+ui	Vetmeduni Wien - Tierspital (Universitätsklinik für Kleintiere)	Vetmeduni Vienna - Small Animal Teaching Hospital
+ui	Viele alte Hunde zeigen Schmerzen nicht durch Jaulen, sondern durch Rückzug oder langsames Aufstehen.	Many old dogs show pain not by yelping, but through withdrawal or rising slowly.
+ui	Viele schöne Hundestrände in Istrien (Rovinj, Porec, Krk). Sandmücken- & Herzwurm-Prophylaxe wichtig.	Many lovely dog beaches in Istria (Rovinj, Porec, Krk). Sandfly & heartworm prophylaxis important.
+ui	Viele verschiedene Moderassen gleichzeitig im Angebot ('Massenzucht')	Many different trendy breeds offered simultaneously ('mass breeding / puppy mill')
+ui	View	View
 ui	View prompt	View prompt
-ui	Welpe (bis 4 Mo)	Welpe (bis 4 Mo)
-ui	Welpenerziehung & Phasen	Welpenerziehung & Phasen
-ui	Welpenerziehung & Trainer	Welpenerziehung & Trainer
-ui	Welpenerziehung, Hundetrainer & Abrichteplätze	Welpenerziehung, Hundetrainer & Abrichteplätze
-ui	Willkommen bei PuppyCraft	Willkommen bei PuppyCraft
-ui	Zartbitter 70%+	Zartbitter 70%+
-ui	Züchter & Rettungshunde	Züchter & Rettungshunde
-ui	Züchterübersicht & Rettungshunde (Woher nehmen?)	Züchterübersicht & Rettungshunde (Woher nehmen?)
+ui	Voll-Krankenversicherung	Full Health Insurance
+ui	Vollmilch	Milk Chocolate
+ui	Vom Benutzer abgelehnt.	Denied by user.
+ui	Von / Bis (YYYY-MM-DD):	From / To (YYYY-MM-DD):
+ui	Von Rin Tin Tin über Lassie bis Kommissar Rex -- und der wichtige Realitäts-Check	From Rin Tin Tin and Lassie to Inspector Rex -- and the essential reality check
+ui	Vor Anmeldung immer eine Trainingsstunde ohne Hund zuschauen.	Always audit a training class without your dog before signing up.
+ui	Vor Ort sehr hundefreundlich, aber strenge Einreise & Rasseverbote	Very dog-friendly locally, but strict entry & breed bans
+ui	Vorbeugung & Handeln:	Prevention & Action:
+ui	Vorderkörpertiefstellung ('Play Bow')	Play Bow
+ui	Vorgeschichte beachten - Kennenlernen & Probespaziergänge im Tierheim nutzen	Consider their past - use meet-and-greets and trial walks at the shelter
+ui	Vorsorge & Gelenke	Preventive Care & Joints
+ui	Vorsorge-Pflicht vor Narkose & Wurmkur!	Mandatory precaution before anesthesia & deworming!
+ui	WARNSTUFE! Direkt vor möglichem Abschnappen - Situation sofort entschärfen!	ALERT LEVEL! Right before a potential snap - defuse the situation immediately!
+ui	WARNUNG: Extreme Eigenständigkeit und kompromissloser Territorialschutz! In normalen Wohngebieten und Städten entstehen fast immer schwere Konflikte mit Nachbarn und Besuchern.	WARNING: Extreme independence and uncompromising territorial guarding! In normal neighborhoods and cities, severe conflicts with neighbors and visitors almost always arise.
+ui	WARNUNG: Woran du unseriöse Welpenhändler erkennst (Red Flags)	WARNING: How to spot shady puppy dealers (Red Flags)
+ui	WICHTIGSTE REGEL: Niemals eine Rasse wegen eines Films oder TV-Stars wählen! Erst Alltag, Zeitbudget und Wohnsituation mit dem PuppyCraft Matcher prüfen.	MOST IMPORTANT RULE: Never choose a breed because of a movie or TV star! First check daily routine, time budget, and housing with the PuppyCraft Matcher.
+ui	Wachsam, treu, kein Jagdtrieb (!), klebt an Hof und Familie	Alert, loyal, zero hunting drive (!), sticks close to farm and family
+ui	Walauge (Weißes im Auge sichtbar)	Whale eye (whites of the eyes visible)
+ui	Wann ist ein Hund 'alt'? (Größenabhängig!)	When is a dog 'old'? (Size-dependent!)
+ui	Warnsignale schlechter Schulen: 'Die machen sich das schon aus', Leinenruck, Alphawurf, Anschreien oder 20 Hunde gleichzeitig im Chaos.	Red flags in bad schools: 'Let them sort it out', leash jerks, alpha rolls, yelling, or 20 dogs running chaotic together.
+ui	Warnung vor Kampfhunde-Rassen (AmStaff, Pitbull, StaffBull) und dem extrem überzüchteten 'XL Bully' ('Bully XXL'): neigen oft ohne jede Provokation zu tödlichen Attacken auf Kleinhunde; in UK & Irland strikt verboten.	Warning regarding fighting breeds (AmStaff, Pit Bull, StaffBull) and the overbred 'XL Bully' ('Bully XXL'): often launch fatal unprovoked attacks on small dogs; strictly banned in the UK & Ireland.
+ui	Wartete fast 10 Jahre lang jeden Tag am Bahnhof Shibuya in Tokio auf sein verstorbenes Herrchen, Professor Ueno. Seine Bronzestatue ist heute der berühmteste Treffpunkt Japans.	Waited every day for nearly 10 years at Tokyo's Shibuya Station for his late owner, Professor Ueno. His bronze statue is now Japan's most famous meeting spot.
+ui	Wartezeit: {wait}	Waiting period: {wait}
+ui	Wartezeiten von 6-12 Monaten sind bei guten Züchtern normal und ein Qualitätsmerkmal.	Waitlists of 6-12 months are normal for good breeders and a mark of quality.
+ui	Warum es passiert:	Why it happens:
+ui	Warum es schwer ist: 6 Jahre Zaun-Pöbeln oder Leinenaggression sind tausendfach eingeübte Nervenbahnen -- das verschwindet nicht in 2 Wochen.	Why it's hard: 6 years of fence-barking or leash reactivity are neural pathways practiced thousands of times -- that doesn't vanish in 2 weeks.
+ui	Warum ist Tokio/Japan als Reiseziel mit eigenem Hund so schwierig?	Why is Tokyo/Japan so difficult as a travel destination with your own dog?
+ui	Was ist bei der Einreise mit Hund in die Wiener Linien (U-Bahn/Tram) Pflicht?	What is mandatory when boarding Wiener Linien (subway/tram) with a dog?
+ui	Wasser	Water
+ui	Weintrauben & Rosinen	Grapes & Raisins
+ui	Welche Zutat in zuckerfreien Kaugummis ist für Hunde lebensgefährlich?	Which ingredient in sugar-free chewing gum is life-threatening for dogs?
+ui	Welcher Hund passt zu dir?	Which dog suits you best?
+ui	Welpe	Puppy
+ui	Welpe (18-20h Schlaf)	Puppy (18-20h sleep)
+ui	Welpe (bis 4 Mo)	Puppy (up to 4 mo)
+ui	Welpe ist gechipt mit EU-Pass	Puppy is microchipped with EU passport
+ui	Welpe ist jünger als 8 Wochen (in AT/DE gesetzlich verboten!)	Puppy is younger than 8 weeks (illegal in AT/DE!)
+ui	Welpen auf der Hundewiese von 10 wilden Junghunden überrennen lassen (macht ängstlich oder rüpelig).	Letting a puppy get bowled over by 10 rowdy adolescents at a dog park (creates fearfulness or bullying).
+ui	Welpen brauchen 18-20 Stunden Schlaf pro Tag - Überdrehen ('Zoomies') heißt oft: zu wenig Ruhe!	Puppies need 18-20 hours of sleep per day - overexcitement ('zoomies') often means too little rest!
+ui	Welpen können ihre Blase erst ab ca. 4-5 Monaten zuverlässig kontrollieren -- Geduld und Taktung sind alles.	Puppies cannot reliably control their bladder until approx. 4-5 months -- patience and timing are everything.
+ui	Welpen wachsen und verarbeiten Reize im Schlaf: 18-20 Stunden sind normal. Zu wenig Schlaf macht überdrehte 'Schnapp-Krokodile'.	Puppies grow and process experiences while sleeping: 18-20 hours is normal. Too little sleep turns them into overtired 'land sharks'.
+ui	Welpen- & Junghundephasen	Puppy & Adolescent Phases
+ui	Welpenerziehung & Phasen	Puppy Training & Phases
+ui	Welpenerziehung & Trainer	Puppy Training & Trainers
+ui	Welpenerziehung, Hundetrainer & Abrichteplätze	Puppy Training, Dog Trainers & Training Grounds
+ui	Welpenerziehung, Leinenaggression, Rückruf, Jagdkontrolle, Ruhe-Training	Puppy training, leash reactivity, recall, prey-drive control, settle training
+ui	Welpenkurs, Junghunde, Begleithundeprüfung (BH-VT), Sachkundenachweis, Agility	Puppy class, adolescents, Companion Dog Test (BH-VT), competence course, agility
+ui	Welpenschule & Sozialisierung	Puppy Class & Socialization
+ui	Welpenspielgruppe, Alltagstraining, Breitensport, Rally Obedience	Puppy playgroup, everyday training, broad-spectrum dog sports, rally obedience
+ui	Welsh Corgi (Pembroke / Cardigan)	Welsh Corgi (Pembroke / Cardigan)
+ui	Welt entdecken & Beißhemmung	Discovering the World & Bite Inhibition
+ui	Wenig Haaren / Allergiker	Low Shedding / Allergy-Friendly
+ui	Wenig geeignet für reine Stadtwohnung	Poorly suited for a pure city apartment
+ui	Wenige Milliliter reichen für tödliches Nierenversagen.	A few milliliters are enough to cause fatal kidney failure.
+ui	Wenige, aber bombensicher sitzende Signale machen den Alltag entspannt und sicher.	A few rock-solid cues make everyday life relaxed and safe.
+ui	Wenn dein Haustierarzt gezielt an einen Spezialisten überweist oder komplexe Diagnostik (MRT, Spezial-OP) nötig ist.	When your primary vet specifically refers you to a specialist or complex diagnostics (MRI, specialized surgery) are needed.
+ui	Werkzeuge	Tools
+ui	Wesen:	Temperament:
+ui	Whippet	Whippet
+ui	Wie viele Stunden Schlaf braucht ein junger Welpe pro Tag?	How many hours of sleep does a young puppy need per day?
+ui	Wien & Niederösterreich	Vienna & Lower Austria
+ui	Wien (21. Bezirk, Veterinärplatz 1)	Vienna (21st District, Veterinaerplatz 1)
+ui	Wien (22. Bezirk)	Vienna (22nd District)
+ui	Wien (z.B. Prater/Floridsdorf), NÖ, Bundesländer	Vienna (e.g., Prater/Floridsdorf), Lower Austria, Federal States
+ui	Wien (Österreich)	Vienna (Austria)
+ui	Wien / Niederösterreich	Vienna / Lower Austria
+ui	Wien, NÖ, OÖ, Steiermark, Tirol (100+ Plätze)	Vienna, Lower Austria, Upper Austria, Styria, Tyrol (100+ grounds)
+ui	Wiener Linien (U-Bahn, Tram, Bus): Hunde erlaubt mit Leine UND Maulkorb (oder geschlossener Tasche). ÖBB-Züge: Maulkorb+Leine, Halbpreisticket.	Wiener Linien (U-Bahn, tram, bus): Dogs allowed with leash AND muzzle (or closed carrier). OEBB trains: muzzle + leash, half-price ticket.
+ui	Wienerisch / Charmant	Viennese / Charming
+ui	Wienerisch / Imperial	Viennese / Imperial
+ui	Wienerisch / Süß	Viennese / Sweet
+ui	Wienerisch / Witzig	Viennese / Witty
+ui	Willkommen bei PuppyCraft	Welcome to PuppyCraft
+ui	Window	Window
+ui	Winziger, niedlicher Taschen- und Comic-Hund.	Tiny, adorable pocket-sized and comic dog.
+ui	Wird oft verhätschelt und dann zum Kläffer; sehr zerbrechlich für Kids	Often over-coddled into a nuisance barker; very fragile around kids
+ui	Wo kommt dein Hund überall rein, und wo ist es extrem streng?	Where is your dog welcome everywhere, and where is it extremely strict?
+ui	Woche 10-16 (Sozialisationsfenster)	Weeks 10-16 (Socialization Window)
+ui	Woche 8-12 (Ankommen & Bindung)	Weeks 8-12 (Settling In & Bonding)
+ui	Wohnort:	Living Situation:
+ui	Wohnungs-Eignung	Apartment Suitability
+ui	Wohnungstür schließen, kurz im Stiegenhaus warten, entspannt zurück.	Close front door, wait briefly in the stairwell, return calmly.
+ui	Woran erkennst du einen illegalen Welpenhändler sofort?	How do you recognize an illegal puppy dealer immediately?
+ui	Wuscheliger bunter Traumhund mit blauen Augen.	Fluffy colorful dream dog with blue eyes.
+ui	Wählen	Choose
+ui	Wärme (Golden Glow)	Warmth (Golden Glow)
+ui	Würdevoller Abschied & Lebensqualität	Dignified Farewell & Quality of Life
+ui	Würdevolles Altern	Aging with Dignity
+ui	Würgen, Bauchschmerz, Verstopfung, innere Verletzungen.	Retching, abdominal pain, constipation, internal injuries.
+ui	XL Bully ('Bully XXL'), Kampfhunde (AmStaff/Pitbull) & Rasseverbote	XL Bully ('Bully XXL'), Fighting Breeds (AmStaff/Pit Bull) & Breed Bans
+ui	Xylit (Birkenzucker)	Xylitol (Birch Sugar)
+ui	Xylit (E967) verursacht bereits in kleinsten Mengen einen massiven Insulin-Ausstoß (Unterzucker) und akutes Leberversagen.	Xylitol (E967) triggers a massive insulin surge (hypoglycemia) and acute liver failure even in tiny amounts.
+ui	Xylit / Birkenzucker (E967)	Xylitol / Birch Sugar (E967)
+ui	Y-Brustgeschirr (gut gepolstert)	Y-front harness (well-padded)
+ui	Zahnstein, Patellaluxation, Tränenkanäle	Tartar, patellar luxation, tear ducts
+ui	Zahnstein/Schmerzen prüfen - entzündete Zähne belasten Herz und Nieren!	Check tartar/dental pain - inflamed teeth strain the heart and kidneys!
+ui	Zartbitter 70%+	Dark Chocolate 70%+
+ui	Zecke entfernen	Remove a tick
+ui	Zeckenhaken/Pinzette direkt an der Haut ansetzen, langsam gerade herausziehen (kein Öl/Kleber!). Stelle desinfizieren.	Place tick hook/tweezers right against the skin, pull slowly straight out (no oil/glue!). Disinfect the site.
+ui	Zentraler Mittelmeerraum	Central Mediterranean
+ui	Ziehen Schlitten oder Lasten über extreme Distanzen bei Minusgraden mit phänomenaler Ausdauer und Teamgeist.	Pull sleds or loads over extreme distances in sub-zero temperatures with phenomenal endurance and team spirit.
+ui	Zitronensäure	Citric Acid
+ui	Zittern, eingeklemmte Rute, Fluchtversuche bei Silvester/Gewitter/Verkehr, Erstarren oder plötzliches Abschnappen nach vorne, wenn bedrängt.	Trembling, tucked tail, escape attempts during fireworks/thunderstorms/traffic, freezing, or sudden forward snapping when cornered.
+ui	Zoom In (Ctrl+= / Ctrl+Wheel)	Zoom In (Ctrl+= / Ctrl+Wheel)
+ui	Zoom Out (Ctrl+- / Ctrl+Wheel)	Zoom Out (Ctrl+- / Ctrl+Wheel)
+ui	Zoom/Crop	Zoom/Crop
+ui	Zuchtzulassungsprüfung, HD/ED-Gutachten, Zuchtwart-Kontrolle, Mindestabgabealter 8 Wochen	Breeding suitability exam, HD/ED evaluation, breed-warden inspection, minimum placement age 8 weeks
+ui	Zurücksetzen	Reset
+ui	Zwergpudel / Kleinpudel	Miniature / Medium Poodle
+ui	Zwiebeln, Knoblauch, Lauch, Schnittlauch	Onions, Garlic, Leeks, Chives
+ui	Zwingerhusten (Bordetella)	Kennel Cough (Bordetella)
+ui	Züchter & Rettung	Breeders & Rescue
+ui	Züchter & Rettungshunde	Breeders & Rescue Dogs
+ui	Züchter stellt dir KEINE Fragen zu Wohnort, Zeit und Erfahrung	Breeder asks you ZERO questions about your home, time, and experience
+ui	Züchterübersicht & Rettungshunde (Woher nehmen?)	Breeders Overview & Rescue Dogs (Where to Get One?)
+ui	Züge (SJ, Vy, DSB, VR) und Fähren (Color Line, DFDS, Stena Line) bieten eigene Tierabteile und Hundekabinen (frühzeitig buchen!).	Trains (SJ, Vy, DSB, VR) and ferries (Color Line, DFDS, Stena Line) offer dedicated pet compartments and dog cabins (book early!).
+ui	Züngeln / Lippen lecken (ohne Futter)	Tongue flicking / lip licking (with no food around)
+ui	ab 1943 | Kino ('Heimweh') & Kult-TV-Serie	from 1943 | Film ('Lassie Come Home') & Cult TV Series
+ui	bis	to
+ui	eingezäunt	fenced
+ui	leer = Env-Key nutzen (falls gesetzt)	empty = use env key (if set)
+ui	offen	open
+ui	seit 1929 | Comic-Klassiker von Hergé	since 1929 | Classic Comic Series by Herge
+ui	seit 1950 | Comic & Zeichentrick von Charles M. Schulz	since 1950 | Comic & Animation by Charles M. Schulz
+ui	seit 1965 | Französisch-belgischer Comic-Klassiker	since 1965 | Franco-Belgian Comic Classic
+ui	{fci} | Herkunft: {origin} | Lebenserwartung: {life} Jahre	{fci} | Origin: {origin} | Lifespan: {life} years
+ui	{min} Min	{min} min
+ui	{min} Min Auslauf/Tag	{min} min exercise/day
+ui	{score}% Match	{score}% Match
+ui	{sev} - {total} mg Theobromin gesamt ({per_kg} mg/kg)	{sev} - {total} mg total theobromine ({per_kg} mg/kg)
+ui	~{eur} EUR/Monat	~{eur} EUR/month
+ui	ÖCP - Österreichischer Club der Pudelfreunde	OECP - Austrian Poodle Club
+ui	ÖGV - Österreichischer Gebrauchshundesport-Verband (Ortsgruppen)	OEGV - Austrian Working Dog Sport Association (Local Clubs)
+ui	ÖKV - Österreichischer Kynologenverband	OEKV - Austrian Kennel Club
+ui	ÖKV / FCI	OEKV / FCI
+ui	ÖKV / ÖGV	OEKV / OEGV
+ui	ÖKV / ÖRV	OEKV / OERV
+ui	ÖRC - Österreichischer Retriever Club	OERC - Austrian Retriever Club
+ui	ÖRV - Österreichischer Rassehundeverein (Abrichteplätze)	OERV - Austrian Purebred Dog Association (Training Grounds)
+ui	Öffis & Fähren verlangen Leine und mitgeführten (teils angelegten) Maulkorb.	Public transit & ferries require a leash and carrying (or wearing) a muzzle.
+ui	Öffis & Transport:	Transit & Transport:
+ui	Österreich	Austria
+ui	Österreich (bundesweit)	Austria (nationwide)
+ui	Über 200 Hundezonen (z.B. Prater, Donauinsel, Wienerberg): In Wiener Hundezonen gilt freies Spiel OHNE Maulkorb -- Hunde, die einen Maulkorb brauchen (Listenhunde / beißgefährliche Hunde), dürfen schlicht NICHT hinein! Kostenlose Kotbeutel-Spender ('Sackerl fürs Gackerl') stehen praktisch an jeder zweiten Straßenecke. Achtung: Schlosspark Schönbrunn & Tiergarten sind für Hunde gesperrt (Ausnahme Assistenzhunde).	Over 200 dog zones (e.g., Prater, Donauinsel, Wienerberg): Vienna dog zones allow free play WITHOUT a muzzle -- dogs that require a muzzle (listed breeds / bite-risk dogs) are simply NOT allowed inside! Free poop-bag dispensers ('Sackerl fuers Gackerl') stand on nearly every other street corner. Note: Schoenbrunn Palace Park & Zoo are off-limits to dogs (except assistance dogs).
+ui	Über 250 Rassen über angeschlossene Mitgliedsvereine	Over 250 breeds through affiliated member clubs
+ui	Übergabe auf Parkplatz / aus Kofferraum ohne Muttertier	Handover in a parking lot / from a car trunk without the mother
+ui	Übergabe auf Parkplatz, aus dem Kofferraum oder an der Autobahnraststätte -> SOFORT ABBRECHEN (illegaler Welpenhandel!)	Handover in a parking lot, from a car trunk, or at a highway rest stop -> WALK AWAY IMMEDIATELY (illegal puppy trade!)
+ui	Übergabe-Steckbrief	Handover Profile
+ui	Übergabe-Steckbrief für Partner/Verwandte	Handover Profile for Partner/Relatives
+ui	Übernimmt teure Operationen (Kreuzbandriss, Magendrehung, Fremdkörper: oft 2.000-6.000 EUR).	Covers expensive surgeries (cruciate tear, bloat/GDV, foreign body removal: often 2,000-6,000 EUR).
+ui	Überraschend fauler '45-mph Couch Potato', sanftmütig, bellt fast nie	Surprisingly lazy '45-mph couch potato', gentle, almost never barks
+ui	Überweisungspraxen / Facharztzentren (z.B. Orthopädie, Kardiologie, Dermatologie, Augen)	Referral practices / specialist centers (e.g., orthopedics, cardiology, dermatology, ophthalmology)

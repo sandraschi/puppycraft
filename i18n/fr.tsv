@@ -1,79 +1,1296 @@
 @id	language.name	Français
-@id	puppycraft.status	Show PuppyCraft Status
-@id	puppycraft.breed_info	Look Up Breed Info
-@id	puppycraft.match_breeds	Match Dog Breeds
-@id	puppycraft.travel_guide	Travel Guide for Dogs
-@id	puppycraft.legal_guide	Legal Rules and Breed Bans
-@id	puppycraft.toxic_check	Toxicity and Chocolate Calculator
-@id	puppycraft.diary_list	List Dog Diary Entries
-@id	puppycraft.diary_add	Add Dog Diary Entry
-@id	puppycraft.calendar_list	List Sitter Calendar Events
-@id	puppycraft.calendar_add	Add Sitter Calendar Event
-@id	puppycraft.vaccine_list	List Vaccination Records
-@id	puppycraft.vaccine_add	Add Vaccination Record
-@id	puppycraft.vet_list	List Veterinary Visits
-@id	puppycraft.vet_add	Add Veterinary Visit
-@id	puppycraft.parks_list	List Dog Parks
-@id	puppycraft.skill_read	Read Bundled Skills
-ui	.into(), 	.into(), 
-ui	1. Lokale LLMs & Env-Keys	1. Lokale LLMs & Env-Keys
-ui	2. Aktiver Provider & BYOK	2. Aktiver Provider & BYOK
-ui	3. Coop mit Agentic DE (MCP)	3. Coop mit Agentic DE (MCP)
-ui	90 Grad drehen	90 Grad drehen
-ui	About PuppyCraft	About PuppyCraft
-ui	Allow once	Allow once
-ui	Berater & Match	Berater & Match
-ui	Besuch speichern	Besuch speichern
-ui	Betreuung eintragen	Betreuung eintragen
-ui	Bundled Skills	Bundled Skills
+@id	puppycraft.status	Afficher le statut de PuppyCraft
+@id	puppycraft.breed_info	Rechercher une race de chien
+@id	puppycraft.match_breeds	Trouver des races compatibles
+@id	puppycraft.travel_guide	Guide de voyage avec un chien
+@id	puppycraft.legal_guide	Lois et races réglementées
+@id	puppycraft.toxic_check	Calculateur de toxicité et chocolat
+@id	puppycraft.diary_list	Lister les entrées du journal canin
+@id	puppycraft.diary_add	Ajouter une entrée au journal canin
+@id	puppycraft.calendar_list	Lister le calendrier de garde
+@id	puppycraft.calendar_add	Ajouter une garde au calendrier
+@id	puppycraft.vaccine_list	Lister le carnet de vaccination
+@id	puppycraft.vaccine_add	Ajouter un vaccin
+@id	puppycraft.vet_list	Lister les visites vétérinaires
+@id	puppycraft.vet_add	Ajouter une visite vétérinaire
+@id	puppycraft.parks_list	Lister les parcs à chiens
+@id	puppycraft.skill_read	Lire les compétences intégrées
+ui	# Hundsi Übergabe-Steckbrief: {dog}\n\n- **Betreuer*in:** {sitter} ({rel})\n- **Zeitraum:** {start} bis {end}\n- **Fütterung:** {feed}\n- **Gassi & Besonderheiten:** {walk}\n- **Tierarzt / Notfall:** {emerg}\n\n*Hinweis: Keine Weintrauben, keine Schokolade, kein Xylit füttern!*	# Fiche de garde Hundsi : {dog}\n\n- **Gardien(ne) :** {sitter} ({rel})\n- **Période :** du {start} au {end}\n- **Alimentation :** {feed}\n- **Promenades & particularités :** {walk}\n- **Vétérinaire / Urgence :** {emerg}\n\n*Remarque : Ne jamais donner de raisins, de chocolat ni de xylitol !*
+ui	'Betrunkener' Gang, Erbrechen, starker Durst, dann Nierenversagen.	Démarche 'ivre', vomissements, soif intense, puis insuffisance rénale.
+ui	({size}, {min}-{max} kg, ~{eur} EUR/Monat)	({size}, {min}-{max} kg, ~{eur} EUR/mois)
+ui	1 - 3 Monate	1 - 3 mois
+ui	1) Lebensgefahr für kleine Hunde: Kampfhunde-Rassen wie American Staffordshire Terrier (AmStaff), Pitbull-Terrier und deren Mischlinge wurden historisch auf Hundekampf (Gameness / Artgenossen-Aggression) selektiert und fallen kleine Hunde immer wieder völlig unvermittelt und ohne jede Provokation tödlich an. Mit Kleinhund IMMER großen Abstand halten und niemals 'Hallo sagen' lassen!\n2) Was ist der 'XL Bully' ('Bully XXL')? Keine FCI-anerkannte Rasse, sondern eine extrem massige, auf Einschüchterung und enorme Beißkraft überzüchtete Variante aus American-Bully-/Pitbull-/Molosser-Linien (oft 50-65+ kg). Er wird gezielt in Gang- und kriminellen Szenen sowie von profilierungssüchtigen, verantwortungslosen Haltern als Statussymbol genutzt und war in UK/Irland überproportional an tödlichen Beißvorfällen beteiligt.\n3) Strenge gesetzliche Verbote: Vollständiges Zucht-, Verkaufs-, Weitergabe- und Einfuhrverbot für den XL Bully in England & Wales (seit 2023/2024), Schottland (2024), Nordirland (2024) sowie in der Republik Irland (Einfuhr-/Verkaufsverbot seit Okt. 2024, Besitzverbot ab Feb. 2025 ohne Ausnahmegenehmigung).\n4) DACH & EU: Auch wo 'XL Bully' nicht wörtlich im Gesetz steht, greifen Phänotyp- und Mischlingsklauseln für Pitbull/AmStaff -> Einfuhrverbote in Deutschland (bei Aufenthalt > 4 Wochen), Dänemark, Norwegen und Kroatien (ohne FCI-Papiere), sowie strikte Maulkorb-/Leinen- und Hundeführscheinpflicht in Wien und Schweizer Kantonen.\n5) Klare Empfehlung: Niemals einen 'Bully XXL' / XL Bully oder ungeprüfte Hinterhof-Bully-/Kampfhund-Mixe anschaffen.	1) Danger de mort pour les petits chiens : les races de combat comme l'American Staffordshire Terrier (AmStaff), le Pitbull Terrier et leurs croisements ont été historiquement sélectionnées pour le combat de chiens ('gameness' / agressivité envers les congénères) et attaquent souvent mortellement les petits chiens sans aucune provocation ni avertissement. Avec un petit chien, gardez TOUJOURS une grande distance et ne les laissez jamais 'se dire bonjour' !\n2) Qu'est-ce que le 'XL Bully' ('Bully XXL') ? Ce n'est pas une race reconnue par la FCI, mais une variante extrêmement massive issue de lignées American Bully / Pitbull / Molosses (souvent 50-65+ kg), sélectionnée à outrance pour l'intimidation et une force de morsure énorme. Il est ciblé dans les milieux criminels et par des propriétaires irresponsables en quête de statut, et a été impliqué de manière disproportionnée dans des attaques mortelles au Royaume-Uni et en Irlande.\n3) Interdictions légales strictes : interdiction totale d'élevage, de vente, de cession et d'importation du XL Bully en Angleterre & au Pays de Galles (depuis 2023/2024), en Écosse (2024), en Irlande du Nord (2024) ainsi qu'en République d'Irlande (interdiction d'importation/vente depuis oct. 2024, interdiction de détention dès fév. 2025 sans dérogation).\n4) Espace DACH & UE : même là où 'XL Bully' ne figure pas mot pour mot dans la loi, les clauses sur le phénotype et les croisements Pitbull/AmStaff s'appliquent -> interdictions d'importation en Allemagne (séjours > 4 semaines), au Danemark, en Norvège et en Croatie (sans pedigree FCI), ainsi que port strict de la muselière/laisse et permis canin à Vienne et dans certains cantons suisses.\n5) Recommandation claire : ne jamais acquérir un 'Bully XXL' / XL Bully ni un croisement de type Bully ou chien de combat issu d'un élevage amateur non contrôlé.
+ui	1) Mikrochip + Registrierung in AMICUS durch Tierarzt innerhalb 10 Tagen nach Übernahme.\n2) Kantonale Rasseverbote (z.B. Zürich Rassetypenliste II, Genf, Wallis): Haltung, Zucht und Zuzug von Pitbull, American Staffordshire, Bullterrier, StaffBull und deren Mischlingen (inkl. XL Bully / 'Bully XXL') sind verboten oder streng bewilligungspflichtig.\n3) Privathaftpflicht mit Hundedeckung dringend empfohlen/oft Pflicht.	1) Puce électronique + enregistrement dans AMICUS par un vétérinaire dans les 10 jours suivant l'acquisition.\n2) Interdictions cantonales de races (ex. Zurich liste II, Genève, Valais) : détention, élevage et arrivée de Pitbull, American Staffordshire, Bull Terrier, Staffie et leurs croisements (y compris XL Bully / 'Bully XXL') interdits ou soumis à autorisation stricte.\n3) Assurance responsabilité civile privée couvrant les chiens vivement recommandée / souvent obligatoire.
+ui	1) NÖ Sachkundenachweis (Theoriekurs 3h bei Tierarzt + Hundetrainer) innerhalb von 6 Monaten.\n2) Max. 5 Hunde pro Haushalt ohne Sonderbewilligung.\n3) Verpflichtende Haftpflichtversicherung (mind. 725.000 EUR).\n4) In Ortschaften Leinen- ODER Maulkorbpflicht; in Öffis/Veranstaltungen beides.	1) Attestation de compétences de Basse-Autriche (cours théorique de 3h chez un vétérinaire + éducateur canin) dans les 6 mois.\n2) Max. 5 chiens par foyer sans autorisation spéciale.\n3) Assurance responsabilité civile obligatoire (min. 725 000 EUR).\n4) Dans les localités, laisse OU muselière obligatoire ; dans les transports en commun et événements, les deux.
+ui	1) Seit 2019: 4-stündiger Sachkundenachweis vor Anschaffung für alle, die in den letzten 2 Jahren keinen Hund hatten.\n2) Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc.): Verpflichtender Hundeführschein mit Praxisprüfung, 0,5 Promille-Grenze, Maulkorb+Leine im öffentlichen Raum.\n3) Wiener Hundezonen: Eingezäunte Hundezonen sind für freies Spiel OHNE Leine und OHNE Maulkorb gedacht -- Hunde, die einen Maulkorb brauchen (beißgefährliche Hunde / Listenhunde mit Maulkorbpflicht), dürfen dort schlicht NICHT hinein! Halter kleiner Hunde sollten bei Kampfhunde-Rassen (z.B. AmStaff, Pitbull, XL Bully) in der Nähe besonders wachsam sein.\n4) Sackerl fürs Gackerl: In Wien stehen kostenlose Kotbeutel-Spender praktisch an jeder zweiten Straßenecke und an allen Parks/Hundezonen -- Liegenlassen kostet ab 50 EUR Organmandat.\n5) Wiener Linien (U-Bahn, Bim, Bus): Leine UND Maulkorb Pflicht (ausgenommen geschlossene Transportbox); Chip + Heimtierdatenbank binnen 1 Monat; Hundesteuer Wien ca. 72 EUR/Jahr (1. Hund), Haftpflicht mind. 725.000 EUR.	1) Depuis 2019 : attestation de compétences de 4 heures avant l'acquisition pour toute personne n'ayant pas détenu de chien au cours des 2 dernières années.\n2) Chiens catégorisés (Bull Terrier, Staff, AmStaff, Pitbull, Rottweiler, Dogue argentin, Tosa Inu, Mastiff, etc.) : permis canin obligatoire avec examen pratique, limite d'alcoolémie à 0,5 g/l, muselière + laisse dans l'espace public.\n3) Parcs canins de Vienne : les parcs clôturés sont prévus pour le jeu libre SANS laisse et SANS muselière -- les chiens devant porter une muselière (chiens mordeurs / catégorisés soumis au port de la muselière) n'ont tout simplement PAS le droit d'y entrer ! Les maîtres de petits chiens doivent être particulièrement vigilants à proximité des races de combat (ex. AmStaff, Pitbull, XL Bully).\n4) Sacs à crottes ('Sackerl fürs Gackerl') : à Vienne, des distributeurs gratuits sont présents presque à chaque coin de rue et dans tous les parcs -- ne pas ramasser coûte à partir de 50 EUR d'amende.\n5) Wiener Linien (métro, tram, bus) : laisse ET muselière obligatoires (sauf caisse de transport fermée) ; puce + base de données animale sous 1 mois ; taxe canine à Vienne env. 72 EUR/an (1er chien), responsabilité civile min. 725 000 EUR.
+ui	1) Tierschutz-Hundeverordnung: Mind. 2x täglich Auslauf (insg. 1h), Verbot von Stachelhalsbändern, Erziehungsgeräten mit Strom/Reiz, Ausstellungsverbot für Qualzuchten & kupierte Hunde.\n2) Niedersachsen: Verpflichtender Sachkundenachweis (Theorie vor Anschaffung + Praxis im 1. Jahr) für Ersthundehalter.\n3) NRW: Sachkundenachweis + Versicherung + Chip für Hunde > 20 kg oder > 40 cm Widerrist.\n4) Berlin/Hamburg: Leinenpflicht mit Ausnahmen/Hundeführerschein.	1) Règlement allemand sur la protection des chiens : au moins 2 sorties par jour (1h au total), interdiction des colliers à pointes, appareils électriques/à décharge, interdiction d'exposition pour les hypertypes extrêmes et chiens coupés.\n2) Basse-Saxe : certificat de compétences obligatoire (théorie avant acquisition + pratique la 1re année) pour les primo-adoptants.\n3) Rhénanie-du-Nord-Westphalie : certificat de compétences + assurance + puce pour les chiens > 20 kg ou > 40 cm au garrot.\n4) Berlin/Hambourg : laisse obligatoire avec dérogations / permis canin.
+ui	1. Berater & Match: Wohnort (Almöhi vs. Innenstadt), Familienstand (Single, Kinder, Katze), Erfahrung und Zeitbudget wählen -> Top-Rassen mit Welpen- & Erwachsenenbildern.	1. Conseiller & Match : choisissez votre cadre de vie (alpage isolé vs centre-ville), situation familiale (célibataire, enfants, chat), expérience et temps disponible -> meilleures races avec photos chiot & adulte.
+ui	1. Ebene: Kleine Veterinärpraxis	1er niveau : Petit cabinet vétérinaire
+ui	1. Jahres-Booster schließt Grundimmunisierung ab	Le rappel de 1 an clôture la primo-vaccination
+ui	1. Lokale LLMs & Env-Keys	1. LLM locaux & clés d'environnement
+ui	10 Min letzte Löserunde	Dernière sortie hygiénique de 10 min
+ui	100% belohnungsbasiert, keine Leinenrucke, keine Schreckreize.	100 % basé sur la récompense, aucune saccade en laisse, aucun stimulus effrayant.
+ui	101 Dalmatiner, Benji & Boomer (Modehund-Warnung)	Les 101 Dalmatiens, Benji & Boomer (alerte chien à la mode)
+ui	11 offizielle Craft-Skins, 7 Flotten-Sprachen (en/de/fr/es/ja/ko/zh), lokale LLM-Discovery (Ollama/LM Studio), BYOK & Agentic DE Coop.	11 thèmes Craft officiels, 7 langues de la flotte (en/de/fr/es/ja/ko/zh), détection LLM locale (Ollama/LM Studio), BYOK & coop Agentic DE.
+ui	12-14 Stunden	12-14 heures
+ui	18 - 70 EUR/Monat	18 - 70 EUR/mois
+ui	18-20 Stunden	18-20 heures
+ui	180-Tage-Titer-Vorlauf + Hunde fast überall in Öffis/Restaurants verboten	Délai de 180 jours après titrage + chiens interdits presque partout dans les transports et restaurants
+ui	1918 als Welpe aus einem zerbombten Zwinger in Lothringen gerettet, drehte Rin Tin Tin 27 Hollywood-Filme, rettete Warner Bros. vor dem Bankrott, erhielt tausende Fanbriefe pro Woche und hat einen Stern auf dem Walk of Fame.	Sauvé en 1918 alors qu'il n'était qu'un chiot dans un chenil bombardé en Lorraine, Rintintin a tourné 27 films à Hollywood, sauvé Warner Bros. de la faillite, reçu des milliers de lettres de fans par semaine et possède son étoile sur le Walk of Fame.
+ui	1922-1932 | Hollywood-Stummfilm & frühe Tonfilme	1922-1932 | Cinéma muet & premiers parlants d'Hollywood
+ui	1923-1935 (Tokio) | Wahre Geschichte & Film (2009)	1923-1935 (Tokyo) | Histoire vraie & film (2009)
+ui	1925 (Alaska) | Wahre Geschichte & Filme ('Balto', 'Togo')	1925 (Alaska) | Histoire vraie & films ('Balto', 'Togo')
+ui	1955 | Disney-Zeichentrickklassiker	1955 | Classique d'animation Disney
+ui	1961-1996 | Disney & TV-Serien	1961-1996 | Disney & séries TV
+ui	1992 | Hollywood-Familienkomödie	1992 | Comédie familiale d'Hollywood
+ui	1994-2004 (Wien) | Kult-Krimiserie aus Österreich	1994-2004 (Vienne) | Série policière culte autrichienne
+ui	2. Aktiver Provider & BYOK	2. Fournisseur actif & BYOK
+ui	2. Ebene: Überweisungspraxis	2e niveau : Clinique vétérinaire de référé
+ui	2. Enzyklopädie: 30 Rassen durchsuchen und Welpen- vs. Erwachsenen-Porträt direkt vergleichen.	2. Encyclopédie : parcourez 30 races et comparez directement les portraits chiot vs adulte.
+ui	20 - 58 EUR/Monat	20 - 58 EUR/mois
+ui	20 Min Mittagspause / Schnüffelrunde + Kopfarbeit	Pause de midi de 20 min / balade olfactive + stimulation mentale
+ui	20 Tage (Unfälle sofort)	20 jours (immédiat pour les accidents)
+ui	2008 | Buch & Kinofilm nach wahrer Geschichte	2008 | Livre & film inspirés d'une histoire vraie
+ui	22 - 55 EUR/Monat	22 - 55 EUR/mois
+ui	24/7 Notfallambulanz, Intensivstation, Chirurgie, Innere Medizin, Neurologie, Onkologie, Blutbank	Urgences 24h/24 et 7j/7, soins intensifs, chirurgie, médecine interne, neurologie, oncologie, banque du sang
+ui	25 - 65 EUR/Monat (je nach Rasse, Alter & Selbstbehalt)	25 - 65 EUR/mois (selon la race, l'âge & la franchise)
+ui	2m Führleine + 5-10m Schleppleine	Laisse de 2 m + longe de 5-10 m
+ui	2x Edelstahlnapf + rutschfeste Matte	2x gamelle en inox + tapis antidérapant
+ui	3 Monate (Unfälle meist 24h)	3 mois (souvent 24h pour les accidents)
+ui	3. Coop mit Agentic DE (MCP)	3. Coop avec Agentic DE (MCP)
+ui	3. Ebene: Regionale Tierklinik	3e niveau : Clinique vétérinaire régionale
+ui	3. Ebene: Tierspital (24/7 Notdienst)	3e niveau : Hôpital vétérinaire (urgences 24h/24)
+ui	3. Ebene: Uni-Tierspital (DE / CH)	3e niveau : Hôpital vétérinaire universitaire (DE / CH)
+ui	3. Züchter, Rettung, Erziehung & Senioren: FCI/ÖKV-Checkliste, Tierschutz, Trainingspläne und Pflege im Alter.	3. Éleveurs, sauvetage, éducation & seniors : check-list FCI/SCC, refuge, plans d'éducation et soins aux vieux chiens.
+ui	30 Min Morgenrunde + Frühstück	Balade matinale de 30 min + petit-déjeuner
+ui	30 Tage (Unfall sofort, spezielle Gelenk-OPs teils länger)	30 jours (immédiat pour accident, parfois plus long pour certaines chirurgies articulaires)
+ui	4. Medizin, Spitäler & Versicherung: Rasse-Krankheiten (HD, Schliafhansl, Allergien), Notfall-Spitäler (Vetmeduni Wien, Hofheim etc.) und Haftpflicht-/OP-Versicherungen.	4. Médecine, cliniques & assurance : maladies de race (dysplasie, épillets, allergies), hôpitaux d'urgence (Vetmeduni Vienne, Hofheim, etc.) et assurances RC / chirurgie.
+ui	45-60 Min Hauptspaziergang (Freilauf/Schleppleine/Training) + Abendessen	Grande promenade de 45-60 min (liberté/longe/éducation) + dîner
+ui	5 - 12 EUR/Monat (oder in Privathaftpflicht je nach Tarif)	5 - 12 EUR/mois (ou incluse dans la RC privée selon le contrat)
+ui	5. Recht, Impfungen & Reisen: EU-Heimtierausweis, Chippflicht, Wien vs. Tokio Regeln.	5. Droit, vaccins & voyages : passeport européen, puçage obligatoire, règles Vienne vs Tokyo.
+ui	6. Hundsi-Tagebuch, Verleih-Kalender & Phototool: Gewicht, Impfungen, Sitter-Termine und Fotopresets.	6. Journal Hundsi, calendrier de garde & studio photo : poids, vaccins, créneaux de garde et préréglages photo.
+ui	7. AI Berater-Chat (Ctrl+J): Fragen zu Rassen, Erziehung oder Notfällen (z.B. Schoko-Rechner) direkt mit den gebündelten Skills stellen.	7. Chat Conseiller IA (Ctrl+J) : posez vos questions sur les races, l'éducation ou les urgences (ex. calculateur chocolat) directement avec les compétences intégrées.
+ui	8-10 Stunden	8-10 heures
+ui	8-10 Wochen strikte Ausschlussdiät (z.B. Pferd/Insekt/Känguru, keine fremden Leckerlis!) oder Dermatologie-Abklärung (Cytopoint/Apoquel/Desensibilisierung).	Régime d'éviction strict de 8-10 semaines (ex. cheval/insecte/kangourou, aucune friandise extérieure !) ou bilan dermatologique (Cytopoint/Apoquel/désensibilisation).
+ui	90 Grad drehen	Pivoter de 90 degrés
+ui	ACHTUNG Qualzucht-Risiko: Brachycephalie (Atemnot), Wirbelsäule, Allergien, Hitzeintoleranz	ATTENTION risque d'hypertype : brachycéphalie (détresse respiratoire), colonne vertébrale, allergies, intolérance à la chaleur
+ui	ACHTUNG: Standard-Mops oft Atemnot (BOAS) & Augenprobleme; nur Retro-Zucht wählen!	ATTENTION : le Carlin standard souffre souvent d'apnée/BOAS et de problèmes oculaires ; privilégier uniquement les lignées rétro !
+ui	AKUTE LEBENSGEFAHR - SOFORT NOTDIENST!	DANGER DE MORT IMMÉDIAT - URGENCES VÉTÉRINAIRES TOUT DE SUITE !
+ui	AKUTER NOTFALL - Lebensgefahr binnen Stunden!	URGENCE VITALE - Danger de mort en quelques heures !
+ui	AMICUS, Haftpflicht, kantonale Kurse & Rasseverbote	AMICUS, RC, cours cantonaux & interdictions de races
+ui	API Key (BYOK):	Clé API (BYOK) :
+ui	Ab 7-8 Jahren (Riesenrassen ab 6): Blutbild, Herz abhören, Zähne und Nierenwerte prüfen lassen.	À partir de 7-8 ans (races géantes dès 6 ans) : bilan sanguin, auscultation cardiaque, contrôle des dents et des valeurs rénales.
+ui	Ab ca. 2 g/kg Körpergewicht.	À partir d'env. 2 g/kg de poids corporel.
+ui	Ab ca. 20 mg Theobromin/kg Körpergewicht Symptome; ab 100 mg/kg tödlich. Zartbitter/Backkakao ist 10x giftiger als Vollmilch!	Symptômes dès env. 20 mg de théobromine/kg ; mortel dès 100 mg/kg. Le chocolat noir/cacao à pâtisser est 10x plus toxique que le chocolat au lait !
+ui	Ab ca. 5 g Zwiebel/kg (roh, gekocht oder als Pulver in Essensresten!).	À partir d'env. 5 g d'oignon/kg (cru, cuit ou en poudre dans les restes de table !).
+ui	Ab dem Seniorenalter empfiehlt sich alle 6 Monate ein geriatrischer Check beim Haustierarzt.	À l'âge senior, un bilan gériatrique tous les 6 mois chez le vétérinaire traitant est recommandé.
+ui	Abenteuer in Europa	Aventures en Europe
+ui	Abgabehunde aus Familien oder Ex-Renn/Jagdhunde auf privaten Pflegestellen	Chiens cédés par des familles ou anciens chiens de course/chasse en famille d'accueil privée
+ui	Abgeschlossen	Terminé
+ui	About PuppyCraft	À propos de PuppyCraft
+ui	Abschluss Grundimmunisierung gegen maternale Antikörper-Lücke	Fin de la primo-vaccination contre le trou immunitaire maternel
+ui	Abstand vergrößern (unter der Reizschwelle bleiben!), große Bögen laufen, Blickkontakt zum Halter hochwertig belohnen ('Zeigen & Benennen'), niemals an der Leine rucken oder anschreien (das bestätigt dem Hund nur, dass der andere Hund 'Gefahr' bedeutet).	Augmenter la distance (rester sous le seuil de déclenchement !), décrire de grands arcs, récompenser fortement le contact visuel avec le maître ('Regarde et nomme'), ne jamais tirer sur la laisse ni crier (cela confirme au chien que l'autre chien représente un 'danger').
+ui	Abteilung Alte Hunde (Senioren-Betreuung)	Service Chiens âgés (Soins aux seniors)
+ui	Achtung Gesetz (AT/DE): Stachelhalsbänder, Strom-/Teletakt-Geräte, Zughalsbänder ohne Stopp und Schmerzreize sind gesetzlich STRENG VERBOTEN!	Attention à la loi (AT/DE) : colliers à pointes, colliers électriques, colliers étrangleurs sans butée et stimuli douloureux sont STRICTEMENT INTERDITS par la loi !
+ui	Achtung Teddybär-Falle: Rassen, die kuschelig aussehen, es aber NICHT sind!	Attention au piège 'peluche' : des races qui ont l'air câlines, mais ne le sont PAS !
+ui	Achtung: {text}	Attention : {text}
+ui	Adressmarke + Chip-Registrierung	Médaille d'adresse + enregistrement de la puce
+ui	Agria Tierversicherung (AT / DE)	Assurance animale Agria (AT / DE)
+ui	Akita Inu & Shiba Inu	Akita Inu & Shiba Inu
+ui	Akita Inu (Foto: Shiba Inu / Japan-Spitz-Verwandter)	Akita Inu (photo : Shiba Inu / parent du Spitz japonais)
+ui	Aktive Familien mit Kindern	Familles actives avec enfants
+ui	Aktive Familien mit Kindern, Allergiker, Hundesport	Familles actives avec enfants, personnes allergiques, sports canins
+ui	Aktive Familien mit Kindern, Anfänger, Apportier-Fans	Familles actives avec enfants, débutants, fans de rapport
+ui	Aktive Outdoor-Menschen, Almöhi, erfahrene Familien	Amateurs de plein air actifs, vie en montagne/alpage, familles expérimentées
+ui	Alle 3 Jahre	Tous les 3 ans
+ui	Alle 3 Monate (oder gezielte Kotuntersuchung) je nach Jagd-/Fressverhalten	Tous les 3 mois (ou analyse coprologique ciblée) selon le comportement de chasse/ingestion
+ui	Alle 4 Länder: EU-Heimtierausweis, ISO-Mikrochip, gültige Tollwutimpfung (21 Tage). PFLICHT Bandwurm-Behandlung (Echinococcus / Praziquantel, 24-120h vor Einreise) für NORWEGEN und FINNLAND (Schweden und Dänemark verlangen aus der EU keine Bandwurm-Behandlung). Bei Einreise nach Norwegen am Zoll rote Spur ('Goods to declare') nutzen! STRIKTE RASSEVERBOTE: Dänemark verbietet 13 Rassen + Mischlinge (Pitbull, Tosa, AmStaff, Fila, Dogo Argentino, American Bulldog, Boerboel, Kangal, Ovcharkas, Tornjak, Sarplaninac -- inkl. XL Bully / 'Bully XXL', Beschlagnahme/Einschläferungsrisiko!); Norwegen verbietet 6 Rassen + Mischlinge (Pitbull, AmStaff, Fila, Tosa, Dogo Argentino, Tschechoslowakischer Wolfhund, inkl. XL-Bully-Phänotypen). Schweden & Finnland haben keine nationale Rasseliste.	Tous les 4 pays : passeport européen, puce ISO, vaccin antirabique valide (21 jours). Traitement vermifuge contre l'échinocoque OBLIGATOIRE (Praziquantel, 24-120h avant l'entrée) pour la NORVÈGE et la FINLANDE (la Suède et le Danemark n'en exigent pas depuis l'UE). À l'entrée en Norvège, emprunter la file rouge à la douane ('Goods to declare') ! INTERDICTIONS STRICTES DE RACES : le Danemark interdit 13 races + croisements (Pitbull, Tosa, AmStaff, Fila, Dogue argentin, American Bulldog, Boerboel, Kangal, Bergers du Caucase/d'Asie centrale/du Sud, Tornjak, Sarplaninac -- y compris XL Bully / 'Bully XXL', risque de saisie/euthanasie !) ; la Norvège interdit 6 races + croisements (Pitbull, AmStaff, Fila, Tosa, Dogue argentin, Chien-loup tchécoslovaque, phénotypes XL Bully inclus). La Suède et la Finlande n'ont pas de liste nationale de races.
+ui	Alle 6-8 Wochen Hundefriseur einplanen	Prévoir un toilettage toutes les 6-8 semaines
+ui	Alle FCI-Rassen in der Schweiz	Toutes les races FCI en Suisse
+ui	Alle FCI-anerkannten Rassen (Züchtervermittlung pro Rasseclub)	Toutes les races reconnues FCI (orientation éleveurs par club de race)
+ui	Alle Rassen (besonders Schlappohren & langhaarige Pfoten im Sommer in Wien/NÖ)	Toutes les races (surtout oreilles tombantes & pattes à poils longs l'été en ville/campagne)
+ui	Alleinbleib-Trainingsplan (5 Stufen)	Plan d'apprentissage de la solitude (5 étapes)
+ui	Alleinbleiben & Routine	Solitude & routine
+ui	Alleinbleiben in Sekunden/Minuten aufbauen: Tür kurz schließen, reinkommen bevor der Hund jammert.	Construire la solitude par secondes/minutes : fermer brièvement la porte, revenir avant que le chien ne gémisse.
+ui	Alleinbleiben, Rückruf & Leinenführigkeit	Solitude, rappel & marche en laisse
+ui	Allergien (Futterallergie & Umwelt-Atopie)	Allergies (alimentaire & atopie environnementale)
+ui	Allergien, Patellaluxation, Glaukom	Allergies, luxation de la rotule, glaucome
+ui	Allgemeine Sachkunde für ALLE neuen Hundehalter in NÖ + Haftpflicht + Meldepflicht bei Gemeinde.	Attestation générale de compétences pour TOUS les nouveaux propriétaires en Basse-Autriche + RC + déclaration en mairie.
+ui	Allgemeiner Sachkundenachweis für Neuhundehalter; Pflicht-Hundeführschein für Listenhunde; Hundezonen ohne Maulkorb; Sackerl-Spender an fast jeder zweiten Ecke.	Attestation générale de compétences pour primo-propriétaires ; permis canin obligatoire pour chiens catégorisés ; parcs canins sans muselière ; distributeurs de sacs presque à chaque coin de rue.
+ui	Allow once	Autoriser une fois
+ui	Alltag & Wiener Hundezonen	Quotidien & parcs canins de Vienne
+ui	Alltag + sicheres Rückruftraining ohne Flexileinen-Unfälle	Quotidien + apprentissage d'un rappel fiable sans accidents de laisse à enrouleur
+ui	Alltags-Check: {text}	Bilan quotidien : {text}
+ui	Alltagstraining, Angst-/Problemhunde, Kind-Hund, Katze-Hund, Einzeltraining	Éducation au quotidien, chiens anxieux/à problèmes, enfant-chien, chat-chien, cours individuels
+ui	Alm/Land-Eignung	Vie à la campagne / montagne
+ui	Almöhi / Alleinlage	Alpage / Maison isolée
+ui	Almöhi / Bergbauer	Alpage / Agriculteur de montagne
+ui	Almöhi / Bergbauer / Alleinlage	Alpage / Montagne / Isolement
+ui	Almöhi / Bergbauer, Haus mit großem Garten, Familien auf dem Land	Alpage / Ferme, maison avec grand jardin, familles à la campagne
+ui	Almöhi / Haus mit Grundstück, Hundesportler mit Erfahrung	Alpage / Maison avec terrain, sportifs canins expérimentés
+ui	Almöhi / Hof mit Schafen, sehr sportliche erfahrene Hundesportler	Alpage / Ferme avec moutons, sportifs canins très endurants et expérimentés
+ui	Almöhi / Hofhund ohne Wilderei, auch aktive Senioren auf dem Land	Alpage / Chien de ferme sans braconnage, aussi seniors actifs à la campagne
+ui	Almöhi / großes Grundstück, erfahrene Familien mit viel Platz	Alpage / Grand terrain, familles expérimentées avec beaucoup d'espace
+ui	Almöhi / kühle Regionen, sehr aktive Familien	Alpage / Régions fraîches, familles très actives
+ui	Alpin / Almöhi	Alpin / Montagne
+ui	Alte Hunde (Senioren)	Vieux chiens (Seniors)
+ui	An zugfreiem, ruhigem Ort - Tabuzone für Kinder!	Dans un endroit calme sans courant d'air - zone interdite aux enfants !
+ui	Anfänger-Anspruch	Adapté aux débutants
+ui	Anfänger-Schwierigkeit	Difficulté pour débutants
+ui	Angst, Artgenossen- & Leinenaggression, 'Monster hinterm Zaun', Ressourcenverteidigung & Jagdtrieb	Peur, agressivité envers les congénères & en laisse, 'monstre derrière la clôture', protection de ressources & instinct de chasse
+ui	Angst, Geräuschpanik & Angstbeißen (Fearfulness)	Anxiété, phobie des bruits & morsure par peur
+ui	Angsthunde & Sicherheitsgeschirr	Chiens craintifs & harnais de sécurité
+ui	Anhänglich, klug, verspielt, haart nicht	Affectueux, intelligent, joueur, ne mue pas
+ui	Anspruchsvolle Rasse - eher für Hundeprofis	Race exigeante - plutôt pour connaisseurs confirmés
+ui	Anzahl Kids	Nombre d'enfants
+ui	App-basierte OP- & Vollkrankenversicherung	Assurance chirurgie & santé complète gérée par application
+ui	Arbeitsfreudig, wachsam, eng gebunden, Schutztrieb möglich	Travailleur, vigilant, très attaché, instinct de protection possible
+ui	Arbeitshunde	Chiens de travail
+ui	Arbeitshunde & Gebrauchshunde (Working Dogs)	Chiens de travail & d'utilité
+ui	Arche Noah Graz	Refuge Arche Noah Graz
+ui	Artgenossen-Aggression (Dog-on-Dog Aggression)	Agressivité envers les congénères
+ui	Arthrose, Hunde-Demenz (CCD), Herz/Nieren-Check, Ernährung & würdevoller Abschied	Arthrose, démence canine (CCD), bilan cœur/reins, alimentation & accompagnement de fin de vie
+ui	Assistenz-, Blindenführ- & Therapiehunde (Service & Therapy)	Chiens d'assistance, guides d'aveugles & de médiation
+ui	Atemwege & OP-Versicherung	Voies respiratoires & assurance chirurgie
+ui	Auf Restaurant-Terrassen fast überall erlaubt.	Autorisés sur les terrasses de restaurants presque partout.
+ui	Auf Schafweiden (Public Footpaths) Hund IMMER anleinen -- Farmer dürfen frei laufende Hunde bei Gefahr für Nutztiere streng maßregeln.	Dans les pâturages à moutons (Public Footpaths), TOUJOURS tenir le chien en laisse -- les fermiers ont le droit de sévir contre les chiens divaguant menaçant le bétail.
+ui	Aufgeblähter, trommelharter Bauch, erfolgloses Würgen (nur weißer Schaum), starke Unruhe, Hecheln, Kreislaufkollaps.	Ventre gonflé et dur comme un tambour, tentatives de vomissement infructueuses (écume blanche uniquement), agitation intense, halètement, collapsus.
+ui	Aufjaulen beim Hochheben, gekrümmter Rücken, Überköten der Hinterpfoten, unsicherer Gang bis Lähmung.	Cri de douleur au soulèvement, dos voûté, pattes arrière qui traînent/se retournent, démarche instable jusqu'à la paralysie.
+ui	Aufregung/Anspannung - NICHT automatisch 'freundlich'!	Excitation/tension - PAS automatiquement 'amical' !
+ui	Aus / Nein / Deckentraining: Gefährliche Fundstücke sofort ausspucken und auf Kommando ruhig auf dem eigenen Platz warten.	Laisse / Non / Au panier : recracher immédiatement les objets dangereux trouvés et attendre calmement à sa place sur commande.
+ui	Auslauf/Tag	Sorties/jour
+ui	Australian Shepherd	Berger australien
+ui	Australian Shepherd & Border Collie	Berger australien & Border Collie
+ui	Auto / Settings...	Auto / Paramètres...
+ui	BYOK-Key eingetragen.	Clé BYOK enregistrée.
+ui	Backkakao	Cacao à pâtisser
+ui	Ballungsräume (Wien, Graz, München, Berlin, Zürich)	Agglomérations (Vienne, Graz, Munich, Berlin, Zurich)
+ui	Balto & Togo (Serum Run 1925)	Balto & Togo (Course au sérum 1925)
+ui	Bandscheibenvorfall / Dackellähme (IVDD)	Hernie discale / Paralysie du Teckel (IVDD)
+ui	Barmenia / HanseMerkur / Uelzener (DE & teils AT)	Barmenia / HanseMerkur / Uelzener (DE & partiellement AT)
+ui	Barmenia/HanseMerkur bieten starke OP- und Volltarife bis 100% Erstattung; Uelzener ist Klassiker für Mehrhundehalter.	Barmenia/HanseMerkur proposent d'excellentes formules chirurgie et complètes jusqu'à 100 % de remboursement ; Uelzener est un classique pour plusieurs chiens.
+ui	Base URL:	URL de base :
+ui	Basis	Base
+ui	Beagle	Beagle
+ui	Bearbeitetes Foto speichern...	Enregistrer la photo retouchée...
+ui	Beethoven	Beethoven
+ui	Befund/Meds:	Diagnostic/Traitement :
+ui	Begleitet Reporter Tim rund um den Globus (bis zum Mond!), rettet ihn unzählige Male aus Lebensgefahr und kämpft dabei tapfer gegen seine Schwäche für Knochen und Whisky.	Accompagne le reporter Tintin aux quatre coins du monde (jusqu'à la Lune !), le sauve d'innombrables dangers et lutte vaillamment contre son faible pour les os et le whisky.
+ui	Bei Verschlucken von Splittern sofort Tierarzt fragen (Sauerkraut-Trick nur nach Rücksprache).	En cas d'ingestion d'esquilles, consulter immédiatement un vétérinaire (astuce de la choucroute uniquement après avis médical).
+ui	Bei Welpenzähnchen: 'Autsch', Spiel 10 Sekunden unterbrechen, weiches Kauspielzeug anbieten.	Avec les dents de chiot : dire 'Aïe', interrompre le jeu 10 secondes, proposer un jouet à mâcher souple.
+ui	Bei akuten Lebensgefahren (Magendrehung, Vergiftung, Atemnot, schwerer Unfall) oder komplexen Fällen nachts/am Wochenende.	En cas d'urgence vitale (torsion d'estomac, empoisonnement, détresse respiratoire, accident grave) ou cas complexes la nuit/le week-end.
+ui	Bei echten Verhaltensproblemen (Aggression, Angst, Leinenpöbeln, Besuch) ist Einzeltraining Gruppenkursen haushoch überlegen.	Pour de vrais troubles du comportement (agressivité, peur, réactivité en laisse, visites), les cours individuels surpassent de loin les cours collectifs.
+ui	Belgischer Schäferhund (Malinois), Deutscher Schäferhund, Riesenschnauzer, Labrador (Spürhund)	Berger belge (Malinois), Berger allemand, Schnauzer géant, Labrador (chien détecteur)
+ui	Beliebt, weicher Klang, perfekt für den Rückruf	Populaire, sonorité douce, parfait pour le rappel
+ui	Bellen, Knurren, in die Leine springen und Zähne fletschen sobald ein anderer Hund auftaucht -- im Freilauf oft völlig friedlich, an der Leine ein 'Monster'.	Aboie, grogne, bondit en laisse et montre les dents dès qu'un autre chien apparaît -- souvent tout à fait paisible en liberté, un 'monstre' en laisse.
+ui	Bellfreudig - Ärger mit Nachbarn möglich	Aboyeur - risque de conflits de voisinage
+ui	Bellfreudig; Jagdtrieb gegenüber Katzen/Kaninchen; Rücken schonen	Aboyeur ; instinct de chasse envers chats/lapins ; ménager le dos
+ui	Bellneigung	Tendance aux aboiements
+ui	Berater & Match	Conseiller & Match
+ui	Bereits kleine Mengen (ca. 10-30 g Trauben/kg oder noch weniger Rosinen) können tödliches Nierenversagen auslösen.	Même de petites quantités (env. 10-30 g de raisins/kg ou encore moins de raisins secs) peuvent provoquer une insuffisance rénale mortelle.
+ui	Berlin / Brandenburg	Berlin / Brandebourg
+ui	Berner Sennenhund	Bouvier bernois
+ui	Bernhardiner (Foto: Berner Sennenhund / Molosser-Typ)	Saint-Bernard (photo : Bouvier bernois / type Molosse)
+ui	Beschwichtigungssignal ('Calming Signal'): 'Ich bin gestresst / bitte Abstand'	Signal d'apaisement ('Calming Signal') : 'Je suis stressé / merci de garder vos distances'
+ui	Bestätigen	Confirmer
+ui	Bestätigt	Confirmé
+ui	Besuch speichern	Enregistrer la visite
+ui	Betreuer*in (Name):	Gardien(ne) (nom) :
+ui	Betreuung eingetragen!	Garde enregistrée !
+ui	Betreuung eintragen	Ajouter une garde
+ui	Beziehung:	Lien / Relation :
+ui	Bichon Frisé	Bichon frisé
+ui	Bietet auch Patenschaften und Probespaziergänge.	Propose aussi des parrainages et promenades d'essai.
+ui	Bilder	Images
+ui	Bildunterschrift:	Légende :
+ui	Blasse Schleimhäute, Schwäche, dunkler Urin, beschleunigte Atmung (oft 1-3 Tage verzögert).	Muqueuses pâles, faiblesse, urines foncées, respiration accélérée (souvent retardées de 1 à 3 jours).
+ui	Blutiges Erbrechen, schwarzer Kot, Bauchschmerz, Apathie.	Vomissements sanglants, selles noires, douleurs abdominales, apathie.
+ui	Blüht auf Hof / Alm / im ländlichen Raum richtig auf	S'épanouit pleinement à la ferme / en alpage / en milieu rural
+ui	Border Collie	Border Collie
+ui	Border Collie, Australian Shepherd, Sheltie, Collie, Bobtail	Border Collie, Berger australien, Sheltie, Colley, Bobtail
+ui	Border Collie, Australian Shepherd, Sheltie, Welsh Corgi, Altdeutscher Hütehund	Border Collie, Berger australien, Sheltie, Welsh Corgi, Altdeutscher Hütehund
+ui	Brachycephales Syndrom (BOAS / Atemnot)	Syndrome brachycéphale (BOAS / détresse respiratoire)
+ui	Brauchen Zugsport (Canicross, Bikejöring, Dogscooting) und kühles Wetter -- bei reinen 30-Minuten-Spaziergängen völlig unterfordert.	Ont besoin de sports de traction (canicross, cani-VTT, trottinette) et de temps frais -- totalement sous-stimulés avec de simples balades de 30 minutes.
+ui	Braucht Kopfarbeit, sonst erfindet er eigene Aufgaben	A besoin de travail mental, sinon il s'invente ses propres missions
+ui	Braucht ca. {min} Min/Tag Auslauf (mehr als angegeben)	A besoin d'env. {min} min/jour d'exercice (plus qu'indiqué)
+ui	Braucht konsequente Ausbildung; in manchen Städten/Mietwohnungen Vorbehalte	Exige une éducation cohérente ; préjugés possibles en ville ou en location
+ui	Britische und irische Pubs sind legendär hundefreundlich (oft Wassernapf & Leckerlis an der Bar); in gehobenen Restaurants vorher kurz fragen.	Les pubs britanniques et irlandais sont légendaires pour leur accueil canin (souvent gamelle d'eau et friandises au bar) ; demander avant dans les restaurants chics.
+ui	Bundled Skills	Compétences intégrées
+ui	CT/MRT, Kreuzband-OP (TPLO), Herzultraschall (MVD/Cavalier), Bandscheiben-OP, Allergie-Dermatologie, ECVO-Augen	Scanner/IRM, chirurgie des croisés (TPLO), échocardiographie (MVD/Cavalier), chirurgie discale, dermatologie allergique, ophtalmologie ECVO
+ui	Cavalier King Charles Spaniel	Cavalier King Charles Spaniel
+ui	Charakter bereits fertig entwickelt und vom Tierheim eingeschätzt; oft sehr dankbar	Caractère déjà formé et évalué par le refuge ; souvent très reconnaissant
+ui	Charakterstark, witzig, mutig, eigener Kopf, starker Jagdtrieb	Fort caractère, drôle, courageux, tête de mule, fort instinct de chasse
 ui	Chat (Ctrl+J)	Chat (Ctrl+J)
-ui	Command Palette... (Ctrl+K)	Command Palette... (Ctrl+K)
-ui	Ctrl+0 - Reset Zoom (100%)	Ctrl+0 - Reset Zoom (100%)
-ui	Ctrl+0 - Zoom auf 100% zurücksetzen	Ctrl+0 - Zoom auf 100% zurücksetzen
-ui	Ctrl+J - Hund-Berater Chat Dock	Ctrl+J - Hund-Berater Chat Dock
-ui	Ctrl+K - Command Palette	Ctrl+K - Command Palette
-ui	Dunkel (~50%)	Dunkel (~50%)
-ui	Einsamer Oldie	Einsamer Oldie
-ui	Einstellungen speichern	Einstellungen speichern
-ui	Einstellungen: Darstellung, Skins, Sprache & LLM	Einstellungen: Darstellung, Skins, Sprache & LLM
-ui	Eintrag speichern	Eintrag speichern
-ui	Enzyklopädie (30 Rassen)	Enzyklopädie (30 Rassen)
-ui	Erste Hilfe	Erste Hilfe
-ui	F1 - Handbuch & Kurzanleitung	F1 - Handbuch & Kurzanleitung
-ui	Familie mit 3 Kids & Katze	Familie mit 3 Kids & Katze
-ui	Futter- & Kostenrechner	Futter- & Kostenrechner
-ui	Gespeicherte Hundsi-Galerie	Gespeicherte Hundsi-Galerie
-ui	Gespeicherte Impfungen	Gespeicherte Impfungen
-ui	Gewichtskurve (kg)	Gewichtskurve (kg)
-ui	Gift-Lexikon & Schoko-Rechner	Gift-Lexikon & Schoko-Rechner
-ui	Hund-Berater Chat	Hund-Berater Chat
-ui	Hundezone speichern	Hundezone speichern
-ui	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)
-ui	Impfung speichern	Impfung speichern
-ui	In Zwischenablage kopieren	In Zwischenablage kopieren
-ui	Katze(n) vorhanden	Katze(n) vorhanden
-ui	Kinder im Haushalt	Kinder im Haushalt
-ui	LLM & Settings	LLM & Settings
-ui	License: MIT OR Apache-2.0	License: MIT OR Apache-2.0
-ui	Neu: Tagebuch-Eintrag	Neu: Tagebuch-Eintrag
-ui	Neu: Verleih-Termin	Neu: Verleih-Termin
-ui	Neue Impfung eintragen	Neue Impfung eintragen
-ui	Neuer Tagebuch-Eintrag	Neuer Tagebuch-Eintrag
-ui	Phototool für Hundsiphotos	Phototool für Hundsiphotos
-ui	Rasse A	Rasse A
-ui	Rasse B	Rasse B
-ui	Recht & Impfungen	Recht & Impfungen
-ui	Rechtliches & Gesetze	Rechtliches & Gesetze
-ui	Reset Layout	Reset Layout
-ui	Reset Zoom 100% (Ctrl+0)	Reset Zoom 100% (Ctrl+0)
-ui	Schokoladen-Notfallrechner (Theobromin)	Schokoladen-Notfallrechner (Theobromin)
-ui	Tool-Calling im Chat aktivieren	Tool-Calling im Chat aktivieren
-ui	View prompt	View prompt
-ui	Welpe (bis 4 Mo)	Welpe (bis 4 Mo)
-ui	Welpenerziehung & Phasen	Welpenerziehung & Phasen
-ui	Welpenerziehung & Trainer	Welpenerziehung & Trainer
-ui	Welpenerziehung, Hundetrainer & Abrichteplätze	Welpenerziehung, Hundetrainer & Abrichteplätze
-ui	Willkommen bei PuppyCraft	Willkommen bei PuppyCraft
-ui	Zartbitter 70%+	Zartbitter 70%+
-ui	Züchter & Rettungshunde	Züchter & Rettungshunde
-ui	Züchterübersicht & Rettungshunde (Woher nehmen?)	Züchterübersicht & Rettungshunde (Woher nehmen?)
+ui	Chat Preprompt (Skills + Live Status)	Pré-prompt du chat (compétences + état en direct)
+ui	Chat-Transkripte lokal speichern (.jsonl)	Enregistrer les transcriptions du chat localement (.jsonl)
+ui	Chat: AN	Chat : ACTIVÉ
+ui	Chat: AUS	Chat : DÉSACTIVÉ
+ui	Checkliste Auslandstierschutz & Mittelmeerkrankheiten	Check-list protection animale internationale & maladies méditerranéennes
+ui	Chihuahua	Chihuahua
+ui	China / UK	Chine / Royaume-Uni
+ui	Chow-Chow	Chow-Chow
+ui	Clear	Effacer
+ui	Clown, extrem freundlich, kaum Jagdtrieb, haart kaum	Clown, extrêmement amical, quasi aucun instinct de chasse, mue très peu
+ui	Clownig, menschenbezogen, bellt kaum, mag kurze Runden	Farceur, proche de l'humain, aboie peu, aime les courtes balades
+ui	Cocker Spaniel, Golden Retriever, Pudel, Beagle, Basset	Cocker Spaniel, Golden Retriever, Caniche, Beagle, Basset
+ui	Cockerspaniel & Straßen-Mischling	Cocker Spaniel & croisé des rues
+ui	Cockerspaniels sind fröhliche Familienhunde, brauchen aber gründliche Ohren- und Fellpflege und haben überraschend viel Jagd- und Stöbertrieb.	Les Cockers sont de joyeux chiens de famille, mais demandent un soin minutieux des oreilles et du pelage et possèdent un instinct de chasse et de quête étonnamment vif.
+ui	Command Palette	Palette de commandes
+ui	Command Palette... (Ctrl+K)	Palette de commandes... (Ctrl+K)
+ui	Ctrl+0 - Reset Zoom (100%)	Ctrl+0 - Réinitialiser le zoom (100 %)
+ui	Ctrl+0 - Zoom auf 100% zurücksetzen	Ctrl+0 - Rétablir le zoom à 100 %
+ui	Ctrl+J - Hund-Berater Chat Dock	Ctrl+J - Volet de chat Conseiller canin
+ui	Ctrl+J - Hund-Berater Chat Dock ein-/ausblenden	Ctrl+J - Afficher/masquer le volet de chat Conseiller canin
+ui	Ctrl+K - Command Palette	Ctrl+K - Palette de commandes
+ui	Ctrl+Mausrad / Ctrl+= / Ctrl+- - UI Zoom rein/raus	Ctrl+Molette / Ctrl+= / Ctrl+- - Zoom avant/arrière de l'interface
+ui	Ctrl+Wheel / Ctrl+= / Ctrl+- - Zoom In / Out	Ctrl+Molette / Ctrl+= / Ctrl+- - Zoom avant / arrière
+ui	Ctrl+Wheel / Ctrl+= / Ctrl+- / Klick = Reset 100%	Ctrl+Molette / Ctrl+= / Ctrl+- / Clic = Réinitialiser 100 %
+ui	DACH-weit (Pflegestellen)	Tout l'espace DACH (familles d'accueil)
+ui	DB Fernverkehr: Kleine Hunde in Box kostenlos, größere mit Maulkorb+Leine zum halben Fahrpreis. S-/U-Bahn regional teils ohne Maulkorb-Pflicht, Maulkorb aber immer mitführen.	Grandes lignes DB : petits chiens en caisse gratuits, plus grands avec muselière+laisse à demi-tarif. S-Bahn/métro régionaux parfois sans obligation de muselière, mais toujours en avoir une sur soi.
+ui	Dackel (Baujagd), Magyar Vizsla & Deutsch Kurzhaar (Vorstehen), Labrador & Golden (Apportieren), Beagle (Meute), Terrier	Teckel (déterrage), Braque hongrois & Braque allemand (arrêt), Labrador & Golden (rapport), Beagle (meute), Terrier
+ui	Dackel (Teckel)	Teckel
+ui	Dackel, Französische Bulldogge, Beagle, Corgi	Teckel, Bouledogue français, Beagle, Corgi
+ui	Dackel-Rücken verträgt tägliches Treppensteigen schlecht	Le dos du Teckel supporte mal la montée quotidienne des escaliers
+ui	Dackellähme (Bandscheibenvorfall) - keine vielen Treppen!	Paralysie du Teckel (hernie discale) - éviter trop d'escaliers !
+ui	Dalmatiner & Tierheim-Mischlinge	Dalmatiens & croisés de refuge
+ui	Das berühmte 'Samojeden-Lächeln', freundlich zu allen, gesprächig	Le célèbre 'sourire du Samoyède', amical envers tous, bavard
+ui	Datum (YYYY-MM-DD):	Date (AAAA-MM-JJ) :
+ui	Deckt auch Diagnostik/Medikamente - auf Wartezeiten (1-3 Monate), Rasse-Ausschlüsse und Kündigungsrecht im Schadensfall achten!	Couvre aussi diagnostics et médicaments - attention aux délais de carence (1-3 mois), exclusions de race et droit de résiliation après sinistre !
+ui	Deckung: {cov}	Couverture : {cov}
+ui	Denke nach...	Réflexion...
+ui	Deny	Refuser
+ui	Der 'Lassie- & 101-Dalmatiner-Effekt': Filmhunde sind Profis!	L'effet 'Lassie & 101 Dalmatiens' : les chiens de cinéma sont des pros !
+ui	Der 'schlimmste Hund der Welt' -- zerlegt Sofas, fällt durch die Hundeschule, wächst mit der Familie durch Höhen und Tiefen und zeigt am Ende ehrlich und bewegend den Abschied im Alter.	Le 'pire chien du monde' -- dévore les canapés, échoue à l'école du chiot, grandit avec la famille dans les hauts et les bas et montre avec sincérité et émotion les adieux dans la vieillesse.
+ui	Der berühmteste Wurstsemmel-Dieb der Wiener Mordkommission (gespielt u.a. von Reginald von Ravenhorst & Rhett Butler). Weltweit in über 100 Länder verkauft und ein liebevolles Denkmal für das hundefreundliche Wien.	Le plus célèbre voleur de sandwichs à la saucisse de la brigade criminelle de Vienne (joué notamment par Reginald von Ravenhorst & Rhett Butler). Vendu dans plus de 100 pays et bel hommage à la Vienne accueillante envers les chiens.
+ui	Der klassische 'Lassie-Effekt': Collies & Shelties sind sensibel, klug und recht bellfreudig -- Film-Tricks entstehen durch jahrelanges Profi-Training, nicht von selbst.	L'effet 'Lassie' classique : Colleys et Shelties sont sensibles, intelligents et assez aboyeurs -- les tours de cinéma sont le fruit d'années de dressage professionnel, pas d'un miracle inné.
+ui	Dermoid Sinus, HD/ED, Schilddrüse	Sinus dermoïde, dysplasie hanches/coudes, thyroïde
+ui	Desinfektion, Verbandsmaterial, Kohletabletten (nach Tierarztrücksprache)	Désinfectant, matériel de pansement, charbon actif (après avis vétérinaire)
+ui	Detailansicht	Vue détaillée
+ui	Deutscher Boxer	Boxer
+ui	Deutscher Mittelspitz	Spitz moyen allemand
+ui	Deutscher Schäferhund	Berger allemand
+ui	Deutscher Schäferhund, Golden/Labrador Retriever, Berner Sennenhund, Leonberger, Boxer	Berger allemand, Golden/Labrador Retriever, Bouvier bernois, Leonberg, Boxer
+ui	Deutschland	Allemagne
+ui	Deutschland & Schweiz	Allemagne & Suisse
+ui	Deutschland (Bund & Länder)	Allemagne (Fédéral & Länder)
+ui	Deutschland (bundesweit)	Allemagne (tout le pays)
+ui	Deutschland (z.B. München, Berlin, Nordsee)	Allemagne (ex. Munich, Berlin, mer du Nord)
+ui	Deutschland, Österreich, Schweiz	Allemagne, Autriche, Suisse
+ui	Die HHHHHMM-Skala hilft objektiv zu bewerten: Hurt (Schmerz), Hunger, Hydration, Hygiene, Happiness, Mobility, More good days than bad.	L'échelle HHHHHMM aide à évaluer objectivement : Hurt (douleur), Hunger (appétit), Hydration, Hygiene, Happiness, Mobility, More good days than bad.
+ui	Die Hundewelt streitet heftig über Methoden -- was die moderne Verhaltensforschung wirklich sagt:	Le monde canin se déchire sur les méthodes -- ce que dit vraiment la science moderne du comportement :
+ui	Die Leine verhindert natürliche Hundekommunikation (Bogen laufen, Ausweichen). Dazu kommen Frust ('ich will hin!'), Unsicherheit und oft unbewusste Anspannung des Halters am anderen Ende der Leine.	La laisse empêche la communication canine naturelle (courbes d'approche, évitement). S'y ajoutent la frustration ('je veux y aller !'), l'insécurité et souvent la tension inconsciente du maître à l'autre bout de la laisse.
+ui	Die vornehme Cockerspaniel-Dame Susi verliebt sich in den charmanten Streuner Strolch -- die Spaghetti-Szene bei 'Tony's' gehört zu den ikonischsten Momenten der Filmgeschichte.	Lady, la raffinée Cocker Spaniel, tombe amoureuse du charmant chien errant Clochard -- la scène des spaghettis chez 'Tony' compte parmi les moments les plus cultes du cinéma.
+ui	Direktadoption vs. Pflegestelle: Für Familien mit Kindern oder Katzen IMMER Hund von einer DACH-Pflegestelle wählen!	Adoption directe vs famille d'accueil : pour les familles avec enfants ou chats, TOUJOURS choisir un chien en famille d'accueil locale !
+ui	Dosis: {dose}	Dose : {dose}
+ui	Drahthaar-Foxterrier (Foto: Jack Russell Terrier)	Fox-terrier à poil dur (photo : Jack Russell Terrier)
+ui	Draußen beim Lösen sofort ruhig loben + Leckerli ('Party feiern').	Dehors, dès qu'il fait ses besoins, féliciter calmement + friandise ('faire la fête').
+ui	Draußen ruhig loben + Mini-Leckerli; drinnen kommentarlos wegwischen (kein Schimpfen!).	Dehors, féliciter calmement + mini-friandise ; dedans, essuyer sans commentaire (ne jamais gronder !).
+ui	Drinnen ein ruhiger Couch-Dekorations-Hund, draußen ein 55 km/h Sprinter	À l'intérieur un chien décoratif de canapé calme, dehors un sprinter à 55 km/h
+ui	Du	Vous
+ui	Dunkel (~50%)	Sombre (~50 %)
+ui	EU-Heimtierausweis (inkl. Chipnummer, aktueller Tollwutimpfung & ggf. Titertest)	Passeport européen pour animal de compagnie (avec numéro de puce, vaccin antirabique à jour & titrage si requis)
+ui	EU-Heimtierausweis, Chip, Tollwutimpfung. RASSEVERBOTE: Italien hat die nationale Rasseliste 2009 abgeschafft (volle Halterhaftung gilt stattdessen); im öffentlichen Raum sind Leine (max. 1,5 m) und mitgeführter Maulkorb für alle Hunde Pflicht.	Passeport européen, puce, vaccin antirabique. RACES INTERDITES : l'Italie a supprimé sa liste nationale en 2009 (pleine responsabilité civile du détenteur à la place) ; dans l'espace public, laisse (max. 1,5 m) et muselière à portée de main obligatoires pour tous les chiens.
+ui	EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES EINFUHRVERBOT (HundVerbrEinfG): Pitbull-Terrier, American Staffordshire-Terrier, Staffordshire-Bullterrier, Bullterrier UND deren Kreuzungen (inkl. XL Bully / 'Bully XXL' Phänotypen!) dürfen NICHT dauerhaft eingeführt werden (nur max. 4 Wochen Urlaub mit strengen Landes-Auflagen wie Maulkorb/Leine!).	Passeport européen, puce, vaccin antirabique valide. INTERDICTION STRICTE D'IMPORTATION (HundVerbrEinfG) : Pitbull Terrier, American Staffordshire Terrier, Staffordshire Bull Terrier, Bull Terrier ET leurs croisements (phénotypes XL Bully / 'Bully XXL' inclus !) NE PEUVENT PAS être importés durablement (séjour vacances max. 4 semaines uniquement avec obligations régionales strictes comme muselière/laisse !).
+ui	EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES RASSEVERBOT: Pitbull-Terrier sowie Bullterrier-/Staffordshire-/XL-Bully-Mischlinge OHNE offizielle FCI-Ahnentafel haben striktes Einreise- und Durchreiseverbot! (FCI-registrierte AmStaff/StaffBull/Bullterrier nur mit Original-Papieren + Maulkorb).	Passeport européen, puce, vaccin antirabique valide. INTERDICTION STRICTE DE RACES : Pitbull Terrier ainsi que croisements Bull Terrier / Staffordshire / XL Bully SANS pedigree FCI officiel sont strictement interdits d'entrée et de transit ! (AmStaff/StaffBull/Bull Terrier enregistrés FCI uniquement avec papiers originaux + muselière).
+ui	EU-Heimtierausweis, Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt bei Erstimpfung). RASSELISTEN-HINWEIS: Für Wiener Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc. sowie XL-Bully-/Pitbull-Mixe) gelten überall im öffentlichen Raum strenge Maulkorb- UND Leinenpflicht (auch für Touristen!).	Passeport européen, puce électronique, vaccin antirabique valide (min. 21 jours après primo-vaccination). AVIS CHIENS CATÉGORISÉS : à Vienne, les races listées (Bull Terrier, Staff, AmStaff, Pitbull, Rottweiler, Dogue argentin, Tosa Inu, Mastiff, etc. et croisements XL Bully/Pitbull) sont soumises partout en public à la muselière ET à la laisse obligatoires (même pour les touristes !).
+ui	EXTREM HOCH	EXTRÊMEMENT ÉLEVÉ
+ui	EXTREM HOCH (akute Lebensgefahr!)	EXTRÊMEMENT ÉLEVÉ (danger de mort immédiat !)
+ui	EXTREM HOCH (schmeckt leider süß!)	EXTRÊMEMENT ÉLEVÉ (malheureusement au goût sucré !)
+ui	EXTREM STRENG (min. 7 Monate Vorlauf!): 1) ISO-Mikrochip, 2) 2x Tollwutimpfung, 3) Blut-Titertest (FAVN) in anerkanntem Labor, 4) danach 180 TAGE Wartezeit vor Einreise! Sonst bis zu 180 Tage Quarantäne am Flughafen Narita/Haneda. Kein nationales Rasseverbot, aber einzelne Präfekturen regeln 'Tokutei-Ken' (Tosa, Pitbull, Rottweiler, Mastiff) streng.	EXTRÊMEMENT STRICT (min. 7 mois d'anticipation !) : 1) puce ISO, 2) 2x vaccin antirabique, 3) titrage sanguin (FAVN) en laboratoire agréé, 4) puis 180 JOURS d'attente avant l'entrée ! Sinon jusqu'à 180 jours de quarantaine à Narita/Haneda. Pas d'interdiction nationale de race, mais certaines préfectures encadrent strictement les 'Tokutei-Ken' (Tosa, Pitbull, Rottweiler, Mastiff).
+ui	EXTREM UNKUSCHELIG für Fremde! Der Chow-Chow ist ein stolzer, katzenartig-distanzierter, stark territorialer Wachhund mit niedrigem 'Will-to-Please'. Er hasst ungefragtes Umarmen/Knuddeln, misstraut Fremden und kann bei Bedrängung ernsthaft zubeißen -- keinesfalls ein Kinder-Kuschelhund!	PAS CÂLIN DU TOUT pour les inconnus ! Le Chow-Chow est un chien de garde fier, distant comme un chat, très territorial et peu obéissant par plaisir ('low will-to-please'). Il déteste les câlins imposés, se méfie des étrangers et peut mordre gravement s'il est acculé -- en aucun cas une peluche pour enfants !
+ui	Echte Beagles sind freundliche Meutehunde, aber verfressen und extrem nasengesteuert: Ohne Schleppleine und Rückruftraining verschwinden sie blitzschnell auf einer Fährte.	Les vrais Beagles sont d'aimables chiens courants, mais gloutons et guidés à l'extrême par leur flair : sans longe ni travail du rappel, ils filent aussitôt sur une piste.
+ui	Echte Panik (kein 'Trotz' und keine 'Rache'!). Hunde sind hochsoziale Rudeltiere; plötzliches Alleinlassen überfordert besonders Welpen und Tierheimhunde massiv.	Une vraie panique (ni 'caprice' ni 'vengeance' !). Les chiens sont des animaux de meute très sociaux ; rester seul brutalement dépasse massivement les capacités des chiots et chiens de refuge.
+ui	Edit	Édition
+ui	Eigenständige japanische Urtyp-Rassen: sehr stolz, oft unverträglich mit fremden Hunden, mögen kein aufdringliches Durchknuddeln und sind schwer ohne Leine zu führen.	Races japonaises primitives indépendantes : très fières, souvent intolérantes avec les chiens étrangers, n'aiment pas être tripotées et difficiles à lâcher sans laisse.
+ui	Ein knallharter, durchsetzungsstarker Rinder-Treibhund! Neigt bei Unterforderung zum Hackenzwicken (auch bei rennenden Kindern), ist bellfreudig und sehr dickköpfig.	Un bouvier coriace et très déterminé ! Tend à pincer les talons (même ceux des enfants qui courent) s'il manque d'activité, aboyeur et très têtu.
+ui	Ein tollpatschiger, 85 kg schwerer Familien-Bernhardiner, der das Haus der Familie Newton auf den Kopf stellt und die Herzen der Kinder im Sturm erobert.	Un Saint-Bernard familial maladroit de 85 kg qui met sens dessus dessous la maison de la famille Newton et conquiert d'emblée le cœur des enfants.
+ui	Eindeutige Spielaufforderung: 'Alles was folgt ist Spaß!'	Invitation au jeu sans ambiguïté : 'Tout ce qui suit est pour s'amuser !'
+ui	Eines der größten Tierheime Europas; detaillierte Charakterprofile	L'un des plus grands refuges d'Europe ; profils caractériels détaillés
+ui	Einfrieren ('Freeze') + starrer Blick	Figement ('Freeze') + regard fixe
+ui	Eingezäunt	Clôturé
+ui	Einmaligen MDR1-Gentest machen und Ergebnis im EU-Heimtierausweis + Sitter-Steckbrief vermerken!	Faire réaliser le test génétique MDR1 une fois et noter le résultat dans le passeport européen + fiche de garde !
+ui	Einreisebestimmungen:	Conditions d'entrée :
+ui	Einsame Oldies (älterer Hund!), Familien mit Katze (katzengetestet!), Ersthundehalter	Seniors seuls (chien plus âgé !), familles avec chat (testé chats !), primo-adoptants
+ui	Einsame Oldies / Senioren, Innenstadt-Wohnung, ruhige Familien	Seniors / personnes âgées seules, appartement en centre-ville, familles calmes
+ui	Einsame Oldies, Allergiker-freundlich, Innenstadt-Wohnung, Familien	Seniors seuls, compatible allergies, appartement en centre-ville, familles
+ui	Einsamer Oldie	Senior seul
+ui	Einstellungen speichern	Enregistrer les paramètres
+ui	Einstellungen: Darstellung, Skins, Sprache & LLM	Paramètres : Affichage, Thèmes, Langue & LLM
+ui	Eintrag speichern	Enregistrer l'entrée
+ui	Einzeltrainer (One-on-One Trainers)	Éducateurs individuels
+ui	Eleganter Allrounder, hochintelligent, kaum Haarausfall, sensibel	Chien polyvalent élégant, très intelligent, perd à peine ses poils, sensible
+ui	Empfohlen jährlich	Recommandé chaque année
+ui	Empfohlener Notfall-Puffer (Tierklinik): {eur} EUR	Réserve d'urgence recommandée (clinique vétérinaire) : {eur} EUR
+ui	Energie	Énergie
+ui	Energiebündel im Kleinformat, furchtlos, schlau, jagdpassionierter Terrier	Boule d'énergie format poche, intrépide, malin, terrier passionné de chasse
+ui	English Cocker Spaniel	Cocker Spaniel anglais
+ui	Enorm intelligent und arbeitsgeil -- brauchen im Privathaushalt gezielte Kopfarbeit (Agility, Obedience, Tricks, Nasenarbeit) UND gelernte Ruhephasen, sonst hüten sie Autos, Jogger oder Kinder.	Énormément intelligent et avide de travail -- a besoin en famille de stimulation mentale ciblée (agility, obéissance, tricks, flair) ET de phases de calme apprises, sinon il garde voitures, joggeurs ou enfants.
+ui	Entspannte Abendrunde (kein Ballhetzen!) -> leicht verdauliches Abendessen	Balade du soir détendue (pas de lancer de balle !) -> dîner facile à digérer
+ui	Entwurmung / Kotprobe	Vermifugation / Analyse de selles
+ui	Env-Key automatisch erkannt (leer lassen ok).	Clé d'environnement détectée automatiquement (laisser vide accepté).
+ui	Environment API-Keys:	Clés API d'environnement :
+ui	Enzyklopädie	Encyclopédie
+ui	Enzyklopädie (30 Rassen)	Encyclopédie (30 races)
+ui	Er fragt nach deiner Wohnsituation	Il demande votre situation de logement
+ui	Erbrechen, Durchfall, Unruhe, Hecheln, Herzrasen, Zittern, Krampfanfälle (oft nach 2-6 Stunden).	Vomissements, diarrhée, agitation, halètement, tachycardie, tremblements, convulsions (souvent après 2-6 heures).
+ui	Erbrechen, Lethargie, Bauchschmerzen, verminderter/ausbleibender Urinabsatz.	Vomissements, léthargie, douleurs abdominales, diminution/arrêt de la miction.
+ui	Erfahrene Einzelpersonen/Paare, die keinen 'Will-to-please'-Hund wollen	Personnes seules/couples expérimentés ne cherchant pas un chien 'soumis à faire plaisir'
+ui	Erfahrene, ruhige aber konsequente Menschen mit Platz	Personnes expérimentées, calmes mais cohérentes disposant d'espace
+ui	Erfrischend realistisches Porträt eines jungen Labradors: Junghunde sind chaotisch, fressen alles an und kosten Nerven, bevor sie die ruhigen Traumhunde werden.	Portrait rafraîchissant et réaliste d'un jeune Labrador : les jeunes chiens sont chaotiques, mâchouillent tout et mettent les nerfs à l'épreuve avant de devenir de calmes chiens de rêve.
+ui	Erledigt	Terminé
+ui	Erstarren über dem Napf, tiefes Knurren, Lefzen hochziehen oder Schnappen, wenn sich Mensch oder Kind Futter, Kauknochen, Spielzeug oder Liegeplatz nähern.	Se figer au-dessus de la gamelle, grognement sourd, retrousser les babines ou pincer lorsqu'un humain ou un enfant s'approche de la nourriture, d'un os, d'un jouet ou du panier.
+ui	Erstattung bis 4-facher GOT-Satz, Vorsorgebudget (Impfung/Zahnstein) im Top-Tarif, Rabatt für abgeschlossene App-Kurse.	Remboursement jusqu'à 4x le tarif GOT, budget prévention (vaccins/détartrage) en formule supérieure, remise pour cours suivis dans l'appli.
+ui	Erstausstattung	Équipement initial
+ui	Erstausstattung (einmalig): ~{eur} EUR	Équipement initial (achat unique) : ~{eur} EUR
+ui	Erste Hilfe	Premiers secours
+ui	Erste-Hilfe-Set + Zeckenzange	Trousse de premiers secours + pince à tiques
+ui	Ersthundebesitzer	Primo-adoptant
+ui	Erwachsen	Adulte
+ui	Erziehung & Trainer	Éducation & Éducateurs
+ui	Es gibt dort kein Hundefutter	Il n'y a pas de nourriture pour chien là-bas
+ui	Europa & UK -- Warnung: XL Bully ('Bully XXL') & Kampfhunde-Rassen	Europe & Royaume-Uni -- Alerte : XL Bully ('Bully XXL') & races de combat
+ui	Extra System-Hinweis:	Consigne système supplémentaire :
+ui	Extrem hundefreundlich (Paradies)	Extrêmement accueillant envers les chiens (paradis)
+ui	Extrem intelligent, reaktionsschnell, braucht echte Aufgabe & Ruhe-Training	Extrêmement intelligent, réactif, a besoin d'une vraie tâche & d'apprentissage du calme
+ui	Extrem restriktiv & aufwendig	Extrêmement restrictif & complexe
+ui	Extrem selbstbelohnendes Verhalten! Der Hund brüllt den Postboten an -- der Postbote geht nach 10 Sekunden weg -> der Hund lernt jeden Tag: 'Mein Ausrasten hat den Eindringling erfolgreich vertrieben!'	Comportement extrêmement auto-récompensant ! Le chien aboie sur le facteur -- le facteur repart au bout de 10 secondes -> le chien apprend chaque jour : 'Ma crise a chassé l'intrus avec succès !'
+ui	Extremes Haaren und viel Bellen/Singen; nicht gern allein	Mue extrême et nombreux aboiements/hurlements ; n'aime pas être seul
+ui	F1 - Handbuch & Kurzanleitung	F1 - Manuel & Guide rapide
+ui	F1 - Handbuch & Kurzanleitung öffnen/schließen	F1 - Ouvrir/fermer le manuel & guide rapide
+ui	FCI / SKG	FCI / SCS
+ui	FCI / VDH	FCI / VDH
+ui	FCI / ÖKV	FCI / ÖKV
+ui	FCI 1 (Hütehunde)	FCI 1 (Chiens de berger)
+ui	FCI 1 (Schäferhunde)	FCI 1 (Chiens de berger)
+ui	FCI 10 (Windhunde)	FCI 10 (Lévriers)
+ui	FCI 2 (Molossoide)	FCI 2 (Molossoïdes)
+ui	FCI 2 (Sennenhunde)	FCI 2 (Bouviers suisses)
+ui	FCI 3 (Terrier)	FCI 3 (Terriers)
+ui	FCI 4 (Dachshunde)	FCI 4 (Teckels)
+ui	FCI 5 (Nordische Schlittenhunde)	FCI 5 (Chiens nordiques de traîneau)
+ui	FCI 5 (Spitze & Urtyp)	FCI 5 (Spitz & type primitif)
+ui	FCI 5 (Spitze)	FCI 5 (Spitz)
+ui	FCI 6 (Laufhunde)	FCI 6 (Chiens courants)
+ui	FCI 6 (Schweißhunde)	FCI 6 (Chiens de recherche au sang)
+ui	FCI 7 (Vorstehhunde)	FCI 7 (Chiens d'arrêt)
+ui	FCI 8 (Apportierhunde)	FCI 8 (Chiens rapporteurs)
+ui	FCI 8 (Stöberhunde)	FCI 8 (Chiens leveurs de gibier)
+ui	FCI 9 (Gesellschaftshunde)	FCI 9 (Chiens d'agrément et de compagnie)
+ui	Fair & klar begrenzt ('Balanced' im modernen Sinn): Belohnung als Basis plus ruhiges, faires Management und klare Grenzen -- OHNE Schmerz, Angst oder Gewalt.	Équitable & clairement cadré ('équilibré' au sens moderne) : récompense comme base plus gestion calme et juste et limites claires -- SANS douleur, peur ni violence.
+ui	Faltbarer Wassernapf + ausreichend Trinkwasser für unterwegs	Gamelle pliable + eau potable suffisante pour la route
+ui	Familie mit 3 Kids & Katze	Famille avec 3 enfants & chat
+ui	Familien mit Kindern & Katze, Ersthundebesitzer, Therapie-/Familienhund	Familles avec enfants & chat, primo-adoptants, chien de médiation/famille
+ui	Familien mit Kindern & Katze, Senioren, Ersthundebesitzer, Innenstadt	Familles avec enfants & chat, seniors, primo-adoptants, centre-ville
+ui	Familien mit Kindern & Katze, aktive Senioren, Agility-Einsteiger	Familles avec enfants & chat, seniors actifs, débutants en agility
+ui	Familien mit Kindern, aktive Oldies, Stadt & Land	Familles avec enfants, seniors actifs, ville & campagne
+ui	Familien-, Wohnort- & Alltagsmatching (von Einsamer Oldie bis Almöhi)	Matching famille, lieu de vie & quotidien (du senior seul au montagnard)
+ui	Fast alle Cafés, Beisln, Heurige und Gastgärten heißen Hunde herzlich willkommen (oft gibt es sofort ein Wasserschüsserl). Lebensmittelgeschäfte (Supermärkte) sind aus Hygienegründen tabu; Einkaufszentren oft erlaubt.	Presque tous les cafés, bistrots, guinguettes et terrasses accueillent chaleureusement les chiens (souvent avec une gamelle d'eau d'office). Les magasins alimentaires (supermarchés) sont interdits par hygiène ; les centres commerciaux souvent autorisés.
+ui	Fast alle: Familien mit Kids & Katze, aktive Senioren, Stadt & Land	Presque tout le monde : familles avec enfants & chat, seniors actifs, ville & campagne
+ui	Faustregel: Alle 2 Stunden raus UND sofort nach jedem Schlafen, Fressen, Trinken und Spielen.	Règle d'or : sortir toutes les 2 heures ET immédiatement après chaque réveil, repas, boisson et séance de jeu.
+ui	Fehler beim Laden: {err}	Erreur de chargement : {err}
+ui	Fehler: {err}	Erreur : {err}
+ui	Feste Routinen beibehalten, nachts kleines Nachtlicht, sanfte Nasenarbeit hält das Gehirn fit.	Maintenir des routines fixes, petite veilleuse la nuit, des jeux de flair doux gardent le cerveau actif.
+ui	Feste Tagesabläufe und Möbel nicht ständig umstellen.	Ne pas changer sans cesse les horaires quotidiens ni déplacer les meubles.
+ui	File	Fichier
+ui	Findet dort statt, wo das Problem wirklich auftritt: bei dir zu Hause, am Gartenzaun oder auf deiner normalen Gassi-Runde.	Se déroule là où le problème survient réellement : chez vous, à la clôture du jardin ou sur votre parcours de promenade habituel.
+ui	Finger weg von Trainern mit Stachelhalsband, Leinenruck, Alphawurf oder Wasserflasche!	À fuir absolument : éducateurs utilisant collier à pointes, saccade en laisse, plaquage sur le dos ou bouteille d'eau !
+ui	Flauschiges Fell und niedliche Gesichter täuschen Anfänger oft: Rassen wie der Chow-Chow, Akita, Shar-Pei oder Corgi wirken wie Plüschtiere, sind im Wesen aber distanziert, territorial oder anspruchsvolle Arbeitshunde.	Un pelage touffu et une bouille mignonne trompent souvent les débutants : des races comme le Chow-Chow, l'Akita, le Shar-Pei ou le Corgi ressemblent à des peluches, mais sont distantes, territoriales ou d'exigeants chiens de travail.
+ui	Flexible Bausteine (OP, Heilbehandlung, Medikamente, Physio), lebenslange Deckung ohne Kündigung im Alter.	Modules flexibles (chirurgie, soins médicaux, médicaments, kiné), couverture à vie sans résiliation liée à l'âge.
+ui	Folgekurse: Junghundekurs (Pubertät!), Alltagstraining in der Stadt, Begleithundeprüfung (BH/VT).	Cours suivants : cours pour jeunes chiens (puberté !), éducation en ville, brevet de chien d'accompagnement (BH/VT).
+ui	Fortgeschritten	Intermédiaire / Avancé
+ui	Foto geladen.	Photo chargée.
+ui	Foto öffnen...	Ouvrir une photo...
+ui	Frage zum Hund, Rasse, Erziehung, Tokio/Wien...	Question sur le chien, la race, l'éducation, Tokyo/Vienne...
+ui	Frankreich	France
+ui	Frankreich / Belgien	France / Belgique
+ui	Frankreich / Deutschland	France / Allemagne
+ui	Französische Bulldogge	Bouledogue français
+ui	Französische Bulldogge, Westie, Golden/Labrador, Boxer, Schäferhund, Shar Pei	Bouledogue français, Westie, Golden/Labrador, Boxer, Berger allemand, Shar-Pei
+ui	Freundlich, geduldig, menschenbezogen, leicht erziehbar, liebt Wasser	Amical, patient, proche de l'humain, facile à éduquer, adore l'eau
+ui	Frostschutzmittel (Ethylenglykol)	Antigel (éthylène glycol)
+ui	Fröhlich, unkompliziert, haart kaum, verspielt aber anpassungsfähig	Joyeux, facile à vivre, mue à peine, joueur mais adaptable
+ui	Fröhlich, verfressen, extrem sozial, arbeitsfreudig	Joyeux, gourmand, extrêmement sociable, enthousiaste au travail
+ui	Fröhlich, wedelnd, verschmust, handliche Mittelgröße	Joyeux, frétillant, câlin, gabarit moyen maniable
+ui	Früh abschließen (am besten als Welpe), denn Vorerkrankungen werden bei jedem Anbieter ausgeschlossen!	Souscrire tôt (idéalement chiot), car les maladies préexistantes sont exclues chez tous les assureurs !
+ui	Furchtlose Baujagdhunde mit riesigem Ego und Jagdtrieb: Im kleinen Körper steckt ein kompromissloser Arbeitshund, der klare Führung braucht.	Chiens de déterrage intrépides à l'ego géant et fort instinct de chasse : dans un petit corps se cache un chien de travail sans compromis ayant besoin d'un cadre clair.
+ui	Futter- & Kostenrechner	Calculateur d'alimentation & de coûts
+ui	Futter-Rechner	Calculateur de ration
+ui	Futter: {text}	Alimentation : {text}
+ui	Fähren (Jadrolinija): Hunde auf Außendecks mit Leine & Maulkorb; Busse teils restriktiv.	Ferries (Jadrolinija) : chiens sur les ponts extérieurs en laisse & muselière ; bus parfois restrictifs.
+ui	Führen blinde Menschen sicher durch den Verkehr, warnen Diabetiker vor Unterzuckerung oder Epileptiker vor Anfällen, begleiten PTBS-Betroffene und besuchen Schulen & Altenheime.	Guident les personnes aveugles en sécurité dans la circulation, préviennent les diabétiques d'une hypoglycémie ou les épileptiques d'une crise, accompagnent les victimes de TSPT et visitent écoles & EHPAD.
+ui	Für 90% aller Routine- und Alltagsprobleme. Persönliche Beziehung zum Haustierarzt spart Stress und Geld!	Pour 90 % de tous les problèmes courants et du quotidien. Une relation personnelle avec le vétérinaire traitant économise stress et argent !
+ui	Für Hundeschule, Hundepension oder Ausstellungen	Pour club canin, pension ou expositions
+ui	Für Samojeden, Shelties oder selbstbewusste Hündinnen	Pour Samoyèdes, Shelties ou femelles sûres d'elles
+ui	Für Urlaub mit Hund ist Japan/Tokio meist ungeeignet - lieber gute Betreuung über den PuppyCraft Verleih-Kalender in der Heimat organisieren!	Pour des vacances avec chien, le Japon/Tokyo est généralement inadapté - mieux vaut organiser une bonne garde à domicile via le calendrier Hundsi !
+ui	Für echte Berg- und Hofhunde	Pour vrais chiens de montagne et de ferme
+ui	Für elegante Hundedamen mit eigenem Kopf	Pour chiennes élégantes ayant leur propre caractère
+ui	Für energiegeladene Welpen	Pour chiots pleins d'énergie
+ui	Für gemütliche Rüden oder Sennenhunde	Pour mâles placides ou bouviers suisses
+ui	Für große Hirten- und Berghunde	Pour grands chiens de berger et de montagne
+ui	Für kleine goldene oder lockige Wirbelwinde	Pour petits tourbillons dorés ou bouclés
+ui	Fütterung:	Alimentation :
+ui	Ganz Österreich (inkl. Wien, Graz, Linz, Salzburg, Alm/Land)	Toute l'Autriche (y compris Vienne, Graz, Linz, Salzbourg, alpages/campagne)
+ui	Gar nichts bei kleinen Hunden	Rien du tout chez les petits chiens
+ui	Gassi-Hinweise:	Consignes de promenade :
+ui	Gassi: {text}	Promenade : {text}
+ui	Gegenkonditionierung: Reiz (z.B. fremder Hund in 30 m Abstand) Schritt für Schritt neu mit Ruhe und Futter verknüpfen -- Monate statt Tage einplanen!	Contre-conditionnement : réassocier étape par étape le stimulus (ex. autre chien à 30 m) au calme et à la nourriture -- compter en mois plutôt qu'en jours !
+ui	Geimpft: {given} | Nächste fällig: {due}	Vacciné le : {given} | Prochain rappel : {due}
+ui	Gekochte Geflügel-/Schweineknochen	Os de volaille ou de porc cuits
+ui	Gekochte Knochen splittern messerscharf; rohes Schweinefleisch kann das tödliche Aujeszky-Virus übertragen.	Les os cuits éclatent en esquilles coupantes comme des rasoirs ; la viande de porc crue peut transmettre le virus mortel d'Aujeszky.
+ui	Gelenke & Rutschfestigkeit	Articulations & surfaces antidérapantes
+ui	Gelenke, Arthrose & Mobilität	Articulations, arthrose & mobilité
+ui	Gelenkschutz & Komfort	Protection articulaire & confort
+ui	Gemini Modelle:	Modèles Gemini :
+ui	Gemütlich	Calme / Tranquille
+ui	Gemütlich, charmant, friedlich mit Kindern & Katzen	Calme, charmant, paisible avec enfants & chats
+ui	Gemütliche Schnüffelrunde (20 Min, weicher Untergrund) -> Frühstück + Gelenkzusatz	Balade olfactive tranquille (20 min, sol souple) -> petit-déjeuner + complément articulaire
+ui	Genetische Veranlagung (besonders bei Kampfhunde-Rassen wie AmStaff/Pitbull/XL Bully sowie manchen Terrier- und Urtyp-Rassen), schlechte Erfahrungen oder Ressourcenkonkurrenz.	Prédisposition génétique (en particulier chez les races de combat comme AmStaff/Pitbull/XL Bully ainsi que certains terriers et races primitives), mauvaises expériences ou compétition pour une ressource.
+ui	Geplant	Planifié
+ui	Geprüfte Autobox / Crash-getestetes Sicherheitsgeschirr für die Fahrt	Caisse auto homologuée / harnais de sécurité testé en crash-test pour le trajet
+ui	Geprüfte Transportbox / Autogurt	Caisse de transport homologuée / ceinture de sécurité auto
+ui	Gering (beobachten)	Faible (à surveiller)
+ui	Geruchstausch in den ersten Tagen; ruhiges Betrachten der Katze beim Hund hochwertig belohnen.	Échange d'odeurs les premiers jours ; récompenser généreusement le chien lorsqu'il observe calmement le chat.
+ui	Gesetzliche Ladungssicherung im Auto	Arrimage légal du chargement en voiture
+ui	Gespeichert (ID {id})	Enregistré (ID {id})
+ui	Gespeichert.	Enregistré.
+ui	Gespeichert: {path}	Enregistré : {path}
+ui	Gespeicherte Hundsi-Galerie	Galerie Hundsi enregistrée
+ui	Gespeicherte Impfungen	Vaccins enregistrés
+ui	Gespielt von Rüde 'Pal' und seinen Nachkommen über Generationen: die kluge, treue Collie-Hündin, die Kinder aus Brunnen rettet und quer durch das Land nach Hause läuft. Eine der langlebigsten Tier-Ikonen der TV-Geschichte.	Jouée par le mâle 'Pal' et sa descendance sur plusieurs générations : la chienne Colley intelligente et fidèle qui sauve des enfants de puits et traverse le pays pour rentrer chez elle. L'une des icônes animales les plus durables de l'histoire de la télévision.
+ui	Gesundheit & Vorsorge:	Santé & Prévention :
+ui	Gesundheitschecks: {checks}	Bilans de santé : {checks}
+ui	Gesundheitsgeprüfte Elterntiere	Parents dépistés et sains
+ui	Gewaltfreie Trainerverbände	Fédérations d'éducateurs sans violence
+ui	Gewicht	Poids
+ui	Gewicht (kg, optional):	Poids (kg, facultatif) :
+ui	Gewicht kg	Poids kg
+ui	Gewichtskurve (kg)	Courbe de poids (kg)
+ui	Gewohntes Futter für alle Reisetage (Futterumstellung stresst den Magen)	Nourriture habituelle pour toute la durée du voyage (un changement brusque stresse l'estomac)
+ui	Gift-Lexikon & Schoko	Toxiques & Chocolat
+ui	Gift-Lexikon & Schoko-Rechner	Guide des toxiques & Calculateur chocolat
+ui	Glauben 'die machen sich das schon aus' - das endet für Katze oder Kind gefährlich.	Croire qu''ils vont régler ça entre eux' - cela finit dangereusement pour le chat ou l'enfant.
+ui	Golden Retriever	Golden Retriever
+ui	Golden Retriever, Labrador, Flat Coated, Toller, Curly, Chesapeake	Golden Retriever, Labrador, Flat-Coated, Toller, Curly, Chesapeake
+ui	Goldstandard-Suche über 'VDH Welpenvermittlung'. Vorsicht vor nicht-FCI-'Papieren' ohne echte Kontrolle.	Recherche de référence via 'VDH Welpenvermittlung'. Méfiance face aux 'papiers' non FCI sans véritable contrôle.
+ui	Greyhound (auch Ex-Racer Rescue)	Greyhound (aussi sauvetage d'anciens coureurs)
+ui	Groß	Grand
+ui	Groß (25-45 kg)	Grand (25-45 kg)
+ui	Großbritannien	Grande-Bretagne
+ui	Großbritannien & Irland (UK & Irland)	Grande-Bretagne & Irlande (UK & Irlande)
+ui	Großbritannien / Australien	Grande-Bretagne / Australie
+ui	Große & Riesenrassen (>25 kg): Senior ab ca. 6-7 Jahren.	Grandes & très grandes races (>25 kg) : senior dès env. 6-7 ans.
+ui	Große Kraft, Jagdtrieb, braucht echte Souveränität	Grande puissance, instinct de chasse, demande une vraie maîtrise calme
+ui	Großer Vorteil: Agria verzichtet meist auf das einseitige Kündigungsrecht nach einem Schadensfall.	Gros avantage : Agria renonce généralement au droit de résiliation unilatérale après un sinistre.
+ui	Großes Blutbild + Nieren-/Leberwerte + Schilddrüse.	Bilan sanguin complet + valeurs rénales/hépatiques + thyroïde.
+ui	Großpudel (Königspudel)	Grand Caniche (Caniche royal)
+ui	Großpudel, Deutscher Schäferhund, Leonberger, Berner, Dogge, Boxer	Grand Caniche, Berger allemand, Leonberg, Bouvier bernois, Dogue, Boxer
+ui	Grund:	Motif :
+ui	Grundimmunisierung 1: Staupe, Hepatitis, Parvovirose, Parainfluenza, Leptospirose	Primo-vaccination 1 : maladie de Carré, hépatite, parvovirose, parainfluenza, leptospirose
+ui	Grundimmunisierung 2 + Tollwut (ab 12 Wochen, für Reisen 21 Tage Wartezeit!)	Primo-vaccination 2 + rage (dès 12 semaines, délai d'attente de 21 jours pour voyager !)
+ui	Grundkommandos (Basic Commands)	Commandes de base
+ui	Grundlagen, Schulen, Einzeltrainer, Methoden & ältere Hunde	Bases, écoles, éducateurs individuels, méthodes & chiens âgés
+ui	Größe	Taille
+ui	Größer als gewünscht ({size})	Plus grand que souhaité ({size})
+ui	Größtes Tierheim Österreichs; Hunde aller Größen, Seniorenhunde, Listenhunde-Beratung	Plus grand refuge d'Autriche ; chiens de toutes tailles, chiens seniors, conseil sur les chiens catégorisés
+ui	Gut (mit Hitze- und Sandmückenschutz)	Bon (avec protection contre la chaleur et les phlébotomes)
+ui	Gut für Sozialisierung und Alltagstraining unter Ablenkung -- aber Qualität schwankt extrem!	Bien pour la socialisation et l'entraînement en milieu distrayant -- mais la qualité varie énormément !
+ui	Gut sitzender Maulkorb (Pflicht in ÖBB, Wiener Linien, italienischen Öffis)	Muselière bien ajustée (obligatoire dans les trains ÖBB, Wiener Linien, transports italiens)
+ui	Gute Beratung für Stadthunde-Haltung und Wiener Hundeführschein.	Bon accompagnement pour la vie de chien en ville et le permis canin viennois.
+ui	Gute Verträglichkeit mit Katzen	Bonne compatibilité avec les chats
+ui	Gute Welpengruppe: Kleine Gruppen (max. 6 Welpen), nach Größe/Temperament getrennt, kurze Spielphasen mit Ruhe-Pausen, Trainer greift bei Mobbing sofort ein.	Bonne école du chiot : petits groupes (max. 6 chiots), séparés par taille/tempérament, courtes phases de jeu avec pauses calmes, l'éducateur intervient aussitôt en cas de harcèlement.
+ui	Gute Züchter geben Welpen nicht vor der 10.-12. Woche bei Kleinhunden ab.	Les bons éleveurs ne cèdent pas les chiots de petites races avant 10-12 semaines.
+ui	Gute lokale Ansprechpartner in Österreich; auf jährliche Höchstgrenze achten.	Bons interlocuteurs locaux en Autriche ; vérifier le plafond annuel.
+ui	Gutmütig, ruhig, wachsam ohne Aggression, liebt Kälte und Berge	Débonnaire, calme, vigilant sans agressivité, adore le froid et la montagne
+ui	Gähnen (wenn nicht müde)	Bâillement (hors fatigue)
+ui	Günstige Vereinsbeiträge, eingezäunte Abrichteplätze.	Cotisations associatives abordables, terrains d'entraînement clôturés.
+ui	HD & ED (Hüft- und Ellbogendysplasie)	Dysplasie des hanches et des coudes (HD & ED)
+ui	HD, Allergien, Kälteempfindlichkeit im Winter	Dysplasie, allergies, sensibilité au froid en hiver
+ui	HD, Diabetes, Nieren; leidet im Hochsommer	Dysplasie, diabète, reins ; souffre en plein été
+ui	HD/ED, Cauda Equina, DM (Degenerative Myelopathie)	HD/ED, syndrome de la queue de cheval, myélopathie dégénérative (DM)
+ui	HD/ED, EIC, Adipositas-Neigung (Futter abwiegen!)	HD/ED, EIC, tendance au surpoids (peser la ration !)
+ui	HD/ED, LPN1/2 (Polyneuropathie), Magendrehung	HD/ED, LPN1/2 (polyneuropathie), torsion d'estomac
+ui	HD/ED, PRA (Augen), Neigung zu Übergewicht & Tumoren im Alter	HD/ED, APR (yeux), tendance au surpoids & tumeurs avec l'âge
+ui	HD/ED-Auswertung, Augenuntersuchung, Wesenstest, EIC/PRA-Gentests	Radio HD/ED, examen ophtalmologique, test de caractère, tests ADN EIC/APR
+ui	HD/ED-Check & Spitäler	Dépistage HD/ED & cliniques
+ui	HOCH (Alltagsstress)	ÉLEVÉ (stress quotidien)
+ui	HOCH (Beißgefahr für Postboten & Gäste)	ÉLEVÉ (risque de morsure pour facteurs & visiteurs)
+ui	HOCH (Gefahr für Wildtiere & Straßenverkehr)	ÉLEVÉ (danger pour la faune sauvage & la circulation)
+ui	HOCH (Lebensqualität & Beißrisiko)	ÉLEVÉ (qualité de vie & risque de morsure)
+ui	HOCH (Splittern + Aujeszky bei rohem Schwein!)	ÉLEVÉ (esquilles + maladie d'Aujeszky avec porc cru !)
+ui	HOCH (Zerstörung roter Blutkörperchen)	ÉLEVÉ (destruction des globules rouges)
+ui	HOCH (bei Ausfällen innerhalb 24h zum Neuro-Spezialisten!)	ÉLEVÉ (en cas de déficit neurologique, consulter un spécialiste sous 24h !)
+ui	HOCH (häufiger Grund für Bisse in der Familie)	ÉLEVÉ (cause fréquente de morsures en famille)
+ui	HOCH (lebensbedrohlich bei dunkler Schokolade)	ÉLEVÉ (potentiellement mortel avec du chocolat noir)
+ui	HOCH - Sofort in die Tierklinik!	ÉLEVÉ - Direction la clinique vétérinaire immédiatement !
+ui	HOCH - wandert täglich tiefer ins Gewebe!	ÉLEVÉ - migre chaque jour plus profondément dans les tissus !
+ui	Haaren	Perte de poils
+ui	Haart kaum / allergikerfreundlicher	Mue très peu / plus adapté aux allergiques
+ui	Haart stark im Fellwechsel; braucht täglich geistige und körperliche Auslastung	Mue abondante ; besoin quotidien de dépense mentale et physique
+ui	Hachiko	Hachiko
+ui	Haftpflicht & Krankenversicherung	Responsabilité civile & assurance santé
+ui	Haftpflicht (PFLICHT in Wien/NÖ/vielen DE-Ländern)	Responsabilité civile (OBLIGATOIRE à Vienne/Basse-Autriche/nombreux Länder allemands)
+ui	Haftpflicht, Chip & Impfpass	Responsabilité civile, puce & passeport vaccinal
+ui	Halbjährlicher Senior-Check	Bilan senior semestriel
+ui	Hallo! Ich bin der PuppyCraft-Berater (mit Hund-Skill). Frag mich z.B.:\n- 'Welcher Hund passt zu einem einsamen Oldie in Wien?'\n- 'Familie mit 3 Kids und Katze - worauf achten?'\n- 'Darf mein Hund in Tokio in die U-Bahn oder ins Restaurant?'\n- 'Mein 10 kg Hund hat 40g Zartbitterschokolade gefressen!'	Bonjour ! Je suis le conseiller PuppyCraft (avec compétence canine). Demandez-moi par ex. :\n- 'Quel chien convient à un senior seul à Vienne ?'\n- 'Famille avec 3 enfants et un chat - à quoi faire attention ?'\n- 'Mon chien peut-il prendre le métro ou aller au restaurant à Tokyo ?'\n- 'Mon chien de 10 kg a mangé 40g de chocolat noir !'
+ui	Handbuch & Kurzanleitung (F1)...	Manuel & Guide rapide (F1)...
+ui	Handliche Größe & entspanntes Tempo für Senioren	Format maniable & rythme détendu pour les seniors
+ui	Haus mit Garten	Maison avec jardin
+ui	Haus mit Garten / Stadtrand	Maison avec jardin / Périphérie
+ui	Havaneser	Bichon havanais
+ui	Helligkeit	Luminosité
+ui	Help	Aide
+ui	Helvetia PetCare / GRAWE (Österreich-Fokus)	Helvetia PetCare / GRAWE (axé Autriche)
+ui	Herdenschutzhunde (Livestock Guardians)	Chiens de protection de troupeaux
+ui	Herz abhören (besonders bei Cavalier, Dackel, Pudel) & Blutdruck messen.	Ausculter le cœur (surtout Cavalier, Teckel, Caniche) & mesurer la tension.
+ui	Herz, Nieren, Zähne & Vorsorge-Check	Cœur, reins, dents & bilan préventif
+ui	Herzerkrankungen (Aortenstenose), Tumore, leichte Kurzköpfigkeit	Cardiopathies (sténose aortique), tumeurs, légère brachycéphalie
+ui	Hinweis: Chat sendet App-Daten an {provider}.	Remarque : le chat transmet des données de l'application à {provider}.
+ui	Hitzschlag (Sommer / Auto)	Coup de chaleur (été / voiture)
+ui	Hochintelligent, gelehrig, sportlich und doch wohnungstauglich, haart nicht	Très intelligent, docile, sportif et pourtant adapté à l'appartement, ne mue pas
+ui	Hochleistungs-Schlittenhunde mit enormem Bewegungs- und Freiheitsdrang, starkem Jagdtrieb, Ausbruchstalent und lautem Heulen -- keine gemütlichen Sofa-Kuschelbären.	Chiens de traîneau de haute performance avec besoin immense d'activité et de liberté, fort instinct de chasse, talent d'évasion et hurlements sonores -- pas de paisibles peluches de canapé.
+ui	Hochspezialisierte Arbeitshunde: Bei reiner Familien-Gassirunde ohne echte Kopfarbeit entstehen oft Nervosität, Hüte-Schnappen nach Kindern/Radfahrern und Zerstörungswut.	Chiens de travail hyperspécialisés : avec de simples balades familiales sans véritable travail mental apparaissent souvent nervosité, pincement de troupeau sur enfants/cyclistes et destruction.
+ui	Hochspezialisierte Universitätsmedizin, 24/7 Intensivstation, MRT/CT, Kardiologie, Neurochirurgie	Médecine universitaire hyperspécialisée, soins intensifs 24h/24 et 7j/7, IRM/scanner, cardiologie, neurochirurgie
+ui	Hochtriebige Leistungszucht-Linien (besonders Malinois!) gehören in erfahrene Dienst- oder Hundesport-Hände, nicht in normale Familien-Anfängerhaushalte.	Les lignées de travail à très haut potentiel (surtout Malinois !) appartiennent à des mains expérimentées (service ou sport canin), pas à des foyers familiaux débutants.
+ui	Hohe Futter- & Tierarztkosten, sabbert & haart stark	Frais élevés d'alimentation et de vétérinaire, bave & perd beaucoup ses poils
+ui	Hohe Tierarztkosten; bei Hitze über 24 Grad extrem gefährdet	Frais vétérinaires élevés ; extrêmement vulnérable dès 24 degrés
+ui	Hund	Chien
+ui	Hund NICHT unbeaufsichtigt am offenen Zaun lassen (Sichtschutz oder doppelter Vorgarten-Zaun!). Briefkasten außen am Zaun anbringen. Bei Klingeln: Hund per Deckentraining in sicheren Nebenraum schicken, bevor die Tür aufgeht. Bei Besuchern keine Zwangs-Begrüßung.	NE PAS laisser le chien sans surveillance contre une clôture ouverte (brise-vue ou double clôture !). Installer la boîte aux lettres à l'extérieur. Quand on sonne : envoyer le chien sur son panier dans une pièce sûre avant d'ouvrir. Pas de contact forcé avec les visiteurs.
+ui	Hund kg	Chien kg
+ui	Hund schaltet auf Durchzug sobald ein Hase, Reh, Vogel, Jogger oder Radfahrer auftaucht und hetzt unkontrollierbar hinterher.	Le chien devient sourd à tout rappel dès qu'un lièvre, chevreuil, oiseau, joggeur ou cycliste apparaît et se lance dans une poursuite incontrôlable.
+ui	Hund-Berater Chat	Chat Conseiller canin
+ui	Hund:	Chien :
+ui	Hunde dürfen dort nicht bellen	Les chiens ne doivent pas y aboyer
+ui	Hunde in Medien & Film	Chiens dans les médias & films
+ui	Hunde in Medien, Film & Popkultur	Chiens dans les médias, le cinéma & la pop culture
+ui	Hunde in Trattorien und auf Terrassen meist gern gesehen; viele ausgewiesene 'Bau Beach' Hundestrände.	Chiens généralement bienvenus dans les trattorias et en terrasse ; nombreuses plages canines 'Bau Beach'.
+ui	Hunde, Katzen, Kleintiere; aktive Vermittlung und Trainerbegleitung	Chiens, chats, petits animaux ; placements actifs et suivi par éducateur
+ui	Hunde-Demenz (Kognitive Dysfunktion / CCD)	Démence canine (Dysfonctionnement cognitif / CCD)
+ui	Hunde-Probleme ohne Beschönigung	Problèmes canins sans langue de bois
+ui	Hundeberatung & Alltag	Conseil canin & quotidien
+ui	Hundedecke (vertrauter Geruch gibt Sicherheit im Hotel)	Couverture du chien (son odeur familière rassure à l'hôtel)
+ui	Hundeenzyklopädie (30 Rassen, Vergleich & Teddybär-Falle)	Encyclopédie canine (30 races, comparateur & piège peluche)
+ui	Hundefreundlich (Maulkorb mitführen)	Accueillant pour les chiens (garder une muselière sur soi)
+ui	Hundeführschein, Sachkunde, Hundezonen & Öffis	Permis canin, compétences, parcs canins & transports
+ui	Hundehalter-Haftpflicht (PFLICHT!)	Responsabilité civile détenteur de chien (OBLIGATOIRE !)
+ui	Hundehalter-Haftpflicht (z.B. Allianz, Wiener Städtische, UNIQA, Generali, VHV)	Responsabilité civile canine (ex. Allianz, Wiener Städtische, UNIQA, Generali, VHV)
+ui	Hunderampe fürs Auto oder Tragegeschirr (z.B. Help-Em-Up) bei Treppen nutzen.	Utiliser une rampe pour la voiture ou un harnais de soutien (ex. Help-Em-Up) dans les escaliers.
+ui	Hundeschulen & Gruppenkurse	Écoles canines & cours collectifs
+ui	Hundesteuer, §11, Sachkunde & Listenhunde	Taxe canine, art. 11, certificat & chiens listés
+ui	Hundetrainer & Abrichteplätze	Éducateurs canins & terrains d'entraînement
+ui	Hundezone speichern	Enregistrer le parc canin
+ui	Hundezonen & Auslauf-Merkliste	Parcs canins & carnet de balades
+ui	Hundezonen & Tierarzt	Parcs canins & vétérinaire
+ui	Hundsi-Phototool	Studio Photo Hundsi
+ui	Hundsi-Tagebuch	Journal Hundsi
+ui	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)	Journal Hundsi (étapes, poids & quotidien)
+ui	Hygienisch und spülmaschinenfest	Hygiénique et lavable au lave-vaisselle
+ui	Häufig betroffen: {breeds}	Souvent touchées : {breeds}
+ui	Häufige Fehler: {text}	Erreurs fréquentes : {text}
+ui	Höfliche Deeskalation: 'Ich will keinen Konflikt'	Désescalade polie : 'Je ne veux pas de conflit'
+ui	Hüte- & Treibhunde (Herding Dogs)	Chiens de berger & bouviers
+ui	Hütehunde, Jagdhunde, Rettungshunde, Polizei, Assistenz, Herdenschutz & Schlittenhunde	Bergers, chasse, sauvetage, police, assistance, protection de troupeaux & traîneau
+ui	Hütet sonst Kinder, Autos oder Katzen! Kein Couch- oder Stadtanfängerhund	Sinon il garde enfants, voitures ou chats ! Pas un chien de canapé ni de citadin débutant
+ui	IBH / Trainieren statt Dominieren / CUM CANIS Netzwerk	IBH / Trainieren statt Dominieren / réseau CUM CANIS
+ui	Ibuprofen / Paracetamol / Diclofenac (Menschen-Schmerzmittel)	Ibuprofène / Paracétamol / Diclofénac (antalgiques humains)
+ui	Ideal für Allergiker-Haushalte und Familien.	Idéal pour foyers allergiques et familles.
+ui	Ideal für sensible Rassen, Tierschutzhunde und Familien mit Kindern.	Idéal pour races sensibles, chiens de refuge et familles avec enfants.
+ui	Ideal für:	Idéal pour :
+ui	Idefix (Asterix & Obelix)	Idéfix (Astérix & Obélix)
+ui	Im Sommer Sandmücken-Prophylaxe (Leishmaniose-Schutz, z.B. Spot-on/Halsband) mit dem Tierarzt besprechen!	En été, prévoir avec le vétérinaire une prévention contre les phlébotomes (protection leishmaniose, ex. pipette/collier) !
+ui	Im Sommer nur früh morgens/spät abends raus, Brustgeschirr statt Halsband. Ggf. spezialisierte Gaumensegel-/Nasenloch-OP.	En été, sortir uniquement tôt le matin/tard le soir, harnais au lieu de collier. Éventuellement chirurgie spécialisée du voile du palais/narines.
+ui	Immer fröhlich, robust, extrem sozial mit Kindern und Hunden	Toujours joyeux, robuste, extrêmement sociable avec les enfants et les chiens
+ui	Immer mindestens 3 Stück in jeder Jacke	Toujours au moins 3 sacs dans chaque veste
+ui	Immer zuerst Tierarzt-Check! Plötzliche Reizbarkeit bei älteren Hunden hat extrem oft versteckte Schmerzen (Arthrose, Zähne, Schilddrüse) als Ursache.	Toujours consulter le vétérinaire d'abord ! Une irritabilité soudaine chez un chien âgé cache très souvent une douleur (arthrose, dents, thyroïde).
+ui	Impfung speichern	Enregistrer le vaccin
+ui	Impfung:	Vaccin :
+ui	Impfungen & Persönlicher Impfpass	Vaccins & carnet vaccinal personnel
+ui	Impfungen, Chip, Schliafhansel-Erstcheck, Durchfall, kleine Wunden, Blutbild, Senior-Vorsorge	Vaccins, puce, premier contrôle épillets, diarrhée, petites plaies, bilan sanguin, suivi senior
+ui	In Restaurants/Biergärten meist willkommen; viele Hundestrände an Nord- und Ostsee.	Généralement bienvenus en restaurants/brasseries ; nombreuses plages canines en mer du Nord et Baltique.
+ui	In Skandinavien sind Hunde im Innenbereich von Restaurants meist nicht erlaubt; Außenterrassen oft möglich (vorher fragen).	En Scandinavie, les chiens ne sont généralement pas admis à l'intérieur des restaurants ; terrasses souvent possibles (demander avant).
+ui	In Tokio kommt der Hund fast NIRGENDS rein: Normale Restaurants, Cafés, Supermärkte, Tempelanlagen und Museen verbieten Hunde strikt. Nur wenige spezielle 'Dog Cafés' oder Outdoor-Terrassen in Vierteln wie Daikanyama/Odaiba.	À Tokyo, le chien n'entre presque NULLE PART : restaurants normaux, cafés, supermarchés, temples et musées interdisent strictement les chiens. Seuls quelques 'Dog Cafés' ou terrasses spéciales dans des quartiers comme Daikanyama/Odaiba.
+ui	In Wien gilt in allen öffentlichen Verkehrsmitteln ausnahmslos Leinen- UND Maulkorbpflicht (oder geschlossene Transportbox).	À Vienne, laisse ET muselière (ou caisse de transport fermée) sont obligatoires sans exception dans tous les transports en commun.
+ui	In Wäldern zur Brut- und Setzzeit (Frühjahr/Sommer) regionale Leinenpflicht beachten.	En forêt, respecter l'obligation régionale de laisse durant la période de nidification et de mise bas (printemps/été).
+ui	In Zwischenablage kopieren	Copier dans le presse-papiers
+ui	In deinem Bezirk / Ort	Dans votre quartier / commune
+ui	Inkl. OP-/Krankenversicherung	Assurance chirurgie / santé incluse
+ui	Innenstadt-Single	Célibataire en centre-ville
+ui	Innenstadt-Wohnung	Appartement en centre-ville
+ui	Innenstadt-Wohnung mit Aufzug, ruhige Menschen, Tierschutz-Adoptanten	Appartement en centre-ville avec ascenseur, personnes calmes, adoptants de refuge
+ui	Innenstadt-Wohnung, ruhige Familien, Oldies mit Sprintmöglichkeit	Appartement en centre-ville, familles calmes, seniors avec zone de sprint
+ui	Innerhalb 15-60 Min: Schwäche, Taumeln, Zittern, Krämpfe, Koma.	Sous 15-60 min : faiblesse, titubement, tremblements, convulsions, coma.
+ui	Italien (inkl. Südtirol & Strände)	Italie (y compris Tyrol du Sud & plages)
+ui	Ja, ein alter Hund kann noch lernen -- aber tief eingeschliffene Verhaltensmuster umzubauen ist ungleich schwerer als bei Welpen.	Oui, un vieux chien peut encore apprendre -- mais modifier des schémas comportementaux ancrés depuis des années est bien plus difficile que chez un chiot.
+ui	Jack Russell Terrier	Jack Russell Terrier
+ui	Jack Russell Terrier & Foxterrier	Jack Russell Terrier & Fox-terrier
+ui	Jacke anziehen, Schlüssel nehmen, sofort wieder hinsetzen - Reiz entkoppeln!	Mettre la veste, prendre les clés, se rasseoir aussitôt - désensibiliser le déclencheur !
+ui	Jagd-/Hüteversuche sofort freundlich umlenken - niemals unkontrolliert hinterherrennen lassen.	Rediriger gentiment toute tentative de chasse/troupeau dès le début - ne jamais laisser poursuivre sans contrôle.
+ui	Jagdhunde (Hunting Dogs)	Chiens de chasse
+ui	Jagdtrieb & Leinenpöbeln	Instinct de chasse & réactivité en laisse
+ui	Jagdtrieb & Rückruf-Versagen	Instinct de chasse & échec du rappel
+ui	Jagdverhalten ist genetisch fest verankert (besonders bei Windhunden, Terriern, Jagd- und Schlittenhunden) und schüttet beim Hetzen massive Glückshormone aus.	Le comportement de prédation est ancré génétiquement (surtout chez lévriers, terriers, chiens de chasse et de traîneau) et libère d'énormes doses d'hormones du plaisir lors de la poursuite.
+ui	Japan	Japon
+ui	Japan verlangt 180 Tage Wartezeit nach Blut-Titertest und schließt Hunde aus fast allen Restaurants, Geschäften und normalen Zügen aus.	Le Japon impose 180 jours d'attente après titrage sanguin et exclut les chiens de presque tous les restaurants, commerces et trains ordinaires.
+ui	Japanisch	Japonais
+ui	Japanische Urtyp-Rassen (Akita, Shiba) sind extrem loyal, aber sehr eigenständig, stolz und oft unverträglich mit fremden Hunden -- nichts für 'Will-to-Please'-Erwartungen.	Les races japonaises primitives (Akita, Shiba) sont extrêmement loyales, mais très indépendantes, fières et souvent intolérantes envers les chiens inconnus -- rien à voir avec un chien docile.
+ui	Jetzt scannen	Scanner maintenant
+ui	Junghund (4-12 Mo)	Jeune chien (4-12 mois)
+ui	Kalender für Hundsi-Verleih (Partner, Oma & Verwandte)	Calendrier de garde Hundsi (conjoint, mamie & proches)
+ui	Kangal, Pyrenäenberghund, Maremmano, Kuvasz, Leonberger (historisch)	Kangal, Chien de montagne des Pyrénées, Maremme, Kuvasz, Leonberg (historique)
+ui	Katarakt, Patellaluxation; sehr robuste Kleinrasse	Cataracte, luxation de la rotule ; petite race très robuste
+ui	Katze(n) vorhanden	Chat(s) présent(s)
+ui	Katzen-Fluchtwege nach oben (Kratzbaum) + Kindergitter als hundefreie Katzenzone.	Voies de repli en hauteur pour le chat (arbre à chat) + barrière bébé pour créer une zone interdite au chien.
+ui	Katzenhaft unabhängig, sehr sauber, ruhig im Haus, eigenwillig	Indépendant comme un chat, très propre, calme à la maison, volontaire
+ui	Katzenverträglich	Compatible avec les chats
+ui	Kein API-Key gefunden - bitte BYOK eingeben oder Env-Key setzen.	Aucune clé API trouvée - veuillez saisir une clé BYOK ou définir une clé d'environnement.
+ui	Kein EU-Heimtierausweis, kein Chip, keine altersgerechte Erstimpfung	Pas de passeport européen, pas de puce, pas de primo-vaccination adaptée à l'âge
+ui	Kein Schönreden: Ein unverträglicher Hund gehört NICHT in Hundezonen! Konsequenter gut sitzender Draht-/Baskerville-Maulkorb (positiv auftrainiert), vorausschauendes Ausweichen und professionelles Einzeltraining. Halter kleiner Hunde: Abstand halten, niemals 'Hallo sagen' zulassen.	Sans détour : un chien réactif avec ses congénères N'A PAS sa place dans les parcs canins ! Muselière filaire/Baskerville bien ajustée (apprise positivement), évitement anticipé et cours individuels professionnels. Maîtres de petits chiens : gardez vos distances, ne laissez jamais 'dire bonjour'.
+ui	Keine (sofort ab Vertragsbeginn)	Aucun (immédiat dès le début du contrat)
+ui	Keine Treppen, keine Sprünge von Sofa/Auto (Rampen nutzen!), schlank halten. Bei Lähmungserscheinungen sofort in Überweisungspraxis/Tierspital (CT/MRT).	Pas d'escaliers ni de sauts de canapé/voiture (utiliser des rampes !), garder mince. En cas de paralysie, filez en clinique spécialisée/hôpital vétérinaire (scanner/IRM).
+ui	Keyboard Shortcuts	Raccourcis clavier
+ui	Keyboard Shortcuts...	Raccourcis clavier...
+ui	Kind-Hund- & Katze-Hund-Management	Gestion enfant-chien & chat-chien
+ui	Kinder im Haushalt	Enfants dans le foyer
+ui	Kinderfreundlich	Aime les enfants
+ui	Klassisch (2-Silber)	Classique (2 syllabes)
+ui	Klassisch / Bodenständig	Classique / Terre-à-terre
+ui	Klassischer Wiener Bub-Name, perfekt für Dackel & Mischlinge	Prénom viennois classique pour mâle, parfait pour Teckels & croisés
+ui	Klein	Petit
+ui	Klein (4-10 kg)	Petit (4-10 kg)
+ui	Kleine Hunde werden oft 14-17 Jahre alt (Senior ab ~9-10 J.), Riesenrassen wie Berner/Leonberger schon ab 6-7 Jahren.	Les petits chiens vivent souvent 14-17 ans (senior dès ~9-10 ans), les races géantes comme le Bouvier bernois ou le Leonberg dès 6-7 ans.
+ui	Kleine Rassen (<10 kg): Senior ab ca. 9-10 Jahren.	Petites races (<10 kg) : senior dès env. 9-10 ans.
+ui	Kleine weiße Begleithunde (Bichon, Malteser, Westie) passen wunderbar in die Wohnung und reisen leicht mit, brauchen aber regelmäßiges Bürsten und echte Erziehung statt Dauer-Tragen.	Les petits chiens de compagnie blancs (Bichon, Bichon maltais, Westie) s'adaptent merveilleusement à l'appartement et voyagent facilement, mais demandent un brossage régulier et une vraie éducation au lieu d'être toujours portés.
+ui	Kleiner weißer Terrier / Bichon-Typ	Petit terrier blanc / type Bichon
+ui	Kleines Nachtlicht einschalten, wenn Sehkraft nachlässt.	Allumer une petite veilleuse lorsque la vue baisse.
+ui	Kleinschrittig aufbauen, bevor die Pubertät startet.	Construire par toutes petites étapes avant le début de la puberté.
+ui	Klettenhund ('Velcro Dog'), sensibel, sportlich, kurzhaarig ohne Unterwolle	Chien 'Velcro' très attaché, sensible, sportif, poil court sans sous-poil
+ui	Klicke ein Modell zum Auswählen:	Cliquez sur un modèle pour le sélectionner :
+ui	Klinik:	Clinique :
+ui	Knautschiger Falten-Plüschwelpe.	Chiot en peluche tout plissé.
+ui	Kognitive Dysfunktion (Hunde-Demenz)	Dysfonctionnement cognitif (démence canine)
+ui	Kommissar Rex	Inspecteur Rex
+ui	Kong / Schleckmatte / Kauwurzel	Kong / tapis de léchage / racine à mâcher
+ui	Kontrast	Contraste
+ui	Kopf abwenden / Blick abwenden	Détourner la tête / détourner le regard
+ui	Kopfarbeit & Rückruf	Stimulation mentale & rappel
+ui	Kopfschiefhalten, Kratzen am Ohr, braun-schwarzer Belag, süßlicher/übler Geruch.	Tête penchée, grattage d'oreille, dépôt brun-noir, odeur sucrée ou nauséabonde.
+ui	Kopie der Haftpflichtversicherung (oft in Italien/AT verlangt)	Attestation d'assurance responsabilité civile (souvent exigée en Italie/AT)
+ui	Kosten realistisch einplanen: ca. 60-110 EUR pro Einzelstunde; oft reichen 3-5 gezielte Termine plus konsequentes eigenes Üben.	Prévoir un budget réaliste : env. 60-110 EUR par séance individuelle ; 3-5 séances ciblées plus un entraînement personnel régulier suffisent souvent.
+ui	Kosten-Rechner	Calculateur de coûts
+ui	Kosten/Monat	Coût/mois
+ui	Kotbeutel + Reiseapotheke (Zeckenzange, Desinfektion, Kohletabletten, Pfotensalbe)	Sacs à crottes + trousse de voyage (pince à tiques, désinfectant, charbon actif, baume pour coussinets)
+ui	Kotbeutel + Tasche	Sacs à crottes + pochette
+ui	Kranken- & OP-Versicherung	Assurance santé & chirurgie
+ui	Kranken- & OP-Versicherung (Spezialist seit 1890)	Assurance santé & chirurgie (spécialiste depuis 1890)
+ui	Kroatien (Adria / Istrien / Dalmatien)	Croatie (Adriatique / Istrie / Dalmatie)
+ui	Kuba / Westlicher Mittelmeerraum	Cuba / Méditerranée occidentale
+ui	Kurz ins Nebenzimmer, Tür zu, ruhig wieder rein BEVOR der Hund fiept.	Passer brièvement dans la pièce d'à côté, fermer la porte, revenir calmement AVANT que le chien ne pleure.
+ui	Kurzanleitung	Guide rapide
+ui	Kurze Ausflüge: U-Bahn-Eingang beobachten, Kinderwagen, Regenschirm, verschiedene Untergründe.	Courtes sorties : observer une bouche de métro, poussette, parapluie, différents sols.
+ui	Kurze Löserunde -> viel ungestörte Schlafenszeit	Courte sortie pipi -> long temps de sommeil calme
+ui	Kurze Nachtrunde, Rampe/Teppiche gegen Rutschen bereithalten	Courte sortie nocturne, prévoir rampe/tapis antidérapants
+ui	Körperlich zu fordernd / schwer zu halten im Alter	Physiquement trop exigeant / difficile à porter en vieillissant
+ui	Körpersprache	Langage corporel
+ui	LLM & Chat-Einstellungen...	LLM & paramètres du chat...
+ui	LLM & Settings	LLM & Paramètres
+ui	LMU Tierklinik München / FU Berlin Kleintierklinik / Tierspital Zürich (Vetsuisse)	Clinique vétérinaire LMU Munich / Clinique FU Berlin / Hôpital vétérinaire de Zurich (Vetsuisse)
+ui	Labrador Retriever	Labrador Retriever
+ui	Labrador Retriever, Golden Retriever, Deutscher Schäferhund, Border Collie, Leonberger / Neufundländer	Labrador Retriever, Golden Retriever, Berger allemand, Border Collie, Leonberg / Terre-Neuve
+ui	Labrador Retriever, Golden Retriever, Großpudel, Havaneser / Bichon (Therapie)	Labrador Retriever, Golden Retriever, Grand Caniche, Bichon havanais / Bichon frisé (médiation)
+ui	Lade ein Foto von deinem Hund, passe Licht/Wärme/Drehung/Zuschnitt an und speichere es.	Chargez une photo de votre chien, ajustez lumière/chaleur/rotation/recadrage et enregistrez.
+ui	Laden	Charger
+ui	Langes Fell braucht regelmäßiges Bürsten oder praktischen Kurzhaarschnitt	Un pelage long demande un brossage régulier ou une coupe courte pratique
+ui	Langhaarcollie (Foto: Sheltie / Collie-Typ)	Colley à poil long (photo : type Sheltie / Colley)
+ui	Langzeit-Auffrischung laut Herstellerbeipackzettel	Rappel longue durée selon la notice du fabricant
+ui	Lassie	Lassie
+ui	Lassie Tierversicherung (AT / DE)	Assurance animale Lassie (AT / DE)
+ui	Laufende Kosten pro Monat: ~{eur} EUR (Futter, Steuer, Haftpflicht, Rücklage)	Frais mensuels courants : ~{eur} EUR (alimentation, taxe, RC, réserve)
+ui	Lautes Schnorcheln schon in Ruhe, Würgen, blaue Zunge bei Hitze oder Aufregung.	Ronflements forts même au repos, haut-le-cœur, langue bleue par chaleur ou excitation.
+ui	Leben rund um die Uhr selbstständig bei der Herde und verteidigen Schafe gegen Wölfe, Bären und Diebe -- ohne auf menschliche Befehle zu warten.	Vivent jour et nuit de façon autonome avec le troupeau et protègent les moutons contre loups, ours et voleurs -- sans attendre d'ordres humains.
+ui	Lebendiger Teddybär / Löwenjunges mit Plüschfell und blauer Zunge.	Ours en peluche vivant / lionceau au poil duveteux et à la langue bleue.
+ui	Leider kürzere Lebenserwartung (Krebs, HD/ED); hitzeempfindlich	Espérance de vie hélas plus courte (cancers, HD/ED) ; sensible à la chaleur
+ui	Leine UND Maulkorb (oder geschlossene Box)	Laisse ET muselière (ou caisse fermée)
+ui	Leinenaggression (Leash Reactivity / Leinenpöbeln)	Agressivité en laisse (réactivité en laisse)
+ui	Leinenführigkeit: Ziehen bringt den Hund niemals vorwärts (stehen bleiben / Richtungswechsel); lockere Leine wird konsequent belohnt.	Marche en laisse : tirer ne fait jamais avancer le chien (s'arrêter / changer de direction) ; la laisse détendue est systématiquement récompensée.
+ui	Lenken Schaf-, Ziegen- oder Rinderherden über weite Flächen durch Blickkontakt ('Auge'), blitzschnelle Manöver und enge Zusammenarbeit mit dem Schäfer.	Guident troupeaux de moutons, chèvres ou bovins sur de vastes étendues par le regard ('l'œil'), des manœuvres éclair et une coopération étroite avec le berger.
+ui	Leonberger	Leonberg
+ui	Leptospirose (jährlich)	Leptospirose (annuelle)
+ui	Lernfreudiges Training	Éducation joyeuse et motivée
+ui	Letzte ruhige Pipi-Runde vor dem Schlafen (Welpen brauchen 18-20h Schlaf!)	Dernière sortie pipi calme avant le coucher (les chiots ont besoin de 18-20h de sommeil !)
+ui	License: MIT OR Apache-2.0	Licence : MIT OU Apache-2.0
+ui	Lift / Erdgeschoss	Ascenseur / Rez-de-chaussée
+ui	Lockere Leine: Stehenbleiben wenn Zug drauf ist, jeden Blickkontakt und lockeres Laufen belohnen.	Laisse détendue : s'immobiliser dès qu'il y a tension, récompenser chaque regard et chaque pas en laisse lâche.
+ui	Lokal - kein API-Key erforderlich.	Local - aucune clé API requise.
+ui	Lokal / Tierheim	Local / Refuge
+ui	Lokale Haustierarzt-Praxis (Allgemeinmedizin)	Cabinet vétérinaire traitant local (médecine générale)
+ui	Lokale Tipps:	Conseils locaux :
+ui	Loyal, mutig, arbeitswillig, starker Schutz- und Wachtrieb	Loyal, courageux, volontaire au travail, fort instinct de protection et de garde
+ui	Lustiges kurzbeiniges Plüsch-Kissen ('Queen-Hund').	Drôle de coussin en peluche à pattes courtes ('chien de la Reine').
+ui	Lächelnde weiße Schneewolke / flauschiger Kuschelwolf.	Nuage de neige blanc souriant / loup câlin tout duveteux.
+ui	Läufer, Radfahrer, aktive Familien mit viel Zeit	Coureurs, cyclistes, familles actives avec beaucoup de temps
+ui	Läufer/Teppiche auf Glattböden auslegen; Autorampe statt Sprung aus dem Kofferraum.	Poser des tapis antidérapants sur les sols lisses ; rampe auto plutôt que saut du coffre.
+ui	Löschen	Supprimer
+ui	Löst bis heute Schäferhund-Begeisterung aus: ein genialer Arbeitshund, der aber konsequente Führung, Kopfarbeit und viel Bewegung braucht -- kein reiner Couch-Hund.	Suscite encore aujourd'hui l'engouement pour le Berger allemand : un chien de travail génial qui demande toutefois une direction cohérente, du travail mental et beaucoup d'exercice -- pas un pur chien de canapé.
+ui	MDR1-Defekt, CEA, regelmäßig kämmen	Gène MDR1, AOC (CEA), brossage régulier
+ui	MDR1-Defekt, HD/ED, Katarakt	Gène MDR1, HD/ED, cataracte
+ui	MDR1-Gendefekt (Arzneimittel-Überempfindlichkeit)	Défaut génétique MDR1 (hypersensibilité médicamenteuse)
+ui	MDR1-Gendefekt, CEA, Epilepsie	Gène MDR1, AOC (CEA), épilepsie
+ui	MITTEL BIS HOCH	MOYEN À ÉLEVÉ
+ui	MITTEL-HOCH	MOYEN-ÉLEVÉ
+ui	MVD (Herzklappen), Syringomyelie - nur vom geprüften Züchter mit Herzschall!	MVD (valves cardiaques), syringomyélie - uniquement chez un éleveur contrôlé avec échographie cardiaque !
+ui	Macadamianüsse	Noix de macadamia
+ui	Magen-Darm- & Herz-Kreislauf-Symptome wahrscheinlich. Sofort Tierarzt kontaktieren (ggf. Erbrechen auslösen).	Symptômes digestifs & cardiovasculaires probables. Contacter immédiatement le vétérinaire (faire vomir si indiqué).
+ui	Magendrehung (NOTFALL!)	Torsion d'estomac (URGENCE !)
+ui	Magendrehung (Torsio ventriculi)	Torsion d'estomac (Torsio ventriculi)
+ui	Magendrehung, HD, Addison-Krankheit	Torsion d'estomac, dysplasie, maladie d'Addison
+ui	Magyar Vizsla	Braque hongrois (Vizsla)
+ui	Malteser	Bichon maltais
+ui	Management & Lösung: {text}	Gestion & solution : {text}
+ui	Mangelnde Sozialisierung (Deprivationssyndrom bei Vermehrer-/Straßenhunden), Genetik oder traumatische Erlebnisse. WICHTIG: Angst schnappt oft nach vorne -- ein verängstigter Hund in der Ecke beißt aus Selbstschutz!	Manque de socialisation (syndrome de privation chez chiots d'usine/chiens des rues), génétique ou traumatismes. IMPORTANT : la peur mord souvent vers l'avant -- un chien terrorisé acculé mord pour se défendre !
+ui	Marley (Marley & Ich)	Marley (Marley et moi)
+ui	Maulkorb (bequem, hechel-fähig!)	Muselière (confortable, permettant de haleter !)
+ui	Max	Max
+ui	Max Größe:	Taille max :
+ui	Maximale Tool-Runden (6) erreicht.	Nombre maximal de tours d'outils (6) atteint.
+ui	Medizin, Spitäler & Vers.	Médecine, cliniques & ass.
+ui	Medizin, Tierspitäler & Hundeversicherung	Médecine, hôpitaux vétérinaires & assurance canine
+ui	Mehr Hundsi-Werkzeuge (20+ Features für Alltag & Vorbereitung)	Plus d'outils Hundsi (20+ fonctionnalités pour le quotidien & la préparation)
+ui	Mehr Tools (20+)	Plus d'outils (20+)
+ui	Mehrere Kennenlern-Spaziergänge vor Adoption, sehr seriöse Einschätzung (Kinder/Katzen).	Plusieurs promenades de rencontre avant adoption, évaluation très sérieuse (enfants/chats).
+ui	Meist nur leichte Magen-Darm-Reizung. Hund gut beobachten; bei Unsicherheit Tierarzt anrufen.	Le plus souvent légère irritation gastro-intestinale. Bien surveiller le chien ; en cas de doute, appeler le vétérinaire.
+ui	Meldet zuverlässig jeden Besucher - in hellhörigen Mietshäusern Training nötig	Signale fidèlement chaque visiteur - éducation nécessaire en immeuble mal insonorisé
+ui	Merkmal	Critère
+ui	Methodik	Méthodologie
+ui	Methodik: {meth}	Méthodologie : {meth}
+ui	Mexiko	Mexique
+ui	Min. Auslauf/Tag	Min. exercice/jour
+ui	Mind. 3-5 Mio. EUR Deckung; wichtig: Mietsachschäden & Fremdbetreuung (Partner/Oma!) einschließen.	Couverture d'au moins 3-5 millions EUR ; important : inclure les dégâts locatifs & la garde par des tiers (conjoint/mamie !).
+ui	Minzöl in Spuren	Huile essentielle de menthe (traces)
+ui	Missgeschick drinnen? Niemals schimpfen oder Nase hineindrücken! Wortlos aufwischen und Stelle mit Enzymreiniger (kein Ammoniak) entduften.	Accident à l'intérieur ? Ne jamais gronder ni mettre la truffe dedans ! Essuyer sans un mot et désodoriser avec un nettoyant enzymatique (sans ammoniaque).
+ui	Mit Leberwurst positiv trainieren - Pflicht für Öffis & Notfälle	Apprendre positivement avec du pâté - obligatoire pour transports & urgences
+ui	Mit sauberem Wasser spülen, desinfizieren, zwischen den Zehen abpolstern, lockeren Verband + Socke, Tierarzt bei tiefem Schnitt.	Rincer à l'eau claire, désinfecter, rembourrer entre les doigts, pansement lâche + chaussette, vétérinaire si coupure profonde.
+ui	Mittel	Moyen
+ui	Mittel (10-25 kg)	Moyen (10-25 kg)
+ui	Mittel (chronisch, früh abklären)	Moyen (chronique, diagnostiquer tôt)
+ui	Mittel (quälender Juckreiz)	Moyen (démangeaisons pénibles)
+ui	Mittel - Tierarzt anrufen!	Moyen - Appeler le vétérinaire !
+ui	Mittel bis Hoch (Hitzschlag-Gefahr!)	Moyen à élevé (risque de coup de chaleur !)
+ui	Mittel-Hoch (sehr schmerzhaft)	Moyen-élevé (très douloureux)
+ui	Mittelmeerkrankheiten-Test (ab 6-12 Monate sinnvoll): Leishmaniose, Ehrlichiose, Babesiose, Anaplasmose, Herzwurm (Dirofilaria)	Bilan maladies méditerranéennes (pertinent dès 6-12 mois) : leishmaniose, ehrlichiose, babésiose, anaplasmose, dirofilariose (vers du cœur)
+ui	Mittlere Rassen (10-25 kg): Senior ab ca. 8 Jahren.	Races moyennes (10-25 kg) : senior dès env. 8 ans.
+ui	Mobile Tierärzte ermöglichen einen ruhigen Abschied zu Hause in vertrauter Umgebung.	Les vétérinaires à domicile permettent des adieux paisibles à la maison dans un cadre familier.
+ui	Model:	Modèle :
+ui	Moderne Ortsgruppen arbeiten über positive Verstärkung (vorher Probestunde ansehen!).	Les sections locales modernes travaillent en renforcement positif (assister d'abord à un cours d'essai !).
+ui	Modernes städtisches Tierheim für Fund- und Abgabetiere in Wien	Refuge municipal moderne pour animaux trouvés et abandonnés à Vienne
+ui	Monat 4-6 (Grundsignale)	Mois 4-6 (signaux de base)
+ui	Mops (bevorzugt Retromops)	Carlin (de préférence Rétro-Carlin)
+ui	Mops, Französische Bulldogge, Englische Bulldogge	Carlin, Bouledogue français, Bouledogue anglais
+ui	Mutig, loyal, extrem handlich (passt in Flugzeugkabine & Tokio-Tasche)	Courageux, loyal, format ultra-pratique (tient en cabine d'avion & sac de transport)
+ui	Muttertier wird nicht gezeigt oder wirkt apathisch / verängstigt	La mère n'est pas montrée ou paraît apathique / apeurée
+ui	Müssen extrem nervenstark, freundlich und menschenbezogen sein. Assistenzhunde haben gesetzliche Zutrittsrechte (auch in Supermärkten, Öffis und Spitälern) -- niemals im Dienst streicheln oder ablenken!	Doivent être d'un calme olympien, amicaux et proches de l'humain. Les chiens d'assistance ont un droit légal d'accès (même supermarchés, transports et hôpitaux) -- ne jamais caresser ni distraire en service !
+ui	NIEMALS dem Hund einfach etwas gewaltsam wegnehmen oder beim Fressen stören! Kinder konsequent fernhalten. Über Tauschgeschäfte arbeiten (Super-Leckerli anbieten im Tausch gegen Objekt) und im Vorbeigehen Leckerlis in den Napf fallen lassen -> Nähe bedeutet Gewinn statt Verlust.	NE JAMAIS arracher brutalement quoi que ce soit au chien ni le déranger pendant qu'il mange ! Tenir les enfants à distance. Travailler par troc (proposer une super friandise contre l'objet) et laisser tomber des friandises dans la gamelle en passant -> la proximité devient gain plutôt que perte.
+ui	NOTFALL! Sofort in die Tierklinik fahren, auf dem Weg anrufen!	URGENCE ! Partir aussitôt en clinique vétérinaire, appeler en chemin !
+ui	Nach dem Fressen mind. 60-90 Min Ruhe! 2-3 kleinere Mahlzeiten statt 1 Riesenportion. Bei Symptomen SOFORT ins nächste 24/7-Tierspital fahren!	Au moins 60-90 min de repos après le repas ! 2-3 petits repas au lieu d'une portion géante. Dès les symptômes, filer IMMÉDIATEMENT à la clinique 24h/24 la plus proche !
+ui	Nach großen Kinofilmen und TV-Serien explodieren oft die Welpenkäufe genau dieser Rasse -- und Monate später landen überforderte Junghunde im Tierheim. Lass dich inspirieren, aber wähle deine Rasse immer nach deinem echten Alltag!	Après de grands films et séries TV, les achats de chiots de cette race explosent -- et des mois plus tard, de jeunes chiens ingérables finissent au refuge. Laissez-vous inspirer, mais choisissez toujours votre race selon votre vrai quotidien !
+ui	Nach guter Auslastung + Schleckmatte; mit Kamera prüfen ob der Hund schläft.	Après une bonne dépense + tapis de léchage ; vérifier à la caméra si le chien dort.
+ui	Nach jedem Aufwachen, Fressen und Spielen sofort ruhig zur selben Pipi-Stelle tragen.	Après chaque réveil, repas et jeu, porter aussitôt calmement au même endroit pipi.
+ui	Nach jedem Sommerspaziergang Pfotenzwischenräume & Ohren kontrollieren, Pfotenfell kurz halten. Bei Verdacht SOFORT zum Tierarzt (nicht mit Pinzette abreißen - Rest wandert weiter!).	Après chaque promenade estivale, inspecter espaces interdigités & oreilles, tondre court les poils des pattes. En cas de doute, filez CHEZ LE VÉTÉRINAIRE (ne pas casser à la pince - le reste continue de migrer !).
+ui	Nach jedem großen Kino-Erfolg ('101 Dalmatiner', 'Lassie', 'Kommissar Rex') stiegen die Welpenkäufe dieser Rassen sprunghaft an -- und Monate später füllten sich die Tierheime mit überforderten Junghunden. Serien wie 'Benji' und 'Boomer' zeigten dagegen, wie großartig Tierheim-Mischlinge sind!	Après chaque succès cinéma ('Les 101 Dalmatiens', 'Lassie', 'Inspecteur Rex'), les ventes de chiots de ces races ont explosé -- et des mois plus tard, les refuges se remplissaient de jeunes chiens dépassant leurs maîtres. Des séries comme 'Benji' et 'Boomer' ont montré au contraire combien les croisés de refuge sont formidables !
+ui	Nachts Welpen in offener Box/Körbchen neben dem Bett schlafen lassen -- du hörst sofort, wenn er unruhig wird.	La nuit, faire dormir le chiot dans une caisse ouverte ou un panier près du lit -- vous l'entendez aussitôt s'il s'agite.
+ui	Name positiv verknüpfen: Name sagen -> Blickkontakt -> Keks.	Associer positivement le prénom : dire le prénom -> regard -> biscuit.
+ui	Name:	Nom :
+ui	Namen-Finder	Générateur de noms
+ui	Nase ins Malheur drücken (zerstört Vertrauen!), 1-Stunden-Spaziergänge mit einem 10-Wochen-Welpen (Regel: ca. 5 Min pro Lebensmonat am Stück).	Mettre la truffe dans le dégât (détruit la confiance !), balades d'1 heure avec un chiot de 10 semaines (règle : env. 5 min par mois d'âge d'affilée).
+ui	Nasen- und Beutetrieb sind extrem ausgeprägt! Dummytraining, Fährtenarbeit und Mantrailing sind perfekte Ersatzjobs für nicht-jagende Halter.	Instinct de flair et de prédation très marqués ! Dummy, pistage et mantrailing sont d'excellents métiers de substitution pour maîtres non chasseurs.
+ui	Neigung zu Übergewicht, Ohrenentzündungen, Bandscheiben	Tendance au surpoids, otites, hernies discales
+ui	Neu: Tagebuch-Eintrag	Nouveau : entrée de journal
+ui	Neu: Verleih-Termin	Nouveau : créneau de garde
+ui	Neue Impfung eintragen	Ajouter un vaccin
+ui	Neuer Tagebuch-Eintrag	Nouvelle entrée de journal
+ui	Neufundland / UK	Terre-Neuve / Royaume-Uni
+ui	Nicht für Innenstadt-Wohnungen mit Treppen oder heiße Dachgeschosse	Inadapté aux appartements en centre-ville avec escaliers ou combles surchauffés
+ui	Nicht ganz: {expl}	Pas tout à fait : {expl}
+ui	Nicht ideal für trubelige Haushalte mit Kindern	Peu adapté aux foyers agités avec enfants
+ui	Nicht selbst Erbrechen auslösen ohne Tierarzt-Anweisung! Giftrest/Verpackung einpacken und sofort in die Klinik.	Ne pas faire vomir soi-même sans consigne vétérinaire ! Emporter le reste du toxique/emballage et aller aussitôt en clinique.
+ui	Nie im parkenden Auto lassen! Bei Taumeln/dunkelroten Schleimhäuten: Hund in Schatten, mit kühlem (nicht eiskaltem!) Wasser an Pfoten & Bauch kühlen, sofort Tierarzt.	Ne jamais laisser dans une voiture garée ! En cas de titubement/muqueuses rouge sombre : mettre à l'ombre, rafraîchir pattes et ventre à l'eau fraîche (pas glacée !), vétérinaire immédiat.
+ui	Niederösterreich / Bundesländer (AT)	Basse-Autriche / Länder (AT)
+ui	Niedlicher Plüschfuchs ('Hachiko' / 'Doge'-Meme).	Adorable renard en peluche ('Hachiko' / mème 'Doge').
+ui	Noch kein Foto geöffnet. Klicke oben auf 'Foto öffnen...'.	Aucune photo ouverte. Cliquez ci-dessus sur 'Ouvrir une photo...'.
+ui	Nordisch	Nordique
+ui	Nordische Schlittenhunde (Husky, Malamute, Samojede) sind geborene Langstreckenläufer mit starkem Freiheitsdrang -- für Stadtwohnungen ohne enormen Sport-Einsatz völlig ungeeignet.	Les chiens de traîneau nordiques (Husky, Malamute, Samoyède) sont nés coureurs de fond avec un fort besoin de liberté -- totalement inadaptés aux appartements en ville sans engagement sportif majeur.
+ui	Normal	Normal
+ui	Normales hündisches Sicherungsverhalten, oft verstärkt durch Konkurrenz im Wurf, Straßenerfahrung oder falsche 'Ich bin der Chef und nehme dir alles weg'-Übungen.	Comportement canin normal de sécurisation, souvent renforcé par la compétition dans la portée, la vie de rue ou de mauvais exercices du style 'C'est moi le chef, je te prends tout'.
+ui	Notdienst, stationäre Aufnahme, Chirurgie, Bildgebung (Röntgen/Ultraschall/CT)	Service d'urgence, hospitalisation, chirurgie, imagerie (radio/échographie/scanner)
+ui	Notfall-Kontakt:	Contact d'urgence :
+ui	Notfall: {text}	Urgence : {text}
+ui	Notfälle & Überweisungen auf Maximalversorger-Niveau in DE/CH.	Urgences & cas référés au plus haut niveau médical en DE/CH.
+ui	Notiz:	Note :
+ui	Nur Leine	Laisse uniquement
+ui	Nur Welpen von HD/ED-geröntgten Eltern (ÖKV/VDH) kaufen! Welpen im 1. Jahr keine Treppen/hohen Sprünge zumuten, schlank halten, Physiotherapie/Hydrotherapie nutzen.	Acheter uniquement des chiots de parents radiographiés HD/ED (FCI/SCC/ÖKV/VDH) ! Pas d'escaliers ni grands sauts la 1re année, garder mince, utiliser kiné/hydrothérapie.
+ui	NÖ Hundehaltegesetz (2023-2025)	Loi de Basse-Autriche sur la détention canine (2023-2025)
+ui	Nächste fällig:	Prochain rappel :
+ui	Nächtliche Unruhe, Starren gegen Wände oder Vergessen der Stubenreinheit können Anzeichen von CCD sein.	Agitation nocturne, regard fixe contre les murs ou oubli de la propreté peuvent indiquer un CCD.
+ui	OFFLINE	HORS LIGNE
+ui	ONLINE ({count} Modelle)	EN LIGNE ({count} modèles)
+ui	OP-Kosten-Versicherung	Assurance frais chirurgicaux
+ui	OP-Schutz & Vollversicherung	Protection chirurgie & couverture complète
+ui	Obelix' winziger, treuer Begleiter, der in Tränen ausbricht, sobald ein Baum gefällt wird -- vermutlich der erste Umweltaktivist unter den Comic-Hunden.	Le minuscule et fidèle compagnon d'Obélix, qui fond en larmes dès qu'on abat un arbre -- sans doute le premier militant écologiste parmi les chiens de BD.
+ui	Obligatorische Registrierung in AMICUS; strenge kantonale Rasseverbote (z.B. Zürich, Genf, Wallis, Freiburg).	Enregistrement obligatoire dans AMICUS ; interdictions cantonales strictes de races (ex. Zurich, Genève, Valais, Fribourg).
+ui	Offene Fontanelle, Patellaluxation, Zahnprobleme, Unterkühlung	Fontanelle ouverte, luxation de la rotule, problèmes dentaires, hypothermie
+ui	Offizielle Liste auf tierschutzqualifiziert.at - beste Empfehlung in Österreich.	Liste officielle sur tierschutzqualifiziert.at - meilleure recommandation en Autriche.
+ui	Ohne Konsequenz und Ruhelernen schnell überdreht und territorial	Sans cohérence ni apprentissage du calme, vite surexcité et territorial
+ui	Ohren nach dem Schwimmen sanft trocknen. Keine Wattestäbchen verwenden! Tierarzt prüft Trommelfell vor Ohrentropfen.	Sécher doucement les oreilles après la baignade. Ne jamais utiliser de coton-tige ! Le vétérinaire vérifie le tympan avant les gouttes.
+ui	Ohrenentzündung (Otitis externa)	Otite externe
+ui	Ohrenentzündungen (lange Schlappohren!), PRA, Nierenerkrankung	Otites (longues oreilles tombantes !), APR, maladie rénale
+ui	Optik-Täuschung: {text}	Trompe-l'œil : {text}
+ui	Optional / Pension	Facultatif / Pension
+ui	Ort:	Lieu :
+ui	Orte: {city} | Verband: {assoc}	Villes : {city} | Fédération : {assoc}
+ui	Osteosarkom-Vorsorge, dünne Haut, Kälteempfindlichkeit	Dépistage ostéosarcome, peau fine, sensibilité au froid
+ui	PFLICHT (UK & Irland): ISO-Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt) UND tierärztlich dokumentierte Bandwurm-Behandlung (Echinococcus / Praziquantel) 24-120 Stunden (1-5 Tage) VOR Einreise! Für Irland & Nordirland reicht der EU-Heimtierausweis; für Großbritannien zusätzlich GB-Gesundheitszeugnis (AHC) beachten. STRIKTE RASSEVERBOTE: In ganz UK (England, Wales, Schottland, Nordirland) UND Irland herrscht ein TOTALVERBOT für den gefährlichen XL Bully ('Bully XXL'), zudem in UK für Pit Bull Terrier, Japanese Tosa, Dogo Argentino & Fila Brasileiro (Einreise führt zu Beschlagnahme!). In Irland zusätzlich Maulkorb-/Kurzleinenpflicht für 11 'Restricted Breeds'.	OBLIGATOIRE (UK & Irlande) : puce ISO, vaccin antirabique valide (min. 21 jours) ET traitement vermifuge documenté par vétérinaire (échinocoque / Praziquantel) 24-120 heures (1-5 jours) AVANT l'entrée ! Pour l'Irlande & l'Irlande du Nord, le passeport européen suffit ; pour la Grande-Bretagne, prévoir en plus le certificat sanitaire GB (AHC). INTERDICTIONS STRICTES DE RACES : dans tout le Royaume-Uni (Angleterre, Pays de Galles, Écosse, Irlande du Nord) ET en Irlande règne une INTERDICTION TOTALE du dangereux XL Bully ('Bully XXL'), ainsi qu'au UK pour Pit Bull Terrier, Japanese Tosa, Dogo Argentino & Fila Brasileiro (l'entrée entraîne la saisie !). En Irlande, muselière et laisse courte obligatoires pour 11 'Restricted Breeds'.
+ui	PRA, Patellaluxation; regelmäßiges Scheren nötig	APR, luxation de la rotule ; tonte régulière nécessaire
+ui	PRA-DNA, Patellaluxation, HD (Großpudel), Katarakt	ADN-APR, luxation de la rotule, HD (Grand Caniche), cataracte
+ui	Passend für Shiba Inu oder ruhige Begleiter	Adapté au Shiba Inu ou aux compagnons calmes
+ui	Patellaluxation, Linsenluxation	Luxation de la rotule, luxation du cristallin
+ui	Patellaluxation, Tränenstein, regelmäßige Fellpflege nötig	Luxation de la rotule, taches de larmes, entretien régulier du poil requis
+ui	Perfekt für Senioren-Begleiter oder Dackel	Parfait pour un compagnon senior ou un Teckel
+ui	Perfekt für Stadt-Check und ruhige ältere Begleithunde.	Parfait pour la vie citadine et les chiens âgés calmes.
+ui	Personen-, Sach- und Vermögensschäden (mind. 3-10 Mio. EUR wählen!), inkl. Mietsachschäden & Fremdbetreuung.	Dommages corporels, matériels et immatériels (choisir au moins 3-10 M EUR !), incluant dégâts locatifs & garde par tiers.
+ui	Pflegeaufwand beim Fell; braucht klare, sanfte Führung	Entretien du pelage exigeant ; demande un cadre clair et doux
+ui	Pflicht-Core	Essentiel obligatoire
+ui	Pflicht-Gesundheitsuntersuchungen je Rasse (HD/ED, Augen PRA, Herz, DNA), Wurfabnahme durch Zuchtwart	Examens de santé obligatoires selon la race (HD/ED, yeux APR, cœur, ADN), contrôle de portée par conseiller d'élevage
+ui	Pfotenverletzung / Schnitt	Blessure au coussinet / coupure
+ui	Phototool für Hundsiphotos	Studio photo pour photos de chien
+ui	Pipi-Wiese -> 10 Min Umwelttraining / Sozialisierung -> Schlafen	Herbe à pipi -> 10 min éveil environnemental / socialisation -> dodo
+ui	Pipi-Wiese -> Mittagessen -> Kauartikel -> 2-3 Std Mittagsruhe	Herbe à pipi -> déjeuner -> friandise à mâcher -> 2-3h sieste de midi
+ui	Pipi-Wiese -> kurzes Rückrufspiel -> Abendessen -> Kuscheln	Herbe à pipi -> petit jeu de rappel -> dîner -> câlins
+ui	Plane Betreuungszeiten und generiere mit einem Klick einen Übergabe-Steckbrief.	Planifiez les périodes de garde et générez en un clic une fiche de transmission.
+ui	Plötzliches heftiges Kopfschütteln nach Wiesenlauf, Niesen mit Nasenbluten, geschwollene/beleckte Stelle zwischen den Zehen, zugekniffenes Auge.	Secouement brutal de la tête après une prairie, éternuements avec saignement de nez, zone gonflée/léchée entre les doigts, œil plissé.
+ui	Polaroid-Rahmen	Cadre Polaroid
+ui	Polizei-, Zoll- & Diensthunde (Police & Detection)	Chiens de police, douanes & d'intervention
+ui	Port 1234 nicht aktiv ({err})	Port 1234 inactif ({err})
+ui	Positiv / Marker- & Clickertraining (R+ / Force-Free): Belohnt erwünschtes Verhalten präzise, baut Vertrauen auf, wissenschaftlich erste Wahl besonders bei Angst & Aggression.	Positif / éducation au marqueur & clicker (R+ / sans violence) : récompense précisément le comportement souhaité, bâtit la confiance, premier choix scientifique surtout en cas de peur et d'agressivité.
+ui	Potenziell tödliche Dosis! Keine Zeit verlieren, sofort Tierklinik anrufen und losfahren!	Dose potentiellement mortelle ! Ne perdez pas de temps, appelez aussitôt la clinique vétérinaire et partez !
+ui	Praxen, Überweisung & Tierspitäler	Cabinets, référé & hôpitaux vétérinaires
+ui	Praxis	Cabinet
+ui	Presets:	Préréglages :
+ui	Probleme (Angst & Aggression)	Troubles (Peur & Agressivité)
+ui	Project Files & Docs (Skills)...	Fichiers projet & Docs (Compétences)...
+ui	PuppyCraft Handbuch, Docs & Bundled Skills	Manuel PuppyCraft, Docs & Compétences intégrées
+ui	PuppyCraft bringt einen vollständigen stdio MCP-Server mit (Tools + Bundled Skills als MCP Resources). In Antigravity / Claude / Cursor ist kein separater API-Key nötig:	PuppyCraft embarque un serveur MCP stdio complet (outils + compétences intégrées comme ressources MCP). Dans Antigravity / Claude / Cursor, aucune clé API séparée n'est requise :
+ui	PuppyCraft v{ver}	PuppyCraft v{ver}
+ui	Pure-Rust ArtCraft Workstation für Hundeberatung, Enzyklopädie, Erziehung, Recht, Reisen, Hundsi-Tagebuch, Verleih-Kalender & Phototool.	Station ArtCraft purement Rust pour conseil canin, encyclopédie, éducation, droit, voyages, journal Hundsi, calendrier de garde & studio photo.
+ui	Qualifikation prüfen: In Österreich 'Tierschutzqualifizierte Hundetrainerin' (Messerli-Institut), in Deutschland §11-Erlaubnis + zertifizierte Verbände (IBH, Trainieren statt Dominieren, BHV).	Vérifier les qualifications : en Autriche 'Tierschutzqualifizierte Hundetrainerin' (Institut Messerli), en Allemagne agrément §11 + fédérations certifiées (IBH, Trainieren statt Dominieren, BHV).
+ui	Qualität vor Quantität: Umweltreize positiv kennenlernen, sanftes Maulspiel lernen.	Qualité avant quantité : découvrir les stimuli positivement, apprendre l'inhibition de la morsure.
+ui	Quartalsweise	Trimestriel
+ui	Quit	Quitter
+ui	Rasse A	Race A
+ui	Rasse B	Race B
+ui	Rasse-Vergleich (A vs. B)	Comparateur de races (A vs B)
+ui	Rasse-in-Not Vereine (z.B. Retriever in Not, Greyhound/Galgo-Hilfe)	Associations de sauvetage par race (ex. Retriever in Not, aide Lévriers/Galgos)
+ui	Rassen: {breeds}	Races : {breeds}
+ui	Realistische Zielsetzung: Management (Maulkorb, Distanz, Sichtschutz, feste Routinen) löst oft 70% des Alltagsrisikos sofort.	Objectifs réalistes : la gestion (muselière, distance, brise-vue, routines fixes) résout souvent 70 % des risques quotidiens immédiatement.
+ui	Realität: {text}	Réalité : {text}
+ui	Realitäts-Check: {text}	Retour à la réalité : {text}
+ui	Recht & Impfungen	Droit & Vaccins
+ui	Rechtliches & Gesetze	Droit & Lois
+ui	Rechtliches (AT/DE/CH) & Impfungen	Législation (AT/DE/CH) & Vaccins
+ui	Rechtzeitig mit dem Haustierarzt über Palliativplan und Notfall-Telefonnummer sprechen.	Parler à temps avec le vétérinaire traitant d'un plan palliatif et du numéro d'urgence.
+ui	Regelmäßiger Herz-Check	Contrôle cardiaque régulier
+ui	Region: {region} | Fokus: {focus}	Région : {region} | Priorité : {focus}
+ui	Region: {region} | Schwerpunkte: {spec}	Région : {region} | Spécialités : {spec}
+ui	Region: {region} | Verband: {assoc}	Région : {region} | Fédération : {assoc}
+ui	Reise-Packliste für den Hund	Check-list bagages de voyage pour le chien
+ui	Reisen (Wien / Tokio)	Voyages (Vienne / Tokyo)
+ui	Reisen mit Hund	Voyager avec un chien
+ui	Reisen mit Hund (Wien vs. Tokio & Europa)	Voyager avec un chien (Vienne vs Tokyo & Europe)
+ui	Reisen mit Kleinhund	Voyages avec petit chien
+ui	Reset Layout	Réinitialiser la disposition
+ui	Reset Zoom 100% (Ctrl+0)	Réinitialiser zoom 100 % (Ctrl+0)
+ui	Ressourcenverteidigung (Futter, Knochen, Sofa, Mensch)	Protection de ressources (nourriture, os, canapé, humain)
+ui	Restaurants & Geschäfte:	Restaurants & commerces :
+ui	Retry	Réessayer
+ui	Retteten im eisigen Schneesturm von 1925 die Stadt Nome in Alaska vor einer Diphtherie-Epidemie, indem sie das lebensrettende Serum über 1.085 km transportierten (Togo lief die gefährlichste Langstrecke, Balto die Schlussetappe).	Ont sauvé en 1925 la ville de Nome en Alaska d'une épidémie de diphtérie dans une tempête glaciale, transportant le sérum vital sur 1 085 km (Togo a couru l'étape longue la plus périlleuse, Balto l'étape finale).
+ui	Rettungs-, Lawinen- & Wasserrettungshunde (Search & Rescue)	Chiens de sauvetage, d'avalanche & sauvetage aquatique
+ui	Rettungshunde, Tierheime & Auslandstierschutz	Chiens de sauvetage, refuges & sauvetage à l'étranger
+ui	Rettungshundestaffeln (z.B. ÖRHB, Rotes Kreuz, BRH) nehmen motivierte Privathunde mit geeignetem Wesen auf -- ein wunderbares, sinnstiftendes Hobby!	Les équipes cynophiles de sauvetage (ex. ÖRHB, Croix-Rouge, BRH) accueillent des chiens de famille motivés au caractère adapté -- un hobby magnifique et utile !
+ui	Rex war ein top ausgebildeter Filmhund aus der Tiertrainer-Schule -- echte Polizeihunde und Schäferhunde verlangen tägliche Auslastung und klare Regeln.	Rex était un chien de cinéma hautement dressé issu d'une école spécialisée -- les vrais chiens de police et Bergers allemands demandent une activité quotidienne et des règles claires.
+ui	Rhodesian Ridgeback	Rhodesian Ridgeback
+ui	Richtig! {expl}	Exact ! {expl}
+ui	Richtwert ca. {kcal} kcal/Tag (~{dry} g Trockenfutter ODER ~{barf} g Frischfutter/BARF). Leckerlis abziehen!	Repère d'env. {kcal} kcal/jour (~{dry} g de croquettes OU ~{barf} g de ration fraîche/BARF). Déduire les friandises !
+ui	Riese	Géant
+ui	Riesenrassen wie Bernhardiner, Leonberger & Berner Sennenhund sabbern kräftig, kosten ein Vermögen bei Futter/Tierarzt und haben leider oft nur 7-9 Jahre Lebenserwartung.	Les races géantes comme Saint-Bernard, Leonberg & Bouvier bernois bavent abondamment, coûtent une fortune en nourriture/vétérinaire et n'ont hélas souvent que 7-9 ans d'espérance de vie.
+ui	Riesenvorteil: Pflegestelle kennt Alltag, Stubenreinheit, Alleinbleiben und Katzenverträglichkeit!	Énorme avantage : la famille d'accueil connaît le quotidien, la propreté, la solitude et la compatibilité avec les chats !
+ui	Rin Tin Tin	Rintintin
+ui	Robust durch genetische Vielfalt; vorherigen Tierarztcheck einsehen	Robuste grâce à la diversité génétique ; consulter le bilan vétérinaire préalable
+ui	Ruhe üben: Café-Decke mit Kauartikel - Nicht jeder Passant muss den Welpen streicheln!	Apprendre le calme : couverture de café avec friandise à mâcher - tout passant n'a pas à caresser le chiot !
+ui	Ruhig	Calme
+ui	Ruhige Einzelpersonen, Reisende, Stadtwohnung ohne kleine Kinder	Personnes seules calmes, voyageurs, appartement en ville sans jeunes enfants
+ui	Ruhige Haushalte (nur mit nachgewiesener Nasenlänge/Freiatmung)	Foyers calmes (uniquement issus d'élevages prouvant longueur de museau/respiration libre)
+ui	Ruhige Nachbarn nötig	Voisins tolérants nécessaires
+ui	Ruhige, bellarme Rasse	Race calme, peu aboyeuse
+ui	Ruhiger Schlafplatz / Körbchen	Lieu de couchage calme / panier
+ui	Ruhiger Tierheim-Mischling (Adult)	Croisé calme de refuge (adulte)
+ui	Rute hoch & steif + schnelles kleines Wedeln	Queue haute et raide + petit battement rapide
+ui	Rutschfeste Teppichläufer auf Parkett/Fliesen auslegen.	Poser des tapis antidérapants sur parquet/carrelage.
+ui	Räumliche Trennung am Anfang schützt alle Beteiligten.	Une séparation spatiale au début protège tous les participants.
+ui	Rückruf ('Hier!' / Pfeife): Das wichtigste Kommando überhaupt -- Lebensversicherung im Notfall. Immer hochwertig belohnen, niemals zum Schimpfen oder sofortigen Anleinen rufen.	Rappel ('Ici !' / sifflet) : la commande la plus importante de toutes -- assurance-vie en cas d'urgence. Toujours récompenser généreusement, ne jamais rappeler pour gronder ou rattacher aussitôt.
+ui	Rückruf-Jackpot: Besonderes Superleckerli (Leberwurst/Käse) NUR für den Rückruf.	Jackpot de rappel : friandise d'exception (pâté/fromage) RÉSERVÉE au rappel.
+ui	SEHR HOCH (Verletzungs- & Tötungsrisiko)	TRÈS ÉLEVÉ (risque de blessure & de mort)
+ui	SEHR HOCH (akutes Nierenversagen!)	TRÈS ÉLEVÉ (insuffisance rénale aiguë !)
+ui	SHP / Tollwut (alle 3 Jahre)	SHP / Rage (tous les 3 ans)
+ui	SHPPiL (16 Wochen)	SHPPiL (16 semaines)
+ui	SHPPiL (8 Wochen)	SHPPiL (8 semaines)
+ui	SHPPiL + Tollwut (12 Wochen)	SHPPiL + Rage (12 semaines)
+ui	SHPPiL + Tollwut (15 Monate)	SHPPiL + Rage (15 mois)
+ui	SKG - Schweizerische Kynologische Gesellschaft	SCS - Société Cynologique Suisse
+ui	SOFORT Tierarzt anrufen (Gewicht des Hundes + Schokoladensorte + Gramm bereithalten)!	Appeler IMMÉDIATEMENT le vétérinaire (préparer poids du chien + type de chocolat + grammes) !
+ui	SOFORT Tierklinik + Packung mitnehmen!	Clinique vétérinaire TOUT DE SUITE + emporter l'emballage !
+ui	SOFORT zum Tierarzt / Notdienst (Erbrechen auslösen innerhalb 2h + Infusion)!	Filez CHEZ LE VÉTÉRINAIRE / aux urgences (faire vomir sous 2h + perfusion) !
+ui	SOFORTIGER NOTFALL - jede Minute zählt für das Gegenmittel!	URGENCE IMMÉDIATE - chaque minute compte pour l'antidote !
+ui	Sachkunde-Quiz	Quiz de compétences
+ui	Samojede	Samoyède
+ui	Samojede & Siberian Husky	Samoyède & Husky sibérien
+ui	Sanft, anhänglich, ruhig, liebt Kuscheln und moderate Spaziergänge	Doux, affectueux, calme, aime les câlins et les balades modérées
+ui	Sanfte Schnüffelspiele halten das Gehirn aktiv ohne die Gelenke zu überlasten.	De doux jeux de flair maintiennent le cerveau actif sans surcharger les articulations.
+ui	Sanfter Mini-Collie, sehr gelehrig, kinder- und katzenlieb	Mini-Colley doux, très docile, aime enfants et chats
+ui	Sanfter Riese, gelassen, familienlieb, beeindruckende Erscheinung	Géant doux, serein, affectueux en famille, allure impressionnante
+ui	Scanne...	Analyse...
+ui	Schliafhansel (Mäusegerste / Grannen)	Épillets (orge des rats / graminées)
+ui	Schlitten- & Zughunde (Sled & Draft Dogs)	Chiens de traîneau & de trait
+ui	Schläft auf dem Dach seiner Hundehütte, tippt Romane auf der Schreibmaschine und bekämpft als 'Fliegerass' den Roten Baron -- der philosophischste Beagle der Welt.	Dort sur le toit de sa niche, tape des romans à la machine et combat le Baron Rouge en 'As de l'aviation' -- le Beagle le plus philosophe du monde.
+ui	Schnarcht, haart überraschend viel, Hitzeempfindlichkeit	Ronfle, mue étonnamment beaucoup, sensibilité à la chaleur
+ui	Schnelle Klinik-Versorgung in Wien/NÖ; vor der Fahrt IMMER kurz telefonisch ankündigen!	Prise en charge clinique rapide à Vienne/Basse-Autriche ; TOUJOURS prévenir brièvement par téléphone avant d'arriver !
+ui	Schokolade / Kakao (Theobromin)	Chocolat / Cacao (théobromine)
+ui	Schokolade g	Chocolat g
+ui	Schokoladen-Notfallrechner (Theobromin)	Calculateur d'urgence chocolat (théobromine)
+ui	Schon 0,1 g/kg verursacht schweren Unterzucker; 0,5 g/kg akutes Leberversagen! Oft in zuckerfreien Kaugummis, Bonbons, Backwaren, Erdnussbutter.	Déjà 0,1 g/kg provoque une hypoglycémie grave ; 0,5 g/kg une insuffisance hépatique aiguë ! Souvent dans chewing-gums sans sucre, bonbons, pâtisseries, beurre de cacahuète.
+ui	Schon eine einzige Tablette kann bei kleinen Hunden Magenbluten und Nieren-/Leberversagen auslösen.	Un seul comprimé peut déclencher chez un petit chien des hémorragies gastriques et une insuffisance rénale/hépatique.
+ui	Schont Halswirbelsäule & Luftröhre im Vergleich zum Halsband	Préserve les cervicales et la trachée par rapport au collier
+ui	Schottland (Shetlandinseln)	Écosse (îles Shetland)
+ui	Schottland / UK	Écosse / Royaume-Uni
+ui	Schreib-Aktion bestätigen: {name}	Confirmer l'action d'écriture : {name}
+ui	Schutz vor Wasserpfützen-/Nager-Bakterien (nur 12 Monate wirksam!)	Protection contre les bactéries des flaques/rongeurs (efficace 12 mois seulement !)
+ui	Schweiz	Suisse
+ui	Schwer zu tragen bei Treppen ohne Lift (Gelenke/Alter)	Difficile à porter dans les escaliers sans ascenseur (articulations/âge)
+ui	Schwere Vergiftung (Herzrhythmusstörungen, Zittern). Unverzüglich Notdienst aufsuchen!	Intoxication grave (troubles du rythme cardiaque, tremblements). Consulter les urgences sans délai !
+ui	Schwere neurologische Vergiftung durch bestimmte Antiparasitika (z.B. Ivermectin, Doramectin) oder Narkosemittel.	Intoxication neurologique grave par certains antiparasitaires (ex. ivermectine, doramectine) ou anesthésiques.
+ui	Schwerpunkte: {spec}	Spécialités : {spec}
+ui	Schwieriger Rückruf, 'Shiba Scream', mag oft keine fremden Hunde	Rappel difficile, 'Shiba Scream', apprécie rarement les chiens inconnus
+ui	Schwäche der Hinterbeine, Zittern, Fieber, Erbrechen.	Faiblesse des pattes arrière, tremblements, fièvre, vomissements.
+ui	Sehr anfängerfreundlich	Très adapté aux débutants
+ui	Sehr gesund und langlebig; Patellaluxation prüfen	Très sain et longue longévité ; vérifier la luxation de la rotule
+ui	Sehr gesund; dünne Haut (Wintermantel nötig!), narkoseempfindlich	Très sain ; peau fine (manteau d'hiver nécessaire !), sensible à l'anesthésie
+ui	Sehr groß (45+ kg)	Très grand (45+ kg)
+ui	Sehr gut für Innenstadt-Wohnung geeignet	Très bien adapté à l'appartement en centre-ville
+ui	Sehr gut rufbar, freundlich und zeitlos	Très facile à appeler, amical et intemporel
+ui	Sehr hundefreundlich	Très accueillant pour les chiens
+ui	Sehr kinderfreundlich und geduldig	Très doux avec les enfants et patient
+ui	Sehr klein (bis 4 kg)	Très petit (jusqu'à 4 kg)
+ui	Sehr stürmisch in den ersten 2 Jahren; frisst auf Spaziergängen alles	Très fougueux les 2 premières années ; avale tout en promenade
+ui	Sehr transparente App-Einreichung per Foto der Tierarztrechnung.	Remboursement très transparent via photo de la facture vétérinaire dans l'appli.
+ui	Sehr zart gebaut - nicht ideal für stürmische Kleinkinder ohne Aufsicht	Ossature très fine - peu adapté aux jeunes enfants turbulents sans surveillance
+ui	Sehr zart/kälteempfindlich für raues Landleben	Très délicat/sensible au froid pour une vie rurale rude
+ui	Sehr zerbrechlich bei 3 Kindern	Très fragile avec 3 enfants
+ui	Senden	Envoyer
+ui	Senior	Senior
+ui	Senior / Oldie	Senior / Vieux chien
+ui	Senioren / Oldies, kleine Stadtwohnung, ruhige Haushalte	Seniors / personnes âgées, petit appartement en ville, foyers calmes
+ui	Seniorenhund-Pflege (für Oldies)	Soins du chien senior (pour les vieux chiens)
+ui	Sensibel und teils bellfreudig bei Aufregung	Sensible et parfois aboyeur en cas d'excitation
+ui	Seriöse Anlaufstelle in Österreich; immer auch den zuständigen Rassezuchtverein kontaktieren.	Interlocuteur sérieux en Autriche ; toujours contacter aussi le club de race compétent.
+ui	Seriöse Verbände, Abrichteplätze & Qualitätskriterien	Fédérations sérieuses, terrains d'entraînement & critères de qualité
+ui	Seriöse Welpenaufzucht	Élevage sérieux de chiots
+ui	Seriöse Zuchtverbände (DACH)	Fédérations d'élevage sérieuses (DACH)
+ui	Seriöse Züchter & Red Flags	Éleveurs sérieux & signaux d'alerte
+ui	Seriöse Züchter zeigen immer Muttertier und Aufzuchtort und fragen kritisch nach deinem Alltag.	Les éleveurs sérieux montrent toujours la mère et le lieu d'élevage et posent des questions exigeantes sur votre quotidien.
+ui	Seriöser Verein mit §11-Erlaubnis (DE) bzw. TRACES-Transportmeldung (EU) - keine Kofferraum-Übergaben	Association sérieuse avec agrément §11 (DE) ou notification TRACES (UE) - jamais de remise dans un coffre de voiture
+ui	Shar-Pei	Shar-Pei
+ui	Shetland Sheepdog (Sheltie)	Berger des Shetland (Sheltie)
+ui	Shiba Inu	Shiba Inu
+ui	Siberian Husky / Schlittenhund (Foto: Samojede / Nordischer Typ)	Husky sibérien / chien de traîneau (photo : type Samoyède / Nordique)
+ui	Siberian Husky, Alaskan Malamute, Samojede, Berner Sennenhund (historischer Karrenhund)	Husky sibérien, Malamute d'Alaska, Samoyède, Bouvier bernois (ancien chien de charrette)
+ui	Sibirien / Russland	Sibérie / Russie
+ui	Sich schütteln nach Begegnung	Se secouer après une rencontre
+ui	Sichere 10-Meter-Schleppleine am Brustgeschirr (niemals am Halsband!), gezieltes Antijagdtraining, Impulskontrolle, 'Super-Rückruf' mit Jackpot-Belohnung und artgerechte Ersatzbeschäftigung (Fährte, Dummyarbeit).	Longe sécurisée de 10 mètres sur harnais (jamais au collier !), entraînement anti-prédation ciblé, contrôle des impulsions, 'super-rappel' avec récompense jackpot et activités de substitution adaptées (pistage, dummy).
+ui	Sicherheitsgeschirr (Panikgeschirr mit 2. Bauchgurt) + doppelte Leine in den ersten 4-8 Wochen Pflicht	Harnais de sécurité (harnais anti-panique à 2e sangle ventrale) + double laisse obligatoires les 4-8 premières semaines
+ui	Sicherheitsgeschirr (Panikgeschirr mit zweitem Bauchgurt!), Rückzugsort bieten, niemals zwingen ('er muss da durch' macht Panik schlimmer). Bei Silvester rechtzeitig Tierarzt wegen echter Angstlöser (z.B. Sileo, Imepitoin) fragen -- kein Acepromazin! Langsame Desensibilisierung mit positivem Trainer.	Harnais de sécurité (anti-panique à deux sangles ventrales !), offrir un refuge, ne jamais forcer ('il faut qu'il s'y fasse' aggrave la panique). Pour le Nouvel An, demander à temps un véritable anxiolytique au vétérinaire (ex. Sileo, imépitoïne) -- pas d'acépromazine ! Désensibilisation lente avec un éducateur positif.
+ui	Sichtjäger: Katze im Freien wird gejagt, im Haus meist akzeptiert	Chasseur à vue : poursuit les chats dehors, généralement acceptés à l'intérieur
+ui	Sitz, Platz & Bleib: Impulskontrolle an Straßen, im Café und bei Besuch.	Assis, couché & pas bouger : contrôle des impulsions près des routes, au café et lors des visites.
+ui	Skandinavien & Natur	Scandinavie & Nature
+ui	Skandinavien (Schweden, Norwegen, Dänemark, Finnland)	Scandinavie (Suède, Norvège, Danemark, Finlande)
+ui	Snoopy (Peanuts)	Snoopy (Peanuts)
+ui	Sofort 3 Stunden allein lassen oder Rückruf rufen, wenn man weiß, dass der Hund nicht kommt (verbrennt das Signal).	Laisser 3 heures seul d'emblée ou appeler au rappel en sachant que le chien ne viendra pas (grille le signal).
+ui	Sofort kurz Pipi-Wiese -> Frühstück -> 10 Min ruhiges Spiel -> Schlafen	Courte sortie herbe à pipi -> petit-déjeuner -> 10 min de jeu calme -> dodo
+ui	Speicherfehler: {err}	Erreur d'enregistrement : {err}
+ui	Spezial: Familie mit Kindern & Katze	Spécial : famille avec enfants & chat
+ui	Sportler / Outdoor	Sportif / Plein air
+ui	Sportlich	Sportif
+ui	Sportliche Familien mit älteren Kindern	Familles sportives avec enfants plus grands
+ui	Sportliche Menschen, Reiterhof / Almöhi	Personnes sportives, centre équestre / vie en montagne
+ui	Sprache / Locale (7 Fleet Locales):	Langue / Locale (7 langues de la flotte) :
+ui	Spüren Drogen, Sprengstoff, Bargeld, Datenträger oder Vermisste auf und unterstützen Einsatzkräfte im Schutzdienst.	Détectent stupéfiants, explosifs, billets, supports de données ou personnes disparues et appuient les forces d'intervention.
+ui	Staatlich geprüftes Gütesiegel (BMSGPK / Vetmeduni)	Label de qualité contrôlé par l'État (BMSGPK / Vetmeduni)
+ui	Stadt & Land (Erdgeschoss/Lift), humorvolle Menschen mit Konsequenz	Ville & campagne (rez-de-chaussée/ascenseur), personnes pleines d'humour et cohérentes
+ui	Stadtbewohner, wenn aus seriöser Freiatmungs-Zucht (besser: Retromops/Boston/Bichon)	Citadins, si issu d'un élevage sérieux à respiration libre (mieux : Rétro-Carlin/Boston/Bichon)
+ui	Standard-Impfschema (WSAVA / StIKo Vet)	Schéma vaccinal standard (WSAVA / StIKo Vet)
+ui	Stark föderal geregelt: Hundesteuer je Kommune, Niedersachsen Hundeführerschein, NRW 20/40-Regel.	Réglementation très fédérale : taxe canine par commune, permis canin en Basse-Saxe, règle 20/40 en Rhénanie-du-Nord-Westphalie.
+ui	Starke Anspannung / Überforderung (oft bei Kinder-Umarmungen)	Forte tension / dépassement (souvent lors de câlins d'enfants)
+ui	Starker Jagd-/Hütetrieb gegenüber Katzen!	Fort instinct de chasse/troupeau envers les chats !
+ui	Starker Nasen- & Jagdtrieb (Freilauf schwierig), lautstarkes Heulen	Fort flair & instinct de chasse (lâcher difficile), hurlements sonores
+ui	Starker Sichtjäger - Freilauf nur in eingezäunten Zonen; oft nicht katzenfest	Grand chasseur à vue - liberté uniquement en zones clôturées ; souvent non fiable avec les chats
+ui	Starkes Haaren	Forte mue
+ui	Stationäre & ambulante Heilbehandlung, OPs, teils inkl. Haftpflicht-Kombination.	Soins médicaux en clinique et ambulatoires, chirurgies, parfois combiné avec responsabilité civile.
+ui	Std. allein/Tag	Heures seul/jour
+ui	Steiermark	Styrie
+ui	Steifes Aufstehen nach Ruhe, 'Hasenhoppeln' beim Laufen, Unlust beim Treppensteigen oder Springen.	Lever raide après le repos, course en 'saut de lapin', réticence à monter les escaliers ou sauter.
+ui	Steifes Fixieren, Bürste, tiefes Knurren, gezieltes Losstürmen auf fremde Hunde (oft gleichgeschlechtlich oder gegen deutlich kleinere Hunde).	Fixation rigide, poil hérissé, grognement sourd, charge ciblée sur des chiens inconnus (souvent de même sexe ou nettement plus petits).
+ui	Steigern nur wenn Stufe 4 völlig entspannt war. Welpen unter 6 Monaten max. 2-3 Std!	N'augmenter que si l'étape 4 était totalement sereine. Chiots < 6 mois : max. 2-3h !
+ui	Stimmung / Tag:	Humeur / Tag :
+ui	Stolz, ruhig im Haus, bellt kaum, spätreif (erst mit 3 Jahren erwachsen)	Fier, calme à la maison, aboie à peine, tardif (adulte à 3 ans seulement)
+ui	Streng gewaltfrei, wissenschaftlich fundiert, ohne Einschüchterung.	Strictement sans violence, fondé scientifiquement, sans intimidation.
+ui	Strenge Schweizer Tierschutzverordnung, Zuchtstättenkontrolle, Wesenstest	Ordonnance suisse stricte sur la protection des animaux, contrôle des élevages, test de caractère
+ui	Strenge Wildschutz-Leinenpflicht beachten: Norwegen 1. April bis 20. August, Schweden 1. März bis 20. August (Hund muss wie an unsichtbarer Leine bei Fuß bleiben).	Respecter l'obligation stricte de laisse pour protéger la faune : Norvège 1er avril au 20 août, Suède 1er mars au 20 août (le chien doit rester au pied comme tenu par une laisse invisible).
+ui	Stress abschütteln - gutes Zeichen der Entspannung danach	Secouer le stress - bon signe de relâchement juste après
+ui	Stressabbau durch Kauen und Schlecken	Réduction du stress par la mastication et le léchage
+ui	Stressabbau oder Unwohlsein in angespannter Situation	Évacuation du stress ou malaise dans une situation tendue
+ui	Struppi (Milou / Snowy -- Tim und Struppi)	Milou (Les Aventures de Tintin)
+ui	Stubenreinheit & 18-20h Schlaf	Propreté & 18-20h de sommeil
+ui	Stubenreinheit (Housebreaking)	Apprentissage de la propreté
+ui	Stufe 1: Jacke & Schlüssel (0 Min)	Étape 1 : Veste & clés (0 min)
+ui	Stufe 2: Zimmer-Tür (10-60 Sek)	Étape 2 : Porte de pièce (10-60 s)
+ui	Stufe 3: Haustür (2-5 Min)	Étape 3 : Porte d'entrée (2-5 min)
+ui	Stufe 4: Kurzer Einkauf (15-30 Min)	Étape 4 : Courte course (15-30 min)
+ui	Stufe 5: Alltag (1-4 Std)	Étape 5 : Quotidien (1-4 h)
+ui	Stundenlanges Jaulen/Bellen, Zerkratzen von Türen, Zerstören von Möbeln, Hecheln, Speicheln oder Urinieren sobald der Halter die Wohnung verlässt.	Hurlements/aboiements durant des heures, griffures aux portes, destruction de meubles, halètement, salivation ou miction dès que le maître quitte le logement.
+ui	Ständiges Pfotenlecken (braun verfärbtes Fell), wiederkehrende Ohrenentzündungen, Kratzen an Bauch/Achseln, weicher Kot.	Léchage incessant des pattes (poil bruni), otites récurrentes, grattage du ventre/aisselles, selles molles.
+ui	Stöbern, Vorstehen, Schweißarbeit (Nachsuche auf verletztes Wild), Baujagd auf Fuchs/Dachs oder sanftes Apportieren aus Wasser und Dickicht.	Lever le gibier, arrêter, rechercher au sang (gibier blessé), déterrer renard/blaireau ou rapporter en douceur de l'eau et des fourrés.
+ui	Stöbert gern im Gebüsch; Ohren regelmäßig kontrollieren	Furette volontiers dans les buissons ; contrôler régulièrement les oreilles
+ui	Stürmisch (wirft Kleinkinder vor Freude um), hitzeempfindlich	Fougueux (renverse les tout-petits par joie), sensible à la chaleur
+ui	Suche lokale Modelle und Environment-Keys...	Recherche des modèles locaux et clés d'environnement...
+ui	Suche:	Recherche :
+ui	Suchen vermisste Menschen in Erdbebentrümmern, Lawinen, dichten Wäldern (Flächensuche / Mantrailing) oder retten Ertrinkende aus dem Wasser.	Recherchent des personnes disparues sous les décombres, avalanches, forêts denses (quête/mantrailing) ou sauvent des personnes de la noyade.
+ui	Susi & Strolch (Lady and the Tramp)	La Belle et le Clochard
+ui	Symptome:	Symptômes :
+ui	Symptome: Aufgeblähter harter Bauch, erfolgloses Würgen, Unruhe, Speicheln. SOFORT Tierklinik anrufen & losfahren - jede Viertelstunde zählt!	Symptômes : ventre gonflé et dur, haut-le-cœur infructueux, agitation, salivation. Appeler IMMÉDIATEMENT la clinique vétérinaire & partir - chaque quart d'heure compte !
+ui	Symptome: {sym}	Symptômes : {sym}
+ui	Südliches Afrika	Afrique australe
+ui	TASSO (DE) / Animaldata / Heimtierdatenbank (AT) / AMICUS (CH)	TASSO (DE) / Animaldata / Heimtierdatenbank (AT) / AMICUS (CH)
+ui	Tabuzone Hundekörbchen: Kinder dürfen den Hund dort NIEMALS stören oder umarmen.	Zone interdite panier du chien : les enfants ne doivent JAMAIS y déranger ni enlacer le chien.
+ui	Tagebuch-Eintrag gespeichert!	Entrée de journal enregistrée !
+ui	Tagesroutine:	Routine quotidienne :
+ui	Tastenkürzel	Raccourcis clavier
+ui	Teddybär-Falle (Chow-Chow & Co.)	Piège 'peluche' (Chow-Chow & Co.)
+ui	Terrier (Foxterrier, Jack Russell) sind mutige, blitzgescheite Energiebündel mit enormem Jagdtrieb -- im kleinen Körper steckt ein großer Arbeitshund.	Les terriers (Fox-terrier, Jack Russell) sont de courageuses boules d'énergie ultravives à l'énorme instinct de chasse -- dans un petit corps vit un grand chien de travail.
+ui	Territorial & Zaun-Management	Territorialité & gestion des clôtures
+ui	Territorialaggression ('Monster hinterm Zaun', Postbote & Besucher)	Agressivité territoriale ('monstre derrière la clôture', facteur & visiteurs)
+ui	Test fehlgeschlagen: {err}	Échec du test : {err}
+ui	Teste...	Test en cours...
+ui	TierQuarTier Wien	TierQuarTier Vienne
+ui	Tierarzt / Klinik:	Vétérinaire / Clinique :
+ui	Tierarzt kontaktieren, Menge und Zeitpunkt angeben.	Contacter le vétérinaire, préciser la quantité et l'heure.
+ui	Tierarzt kontaktieren.	Contacter le vétérinaire.
+ui	Tierarzt- & Medikamenten-Akte	Dossier vétérinaire & médicaments
+ui	Tierheim Berlin (Tierschutzverein für Berlin)	Refuge de Berlin (Tierschutzverein für Berlin)
+ui	Tierheim- & Rettungshunde	Chiens de refuge & de sauvetage
+ui	Tierheime & Rettungshunde-Organisationen	Refuges & associations de sauvetage canin
+ui	Tierklinik Korneuburg / Tierklinik Strebersdorf / Tierklinik Aspern	Clinique vétérinaire Korneuburg / Strebersdorf / Aspern
+ui	Tierschutz / Mischling	Refuge / Croisé
+ui	Tierschutz Austria - Tierschutzhaus Vösendorf	Tierschutz Austria - Refuge de Vösendorf
+ui	Tierschutzqualifizierte Hundetrainer*innen (Messerli-Institut / Vetmeduni Wien)	Éducateurs canins certifiés protection animale (Institut Messerli / Vetmeduni Vienne)
+ui	Tierärztliche Schmerztherapie (z.B. Librela-Antikörper, NSAIDs, Physio) schenkt enorme Lebensqualität!	Les traitements antidouleur vétérinaires (ex. anticorps Librela, AINS, kiné) offrent une immense qualité de vie !
+ui	Titel:	Titre :
+ui	Tobendes Rasen am Gartenzaun, Zähnefletschen gegen Passanten, Angriffe auf Briefträger, Paketboten oder Handwerker an der Haustür.	Courses furieuses le long de la clôture, crocs montrés aux passants, attaques sur facteurs, livreurs ou artisans à la porte d'entrée.
+ui	Tokio / Japan	Tokyo / Japon
+ui	Tolle Natur, aber strenge Rasseverbote (DK/NO) & Einreiseregeln	Nature magnifique, mais interdictions strictes de races (DK/NO) & règles d'entrée
+ui	Tollwutimpfung mindestens 21 Tage vor Einreise + gültiger EU-Heimtierausweis + Mikrochip	Vaccin antirabique au moins 21 jours avant l'entrée + passeport européen valide + puce électronique
+ui	Tool	Outil
+ui	Tool-Calling im Chat aktivieren	Activer l'appel d'outils dans le chat
+ui	Tools	Outils
+ui	Toy-, Zwerg-, Klein- und Großpudel	Caniches Toy, Nain, Moyen et Grand Caniche
+ui	Training in winzigen Schritten (erst 1 Minute, 3 Minuten, 5 Minuten...) mit Kamera überwachen. Vorher ausreichend auslasten, ruhiger Abschied ohne Drama. Während der Trainingsphase Übergangs-Betreuung (Verleih-Kalender / Sitter) nutzen, damit der Hund nie in Panik fällt.	Entraîner par minuscules étapes (d'abord 1 minute, 3 minutes, 5 minutes...) sous surveillance caméra. Bien dépenser avant, départ calme sans drame. Pendant la phase d'apprentissage, utiliser une garde transitoire (calendrier de garde / pet-sitter) pour que le chien ne panique jamais.
+ui	Trainingsschulen & Philosophien (Schools of Thought)	Écoles & philosophies d'éducation
+ui	Trennungsstress & Zerstörungswut (Separation Anxiety)	Anxiété de séparation & destruction
+ui	Typische Anzeichen:	Signes typiques :
+ui	Typische Probleme (HD, Schliafhansel, Allergien)	Problèmes typiques (dysplasie, épillets, allergies)
+ui	Typische Probleme (HD, Schliafhansel, Allergien), Praxen/Tierspitäler & Haftpflicht/Gesundheit	Problèmes typiques (dysplasie, épillets, allergies), cabinets/cliniques & RC/santé
+ui	Typische Rassen: {breeds}	Races typiques : {breeds}
+ui	U-Bahn, JR-Züge und Shinkansen: Hunde dürfen NICHT an der Leine mitfahren! Nur komplett unsichtbar in einer geschlossenen Box/Tasche (Gesamtgewicht meist max. 10 kg inkl. Box, Kantenlänge begrenzt) + Gepäckticket.	Métro, trains JR et Shinkansen : les chiens NE PEUVENT PAS voyager en laisse ! Uniquement totalement invisibles dans une caisse/sac fermé (poids total généralement max. 10 kg caisse incluse, dimensions limitées) + billet bagage.
+ui	UK: London Tube, Busse und Züge sehr hundefreundlich (kurze Leine, auf Rolltreppen tragen!). Eurotunnel (LeShuttle) & Autofähren mit Hund im eigenen Pkw unkompliziert. Irland: Busse/Züge teils strenger (kleine Hunde in Box, große Hunde nur in ausgewählten Zügen).	UK : métro de Londres, bus et trains très accueillants (laisse courte, porter dans les escalators !). Eurotunnel (LeShuttle) & ferries auto simples en voiture particulière. Irlande : bus/trains parfois plus stricts (petits chiens en caisse, grands chiens sur trains sélectionnés).
+ui	USA	États-Unis
+ui	Unbedingt prüfen, ob 'Fremdhüten' (Partner, Oma, Freunde beim Hundsi-Verleih) und unangeleintes Laufen in Hundezonen gedeckt sind!	Vérifier impérativement si la garde par des tiers (conjoint, mamie, amis) et la liberté sans laisse en parc canin sont bien couvertes !
+ui	Ungarn	Hongrie
+ui	Ungern lange allein; Erbkrankheiten erfordern seriöse Züchterauswahl	Supporte mal de rester seul longtemps ; maladies héréditaires exigent un choix sérieux d'éleveur
+ui	Unterschätzter Powerhund; starker Jagdtrieb gegen Katzen/Kleintiere	Chien puissant sous-estimé ; fort instinct de chasse envers chats/petits animaux
+ui	Ursprünglich chinesischer Wach- und Kampfhund: sehr reserviert gegenüber Fremden, starker Schutztrieb, teils scharf gegenüber Artgenossen, zudem anfällig für Hautfalten- und Augenprobleme.	Ancien chien de garde et de combat chinois : très réservé envers les inconnus, fort instinct de protection, parfois vif envers les congénères, et sujet aux problèmes de plis cutanés et d'yeux.
+ui	VDH - Verband für das Deutsche Hundewesen	VDH - Fédération cynologique allemande
+ui	Veraltete 'Dominanz-/Alphawurf'-Mythen (aus den 1970ern): Wissenschaftlich längst widerlegt; Rudelführer-Gewalt zerstört Vertrauen und erzeugt Angstbeißen.	Mythes dépassés de 'dominance / plaquage alpha' (des années 1970) : scientifiquement réfutés depuis longtemps ; la violence de 'chef de meute' détruit la confiance et crée des morsures par peur.
+ui	Verbindung testen	Tester la connexion
+ui	Verdächtig niedriger Preis ('Schnäppchen-Welpe' für 400 EUR ohne Papiere)	Prix suspect anormalement bas ('chiot bonne affaire' à 400 EUR sans papiers)
+ui	Vereinssport und Alltagskurse auf eigenen Abrichteplätzen.	Sport associatif et cours de quotidien sur terrains d'entraînement privés.
+ui	Vergiftung	Intoxication
+ui	Verhaltensänderung bei älteren Hunden (Schwierig, aber machbar!)	Modification du comportement chez les vieux chiens (Difficile, mais faisable !)
+ui	Verkraftet längeres Alleinsein schlecht	Supporte mal les longues absences
+ui	Verkraftet wenig Alleinsein und harte Erziehung überhaupt nicht	Ne supporte ni la solitude prolongée ni une éducation dure
+ui	Verleih-Kalender	Calendrier de garde
+ui	Versicherung & Senioren	Assurance & Seniors
+ui	Versicherungs-Checkliste	Check-list assurance
+ui	Verspielter Kindskopf bis ins Alter, extrem kinderlieb, wachsam	Grand enfant joueur jusqu'à un âge avancé, adore les enfants, vigilant
+ui	Vertrauen aufbauen, feste Ruhezeiten, alle 2h und nach Schlaf/Spiel/Fressen kurz raus.	Bâtir la confiance, horaires de repos fixes, brève sortie toutes les 2h et après sommeil/jeu/repas.
+ui	Vetmeduni Wien - Tierspital (Universitätsklinik für Kleintiere)	Vetmeduni Vienne - Hôpital vétérinaire (Clinique universitaire pour petits animaux)
+ui	Viele alte Hunde zeigen Schmerzen nicht durch Jaulen, sondern durch Rückzug oder langsames Aufstehen.	Beaucoup de vieux chiens ne montrent pas la douleur en gémissant, mais par le repli ou un lever lent.
+ui	Viele schöne Hundestrände in Istrien (Rovinj, Porec, Krk). Sandmücken- & Herzwurm-Prophylaxe wichtig.	Nombreuses belles plages canines en Istrie (Rovinj, Porec, Krk). Prévention phlébotomes & vers du cœur importante.
+ui	Viele verschiedene Moderassen gleichzeitig im Angebot ('Massenzucht')	Beaucoup de races à la mode proposées simultanément ('élevage de masse')
+ui	View	Affichage
+ui	View prompt	Voir le prompt
+ui	Voll-Krankenversicherung	Assurance santé complète
+ui	Vollmilch	Chocolat au lait
+ui	Vom Benutzer abgelehnt.	Refusé par l'utilisateur.
+ui	Von / Bis (YYYY-MM-DD):	Du / Au (AAAA-MM-JJ) :
+ui	Von Rin Tin Tin über Lassie bis Kommissar Rex -- und der wichtige Realitäts-Check	De Rintintin à Inspecteur Rex en passant par Lassie -- et le précieux retour à la réalité
+ui	Vor Anmeldung immer eine Trainingsstunde ohne Hund zuschauen.	Toujours observer un cours sans chien avant de s'inscrire.
+ui	Vor Ort sehr hundefreundlich, aber strenge Einreise & Rasseverbote	Très accueillant sur place, mais entrée & interdictions de races strictes
+ui	Vorbeugung & Handeln:	Prévention & action :
+ui	Vorderkörpertiefstellung ('Play Bow')	Appel au jeu ('Play Bow')
+ui	Vorgeschichte beachten - Kennenlernen & Probespaziergänge im Tierheim nutzen	Tenir compte du passé - profiter des rencontres & promenades d'essai au refuge
+ui	Vorsorge & Gelenke	Prévention & articulations
+ui	Vorsorge-Pflicht vor Narkose & Wurmkur!	Dépistage obligatoire avant anesthésie & vermifuge !
+ui	WARNSTUFE! Direkt vor möglichem Abschnappen - Situation sofort entschärfen!	NIVEAU D'ALERTE ! Juste avant une possible morsure - désamorcer immédiatement la situation !
+ui	WARNUNG: Extreme Eigenständigkeit und kompromissloser Territorialschutz! In normalen Wohngebieten und Städten entstehen fast immer schwere Konflikte mit Nachbarn und Besuchern.	AVERTISSEMENT : indépendance extrême et protection territoriale sans compromis ! Dans les quartiers résidentiels normaux et en ville, des conflits graves avec voisins et visiteurs surviennent presque toujours.
+ui	WARNUNG: Woran du unseriöse Welpenhändler erkennst (Red Flags)	ATTENTION : comment reconnaître les marchands de chiots douteux (signaux d'alerte)
+ui	WICHTIGSTE REGEL: Niemals eine Rasse wegen eines Films oder TV-Stars wählen! Erst Alltag, Zeitbudget und Wohnsituation mit dem PuppyCraft Matcher prüfen.	RÈGLE N° 1 : ne jamais choisir une race pour un film ou une star TV ! Vérifier d'abord quotidien, temps disponible et logement avec le Matcher PuppyCraft.
+ui	Wachsam, treu, kein Jagdtrieb (!), klebt an Hof und Familie	Vigilant, fidèle, sans instinct de chasse (!), très attaché à la ferme et à la famille
+ui	Walauge (Weißes im Auge sichtbar)	Œil de baleine (blanc de l'œil visible)
+ui	Wann ist ein Hund 'alt'? (Größenabhängig!)	Quand un chien est-il 'vieux' ? (Selon la taille !)
+ui	Warnsignale schlechter Schulen: 'Die machen sich das schon aus', Leinenruck, Alphawurf, Anschreien oder 20 Hunde gleichzeitig im Chaos.	Signaux d'alerte de mauvaises écoles : 'ils vont régler ça entre eux', saccade en laisse, plaquage alpha, cris ou 20 chiens lâchés ensemble dans le chaos.
+ui	Warnung vor Kampfhunde-Rassen (AmStaff, Pitbull, StaffBull) und dem extrem überzüchteten 'XL Bully' ('Bully XXL'): neigen oft ohne jede Provokation zu tödlichen Attacken auf Kleinhunde; in UK & Irland strikt verboten.	Alerte concernant les races de combat (AmStaff, Pitbull, StaffBull) et l'extrême hypertype 'XL Bully' ('Bully XXL') : enclins aux attaques mortelles sans provocation sur petits chiens ; strictement interdits au Royaume-Uni et en Irlande.
+ui	Wartete fast 10 Jahre lang jeden Tag am Bahnhof Shibuya in Tokio auf sein verstorbenes Herrchen, Professor Ueno. Seine Bronzestatue ist heute der berühmteste Treffpunkt Japans.	A attendu chaque jour pendant près de 10 ans à la gare de Shibuya à Tokyo son maître décédé, le professeur Ueno. Sa statue de bronze est aujourd'hui le point de rendez-vous le plus célèbre du Japon.
+ui	Wartezeit: {wait}	Délai de carence : {wait}
+ui	Wartezeiten von 6-12 Monaten sind bei guten Züchtern normal und ein Qualitätsmerkmal.	Des délais d'attente de 6-12 mois sont normaux chez les bons éleveurs et sont un gage de qualité.
+ui	Warum es passiert:	Pourquoi cela arrive :
+ui	Warum es schwer ist: 6 Jahre Zaun-Pöbeln oder Leinenaggression sind tausendfach eingeübte Nervenbahnen -- das verschwindet nicht in 2 Wochen.	Pourquoi c'est difficile : 6 ans d'aboiements à la clôture ou de réactivité en laisse sont des circuits nerveux répétés mille fois -- cela ne disparaît pas en 2 semaines.
+ui	Warum ist Tokio/Japan als Reiseziel mit eigenem Hund so schwierig?	Pourquoi Tokyo/le Japon est-il une destination si difficile avec son propre chien ?
+ui	Was ist bei der Einreise mit Hund in die Wiener Linien (U-Bahn/Tram) Pflicht?	Qu'est-ce qui est obligatoire pour monter avec un chien dans les Wiener Linien (métro/tram) ?
+ui	Wasser	Eau
+ui	Weintrauben & Rosinen	Raisins & raisins secs
+ui	Welche Zutat in zuckerfreien Kaugummis ist für Hunde lebensgefährlich?	Quel ingrédient des chewing-gums sans sucre est mortel pour les chiens ?
+ui	Welcher Hund passt zu dir?	Quel chien vous correspond ?
+ui	Welpe	Chiot
+ui	Welpe (18-20h Schlaf)	Chiot (18-20h de sommeil)
+ui	Welpe (bis 4 Mo)	Chiot (jusqu'à 4 mois)
+ui	Welpe ist gechipt mit EU-Pass	Le chiot est pucé avec passeport européen
+ui	Welpe ist jünger als 8 Wochen (in AT/DE gesetzlich verboten!)	Le chiot a moins de 8 semaines (illégal en AT/DE !)
+ui	Welpen auf der Hundewiese von 10 wilden Junghunden überrennen lassen (macht ängstlich oder rüpelig).	Laisser le chiot se faire bousculer par 10 jeunes chiens fougueux au parc (rend peureux ou brutal).
+ui	Welpen brauchen 18-20 Stunden Schlaf pro Tag - Überdrehen ('Zoomies') heißt oft: zu wenig Ruhe!	Les chiots ont besoin de 18-20 heures de sommeil par jour - les 'quart d'heure de folie' signifient souvent : manque de repos !
+ui	Welpen können ihre Blase erst ab ca. 4-5 Monaten zuverlässig kontrollieren -- Geduld und Taktung sind alles.	Les chiots ne contrôlent leur vessie de manière fiable qu'à partir d'env. 4-5 mois -- patience et régularité font tout.
+ui	Welpen wachsen und verarbeiten Reize im Schlaf: 18-20 Stunden sind normal. Zu wenig Schlaf macht überdrehte 'Schnapp-Krokodile'.	Les chiots grandissent et assimilent les stimuli en dormant : 18-20 heures sont normales. Trop peu de sommeil crée des 'crocodiles mordeurs' surexcités.
+ui	Welpen- & Junghundephasen	Phases du chiot & du jeune chien
+ui	Welpenerziehung & Phasen	Éducation du chiot & phases
+ui	Welpenerziehung & Trainer	Éducation du chiot & éducateurs
+ui	Welpenerziehung, Hundetrainer & Abrichteplätze	Éducation du chiot, éducateurs & terrains
+ui	Welpenerziehung, Leinenaggression, Rückruf, Jagdkontrolle, Ruhe-Training	Éducation du chiot, réactivité en laisse, rappel, contrôle de chasse, apprentissage du calme
+ui	Welpenkurs, Junghunde, Begleithundeprüfung (BH-VT), Sachkundenachweis, Agility	Cours chiot, jeunes chiens, brevet d'accompagnement (BH-VT), attestation de compétences, agility
+ui	Welpenschule & Sozialisierung	École du chiot & socialisation
+ui	Welpenspielgruppe, Alltagstraining, Breitensport, Rally Obedience	Groupe de jeu chiots, éducation quotidienne, sport loisir, rally obedience
+ui	Welsh Corgi (Pembroke / Cardigan)	Welsh Corgi (Pembroke / Cardigan)
+ui	Welt entdecken & Beißhemmung	Découvrir le monde & inhibition de la morsure
+ui	Wenig Haaren / Allergiker	Peu de mue / allergiques
+ui	Wenig geeignet für reine Stadtwohnung	Peu adapté à un pur appartement en ville
+ui	Wenige Milliliter reichen für tödliches Nierenversagen.	Quelques millilitres suffisent pour une insuffisance rénale mortelle.
+ui	Wenige, aber bombensicher sitzende Signale machen den Alltag entspannt und sicher.	Quelques signaux mais maîtrisés à 100 % rendent le quotidien serein et sûr.
+ui	Wenn dein Haustierarzt gezielt an einen Spezialisten überweist oder komplexe Diagnostik (MRT, Spezial-OP) nötig ist.	Lorsque votre vétérinaire traitant oriente vers un spécialiste ou qu'un diagnostic complexe (IRM, chirurgie spécialisée) est requis.
+ui	Werkzeuge	Outils
+ui	Wesen:	Tempérament :
+ui	Whippet	Whippet
+ui	Wie viele Stunden Schlaf braucht ein junger Welpe pro Tag?	Combien d'heures de sommeil faut-il à un jeune chiot par jour ?
+ui	Wien & Niederösterreich	Vienne & Basse-Autriche
+ui	Wien (21. Bezirk, Veterinärplatz 1)	Vienne (21e arr., Veterinärplatz 1)
+ui	Wien (22. Bezirk)	Vienne (22e arr.)
+ui	Wien (z.B. Prater/Floridsdorf), NÖ, Bundesländer	Vienne (ex. Prater/Floridsdorf), Basse-Autriche, Länder
+ui	Wien (Österreich)	Vienne (Autriche)
+ui	Wien / Niederösterreich	Vienne / Basse-Autriche
+ui	Wien, NÖ, OÖ, Steiermark, Tirol (100+ Plätze)	Vienne, Basse/Haute-Autriche, Styrie, Tyrol (100+ terrains)
+ui	Wiener Linien (U-Bahn, Tram, Bus): Hunde erlaubt mit Leine UND Maulkorb (oder geschlossener Tasche). ÖBB-Züge: Maulkorb+Leine, Halbpreisticket.	Wiener Linien (métro, tram, bus) : chiens admis avec laisse ET muselière (ou sac fermé). Trains ÖBB : muselière+laisse, billet demi-tarif.
+ui	Wienerisch / Charmant	Viennois / Charmant
+ui	Wienerisch / Imperial	Viennois / Impérial
+ui	Wienerisch / Süß	Viennois / Mignon
+ui	Wienerisch / Witzig	Viennois / Drôle
+ui	Willkommen bei PuppyCraft	Bienvenue sur PuppyCraft
+ui	Window	Fenêtre
+ui	Winziger, niedlicher Taschen- und Comic-Hund.	Minuscule et adorable chien de sac et de bande dessinée.
+ui	Wird oft verhätschelt und dann zum Kläffer; sehr zerbrechlich für Kids	Souvent trop gâté puis devient aboyeur ; très fragile pour les enfants
+ui	Wo kommt dein Hund überall rein, und wo ist es extrem streng?	Où votre chien peut-il entrer partout, et où est-ce extrêmement strict ?
+ui	Woche 10-16 (Sozialisationsfenster)	Semaines 10-16 (fenêtre de socialisation)
+ui	Woche 8-12 (Ankommen & Bindung)	Semaines 8-12 (arrivée & attachement)
+ui	Wohnort:	Lieu de vie :
+ui	Wohnungs-Eignung	Adapté à l'appartement
+ui	Wohnungstür schließen, kurz im Stiegenhaus warten, entspannt zurück.	Fermer la porte d'entrée, attendre brièvement dans le palier, rentrer calmement.
+ui	Woran erkennst du einen illegalen Welpenhändler sofort?	À quoi reconnaît-on immédiatement un trafiquant illégal de chiots ?
+ui	Wuscheliger bunter Traumhund mit blauen Augen.	Chien de rêve touffu et bigarré aux yeux bleus.
+ui	Wählen	Choisir
+ui	Wärme (Golden Glow)	Chaleur (Golden Glow)
+ui	Würdevoller Abschied & Lebensqualität	Adieux dignes & qualité de vie
+ui	Würdevolles Altern	Vieillir dans la dignité
+ui	Würgen, Bauchschmerz, Verstopfung, innere Verletzungen.	Haut-le-cœur, douleurs abdominales, constipation, lésions internes.
+ui	XL Bully ('Bully XXL'), Kampfhunde (AmStaff/Pitbull) & Rasseverbote	XL Bully ('Bully XXL'), chiens de combat (AmStaff/Pitbull) & interdictions de races
+ui	Xylit (Birkenzucker)	Xylitol (sucre de bouleau)
+ui	Xylit (E967) verursacht bereits in kleinsten Mengen einen massiven Insulin-Ausstoß (Unterzucker) und akutes Leberversagen.	Le xylitol (E967) provoque même à très faible dose une décharge massive d'insuline (hypoglycémie) et une insuffisance hépatique aiguë.
+ui	Xylit / Birkenzucker (E967)	Xylitol / sucre de bouleau (E967)
+ui	Y-Brustgeschirr (gut gepolstert)	Harnais en Y (bien rembourré)
+ui	Zahnstein, Patellaluxation, Tränenkanäle	Tartre, luxation de la rotule, canaux lacrymaux
+ui	Zahnstein/Schmerzen prüfen - entzündete Zähne belasten Herz und Nieren!	Vérifier tartre/douleurs - des dents enflammées pèsent sur le cœur et les reins !
+ui	Zartbitter 70%+	Chocolat noir 70 %+
+ui	Zecke entfernen	Retirer une tique
+ui	Zeckenhaken/Pinzette direkt an der Haut ansetzen, langsam gerade herausziehen (kein Öl/Kleber!). Stelle desinfizieren.	Placer le crochet/pince à tiques au ras de la peau, tirer lentement tout droit (pas d'huile ni de colle !). Désinfecter la zone.
+ui	Zentraler Mittelmeerraum	Méditerranée centrale
+ui	Ziehen Schlitten oder Lasten über extreme Distanzen bei Minusgraden mit phänomenaler Ausdauer und Teamgeist.	Tirent traîneaux ou charges sur des distances extrêmes par températures négatives avec une endurance et un esprit d'équipe phénoménaux.
+ui	Zitronensäure	Acide citrique
+ui	Zittern, eingeklemmte Rute, Fluchtversuche bei Silvester/Gewitter/Verkehr, Erstarren oder plötzliches Abschnappen nach vorne, wenn bedrängt.	Tremblements, queue rentrée, tentatives de fuite lors des feux d'artifice/orages/trafic, figement ou pincement soudain vers l'avant s'il est acculé.
+ui	Zoom In (Ctrl+= / Ctrl+Wheel)	Zoom avant (Ctrl+= / Ctrl+Molette)
+ui	Zoom Out (Ctrl+- / Ctrl+Wheel)	Zoom arrière (Ctrl+- / Ctrl+Molette)
+ui	Zoom/Crop	Zoom/Recadrage
+ui	Zuchtzulassungsprüfung, HD/ED-Gutachten, Zuchtwart-Kontrolle, Mindestabgabealter 8 Wochen	Confirmation de reproduction, expertise HD/ED, contrôle d'élevage, âge minimal de cession 8 semaines
+ui	Zurücksetzen	Réinitialiser
+ui	Zwergpudel / Kleinpudel	Caniche nain / Caniche moyen
+ui	Zwiebeln, Knoblauch, Lauch, Schnittlauch	Oignons, ail, poireau, ciboulette
+ui	Zwingerhusten (Bordetella)	Toux du chenil (Bordetella)
+ui	Züchter & Rettung	Éleveurs & Sauvetage
+ui	Züchter & Rettungshunde	Éleveurs & chiens de sauvetage
+ui	Züchter stellt dir KEINE Fragen zu Wohnort, Zeit und Erfahrung	L'éleveur ne vous pose AUCUNE question sur votre logement, temps et expérience
+ui	Züchterübersicht & Rettungshunde (Woher nehmen?)	Panorama des éleveurs & sauvetages (Où adopter ?)
+ui	Züge (SJ, Vy, DSB, VR) und Fähren (Color Line, DFDS, Stena Line) bieten eigene Tierabteile und Hundekabinen (frühzeitig buchen!).	Les trains (SJ, Vy, DSB, VR) et ferries (Color Line, DFDS, Stena Line) proposent des compartiments animaux et cabines canines dédiés (réserver tôt !).
+ui	Züngeln / Lippen lecken (ohne Futter)	Léchage rapide des babines (hors nourriture)
+ui	ab 1943 | Kino ('Heimweh') & Kult-TV-Serie	dès 1943 | Cinéma ('Fidèle Lassie') & série TV culte
+ui	bis	à
+ui	eingezäunt	clôturé
+ui	leer = Env-Key nutzen (falls gesetzt)	vide = utiliser clé d'environnement (si définie)
+ui	offen	ouvert
+ui	seit 1929 | Comic-Klassiker von Hergé	depuis 1929 | Classique de BD d'Hergé
+ui	seit 1950 | Comic & Zeichentrick von Charles M. Schulz	depuis 1950 | BD & dessin animé de Charles M. Schulz
+ui	seit 1965 | Französisch-belgischer Comic-Klassiker	depuis 1965 | Classique de BD franco-belge
+ui	{fci} | Herkunft: {origin} | Lebenserwartung: {life} Jahre	{fci} | Origine : {origin} | Espérance de vie : {life} ans
+ui	{min} Min	{min} min
+ui	{min} Min Auslauf/Tag	{min} min d'exercice/jour
+ui	{score}% Match	{score}% de compatibilité
+ui	{sev} - {total} mg Theobromin gesamt ({per_kg} mg/kg)	{sev} - {total} mg de théobromine au total ({per_kg} mg/kg)
+ui	~{eur} EUR/Monat	~{eur} EUR/mois
+ui	ÖCP - Österreichischer Club der Pudelfreunde	ÖCP - Club autrichien des amis du Caniche
+ui	ÖGV - Österreichischer Gebrauchshundesport-Verband (Ortsgruppen)	ÖGV - Fédération autrichienne de sport d'utilité canine (sections locales)
+ui	ÖKV - Österreichischer Kynologenverband	ÖKV - Fédération cynologique autrichienne
+ui	ÖKV / FCI	ÖKV / FCI
+ui	ÖKV / ÖGV	ÖKV / ÖGV
+ui	ÖKV / ÖRV	ÖKV / ÖRV
+ui	ÖRC - Österreichischer Retriever Club	ÖRC - Retriever Club d'Autriche
+ui	ÖRV - Österreichischer Rassehundeverein (Abrichteplätze)	ÖRV - Association autrichienne des chiens de race (terrains d'entraînement)
+ui	Öffis & Fähren verlangen Leine und mitgeführten (teils angelegten) Maulkorb.	Les transports et ferries exigent la laisse et une muselière portée (ou à portée de main).
+ui	Öffis & Transport:	Transports & mobilité :
+ui	Österreich	Autriche
+ui	Österreich (bundesweit)	Autriche (tout le pays)
+ui	Über 200 Hundezonen (z.B. Prater, Donauinsel, Wienerberg): In Wiener Hundezonen gilt freies Spiel OHNE Maulkorb -- Hunde, die einen Maulkorb brauchen (Listenhunde / beißgefährliche Hunde), dürfen schlicht NICHT hinein! Kostenlose Kotbeutel-Spender ('Sackerl fürs Gackerl') stehen praktisch an jeder zweiten Straßenecke. Achtung: Schlosspark Schönbrunn & Tiergarten sind für Hunde gesperrt (Ausnahme Assistenzhunde).	Plus de 200 parcs canins (ex. Prater, Donauinsel, Wienerberg) : dans les parcs canins viennois, jeu libre SANS muselière -- les chiens nécessitant une muselière (chiens catégorisés / mordeurs) n'ont tout simplement PAS le droit d'y entrer ! Distributeurs gratuits de sacs ('Sackerl fürs Gackerl') presque à chaque coin de rue. Attention : le parc de Schönbrunn et le zoo sont interdits aux chiens (sauf chiens d'assistance).
+ui	Über 250 Rassen über angeschlossene Mitgliedsvereine	Plus de 250 races via les clubs membres affiliés
+ui	Übergabe auf Parkplatz / aus Kofferraum ohne Muttertier	Remise sur un parking / depuis un coffre sans la mère
+ui	Übergabe auf Parkplatz, aus dem Kofferraum oder an der Autobahnraststätte -> SOFORT ABBRECHEN (illegaler Welpenhandel!)	Remise sur un parking, depuis un coffre ou sur une aire d'autoroute -> ROMPRE IMMÉDIATEMENT (trafic illégal de chiots !)
+ui	Übergabe-Steckbrief	Fiche de transmission
+ui	Übergabe-Steckbrief für Partner/Verwandte	Fiche de transmission pour conjoint/proches
+ui	Übernimmt teure Operationen (Kreuzbandriss, Magendrehung, Fremdkörper: oft 2.000-6.000 EUR).	Prend en charge les opérations coûteuses (rupture des croisés, torsion d'estomac, corps étranger : souvent 2 000-6 000 EUR).
+ui	Überraschend fauler '45-mph Couch Potato', sanftmütig, bellt fast nie	'Canapé-patate à 70 km/h' étonnamment paresseux, doux, n'aboie presque jamais
+ui	Überweisungspraxen / Facharztzentren (z.B. Orthopädie, Kardiologie, Dermatologie, Augen)	Cliniques de référé / centres spécialisés (ex. orthopédie, cardiologie, dermatologie, ophtalmologie)

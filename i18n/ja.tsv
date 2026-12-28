@@ -1,79 +1,1296 @@
 @id	language.name	日本語
-@id	puppycraft.status	Show PuppyCraft Status
-@id	puppycraft.breed_info	Look Up Breed Info
-@id	puppycraft.match_breeds	Match Dog Breeds
-@id	puppycraft.travel_guide	Travel Guide for Dogs
-@id	puppycraft.legal_guide	Legal Rules and Breed Bans
-@id	puppycraft.toxic_check	Toxicity and Chocolate Calculator
-@id	puppycraft.diary_list	List Dog Diary Entries
-@id	puppycraft.diary_add	Add Dog Diary Entry
-@id	puppycraft.calendar_list	List Sitter Calendar Events
-@id	puppycraft.calendar_add	Add Sitter Calendar Event
-@id	puppycraft.vaccine_list	List Vaccination Records
-@id	puppycraft.vaccine_add	Add Vaccination Record
-@id	puppycraft.vet_list	List Veterinary Visits
-@id	puppycraft.vet_add	Add Veterinary Visit
-@id	puppycraft.parks_list	List Dog Parks
-@id	puppycraft.skill_read	Read Bundled Skills
-ui	.into(), 	.into(), 
-ui	1. Lokale LLMs & Env-Keys	1. Lokale LLMs & Env-Keys
-ui	2. Aktiver Provider & BYOK	2. Aktiver Provider & BYOK
-ui	3. Coop mit Agentic DE (MCP)	3. Coop mit Agentic DE (MCP)
-ui	90 Grad drehen	90 Grad drehen
-ui	About PuppyCraft	About PuppyCraft
-ui	Allow once	Allow once
-ui	Berater & Match	Berater & Match
-ui	Besuch speichern	Besuch speichern
-ui	Betreuung eintragen	Betreuung eintragen
-ui	Bundled Skills	Bundled Skills
-ui	Chat (Ctrl+J)	Chat (Ctrl+J)
-ui	Command Palette... (Ctrl+K)	Command Palette... (Ctrl+K)
-ui	Ctrl+0 - Reset Zoom (100%)	Ctrl+0 - Reset Zoom (100%)
-ui	Ctrl+0 - Zoom auf 100% zurücksetzen	Ctrl+0 - Zoom auf 100% zurücksetzen
-ui	Ctrl+J - Hund-Berater Chat Dock	Ctrl+J - Hund-Berater Chat Dock
-ui	Ctrl+K - Command Palette	Ctrl+K - Command Palette
-ui	Dunkel (~50%)	Dunkel (~50%)
-ui	Einsamer Oldie	Einsamer Oldie
-ui	Einstellungen speichern	Einstellungen speichern
-ui	Einstellungen: Darstellung, Skins, Sprache & LLM	Einstellungen: Darstellung, Skins, Sprache & LLM
-ui	Eintrag speichern	Eintrag speichern
-ui	Enzyklopädie (30 Rassen)	Enzyklopädie (30 Rassen)
-ui	Erste Hilfe	Erste Hilfe
-ui	F1 - Handbuch & Kurzanleitung	F1 - Handbuch & Kurzanleitung
-ui	Familie mit 3 Kids & Katze	Familie mit 3 Kids & Katze
-ui	Futter- & Kostenrechner	Futter- & Kostenrechner
-ui	Gespeicherte Hundsi-Galerie	Gespeicherte Hundsi-Galerie
-ui	Gespeicherte Impfungen	Gespeicherte Impfungen
-ui	Gewichtskurve (kg)	Gewichtskurve (kg)
-ui	Gift-Lexikon & Schoko-Rechner	Gift-Lexikon & Schoko-Rechner
-ui	Hund-Berater Chat	Hund-Berater Chat
-ui	Hundezone speichern	Hundezone speichern
-ui	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)
-ui	Impfung speichern	Impfung speichern
-ui	In Zwischenablage kopieren	In Zwischenablage kopieren
-ui	Katze(n) vorhanden	Katze(n) vorhanden
-ui	Kinder im Haushalt	Kinder im Haushalt
-ui	LLM & Settings	LLM & Settings
-ui	License: MIT OR Apache-2.0	License: MIT OR Apache-2.0
-ui	Neu: Tagebuch-Eintrag	Neu: Tagebuch-Eintrag
-ui	Neu: Verleih-Termin	Neu: Verleih-Termin
-ui	Neue Impfung eintragen	Neue Impfung eintragen
-ui	Neuer Tagebuch-Eintrag	Neuer Tagebuch-Eintrag
-ui	Phototool für Hundsiphotos	Phototool für Hundsiphotos
-ui	Rasse A	Rasse A
-ui	Rasse B	Rasse B
-ui	Recht & Impfungen	Recht & Impfungen
-ui	Rechtliches & Gesetze	Rechtliches & Gesetze
-ui	Reset Layout	Reset Layout
-ui	Reset Zoom 100% (Ctrl+0)	Reset Zoom 100% (Ctrl+0)
-ui	Schokoladen-Notfallrechner (Theobromin)	Schokoladen-Notfallrechner (Theobromin)
-ui	Tool-Calling im Chat aktivieren	Tool-Calling im Chat aktivieren
-ui	View prompt	View prompt
-ui	Welpe (bis 4 Mo)	Welpe (bis 4 Mo)
-ui	Welpenerziehung & Phasen	Welpenerziehung & Phasen
-ui	Welpenerziehung & Trainer	Welpenerziehung & Trainer
-ui	Welpenerziehung, Hundetrainer & Abrichteplätze	Welpenerziehung, Hundetrainer & Abrichteplätze
-ui	Willkommen bei PuppyCraft	Willkommen bei PuppyCraft
-ui	Zartbitter 70%+	Zartbitter 70%+
-ui	Züchter & Rettungshunde	Züchter & Rettungshunde
-ui	Züchterübersicht & Rettungshunde (Woher nehmen?)	Züchterübersicht & Rettungshunde (Woher nehmen?)
+@id	puppycraft.status	PuppyCraft の状態を表示
+@id	puppycraft.breed_info	犬種情報を調べる
+@id	puppycraft.match_breeds	ぴったりの犬種を探す
+@id	puppycraft.travel_guide	愛犬との旅行ガイド
+@id	puppycraft.legal_guide	法律と犬種規制
+@id	puppycraft.toxic_check	中毒・チョコレート計算機
+@id	puppycraft.diary_list	愛犬日記の一覧
+@id	puppycraft.diary_add	愛犬日記を追加
+@id	puppycraft.calendar_list	預かりカレンダーの一覧
+@id	puppycraft.calendar_add	預かり予定を追加
+@id	puppycraft.vaccine_list	ワクチン接種記録の一覧
+@id	puppycraft.vaccine_add	ワクチン接種記録を追加
+@id	puppycraft.vet_list	動物病院の受診履歴一覧
+@id	puppycraft.vet_add	動物病院の受診履歴を追加
+@id	puppycraft.parks_list	ドッグラン一覧
+@id	puppycraft.skill_read	内蔵スキルを読む
+ui	# Hundsi Übergabe-Steckbrief: {dog}\n\n- **Betreuer*in:** {sitter} ({rel})\n- **Zeitraum:** {start} bis {end}\n- **Fütterung:** {feed}\n- **Gassi & Besonderheiten:** {walk}\n- **Tierarzt / Notfall:** {emerg}\n\n*Hinweis: Keine Weintrauben, keine Schokolade, kein Xylit füttern!*	# 愛犬引き継ぎプロフィール: {dog}\n\n- **預かり担当者:** {sitter} ({rel})\n- **期間:** {start} - {end}\n- **食事:** {feed}\n- **散歩・注意事項:** {walk}\n- **動物病院 / 緊急連絡先:** {emerg}\n\n*注意: ブドウ、チョコレート、キシリトールは絶対に与えないでください！*
+ui	'Betrunkener' Gang, Erbrechen, starker Durst, dann Nierenversagen.	「酔っ払ったような」ふらつき歩行、嘔吐、激しい喉の渇き、その後に腎不全。
+ui	({size}, {min}-{max} kg, ~{eur} EUR/Monat)	({size}, {min}-{max} kg, 約{eur} EUR/月)
+ui	1 - 3 Monate	1 - 3か月
+ui	1) Lebensgefahr für kleine Hunde: Kampfhunde-Rassen wie American Staffordshire Terrier (AmStaff), Pitbull-Terrier und deren Mischlinge wurden historisch auf Hundekampf (Gameness / Artgenossen-Aggression) selektiert und fallen kleine Hunde immer wieder völlig unvermittelt und ohne jede Provokation tödlich an. Mit Kleinhund IMMER großen Abstand halten und niemals 'Hallo sagen' lassen!\n2) Was ist der 'XL Bully' ('Bully XXL')? Keine FCI-anerkannte Rasse, sondern eine extrem massige, auf Einschüchterung und enorme Beißkraft überzüchtete Variante aus American-Bully-/Pitbull-/Molosser-Linien (oft 50-65+ kg). Er wird gezielt in Gang- und kriminellen Szenen sowie von profilierungssüchtigen, verantwortungslosen Haltern als Statussymbol genutzt und war in UK/Irland überproportional an tödlichen Beißvorfällen beteiligt.\n3) Strenge gesetzliche Verbote: Vollständiges Zucht-, Verkaufs-, Weitergabe- und Einfuhrverbot für den XL Bully in England & Wales (seit 2023/2024), Schottland (2024), Nordirland (2024) sowie in der Republik Irland (Einfuhr-/Verkaufsverbot seit Okt. 2024, Besitzverbot ab Feb. 2025 ohne Ausnahmegenehmigung).\n4) DACH & EU: Auch wo 'XL Bully' nicht wörtlich im Gesetz steht, greifen Phänotyp- und Mischlingsklauseln für Pitbull/AmStaff -> Einfuhrverbote in Deutschland (bei Aufenthalt > 4 Wochen), Dänemark, Norwegen und Kroatien (ohne FCI-Papiere), sowie strikte Maulkorb-/Leinen- und Hundeführscheinpflicht in Wien und Schweizer Kantonen.\n5) Klare Empfehlung: Niemals einen 'Bully XXL' / XL Bully oder ungeprüfte Hinterhof-Bully-/Kampfhund-Mixe anschaffen.	1) 小型犬にとっての命の危険: アメリカン・スタッフォードシャー・テリア（アムスタッフ）、ピットブル・テリアおよびその交雑種などの闘犬種は、歴史的に闘犬（ゲームネス／同種への攻撃性）を目的に選択繁殖されており、小型犬に対してまったく前触れや挑発なしに致命的な攻撃を加える事例が後を絶ちません。小型犬を連れているときは常に十分な距離を取り、絶対に「挨拶」をさせないでください！\n2) 「XLブリー（Bully XXL）」とは？ FCI公認犬種ではなく、アメリカン・ブリー／ピットブル／モロッサー系から威圧感と強大な咬合力を追求して過剰に作出された超大型系統（多くは50-65kg以上）です。反社会的・犯罪組織や承認欲求の強い無責任な飼い主によってステータスシンボルとして利用されることがあり、英国やアイルランドでは死亡咬傷事故に不釣り合いなほど多く関与してきました。\n3) 厳格な法的禁止措置: XLブリーはイングランド＆ウェールズ（2023/2024年以降）、スコットランド（2024年）、北アイルランド（2024年）、およびアイルランド共和国（2024年10月より輸入・販売禁止、2025年2月より免除許可なしの飼育禁止）において、繁殖・販売・譲渡・輸入が全面禁止されています。\n4) DACH圏およびEU: 法文上に「XLブリー」の名称が明記されていない国でも、ピットブル／アムスタッフの外見基準・雑種条項が適用されます -> ドイツ（4週間超の滞在での輸入禁止）、デンマーク、ノルウェー、クロアチア（FCI血統書なしの場合）での輸入禁止、ならびにウィーンやスイスの各州での厳格な口輪・リード着用義務および飼育免許義務。\n5) 明確な推奨事項: 「Bully XXL」/ XLブリーや、出所不明のブリー系／闘犬系ミックスは絶対に飼わないでください。
+ui	1) Mikrochip + Registrierung in AMICUS durch Tierarzt innerhalb 10 Tagen nach Übernahme.\n2) Kantonale Rasseverbote (z.B. Zürich Rassetypenliste II, Genf, Wallis): Haltung, Zucht und Zuzug von Pitbull, American Staffordshire, Bullterrier, StaffBull und deren Mischlingen (inkl. XL Bully / 'Bully XXL') sind verboten oder streng bewilligungspflichtig.\n3) Privathaftpflicht mit Hundedeckung dringend empfohlen/oft Pflicht.	1) マイクロチップ装着＋引き取り後10日以内に獣医師によるAMICUSへの登録。\n2) 州ごとの犬種禁止規制（例: チューリッヒ州犬種リストII、ジュネーブ州、ヴァレー州）: ピットブル、アメリカン・スタッフォードシャー、ブル・テリア、スタッフォードシャー・ブル・テリアおよびその交雑種（XLブリー / 「Bully XXL」を含む）の飼育・繁殖・転入は禁止または厳格な許可制です。\n3) 犬の賠償特約付き個人賠償責任保険への加入が強く推奨（多くの場合義務）されています。
+ui	1) NÖ Sachkundenachweis (Theoriekurs 3h bei Tierarzt + Hundetrainer) innerhalb von 6 Monaten.\n2) Max. 5 Hunde pro Haushalt ohne Sonderbewilligung.\n3) Verpflichtende Haftpflichtversicherung (mind. 725.000 EUR).\n4) In Ortschaften Leinen- ODER Maulkorbpflicht; in Öffis/Veranstaltungen beides.	1) ニーダーエスターライヒ（NÖ）州の飼育適性講習証明書（獣医師＋ドッグトレーナーによる3時間の座学）を6か月以内に取得。\n2) 特別許可なしで1世帯あたり最大5頭まで。\n3) 賠償責任保険への加入義務（最低補償額725,000 EUR）。\n4) 市街地内ではリードまたは口輪の着用義務。公共交通機関やイベント会場では両方の着用が必須。
+ui	1) Seit 2019: 4-stündiger Sachkundenachweis vor Anschaffung für alle, die in den letzten 2 Jahren keinen Hund hatten.\n2) Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc.): Verpflichtender Hundeführschein mit Praxisprüfung, 0,5 Promille-Grenze, Maulkorb+Leine im öffentlichen Raum.\n3) Wiener Hundezonen: Eingezäunte Hundezonen sind für freies Spiel OHNE Leine und OHNE Maulkorb gedacht -- Hunde, die einen Maulkorb brauchen (beißgefährliche Hunde / Listenhunde mit Maulkorbpflicht), dürfen dort schlicht NICHT hinein! Halter kleiner Hunde sollten bei Kampfhunde-Rassen (z.B. AmStaff, Pitbull, XL Bully) in der Nähe besonders wachsam sein.\n4) Sackerl fürs Gackerl: In Wien stehen kostenlose Kotbeutel-Spender praktisch an jeder zweiten Straßenecke und an allen Parks/Hundezonen -- Liegenlassen kostet ab 50 EUR Organmandat.\n5) Wiener Linien (U-Bahn, Bim, Bus): Leine UND Maulkorb Pflicht (ausgenommen geschlossene Transportbox); Chip + Heimtierdatenbank binnen 1 Monat; Hundesteuer Wien ca. 72 EUR/Jahr (1. Hund), Haftpflicht mind. 725.000 EUR.	1) 2019年以降: 過去2年間に犬を飼ったことがないすべての人は、飼育開始前に4時間の飼育適性講習の受講が必須。\n2) 特定犬種（ブル・テリア、スタッフィー、アムスタッフ、ピットブル、ロットワイラー、ドゴ・アルヘンティーノ、土佐犬、マスティフなど）: 実技試験を伴う義務的な犬の飼育免許、飲酒上限0.5パーミル規制、公共空間での口輪＋リード着用義務。\n3) ウィーンのドッグラン（Hundezonen）: 囲いのあるドッグランはリードなし・口輪なしで自由に遊ばせるための場所です -- 口輪が必要な犬（咬傷の危険がある犬／口輪義務のある特定犬種）は原則として入場禁止です！小型犬の飼い主は、近くに闘犬種（アムスタッフ、ピットブル、XLブリーなど）がいる場合、特に警戒してください。\n4) フン回収袋（Sackerl fürs Gackerl）: ウィーンではほぼ1つおきの街角や全ての公園・ドッグランに無料のフン回収袋ディスペンサーが設置されています -- 放置すると50 EUR以上の反則金が科されます。\n5) ウィーン市交通局（地下鉄・路面電車・バス）: リードと口輪の着用が必須（密閉型キャリーケースを除く）。1か月以内のマイクロチップ装着＋ペットデータベース登録。ウィーンの犬税は1頭目約72 EUR/年、賠償責任保険は最低725,000 EUR。
+ui	1) Tierschutz-Hundeverordnung: Mind. 2x täglich Auslauf (insg. 1h), Verbot von Stachelhalsbändern, Erziehungsgeräten mit Strom/Reiz, Ausstellungsverbot für Qualzuchten & kupierte Hunde.\n2) Niedersachsen: Verpflichtender Sachkundenachweis (Theorie vor Anschaffung + Praxis im 1. Jahr) für Ersthundehalter.\n3) NRW: Sachkundenachweis + Versicherung + Chip für Hunde > 20 kg oder > 40 cm Widerrist.\n4) Berlin/Hamburg: Leinenpflicht mit Ausnahmen/Hundeführerschein.	1) 動物保護犬飼育令（Tierschutz-Hundeverordnung）: 1日最低2回の運動（計1時間以上）、スパイクカラーや電気・刺激ショックを用いたしつけ器具の禁止、苦痛を伴う過剰改良犬（Qualzucht）および断耳・断尾犬の展示禁止。\n2) ニーダーザクセン州: 初めて犬を飼う人は飼育適性証明（飼育前の学科試験＋1年目の実技試験）が義務。\n3) ノルトライン＝ヴェストファーレン（NRW）州: 体重20kg超または体高40cm超の犬は適性証明＋保険＋マイクロチップが義務。\n4) ベルリン／ハンブルク: リード着用義務（飼育免許等による例外あり）。
+ui	1. Berater & Match: Wohnort (Almöhi vs. Innenstadt), Familienstand (Single, Kinder, Katze), Erfahrung und Zeitbudget wählen -> Top-Rassen mit Welpen- & Erwachsenenbildern.	1. アドバイザー＆マッチング: 住環境（山間部の一軒家 vs 都心）、家族構成（単身、子ども、猫）、飼育経験、確保できる時間を選ぶと -> 子犬・成犬の画像付きで最適な犬種を提案します。
+ui	1. Ebene: Kleine Veterinärpraxis	第1段階: 小規模な一般動物病院
+ui	1. Jahres-Booster schließt Grundimmunisierung ab	1年目の追加接種（ブースター）で基礎免疫を完了
+ui	1. Lokale LLMs & Env-Keys	1. ローカルLLMと環境変数キー
+ui	10 Min letzte Löserunde	10分 最後のトイレ散歩
+ui	100% belohnungsbasiert, keine Leinenrucke, keine Schreckreize.	100%報酬ベース（正の強化）。リードショックや恐怖刺激は一切使いません。
+ui	101 Dalmatiner, Benji & Boomer (Modehund-Warnung)	101匹わんちゃん、ベンジー、ブーマー（流行犬種への警告）
+ui	11 offizielle Craft-Skins, 7 Flotten-Sprachen (en/de/fr/es/ja/ko/zh), lokale LLM-Discovery (Ollama/LM Studio), BYOK & Agentic DE Coop.	11種類の公式Craftスキン、7つのフリート言語（en/de/fr/es/ja/ko/zh）、ローカルLLM自動検出（Ollama/LM Studio）、BYOK、およびAgentic DE連携に対応。
+ui	12-14 Stunden	12-14時間
+ui	18 - 70 EUR/Monat	18 - 70 EUR/月
+ui	18-20 Stunden	18-20時間
+ui	180-Tage-Titer-Vorlauf + Hunde fast überall in Öffis/Restaurants verboten	抗体検査後180日間の待機期間＋公共交通機関・飲食店はほぼ全面犬同伴不可
+ui	1918 als Welpe aus einem zerbombten Zwinger in Lothringen gerettet, drehte Rin Tin Tin 27 Hollywood-Filme, rettete Warner Bros. vor dem Bankrott, erhielt tausende Fanbriefe pro Woche und hat einen Stern auf dem Walk of Fame.	1918年にロレーヌ地方の爆撃された犬舎から子犬のときに救出されたリン・チン・チンは、27本のハリウッド映画に出演し、ワーナー・ブラザースを倒産から救い、毎週何千通ものファンレターを受け取り、ハリウッド・ウォーク・オブ・フェームに星を持っています。
+ui	1922-1932 | Hollywood-Stummfilm & frühe Tonfilme	1922-1932 | ハリウッドのサイレント映画＆初期トーキー映画
+ui	1923-1935 (Tokio) | Wahre Geschichte & Film (2009)	1923-1935（東京）| 実話＆映画（2009年）
+ui	1925 (Alaska) | Wahre Geschichte & Filme ('Balto', 'Togo')	1925（アラスカ）| 実話＆映画（「バルト」「トーゴー」）
+ui	1955 | Disney-Zeichentrickklassiker	1955 | ディズニー・アニメーションの古典名作
+ui	1961-1996 | Disney & TV-Serien	1961-1996 | ディズニー映画＆テレビシリーズ
+ui	1992 | Hollywood-Familienkomödie	1992 | ハリウッドのファミリーコメディ映画
+ui	1994-2004 (Wien) | Kult-Krimiserie aus Österreich	1994-2004（ウィーン）| オーストリアのカルト的人気刑事ドラマ
+ui	2. Aktiver Provider & BYOK	2. アクティブプロバイダーとBYOK
+ui	2. Ebene: Überweisungspraxis	第2段階: 二次診療・紹介専門病院
+ui	2. Enzyklopädie: 30 Rassen durchsuchen und Welpen- vs. Erwachsenen-Porträt direkt vergleichen.	2. 犬種百科事典: 30犬種を検索し、子犬と成犬のポートレートを直接比較できます。
+ui	20 - 58 EUR/Monat	20 - 58 EUR/月
+ui	20 Min Mittagspause / Schnüffelrunde + Kopfarbeit	20分 昼休み／クン活散歩＋知育・頭脳ワーク
+ui	20 Tage (Unfälle sofort)	20日（事故は即時補償）
+ui	2008 | Buch & Kinofilm nach wahrer Geschichte	2008 | 実話に基づく書籍＆映画
+ui	22 - 55 EUR/Monat	22 - 55 EUR/月
+ui	24/7 Notfallambulanz, Intensivstation, Chirurgie, Innere Medizin, Neurologie, Onkologie, Blutbank	24時間救急外来、集中治療室（ICU）、外科、内科、神経科、腫瘍科、血液バンク
+ui	25 - 65 EUR/Monat (je nach Rasse, Alter & Selbstbehalt)	25 - 65 EUR/月（犬種・年齢・免責額による）
+ui	2m Führleine + 5-10m Schleppleine	2mの通常リード＋5-10mのロングリード
+ui	2x Edelstahlnapf + rutschfeste Matte	ステンレス製ボウル2個＋滑り止めマット
+ui	3 Monate (Unfälle meist 24h)	3か月（事故は通常24時間）
+ui	3. Coop mit Agentic DE (MCP)	3. Agentic DEとの連携（MCP）
+ui	3. Ebene: Regionale Tierklinik	第3段階: 地域の大型動物病院（医療センター）
+ui	3. Ebene: Tierspital (24/7 Notdienst)	第3段階: 大学付属動物病院（24時間救急対応）
+ui	3. Ebene: Uni-Tierspital (DE / CH)	第3段階: 大学動物病院（ドイツ／スイス）
+ui	3. Züchter, Rettung, Erziehung & Senioren: FCI/ÖKV-Checkliste, Tierschutz, Trainingspläne und Pflege im Alter.	3. ブリーダー、保護犬、しつけ＆シニア犬: FCI/ÖKVチェックリスト、動物保護、トレーニング計画、老犬介護。
+ui	30 Min Morgenrunde + Frühstück	30分 朝の散歩＋朝食
+ui	30 Tage (Unfall sofort, spezielle Gelenk-OPs teils länger)	30日（事故は即時、特定の関節手術などはさらに長い場合あり）
+ui	4. Medizin, Spitäler & Versicherung: Rasse-Krankheiten (HD, Schliafhansl, Allergien), Notfall-Spitäler (Vetmeduni Wien, Hofheim etc.) und Haftpflicht-/OP-Versicherungen.	4. 医療、動物病院＆保険: 犬種特有の疾患（股関節形成不全、ノギ、アレルギー）、救急病院（ウィーン獣医大学、ホーフハイムなど）、賠償責任保険・手術保険。
+ui	45-60 Min Hauptspaziergang (Freilauf/Schleppleine/Training) + Abendessen	45-60分 メインの散歩（ノーリード可能エリア／ロングリード／トレーニング）＋夕食
+ui	5 - 12 EUR/Monat (oder in Privathaftpflicht je nach Tarif)	5 - 12 EUR/月（プランによっては個人賠償責任保険に含まれる）
+ui	5. Recht, Impfungen & Reisen: EU-Heimtierausweis, Chippflicht, Wien vs. Tokio Regeln.	5. 法律、予防接種＆旅行: EUペットパスポート、マイクロチップ義務、ウィーンと東京のルール比較。
+ui	6. Hundsi-Tagebuch, Verleih-Kalender & Phototool: Gewicht, Impfungen, Sitter-Termine und Fotopresets.	6. 愛犬日記、お預かりカレンダー＆フォトツール: 体重、予防接種、シッター予定、写真プリセットを管理。
+ui	7. AI Berater-Chat (Ctrl+J): Fragen zu Rassen, Erziehung oder Notfällen (z.B. Schoko-Rechner) direkt mit den gebündelten Skills stellen.	7. AIアドバイザーチャット（Ctrl+J）: 犬種、しつけ、緊急事態（チョコレート計算機など）について、内蔵スキルを活用して直接質問できます。
+ui	8-10 Stunden	8-10時間
+ui	8-10 Wochen strikte Ausschlussdiät (z.B. Pferd/Insekt/Känguru, keine fremden Leckerlis!) oder Dermatologie-Abklärung (Cytopoint/Apoquel/Desensibilisierung).	8-10週間の厳格な除去食試験（馬肉・昆虫・カンガルー肉など。他のおやつ厳禁！）または皮膚科での精密検査（サイトポイント、アポキル、減感作療法）。
+ui	90 Grad drehen	90度回転
+ui	ACHTUNG Qualzucht-Risiko: Brachycephalie (Atemnot), Wirbelsäule, Allergien, Hitzeintoleranz	注意 過度な品種改良（Qualzucht）リスク: 短頭種気道症候群（呼吸困難）、脊椎疾患、アレルギー、暑熱不耐性
+ui	ACHTUNG: Standard-Mops oft Atemnot (BOAS) & Augenprobleme; nur Retro-Zucht wählen!	注意: 一般的なパグは呼吸困難（BOAS）や眼疾患が多いため、マズルのあるレトロパグ（Retro-Mops）等の健全繁殖のみを選ぶこと！
+ui	AKUTE LEBENSGEFAHR - SOFORT NOTDIENST!	切迫した命の危険 - 直ちに救急動物病院へ！
+ui	AKUTER NOTFALL - Lebensgefahr binnen Stunden!	急性緊急事態 - 数時間以内に命に関わる危険！
+ui	AMICUS, Haftpflicht, kantonale Kurse & Rasseverbote	AMICUS登録、賠償責任保険、州ごとの講習＆犬種禁止
+ui	API Key (BYOK):	APIキー (BYOK):
+ui	Ab 7-8 Jahren (Riesenrassen ab 6): Blutbild, Herz abhören, Zähne und Nierenwerte prüfen lassen.	7-8歳頃から（超大型犬は6歳頃から）: 血液検査、心臓聴診、歯および腎臓の数値をチェックしてもらいましょう。
+ui	Ab ca. 2 g/kg Körpergewicht.	体重1kgあたり約2g以上で発症。
+ui	Ab ca. 20 mg Theobromin/kg Körpergewicht Symptome; ab 100 mg/kg tödlich. Zartbitter/Backkakao ist 10x giftiger als Vollmilch!	体重1kgあたりテオブロミン約20mgで症状が出始め、100mg/kg以上で致死的になります。ビターチョコレート／製菓用ココアはミルクチョコの10倍の毒性があります！
+ui	Ab ca. 5 g Zwiebel/kg (roh, gekocht oder als Pulver in Essensresten!).	体重1kgあたりタマネギ約5g以上（生、加熱済み、残飯中のオニオンパウダーも含む！）。
+ui	Ab dem Seniorenalter empfiehlt sich alle 6 Monate ein geriatrischer Check beim Haustierarzt.	シニア期に入ったら、かかりつけ医で6か月ごとにシニア健診を受けることが推奨されます。
+ui	Abenteuer in Europa	ヨーロッパでの冒険旅行
+ui	Abgabehunde aus Familien oder Ex-Renn/Jagdhunde auf privaten Pflegestellen	家庭の事情で手放された犬や、元レーシングドッグ／猟犬で個人預かりボランティア宅にいる犬
+ui	Abgeschlossen	完了
+ui	About PuppyCraft	PuppyCraft について
+ui	Abschluss Grundimmunisierung gegen maternale Antikörper-Lücke	移行抗体が切れる時期の空白を埋める基礎免疫の完了
+ui	Abstand vergrößern (unter der Reizschwelle bleiben!), große Bögen laufen, Blickkontakt zum Halter hochwertig belohnen ('Zeigen & Benennen'), niemals an der Leine rucken oder anschreien (das bestätigt dem Hund nur, dass der andere Hund 'Gefahr' bedeutet).	刺激の閾値を超えないよう距離を取り、大きく弧を描いてすれ違い、飼い主へのアイコンタクトに高い価値のある報酬を与えます（「見て・名前を呼ぶ」練習）。絶対にリードを強く引いたり怒鳴ったりしないでください（他の犬が「危険」であると犬に確信させてしまいます）。
+ui	Abteilung Alte Hunde (Senioren-Betreuung)	老犬ケア部門（シニア犬のサポート）
+ui	Achtung Gesetz (AT/DE): Stachelhalsbänder, Strom-/Teletakt-Geräte, Zughalsbänder ohne Stopp und Schmerzreize sind gesetzlich STRENG VERBOTEN!	法的注意（AT/DE）: スパイクカラー、電気ショック／刺激首輪（Teletakt）、ストッパーなしのチョークチェーン、および痛みを与える刺激は法律で厳格に禁止されています！
+ui	Achtung Teddybär-Falle: Rassen, die kuschelig aussehen, es aber NICHT sind!	テディベアの罠に注意: 見た目はぬいぐるみのように可愛くても、性格はそうではない犬種！
+ui	Achtung: {text}	注意: {text}
+ui	Adressmarke + Chip-Registrierung	迷子札＋マイクロチップ登録
+ui	Agria Tierversicherung (AT / DE)	Agria ペット保険 (オーストリア / ドイツ)
+ui	Akita Inu & Shiba Inu	秋田犬＆柴犬
+ui	Akita Inu (Foto: Shiba Inu / Japan-Spitz-Verwandter)	秋田犬（写真: 柴犬 / 日本スピッツ近縁種）
+ui	Aktive Familien mit Kindern	アクティブな子ども連れの家庭
+ui	Aktive Familien mit Kindern, Allergiker, Hundesport	アクティブな子ども連れの家庭、アレルギー体質の方、ドッグスポーツ愛好家
+ui	Aktive Familien mit Kindern, Anfänger, Apportier-Fans	アクティブな子ども連れの家庭、初心者、レトリーブ（持ってこい遊び）好き
+ui	Aktive Outdoor-Menschen, Almöhi, erfahrene Familien	アクティブなアウトドア派、山間部の一軒家、飼育経験のある家庭
+ui	Alle 3 Jahre	3年ごと
+ui	Alle 3 Monate (oder gezielte Kotuntersuchung) je nach Jagd-/Fressverhalten	狩猟本能・拾い食いの傾向に応じて3か月ごと（または定期的な検便）
+ui	Alle 4 Länder: EU-Heimtierausweis, ISO-Mikrochip, gültige Tollwutimpfung (21 Tage). PFLICHT Bandwurm-Behandlung (Echinococcus / Praziquantel, 24-120h vor Einreise) für NORWEGEN und FINNLAND (Schweden und Dänemark verlangen aus der EU keine Bandwurm-Behandlung). Bei Einreise nach Norwegen am Zoll rote Spur ('Goods to declare') nutzen! STRIKTE RASSEVERBOTE: Dänemark verbietet 13 Rassen + Mischlinge (Pitbull, Tosa, AmStaff, Fila, Dogo Argentino, American Bulldog, Boerboel, Kangal, Ovcharkas, Tornjak, Sarplaninac -- inkl. XL Bully / 'Bully XXL', Beschlagnahme/Einschläferungsrisiko!); Norwegen verbietet 6 Rassen + Mischlinge (Pitbull, AmStaff, Fila, Tosa, Dogo Argentino, Tschechoslowakischer Wolfhund, inkl. XL-Bully-Phänotypen). Schweden & Finnland haben keine nationale Rasseliste.	4か国共通: EUペットパスポート、ISOマイクロチップ、有効な狂犬病予防接種（接種後21日以上）。ノルウェーおよびフィンランドへ入国する場合は条虫駆除（エキノコックス対策／プラジクアンテル、入国24-120時間前）が必須（スウェーデンとデンマークはEU圏内からの移動では条虫駆除不要）。ノルウェー入国時は税関の赤ゲート（「申告あり／Goods to declare」）を通ること！ 厳格な犬種禁止: デンマークは13犬種＋交雑種を禁止（ピットブル、土佐犬、アムスタッフ、フィラ、ドゴ・アルヘンティーノ、アメリカン・ブルドッグ、ボーアボール、カンガル、オフチャルカ系、トルニャック、シャルプラニナッツ -- XLブリー / 「Bully XXL」を含む、押収・殺処分のリスクあり！）。ノルウェーは6犬種＋交雑種を禁止（ピットブル、アムスタッフ、フィラ、土佐犬、ドゴ・アルヘンティーノ、チェコスロバキアン・ウルフドッグ、XLブリーの外見型を含む）。スウェーデンとフィンランドには国レベルの特定犬種禁止リストはありません。
+ui	Alle 6-8 Wochen Hundefriseur einplanen	6-8週間ごとのトリミング（犬の美容室）を予定に入れておく
+ui	Alle FCI-Rassen in der Schweiz	スイス国内の全FCI公認犬種
+ui	Alle FCI-anerkannten Rassen (Züchtervermittlung pro Rasseclub)	全FCI公認犬種（各犬種クラブによるブリーダー紹介）
+ui	Alle Rassen (besonders Schlappohren & langhaarige Pfoten im Sommer in Wien/NÖ)	全犬種（特にウィーン／NÖ州の夏における垂れ耳犬と指間の毛が長い犬）
+ui	Alleinbleib-Trainingsplan (5 Stufen)	お留守番トレーニング計画（5ステップ）
+ui	Alleinbleiben & Routine	お留守番＆生活ルーティン
+ui	Alleinbleiben in Sekunden/Minuten aufbauen: Tür kurz schließen, reinkommen bevor der Hund jammert.	お留守番を数秒・数分単位から段階的に構築する: ドアを短時間閉め、犬が鳴き出す前に戻る。
+ui	Alleinbleiben, Rückruf & Leinenführigkeit	お留守番、呼び戻し＆リードウォーク
+ui	Allergien (Futterallergie & Umwelt-Atopie)	アレルギー（食物アレルギー＆環境性アトピー）
+ui	Allergien, Patellaluxation, Glaukom	アレルギー、膝蓋骨脱臼、緑内障
+ui	Allgemeine Sachkunde für ALLE neuen Hundehalter in NÖ + Haftpflicht + Meldepflicht bei Gemeinde.	NÖ州ではすべての新規飼い主に一般飼育適性講習＋賠償責任保険＋自治体への届出が義務付けられています。
+ui	Allgemeiner Sachkundenachweis für Neuhundehalter; Pflicht-Hundeführschein für Listenhunde; Hundezonen ohne Maulkorb; Sackerl-Spender an fast jeder zweiten Ecke.	新規飼い主への一般飼育適性証明、特定犬種の義務的飼育免許、口輪なしのドッグラン、ほぼ1つおきの街角にフン回収袋ディスペンサーあり。
+ui	Allow once	今回のみ許可
+ui	Alltag & Wiener Hundezonen	日常生活＆ウィーンのドッグラン
+ui	Alltag + sicheres Rückruftraining ohne Flexileinen-Unfälle	日常生活＋伸縮リードによる事故のない安全な呼び戻しトレーニング
+ui	Alltags-Check: {text}	日常チェック: {text}
+ui	Alltagstraining, Angst-/Problemhunde, Kind-Hund, Katze-Hund, Einzeltraining	日常しつけ、怖がり・問題行動のある犬、子どもと犬、猫と犬、個別出張トレーニング
+ui	Alm/Land-Eignung	山間部・農村適性
+ui	Almöhi / Alleinlage	山間部の一軒家 / 孤立環境
+ui	Almöhi / Bergbauer	山間部の一軒家 / 農家
+ui	Almöhi / Bergbauer / Alleinlage	山間部の一軒家 / 農家 / 孤立環境
+ui	Almöhi / Bergbauer, Haus mit großem Garten, Familien auf dem Land	山間部の一軒家／農家、広い庭付きの家、田舎の家族世帯
+ui	Almöhi / Haus mit Grundstück, Hundesportler mit Erfahrung	山間部の一軒家／広い敷地付きの家、経験豊富なドッグスポーツ愛好家
+ui	Almöhi / Hof mit Schafen, sehr sportliche erfahrene Hundesportler	山間部の一軒家／牧羊農家、非常に運動神経の良い熟練ドッグスポーツ愛好家
+ui	Almöhi / Hofhund ohne Wilderei, auch aktive Senioren auf dem Land	山間部の一軒家／害獣追いをしない番犬、田舎でアクティブに暮らすシニア
+ui	Almöhi / großes Grundstück, erfahrene Familien mit viel Platz	山間部の一軒家／広い敷地、スペースに余裕のある経験豊富な家族
+ui	Almöhi / kühle Regionen, sehr aktive Familien	山間部の一軒家／寒冷地域、非常にアクティブな家族
+ui	Alpin / Almöhi	アルプス山岳 / 山間部の一軒家
+ui	Alte Hunde (Senioren)	老犬（シニア犬）
+ui	An zugfreiem, ruhigem Ort - Tabuzone für Kinder!	すきま風の当たらない静かな場所に - 子どもは立ち入り禁止の聖域に！
+ui	Anfänger-Anspruch	初心者向け適性
+ui	Anfänger-Schwierigkeit	初心者にとっての難易度
+ui	Angst, Artgenossen- & Leinenaggression, 'Monster hinterm Zaun', Ressourcenverteidigung & Jagdtrieb	恐怖心、他犬・リード着用時の攻撃性、「フェンス越しの猛犬」、リソース・ガーディング＆狩猟本能
+ui	Angst, Geräuschpanik & Angstbeißen (Fearfulness)	恐怖心、音恐怖症＆恐怖性咬傷（Fearfulness）
+ui	Angsthunde & Sicherheitsgeschirr	怖がりな犬とダブルリード用ハーネス（安全ハーネス）
+ui	Anhänglich, klug, verspielt, haart nicht	甘えん坊、賢い、遊び好き、抜け毛が少ない
+ui	Anspruchsvolle Rasse - eher für Hundeprofis	要求度の高い犬種 - 犬の扱いに熟練した人向け
+ui	Anzahl Kids	子どもの人数
+ui	App-basierte OP- & Vollkrankenversicherung	アプリベースの手術・総合医療保険
+ui	Arbeitsfreudig, wachsam, eng gebunden, Schutztrieb möglich	作業意欲が高く、警戒心が強い、飼い主との絆が深い、防衛本能が出る場合あり
+ui	Arbeitshunde	使役犬
+ui	Arbeitshunde & Gebrauchshunde (Working Dogs)	使役犬・作業犬（ワーキングドッグ）
+ui	Arche Noah Graz	アルケ・ノア・グラーツ（Arche Noah Graz）
+ui	Artgenossen-Aggression (Dog-on-Dog Aggression)	他犬への攻撃性（Dog-on-Dog Aggression）
+ui	Arthrose, Hunde-Demenz (CCD), Herz/Nieren-Check, Ernährung & würdevoller Abschied	関節炎、犬の認知症（CCD）、心臓・腎臓チェック、食事管理＆尊厳ある看取り
+ui	Assistenz-, Blindenführ- & Therapiehunde (Service & Therapy)	介助犬・盲導犬・セラピー犬（Service & Therapy）
+ui	Atemwege & OP-Versicherung	気道管理＆手術保険
+ui	Auf Restaurant-Terrassen fast überall erlaubt.	レストランのテラス席ではほぼどこでも同伴可能。
+ui	Auf Schafweiden (Public Footpaths) Hund IMMER anleinen -- Farmer dürfen frei laufende Hunde bei Gefahr für Nutztiere streng maßregeln.	羊の放牧地（パブリック・フットパス）では犬に必ずリードを着用 -- 家畜に危険が及ぶ場合、農家は放し飼いの犬に対して厳格な対処を取ることが法的に認められています。
+ui	Aufgeblähter, trommelharter Bauch, erfolgloses Würgen (nur weißer Schaum), starke Unruhe, Hecheln, Kreislaufkollaps.	膨らんで太鼓のように硬くなった腹部、吐けない空嘔吐（白い泡のみ）、激しい落ち着きのなさ、パンティング、循環虚脱。
+ui	Aufjaulen beim Hochheben, gekrümmter Rücken, Überköten der Hinterpfoten, unsicherer Gang bis Lähmung.	抱き上げたときの悲鳴、背中を丸める姿勢、後ろ足のナックリング（甲を引きずる）、ふらつきから麻痺への進行。
+ui	Aufregung/Anspannung - NICHT automatisch 'freundlich'!	興奮や緊張のサイン - 自動的に「友好的」とは限りません！
+ui	Aus / Nein / Deckentraining: Gefährliche Fundstücke sofort ausspucken und auf Kommando ruhig auf dem eigenen Platz warten.	「アウト（離せ）」／「ノー（ダメ）」／マットトレーニング: 危険な拾い食いの対象を即座に吐き出させ、指示で自分のマットで静かに待てるようにする。
+ui	Auslauf/Tag	1日の散歩・運動時間
+ui	Australian Shepherd	オーストラリアン・シェパード
+ui	Australian Shepherd & Border Collie	オーストラリアン・シェパード＆ボーダー・コリー
+ui	Auto / Settings...	自動 / 設定...
+ui	BYOK-Key eingetragen.	BYOKキーが入力されています。
+ui	Backkakao	製菓用ココア
+ui	Ballungsräume (Wien, Graz, München, Berlin, Zürich)	都市圏（ウィーン、グラーツ、ミュンヘン、ベルリン、チューリッヒ）
+ui	Balto & Togo (Serum Run 1925)	バルト＆トーゴー（1925年 血清運搬リレー）
+ui	Bandscheibenvorfall / Dackellähme (IVDD)	椎間板ヘルニア / ダックスフンド麻痺（IVDD）
+ui	Barmenia / HanseMerkur / Uelzener (DE & teils AT)	Barmenia / HanseMerkur / Uelzener（ドイツ＆一部オーストリア）
+ui	Barmenia/HanseMerkur bieten starke OP- und Volltarife bis 100% Erstattung; Uelzener ist Klassiker für Mehrhundehalter.	BarmeniaとHanseMerkurは最大100%補償の手厚い手術・総合プランを提供。Uelzenerは多頭飼い向けの老舗として定番。
+ui	Base URL:	ベースURL:
+ui	Basis	基本
+ui	Beagle	ビーグル
+ui	Bearbeitetes Foto speichern...	編集した写真を保存...
+ui	Beethoven	ベートーベン
+ui	Befund/Meds:	所見 / 処方薬:
+ui	Begleitet Reporter Tim rund um den Globus (bis zum Mond!), rettet ihn unzählige Male aus Lebensgefahr und kämpft dabei tapfer gegen seine Schwäche für Knochen und Whisky.	レポーターのタンタンと共に世界中（月まで！）を旅し、幾度となく命の危機から救い出す一方で、骨とウイスキーへの誘惑に健気に抗う相棒。
+ui	Bei Verschlucken von Splittern sofort Tierarzt fragen (Sauerkraut-Trick nur nach Rücksprache).	骨の破片を飲み込んだ場合は直ちに獣医師へ相談すること（ザワークラウト法などは必ず獣医師の指示のもとで行うこと）。
+ui	Bei Welpenzähnchen: 'Autsch', Spiel 10 Sekunden unterbrechen, weiches Kauspielzeug anbieten.	子犬の甘噛みには「痛い！」と伝え、遊びを10秒中断し、柔らかい噛むおもちゃを提供する。
+ui	Bei akuten Lebensgefahren (Magendrehung, Vergiftung, Atemnot, schwerer Unfall) oder komplexen Fällen nachts/am Wochenende.	急性の生命危機（胃捻転、中毒、呼吸困難、重篤な事故）や夜間・休日の複雑な症例の場合。
+ui	Bei echten Verhaltensproblemen (Aggression, Angst, Leinenpöbeln, Besuch) ist Einzeltraining Gruppenkursen haushoch überlegen.	深刻な行動問題（攻撃性、恐怖心、リード上の吠えかかり、来客問題）には、グループレッスンよりも個別出張トレーニングの方が圧倒的に効果的です。
+ui	Belgischer Schäferhund (Malinois), Deutscher Schäferhund, Riesenschnauzer, Labrador (Spürhund)	ベルジアン・シェパード・ドッグ・マリノア、ジャーマン・シェパード、ジャイアント・シュナウザー、ラブラドール（探知犬）
+ui	Beliebt, weicher Klang, perfekt für den Rückruf	人気があり優しい響き、呼び戻しに最適
+ui	Bellen, Knurren, in die Leine springen und Zähne fletschen sobald ein anderer Hund auftaucht -- im Freilauf oft völlig friedlich, an der Leine ein 'Monster'.	他の犬が現れるとすぐに吠え、唸り、リードに飛びつき、歯をむき出す -- ノーリードなら穏やかなのに、リードが付くと「モンスター」になる状態。
+ui	Bellfreudig - Ärger mit Nachbarn möglich	吠えやすい - 近隣トラブルの可能性あり
+ui	Bellfreudig; Jagdtrieb gegenüber Katzen/Kaninchen; Rücken schonen	吠えやすい。猫・ウサギへの強い狩猟本能あり。背骨への負担に注意
+ui	Bellneigung	吠えやすさ
+ui	Berater & Match	アドバイザー＆マッチ
+ui	Bereits kleine Mengen (ca. 10-30 g Trauben/kg oder noch weniger Rosinen) können tödliches Nierenversagen auslösen.	わずかな量（ブドウ約10-30g/kg、レーズンはさらに少量）でも致死的な急性腎不全を引き起こす可能性があります。
+ui	Berlin / Brandenburg	ベルリン / ブランデンブルク州
+ui	Berner Sennenhund	バーニーズ・マウンテン・ドッグ
+ui	Bernhardiner (Foto: Berner Sennenhund / Molosser-Typ)	セント・バーナード（写真: バーニーズ・マウンテン・ドッグ / モロッサー系）
+ui	Beschwichtigungssignal ('Calming Signal'): 'Ich bin gestresst / bitte Abstand'	カーミングシグナル（鎮静シグナル）: 「ストレスを感じています／距離を取ってください」
+ui	Bestätigen	確認する
+ui	Bestätigt	確定済み
+ui	Besuch speichern	診察記録を保存
+ui	Betreuer*in (Name):	預かり担当者（名前）:
+ui	Betreuung eingetragen!	預かり予定を登録しました！
+ui	Betreuung eintragen	預かり予定を登録
+ui	Beziehung:	関係性:
+ui	Bichon Frisé	ビション・フリーゼ
+ui	Bietet auch Patenschaften und Probespaziergänge.	スポンサー制度や体験お散歩ボランティアも実施しています。
+ui	Bilder	写真・画像
+ui	Bildunterschrift:	キャプション:
+ui	Blasse Schleimhäute, Schwäche, dunkler Urin, beschleunigte Atmung (oft 1-3 Tage verzögert).	歯茎などの粘膜の蒼白、脱力、濃い色の尿、呼吸促迫（多くの場合1-3日遅れて現れる）。
+ui	Blutiges Erbrechen, schwarzer Kot, Bauchschmerz, Apathie.	血を伴う嘔吐、黒色便（タール便）、腹痛、元気消失。
+ui	Blüht auf Hof / Alm / im ländlichen Raum richtig auf	農家・山間部・農村環境で本来の生き生きとした姿を発揮する
+ui	Border Collie	ボーダー・コリー
+ui	Border Collie, Australian Shepherd, Sheltie, Collie, Bobtail	ボーダー・コリー、オーストラリアン・シェパード、シェルティ、コリー、オールド・イングリッシュ・シープドッグ
+ui	Border Collie, Australian Shepherd, Sheltie, Welsh Corgi, Altdeutscher Hütehund	ボーダー・コリー、オーストラリアン・シェパード、シェルティ、ウェルシュ・コーギー、アルトドイチャー・ヒューテフント
+ui	Brachycephales Syndrom (BOAS / Atemnot)	短頭種気道症候群（BOAS / 呼吸困難）
+ui	Brauchen Zugsport (Canicross, Bikejöring, Dogscooting) und kühles Wetter -- bei reinen 30-Minuten-Spaziergängen völlig unterfordert.	ドッグスポーツでの牽引運動（カニクロス、バイクジョアリング、ドッグスクーター）と涼しい気候が必要 -- 1日30分の散歩だけでは完全に運動不足になります。
+ui	Braucht Kopfarbeit, sonst erfindet er eigene Aufgaben	頭の運動が必要。さもないと自分で仕事（いたずら）を作り出します
+ui	Braucht ca. {min} Min/Tag Auslauf (mehr als angegeben)	1日あたり約{min}分の運動が必要（設定値より多い）
+ui	Braucht konsequente Ausbildung; in manchen Städten/Mietwohnungen Vorbehalte	一貫したトレーニングが必要。一部の都市や賃貸物件では制限や偏見がある場合あり
+ui	Britische und irische Pubs sind legendär hundefreundlich (oft Wassernapf & Leckerlis an der Bar); in gehobenen Restaurants vorher kurz fragen.	英国とアイルランドのパブは驚くほど犬に優しく、バーに水飲みボウルやおやつが用意されていることも多いです。高級レストランでは事前に確認しましょう。
+ui	Bundled Skills	内蔵スキル
+ui	CT/MRT, Kreuzband-OP (TPLO), Herzultraschall (MVD/Cavalier), Bandscheiben-OP, Allergie-Dermatologie, ECVO-Augen	CT/MRI、前十字靭帯断裂手術（TPLO）、心臓超音波検査（MVD/キャバリア）、椎間板ヘルニア手術、アレルギー皮膚科、ECVO眼科検査
+ui	Cavalier King Charles Spaniel	キャバリア・キング・チャールズ・スパニエル
+ui	Charakter bereits fertig entwickelt und vom Tierheim eingeschätzt; oft sehr dankbar	性格がすでに確立しており、保護施設のスタッフが気質を把握済み。非常に懐きやすいことが多い
+ui	Charakterstark, witzig, mutig, eigener Kopf, starker Jagdtrieb	個性豊か、ユーモラス、勇敢、頑固、強い狩猟本能
+ui	Chat (Ctrl+J)	チャット (Ctrl+J)
+ui	Chat Preprompt (Skills + Live Status)	チャット事前プロンプト（スキル＋ライブ状態）
+ui	Chat-Transkripte lokal speichern (.jsonl)	チャット履歴をローカル保存 (.jsonl)
+ui	Chat: AN	チャット: ON
+ui	Chat: AUS	チャット: OFF
+ui	Checkliste Auslandstierschutz & Mittelmeerkrankheiten	海外保護犬・地中海地域感染症チェックリスト
+ui	Chihuahua	チワワ
+ui	China / UK	中国 / 英国
+ui	Chow-Chow	チャウ・チャウ
+ui	Clear	クリア
+ui	Clown, extrem freundlich, kaum Jagdtrieb, haart kaum	お道化者、極めて友好的、狩猟本能はほぼなし、抜け毛がほとんどない
+ui	Clownig, menschenbezogen, bellt kaum, mag kurze Runden	愛嬌たっぷり、人懐っこい、あまり吠えない、短い散歩が好き
+ui	Cocker Spaniel, Golden Retriever, Pudel, Beagle, Basset	コッカー・スパニエル、ゴールデン・レトリーバー、プードル、ビーグル、バセット・ハウンド
+ui	Cockerspaniel & Straßen-Mischling	コッカー・スパニエル＆雑種野良犬
+ui	Cockerspaniels sind fröhliche Familienhunde, brauchen aber gründliche Ohren- und Fellpflege und haben überraschend viel Jagd- und Stöbertrieb.	コッカー・スパニエルは陽気な家庭犬ですが、丁寧な耳と被毛のケアが必要で、驚くほど強い狩猟・探索本能を持っています。
+ui	Command Palette	コマンドパレット
+ui	Command Palette... (Ctrl+K)	コマンドパレット... (Ctrl+K)
+ui	Ctrl+0 - Reset Zoom (100%)	Ctrl+0 - ズームリセット (100%)
+ui	Ctrl+0 - Zoom auf 100% zurücksetzen	Ctrl+0 - ズームを100%にリセット
+ui	Ctrl+J - Hund-Berater Chat Dock	Ctrl+J - 犬アドバイザーチャットパネル
+ui	Ctrl+J - Hund-Berater Chat Dock ein-/ausblenden	Ctrl+J - 犬アドバイザーチャットパネルの表示/非表示
+ui	Ctrl+K - Command Palette	Ctrl+K - コマンドパレット
+ui	Ctrl+Mausrad / Ctrl+= / Ctrl+- - UI Zoom rein/raus	Ctrl+マウスホイール / Ctrl+= / Ctrl+- - UI拡大・縮小
+ui	Ctrl+Wheel / Ctrl+= / Ctrl+- - Zoom In / Out	Ctrl+ホイール / Ctrl+= / Ctrl+- - ズームイン / アウト
+ui	Ctrl+Wheel / Ctrl+= / Ctrl+- / Klick = Reset 100%	Ctrl+ホイール / Ctrl+= / Ctrl+- / クリック = 100%リセット
+ui	DACH-weit (Pflegestellen)	DACH圏全域（預かりボランティア宅）
+ui	DB Fernverkehr: Kleine Hunde in Box kostenlos, größere mit Maulkorb+Leine zum halben Fahrpreis. S-/U-Bahn regional teils ohne Maulkorb-Pflicht, Maulkorb aber immer mitführen.	ドイツ鉄道（DB）長距離列車: キャリーケース入りの小型犬は無料、大型犬は口輪＋リード着用で半額運賃。Sバーン／Uバーンは地域により口輪義務がない場合もあるが、常に携帯すること。
+ui	Dackel (Baujagd), Magyar Vizsla & Deutsch Kurzhaar (Vorstehen), Labrador & Golden (Apportieren), Beagle (Meute), Terrier	ダックスフンド（穴猟）、ハンガリアン・ビズラ＆ジャーマン・ショートヘアード・ポインター（ポインティング）、ラブラドール＆ゴールデン（回収）、ビーグル（群猟）、テリア類
+ui	Dackel (Teckel)	ダックスフンド（テッケル）
+ui	Dackel, Französische Bulldogge, Beagle, Corgi	ダックスフンド、フレンチ・ブルドッグ、ビーグル、コーギー
+ui	Dackel-Rücken verträgt tägliches Treppensteigen schlecht	ダックスフンドの長い背中は毎日の階段の上り下りに弱い
+ui	Dackellähme (Bandscheibenvorfall) - keine vielen Treppen!	ダックスフンド麻痺（椎間板ヘルニア） - 階段を多く上り下りさせないこと！
+ui	Dalmatiner & Tierheim-Mischlinge	ダルメシアン＆保護施設ミックス犬
+ui	Das berühmte 'Samojeden-Lächeln', freundlich zu allen, gesprächig	有名な「サモエド・スマイル」、誰にでも友好的、おしゃべり好き
+ui	Datum (YYYY-MM-DD):	日付 (YYYY-MM-DD):
+ui	Deckt auch Diagnostik/Medikamente - auf Wartezeiten (1-3 Monate), Rasse-Ausschlüsse und Kündigungsrecht im Schadensfall achten!	検査や投薬も補償対象 - 待機期間（1-3か月）、対象外犬種、保険金請求後の契約解除権（保険会社側からの解約条項）に注意！
+ui	Deckung: {cov}	補償内容: {cov}
+ui	Denke nach...	考え中...
+ui	Deny	拒否
+ui	Der 'Lassie- & 101-Dalmatiner-Effekt': Filmhunde sind Profis!	「ラッシー＆101匹わんちゃん効果」: 映画の犬たちはプロです！
+ui	Der 'schlimmste Hund der Welt' -- zerlegt Sofas, fällt durch die Hundeschule, wächst mit der Familie durch Höhen und Tiefen und zeigt am Ende ehrlich und bewegend den Abschied im Alter.	「世界一おバカで愛おしい犬」 -- ソファを破壊し、しつけ教室を落第しながらも、家族の浮き沈みと共に成長し、最期には老いと別れの現実を誠実に感動的に描いた作品。
+ui	Der berühmteste Wurstsemmel-Dieb der Wiener Mordkommission (gespielt u.a. von Reginald von Ravenhorst & Rhett Butler). Weltweit in über 100 Länder verkauft und ein liebevolles Denkmal für das hundefreundliche Wien.	ウィーン警察殺人課で最も有名なソーセージパン泥棒（レジナルド・フォン・ラーフェンホルストやレット・バトラーらが演じた）。世界100か国以上で放送され、犬に優しいウィーンへの愛すべき記念碑となった作品。
+ui	Der klassische 'Lassie-Effekt': Collies & Shelties sind sensibel, klug und recht bellfreudig -- Film-Tricks entstehen durch jahrelanges Profi-Training, nicht von selbst.	典型的な「ラッシー効果」: コリーやシェルティは繊細で賢く、かなり吠えやすい犬種です -- 映画の芸は何年にもわたるプロの訓練の賜物であり、自然にできるものではありません。
+ui	Dermoid Sinus, HD/ED, Schilddrüse	類皮洞（デルモイド・サイナス）、股関節／肘関節形成不全、甲状腺機能
+ui	Desinfektion, Verbandsmaterial, Kohletabletten (nach Tierarztrücksprache)	消毒液、包帯セット、活性炭錠剤（獣医師への相談後に使用）
+ui	Detailansicht	詳細表示
+ui	Deutscher Boxer	ボクサー（ジャーマン・ボクサー）
+ui	Deutscher Mittelspitz	ジャーマン・ミッテル・スピッツ
+ui	Deutscher Schäferhund	ジャーマン・シェパード・ドッグ
+ui	Deutscher Schäferhund, Golden/Labrador Retriever, Berner Sennenhund, Leonberger, Boxer	ジャーマン・シェパード、ゴールデン／ラブラドール・レトリーバー、バーニーズ・マウンテン・ドッグ、レオンベルガー、ボクサー
+ui	Deutschland	ドイツ
+ui	Deutschland & Schweiz	ドイツ＆スイス
+ui	Deutschland (Bund & Länder)	ドイツ（連邦および各州）
+ui	Deutschland (bundesweit)	ドイツ（全国）
+ui	Deutschland (z.B. München, Berlin, Nordsee)	ドイツ（ミュンヘン、ベルリン、北海沿岸など）
+ui	Deutschland, Österreich, Schweiz	ドイツ、オーストリア、スイス
+ui	Die HHHHHMM-Skala hilft objektiv zu bewerten: Hurt (Schmerz), Hunger, Hydration, Hygiene, Happiness, Mobility, More good days than bad.	HHHHHMMスケールは生活の質を客観的に評価するのに役立ちます: Hurt（痛み）、Hunger（食欲）、Hydration（水分）、Hygiene（清潔）、Happiness（幸福感）、Mobility（運動能力）、More good days than bad（悪い日より良い日が多いか）。
+ui	Die Hundewelt streitet heftig über Methoden -- was die moderne Verhaltensforschung wirklich sagt:	犬業界ではトレーニング手法をめぐって激しい論争があります -- 現代の行動科学が実際に示していること:
+ui	Die Leine verhindert natürliche Hundekommunikation (Bogen laufen, Ausweichen). Dazu kommen Frust ('ich will hin!'), Unsicherheit und oft unbewusste Anspannung des Halters am anderen Ende der Leine.	リードが犬の本来のコミュニケーション（弧を描いて歩く、回避行動）を妨げています。さらにフラストレーション（「あっちに行きたい！」）、不安、そしてリードの反対側にいる飼い主の無意識の緊張が加わります。
+ui	Die vornehme Cockerspaniel-Dame Susi verliebt sich in den charmanten Streuner Strolch -- die Spaghetti-Szene bei 'Tony's' gehört zu den ikonischsten Momenten der Filmgeschichte.	育ちの良いコッカー・スパニエルのお嬢様レディが、魅力的な野良犬トランプと恋に落ちる物語 -- 「トニーの店」でのスパゲッティのシーンは映画史上最も象徴的な名場面のひとつです。
+ui	Direktadoption vs. Pflegestelle: Für Familien mit Kindern oder Katzen IMMER Hund von einer DACH-Pflegestelle wählen!	現地からの直接引き取り vs 預かりボランティア経由: 子どもや猫のいる家庭では、必ずDACH圏の預かりボランティア宅で暮らしている犬を選びましょう！
+ui	Dosis: {dose}	用量: {dose}
+ui	Drahthaar-Foxterrier (Foto: Jack Russell Terrier)	ワイアーヘアード・フォックス・テリア（写真: ジャック・ラッセル・テリア）
+ui	Draußen beim Lösen sofort ruhig loben + Leckerli ('Party feiern').	外で排泄できたらすぐに落ち着いて褒め、おやつを与える（「お祝いする」）。
+ui	Draußen ruhig loben + Mini-Leckerli; drinnen kommentarlos wegwischen (kein Schimpfen!).	外で落ち着いて褒める＋小さなおやつ。室内での失敗は無言で拭き取る（絶対に叱らない！）。
+ui	Drinnen ein ruhiger Couch-Dekorations-Hund, draußen ein 55 km/h Sprinter	室内では静かな「ソファの置物」のよう、外では時速55kmのスプリンター
+ui	Du	あなた
+ui	Dunkel (~50%)	ダーク (~50%)
+ui	EU-Heimtierausweis (inkl. Chipnummer, aktueller Tollwutimpfung & ggf. Titertest)	EUペットパスポート（マイクロチップ番号、有効な狂犬病予防接種、および必要に応じ抗体検査結果を含む）
+ui	EU-Heimtierausweis, Chip, Tollwutimpfung. RASSEVERBOTE: Italien hat die nationale Rasseliste 2009 abgeschafft (volle Halterhaftung gilt stattdessen); im öffentlichen Raum sind Leine (max. 1,5 m) und mitgeführter Maulkorb für alle Hunde Pflicht.	EUペットパスポート、マイクロチップ、狂犬病予防接種。犬種禁止: イタリアは2009年に国の危険犬種リストを廃止しました（代わりに飼い主の全面的な民事・刑事責任が適用されます）。公共空間ではすべての犬にリード（最長1.5m）の着用と口輪の携帯が義務付けられています。
+ui	EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES EINFUHRVERBOT (HundVerbrEinfG): Pitbull-Terrier, American Staffordshire-Terrier, Staffordshire-Bullterrier, Bullterrier UND deren Kreuzungen (inkl. XL Bully / 'Bully XXL' Phänotypen!) dürfen NICHT dauerhaft eingeführt werden (nur max. 4 Wochen Urlaub mit strengen Landes-Auflagen wie Maulkorb/Leine!).	EUペットパスポート、マイクロチップ、有効な狂犬病予防接種。厳格な輸入禁止（犬輸入制限法 HundVerbrEinfG）: ピットブル・テリア、アメリカン・スタッフォードシャー・テリア、スタッフォードシャー・ブル・テリア、ブル・テリアおよびこれらの交雑種（XLブリー / 「Bully XXL」の外見型を含む！）は永続的な輸入が禁止されています（最長4週間の休暇滞在のみ、各州の厳格な口輪・リード規制下で許可される場合あり）。
+ui	EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES RASSEVERBOT: Pitbull-Terrier sowie Bullterrier-/Staffordshire-/XL-Bully-Mischlinge OHNE offizielle FCI-Ahnentafel haben striktes Einreise- und Durchreiseverbot! (FCI-registrierte AmStaff/StaffBull/Bullterrier nur mit Original-Papieren + Maulkorb).	EUペットパスポート、マイクロチップ、有効な狂犬病予防接種。厳格な犬種禁止: 公式なFCI血統書のないピットブル・テリア、ブル・テリア系／スタッフォードシャー系／XLブリー交雑種は入国および通過が厳禁です！（FCI登録済みのアムスタッフ／スタッフィー／ブル・テリアは原本書類＋口輪着用でのみ可）。
+ui	EU-Heimtierausweis, Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt bei Erstimpfung). RASSELISTEN-HINWEIS: Für Wiener Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc. sowie XL-Bully-/Pitbull-Mixe) gelten überall im öffentlichen Raum strenge Maulkorb- UND Leinenpflicht (auch für Touristen!).	EUペットパスポート、マイクロチップ、有効な狂犬病予防接種（初回接種から21日以上経過）。犬種リスト注意: ウィーンの特定犬種（ブル・テリア、スタッフィー、アムスタッフ、ピットブル、ロットワイラー、ドゴ・アルヘンティーノ、土佐犬、マスティフ等、およびXLブリー／ピットブル系ミックス）は、公共空間のどこであっても口輪とリードの着用が厳格に義務付けられます（観光客も対象！）。
+ui	EXTREM HOCH	極めて高い
+ui	EXTREM HOCH (akute Lebensgefahr!)	極めて高い（急性の命の危険！）
+ui	EXTREM HOCH (schmeckt leider süß!)	極めて高い（残念ながら甘い味がします！）
+ui	EXTREM STRENG (min. 7 Monate Vorlauf!): 1) ISO-Mikrochip, 2) 2x Tollwutimpfung, 3) Blut-Titertest (FAVN) in anerkanntem Labor, 4) danach 180 TAGE Wartezeit vor Einreise! Sonst bis zu 180 Tage Quarantäne am Flughafen Narita/Haneda. Kein nationales Rasseverbot, aber einzelne Präfekturen regeln 'Tokutei-Ken' (Tosa, Pitbull, Rottweiler, Mastiff) streng.	極めて厳格（最低7か月前から準備が必要！）: 1) ISOマイクロチップ装着、2) 2回の狂犬病予防接種、3) 指定検査機関での狂犬病抗体検査（FAVN）、4) 採血後180日間の待機期間を経てから入国！ 満たさない場合、成田／羽田空港で最大180日間の係留検疫となります。全国一律の犬種禁止はありませんが、一部自治体で「特定犬」（土佐犬、ピットブル、ロットワイラー、マスティフ等）に対する厳格な条例があります。
+ui	EXTREM UNKUSCHELIG für Fremde! Der Chow-Chow ist ein stolzer, katzenartig-distanzierter, stark territorialer Wachhund mit niedrigem 'Will-to-Please'. Er hasst ungefragtes Umarmen/Knuddeln, misstraut Fremden und kann bei Bedrängung ernsthaft zubeißen -- keinesfalls ein Kinder-Kuschelhund!	他人には極めて「ぬいぐるみ向きではない」犬種！ チャウ・チャウは誇り高く、猫のように距離を置き、縄張り意識が非常に強い番犬気質で、人への服従欲（Will-to-Please）が低い犬種です。見知らぬ人に勝手に抱きつかれたり撫で回されたりするのを嫌い、追い詰められると本気で噛むことがあるため、子どもの抱っこ犬には決して向きません！
+ui	Echte Beagles sind freundliche Meutehunde, aber verfressen und extrem nasengesteuert: Ohne Schleppleine und Rückruftraining verschwinden sie blitzschnell auf einer Fährte.	本物のビーグルは友好的な群猟犬ですが、非常に食い意地が張っており嗅覚に強く支配されます: ロングリードと呼び戻しの訓練なしでは、匂いを追って一瞬で姿を消してしまいます。
+ui	Echte Panik (kein 'Trotz' und keine 'Rache'!). Hunde sind hochsoziale Rudeltiere; plötzliches Alleinlassen überfordert besonders Welpen und Tierheimhunde massiv.	本物のパニックです（「反抗」や「復讐」ではありません！）。犬は高度な社会性を持つ群れの動物であり、突然ひとりぼっちにされると特に子犬や保護犬は極度の不安に陥ります。
+ui	Edit	編集
+ui	Eigenständige japanische Urtyp-Rassen: sehr stolz, oft unverträglich mit fremden Hunden, mögen kein aufdringliches Durchknuddeln und sind schwer ohne Leine zu führen.	独立心の強い日本の原始的犬種（日本犬）: 非常に誇り高く、見知らぬ犬と相性が合わないことが多く、しつこく抱きしめられるのを好まず、ノーリードでの制御は困難です。
+ui	Ein knallharter, durchsetzungsstarker Rinder-Treibhund! Neigt bei Unterforderung zum Hackenzwicken (auch bei rennenden Kindern), ist bellfreudig und sehr dickköpfig.	タフで自己主張の強い牧牛犬です！ 刺激が足りないと（走っている子どもを含め）かかとを甘噛みする癖が出やすく、よく吠え、非常に頑固です。
+ui	Ein tollpatschiger, 85 kg schwerer Familien-Bernhardiner, der das Haus der Familie Newton auf den Kopf stellt und die Herzen der Kinder im Sturm erobert.	不器用で体重85kgの家庭犬セント・バーナードが、ニュートン家の住まいをひっくり返す大騒動を巻き起こしながらも、子どもたちの心を一瞬で掴む物語。
+ui	Eindeutige Spielaufforderung: 'Alles was folgt ist Spaß!'	明確な遊びの誘い（プレイバウ）: 「これからやることは全部遊びだよ！」
+ui	Eines der größten Tierheime Europas; detaillierte Charakterprofile	ヨーロッパ最大級の動物保護施設のひとつ。詳細な性格プロフィールを公開
+ui	Einfrieren ('Freeze') + starrer Blick	フリーズ（体を硬直させる）＋じっと睨みつける視線
+ui	Eingezäunt	フェンスで囲われている
+ui	Einmaligen MDR1-Gentest machen und Ergebnis im EU-Heimtierausweis + Sitter-Steckbrief vermerken!	MDR1遺伝子検査を一度受け、結果をEUペットパスポートと預かり引き継ぎプロフィールに明記しましょう！
+ui	Einreisebestimmungen:	入国条件:
+ui	Einsame Oldies (älterer Hund!), Familien mit Katze (katzengetestet!), Ersthundehalter	ひとり暮らしのシニア（シニア犬！）、猫のいる家庭（猫テスト済み犬！）、初めての飼い主
+ui	Einsame Oldies / Senioren, Innenstadt-Wohnung, ruhige Familien	ひとり暮らしのシニア／高齢者、都心のアパート、静かな家庭
+ui	Einsame Oldies, Allergiker-freundlich, Innenstadt-Wohnung, Familien	ひとり暮らしのシニア、アレルギー配慮向き、都心のアパート、家庭
+ui	Einsamer Oldie	ひとり暮らしのシニア
+ui	Einstellungen speichern	設定を保存
+ui	Einstellungen: Darstellung, Skins, Sprache & LLM	設定: 表示・スキン・言語・LLM
+ui	Eintrag speichern	記録を保存
+ui	Einzeltrainer (One-on-One Trainers)	個別トレーナー（マンツーマン指導）
+ui	Eleganter Allrounder, hochintelligent, kaum Haarausfall, sensibel	優雅なオールラウンダー、非常に賢い、抜け毛ほぼなし、繊細
+ui	Empfohlen jährlich	年1回の接種推奨
+ui	Empfohlener Notfall-Puffer (Tierklinik): {eur} EUR	推奨緊急用備蓄（動物病院費用）: {eur} EUR
+ui	Energie	エネルギーレベル
+ui	Energiebündel im Kleinformat, furchtlos, schlau, jagdpassionierter Terrier	小型ボディに詰まったエネルギーの塊、恐れ知らず、賢い、狩猟意欲の高いテリア
+ui	English Cocker Spaniel	イングリッシュ・コッカー・スパニエル
+ui	Enorm intelligent und arbeitsgeil -- brauchen im Privathaushalt gezielte Kopfarbeit (Agility, Obedience, Tricks, Nasenarbeit) UND gelernte Ruhephasen, sonst hüten sie Autos, Jogger oder Kinder.	驚異的な知能と作業意欲の持ち主 -- 一般家庭では意図的な頭脳ワーク（アジリティ、オビディエンス、トリック、ノーズワーク）と「休む練習」の両方が必要。さもないと車やジョガー、子どもを牧羊しようとします。
+ui	Entspannte Abendrunde (kein Ballhetzen!) -> leicht verdauliches Abendessen	リラックスした夜の散歩（ボール投げで興奮させない！） -> 消化に良い夕食
+ui	Entwurmung / Kotprobe	寄生虫駆除 / 検便
+ui	Env-Key automatisch erkannt (leer lassen ok).	環境変数キーを自動検出しました（空欄でも可）。
+ui	Environment API-Keys:	環境変数 APIキー:
+ui	Enzyklopädie	犬種百科
+ui	Enzyklopädie (30 Rassen)	犬種百科 (30犬種)
+ui	Er fragt nach deiner Wohnsituation	あなたの住環境について尋ねてくれる
+ui	Erbrechen, Durchfall, Unruhe, Hecheln, Herzrasen, Zittern, Krampfanfälle (oft nach 2-6 Stunden).	嘔吐、下痢、落ち着きのなさ、パンティング、頻脈、震え、けいれん発作（通常2-6時間後に発症）。
+ui	Erbrechen, Lethargie, Bauchschmerzen, verminderter/ausbleibender Urinabsatz.	嘔吐、無気力、腹痛、尿量の減少または無尿。
+ui	Erfahrene Einzelpersonen/Paare, die keinen 'Will-to-please'-Hund wollen	「人への強い服従欲」を求めない経験豊富な単身者／カップル
+ui	Erfahrene, ruhige aber konsequente Menschen mit Platz	経験豊富で穏やかかつ一貫性のある、十分なスペースを持つ飼い主
+ui	Erfrischend realistisches Porträt eines jungen Labradors: Junghunde sind chaotisch, fressen alles an und kosten Nerven, bevor sie die ruhigen Traumhunde werden.	若いラブラドールを清々しいほどリアルに描いた作品: 若犬期はハチャメチャで何でも噛み壊し、神経をすり減らす時期があることを経て、ようやく穏やかな理想の犬になることが描かれています。
+ui	Erledigt	完了済み
+ui	Erstarren über dem Napf, tiefes Knurren, Lefzen hochziehen oder Schnappen, wenn sich Mensch oder Kind Futter, Kauknochen, Spielzeug oder Liegeplatz nähern.	食器の上で体を硬直させる、低く唸る、唇をめくり上げる、あるいは人や子どもがフード、ガム、おもちゃ、寝床に近づいたときに噛みつく動作。
+ui	Erstattung bis 4-facher GOT-Satz, Vorsorgebudget (Impfung/Zahnstein) im Top-Tarif, Rabatt für abgeschlossene App-Kurse.	GOT（獣医療報酬基準）最大4倍まで補償、トッププランでは予防ケア予算（ワクチン・歯石除去）付き、アプリ学習完了による割引あり。
+ui	Erstausstattung	初期装備・用品
+ui	Erstausstattung (einmalig): ~{eur} EUR	初期費用（初回のみ）: 約{eur} EUR
+ui	Erste Hilfe	応急処置
+ui	Erste-Hilfe-Set + Zeckenzange	救急セット＋マダニ取りピンセット
+ui	Ersthundebesitzer	初めての飼い主
+ui	Erwachsen	成犬
+ui	Erziehung & Trainer	しつけ＆トレーナー
+ui	Es gibt dort kein Hundefutter	そこにはドッグフードが売っていない
+ui	Europa & UK -- Warnung: XL Bully ('Bully XXL') & Kampfhunde-Rassen	ヨーロッパ＆英国 -- 警告: XLブリー（Bully XXL）＆闘犬種
+ui	Extra System-Hinweis:	追加システム指示:
+ui	Extrem hundefreundlich (Paradies)	極めて犬に優しい（犬の楽園）
+ui	Extrem intelligent, reaktionsschnell, braucht echte Aufgabe & Ruhe-Training	極めて賢く反応が速い。本格的な仕事（課題）と休息のトレーニングが必要
+ui	Extrem restriktiv & aufwendig	極めて制限が厳しく手間がかかる
+ui	Extrem selbstbelohnendes Verhalten! Der Hund brüllt den Postboten an -- der Postbote geht nach 10 Sekunden weg -> der Hund lernt jeden Tag: 'Mein Ausrasten hat den Eindringling erfolgreich vertrieben!'	極めて自己強化的な行動です！ 犬が郵便配達員に吠え立てる -> 配達員が10秒後に立ち去る -> 犬は毎日こう学習します: 「自分が大暴れしたおかげで侵入者を撃退できた！」
+ui	Extremes Haaren und viel Bellen/Singen; nicht gern allein	抜け毛が非常に多く、よく吠え・遠吠えする。留守番が苦手
+ui	F1 - Handbuch & Kurzanleitung	F1 - マニュアル＆クイックガイド
+ui	F1 - Handbuch & Kurzanleitung öffnen/schließen	F1 - マニュアル＆クイックガイドを開く/閉じる
+ui	FCI / SKG	FCI / SKG
+ui	FCI / VDH	FCI / VDH
+ui	FCI / ÖKV	FCI / ÖKV
+ui	FCI 1 (Hütehunde)	FCI 1G（牧羊犬）
+ui	FCI 1 (Schäferhunde)	FCI 1G（シェパード・牧羊犬）
+ui	FCI 10 (Windhunde)	FCI 10G（サイトハウンド／視覚ハウンド）
+ui	FCI 2 (Molossoide)	FCI 2G（モロッサー系）
+ui	FCI 2 (Sennenhunde)	FCI 2G（スイス・マウンテン・ドッグ）
+ui	FCI 3 (Terrier)	FCI 3G（テリア）
+ui	FCI 4 (Dachshunde)	FCI 4G（ダックスフンド）
+ui	FCI 5 (Nordische Schlittenhunde)	FCI 5G（北方そり犬）
+ui	FCI 5 (Spitze & Urtyp)	FCI 5G（スピッツ＆原始的犬種）
+ui	FCI 5 (Spitze)	FCI 5G（スピッツ）
+ui	FCI 6 (Laufhunde)	FCI 6G（嗅覚ハウンド）
+ui	FCI 6 (Schweißhunde)	FCI 6G（トラッキング・ブラッドハウンド）
+ui	FCI 7 (Vorstehhunde)	FCI 7G（ポインター／セッター）
+ui	FCI 8 (Apportierhunde)	FCI 8G（レトリーバー／回収犬）
+ui	FCI 8 (Stöberhunde)	FCI 8G（フラッシング・ウォータードッグ）
+ui	FCI 9 (Gesellschaftshunde)	FCI 9G（愛玩犬・伴侶犬）
+ui	Fair & klar begrenzt ('Balanced' im modernen Sinn): Belohnung als Basis plus ruhiges, faires Management und klare Grenzen -- OHNE Schmerz, Angst oder Gewalt.	公平で明確な境界設定（現代的な意味での「バランス型」）: 報酬を基本としつつ、落ち着いた公平な環境管理と明確なルールを設定 -- 痛み・恐怖・暴力は一切使わない。
+ui	Faltbarer Wassernapf + ausreichend Trinkwasser für unterwegs	折りたたみ式水飲みボウル＋外出用の十分な飲料水
+ui	Familie mit 3 Kids & Katze	子ども3人＆猫がいる家族
+ui	Familien mit Kindern & Katze, Ersthundebesitzer, Therapie-/Familienhund	子どもと猫のいる家庭、初めての飼い主、セラピー／家庭犬
+ui	Familien mit Kindern & Katze, Senioren, Ersthundebesitzer, Innenstadt	子どもと猫のいる家庭、シニア世代、初めての飼い主、都心部
+ui	Familien mit Kindern & Katze, aktive Senioren, Agility-Einsteiger	子どもと猫のいる家庭、アクティブなシニア、アジリティ初心者
+ui	Familien mit Kindern, aktive Oldies, Stadt & Land	子ども連れの家庭、アクティブなシニア、都市部＆郊外
+ui	Familien-, Wohnort- & Alltagsmatching (von Einsamer Oldie bis Almöhi)	家族構成・住環境・ライフスタイルマッチング（ひとり暮らしのシニアから山間部の一軒家まで）
+ui	Fast alle Cafés, Beisln, Heurige und Gastgärten heißen Hunde herzlich willkommen (oft gibt es sofort ein Wasserschüsserl). Lebensmittelgeschäfte (Supermärkte) sind aus Hygienegründen tabu; Einkaufszentren oft erlaubt.	ほぼすべてのカフェ、居酒屋（バイスル）、ワイン酒場（ホイリゲ）、ビアガーデンで犬は温かく歓迎されます（すぐに水ボウルを出してくれることも多い）。スーパーなどの食料品店は衛生上の理由から立入禁止。ショッピングモールは許可されていることが多いです。
+ui	Fast alle: Familien mit Kids & Katze, aktive Senioren, Stadt & Land	ほぼすべての方: 子どもと猫のいる家庭、アクティブなシニア、都市部＆郊外
+ui	Faustregel: Alle 2 Stunden raus UND sofort nach jedem Schlafen, Fressen, Trinken und Spielen.	基本ルール: 2時間ごとに外に出し、さらに寝起き・食後・飲水後・遊びの直後にもすぐ連れ出すこと。
+ui	Fehler beim Laden: {err}	読み込みエラー: {err}
+ui	Fehler: {err}	エラー: {err}
+ui	Feste Routinen beibehalten, nachts kleines Nachtlicht, sanfte Nasenarbeit hält das Gehirn fit.	決まった生活リズムを保ち、夜間は小さな常夜灯を点け、穏やかな嗅覚遊び（ノーズワーク）で脳を活性化させましょう。
+ui	Feste Tagesabläufe und Möbel nicht ständig umstellen.	決まった日課を守り、家具の配置を頻繁に変えないこと。
+ui	File	ファイル
+ui	Findet dort statt, wo das Problem wirklich auftritt: bei dir zu Hause, am Gartenzaun oder auf deiner normalen Gassi-Runde.	問題が実際に起きるその場所で行われます: 自宅、庭のフェンス前、あるいは普段の散歩コースにて。
+ui	Finger weg von Trainern mit Stachelhalsband, Leinenruck, Alphawurf oder Wasserflasche!	スパイクカラー、リードショック、アルファロール（仰向け抑え込み）、水鉄砲などを使うトレーナーには絶対に関わらないこと！
+ui	Flauschiges Fell und niedliche Gesichter täuschen Anfänger oft: Rassen wie der Chow-Chow, Akita, Shar-Pei oder Corgi wirken wie Plüschtiere, sind im Wesen aber distanziert, territorial oder anspruchsvolle Arbeitshunde.	ふわふわの被毛と可愛い顔は初心者を油断させがちです: チャウ・チャウ、秋田犬、シャー・ペイ、コーギーなどはぬいぐるみのように見えますが、本質は他人と距離を置く気質や強い防衛本能、あるいは高い作業欲を持つ犬種です。
+ui	Flexible Bausteine (OP, Heilbehandlung, Medikamente, Physio), lebenslange Deckung ohne Kündigung im Alter.	柔軟な補償プラン（手術、内科治療、薬代、リハビリ）、高齢になっても保険会社から解約されない終身補償。
+ui	Folgekurse: Junghundekurs (Pubertät!), Alltagstraining in der Stadt, Begleithundeprüfung (BH/VT).	次のステップのコース: 若犬コース（思春期対策！）、市街地での日常トレーニング、伴侶犬試験（BH/VT）。
+ui	Fortgeschritten	上級者向け
+ui	Foto geladen.	写真を読み込みました。
+ui	Foto öffnen...	写真を開く...
+ui	Frage zum Hund, Rasse, Erziehung, Tokio/Wien...	犬、犬種、しつけ、東京／ウィーンについて質問...
+ui	Frankreich	フランス
+ui	Frankreich / Belgien	フランス / ベルギー
+ui	Frankreich / Deutschland	フランス / ドイツ
+ui	Französische Bulldogge	フレンチ・ブルドッグ
+ui	Französische Bulldogge, Westie, Golden/Labrador, Boxer, Schäferhund, Shar Pei	フレンチ・ブルドッグ、ウエスト・ハイランド・ホワイト・テリア、ゴールデン／ラブラドール、ボクサー、シェパード、シャー・ペイ
+ui	Freundlich, geduldig, menschenbezogen, leicht erziehbar, liebt Wasser	友好的、忍耐強い、人懐っこい、しつけやすい、水遊びが大好き
+ui	Frostschutzmittel (Ethylenglykol)	不凍液（エチレングリコール）
+ui	Fröhlich, unkompliziert, haart kaum, verspielt aber anpassungsfähig	陽気、扱いやすい、抜け毛が少ない、遊び好きだが順応性も高い
+ui	Fröhlich, verfressen, extrem sozial, arbeitsfreudig	陽気、食いしん坊、極めて社交的、作業意欲が高い
+ui	Fröhlich, wedelnd, verschmust, handliche Mittelgröße	陽気、尻尾をよく振る、甘えん坊、手頃な中型サイズ
+ui	Früh abschließen (am besten als Welpe), denn Vorerkrankungen werden bei jedem Anbieter ausgeschlossen!	どの保険会社でも既往症は補償対象外になるため、早め（できれば子犬のうち）に加入すること！
+ui	Furchtlose Baujagdhunde mit riesigem Ego und Jagdtrieb: Im kleinen Körper steckt ein kompromissloser Arbeitshund, der klare Führung braucht.	巨大なプライドと強い狩猟本能を持つ恐れ知らずの穴猟犬: 小さな体に妥協のない使役犬の魂が宿っており、明確なリーダーシップを必要とします。
+ui	Futter- & Kostenrechner	食事量・費用計算機
+ui	Futter-Rechner	食事量計算機
+ui	Futter: {text}	食事: {text}
+ui	Fähren (Jadrolinija): Hunde auf Außendecks mit Leine & Maulkorb; Busse teils restriktiv.	フェリー（ヤドロリニヤ等）: 屋外デッキでリード＆口輪着用で同伴可。長距離バスは制限が厳しい場合あり。
+ui	Führen blinde Menschen sicher durch den Verkehr, warnen Diabetiker vor Unterzuckerung oder Epileptiker vor Anfällen, begleiten PTBS-Betroffene und besuchen Schulen & Altenheime.	視覚障害者を交通の中で安全に誘導し、糖尿病患者の低血糖やてんかん患者の発作を予知し、PTSD患者に寄り添い、学校や老人ホームを訪問して活躍します。
+ui	Für 90% aller Routine- und Alltagsprobleme. Persönliche Beziehung zum Haustierarzt spart Stress und Geld!	日常的・一般的なトラブルの90%に対応。かかりつけの獣医師との信頼関係は犬のストレスと費用の節約につながります！
+ui	Für Hundeschule, Hundepension oder Ausstellungen	しつけ教室、ペットホテル、ドッグショーのために必要
+ui	Für Samojeden, Shelties oder selbstbewusste Hündinnen	サモエド、シェルティ、あるいは自立心の強いメス犬にぴったり
+ui	Für Urlaub mit Hund ist Japan/Tokio meist ungeeignet - lieber gute Betreuung über den PuppyCraft Verleih-Kalender in der Heimat organisieren!	愛犬を連れた日本・東京旅行はほとんどの場合不向きです - 地元でPuppyCraftのお預かりカレンダーを使って信頼できる預け先を手配するのがおすすめです！
+ui	Für echte Berg- und Hofhunde	生粋の山岳犬・牧羊番犬のために
+ui	Für elegante Hundedamen mit eigenem Kopf	自分の意思を持った優雅な女の子のワンちゃんに
+ui	Für energiegeladene Welpen	エネルギーあふれる元気な子犬に
+ui	Für gemütliche Rüden oder Sennenhunde	おっとりした男の子やマウンテン・ドッグに
+ui	Für große Hirten- und Berghunde	大型の牧羊犬・山岳犬に
+ui	Für kleine goldene oder lockige Wirbelwinde	小さな黄金色や巻き毛の元気な子に
+ui	Fütterung:	食事:
+ui	Ganz Österreich (inkl. Wien, Graz, Linz, Salzburg, Alm/Land)	オーストリア全土（ウィーン、グラーツ、リンツ、ザルツブルク、アルプス／地方を含む）
+ui	Gar nichts bei kleinen Hunden	小型犬の場合は一切なし
+ui	Gassi-Hinweise:	散歩の注意点:
+ui	Gassi: {text}	散歩: {text}
+ui	Gegenkonditionierung: Reiz (z.B. fremder Hund in 30 m Abstand) Schritt für Schritt neu mit Ruhe und Futter verknüpfen -- Monate statt Tage einplanen!	拮抗条件付け（カウンターコンディショニング）: 刺激（例: 30m先の見知らぬ犬）を、数日ではなく数か月かけて一歩ずつ「落ち着きと食べ物」に結びつけ直す練習！
+ui	Geimpft: {given} | Nächste fällig: {due}	接種日: {given} | 次回予定: {due}
+ui	Gekochte Geflügel-/Schweineknochen	加熱した鶏肉・豚肉の骨
+ui	Gekochte Knochen splittern messerscharf; rohes Schweinefleisch kann das tödliche Aujeszky-Virus übertragen.	加熱した骨はナイフのように鋭く割れて刺さります。生の豚肉は致死的なオーエスキー病（仮性狂犬病）ウイルスを媒介する恐れがあります。
+ui	Gelenke & Rutschfestigkeit	関節＆滑り止め対策
+ui	Gelenke, Arthrose & Mobilität	関節・関節炎＆運動機能
+ui	Gelenkschutz & Komfort	関節保護＆快適性
+ui	Gemini Modelle:	Gemini モデル:
+ui	Gemütlich	おっとり・穏やか
+ui	Gemütlich, charmant, friedlich mit Kindern & Katzen	穏やか、魅力的、子どもや猫に対して平和的
+ui	Gemütliche Schnüffelrunde (20 Min, weicher Untergrund) -> Frühstück + Gelenkzusatz	ゆったりしたクン活散歩（20分、柔らかい地面） -> 朝食＋関節サプリメント
+ui	Genetische Veranlagung (besonders bei Kampfhunde-Rassen wie AmStaff/Pitbull/XL Bully sowie manchen Terrier- und Urtyp-Rassen), schlechte Erfahrungen oder Ressourcenkonkurrenz.	遺伝的素因（特にアムスタッフ／ピットブル／XLブリーなどの闘犬種や一部のテリア・原始的犬種）、過去の悪経験、または資源をめぐる競争。
+ui	Geplant	予定済み
+ui	Geprüfte Autobox / Crash-getestetes Sicherheitsgeschirr für die Fahrt	安全基準認証済みクレート／車載用クラッシュテスト済みシートベルトハーネス
+ui	Geprüfte Transportbox / Autogurt	認証済みキャリークレート / 車載シートベルト
+ui	Gering (beobachten)	低い（経過観察）
+ui	Geruchstausch in den ersten Tagen; ruhiges Betrachten der Katze beim Hund hochwertig belohnen.	最初の数日間は匂いの交換から始め、犬が猫を落ち着いて見ているときに高い報酬を与えます。
+ui	Gesetzliche Ladungssicherung im Auto	法律で定められた車内での積載安全確保
+ui	Gespeichert (ID {id})	保存しました (ID {id})
+ui	Gespeichert.	保存しました。
+ui	Gespeichert: {path}	保存先: {path}
+ui	Gespeicherte Hundsi-Galerie	保存済み愛犬ギャラリー
+ui	Gespeicherte Impfungen	登録済み予防接種
+ui	Gespielt von Rüde 'Pal' und seinen Nachkommen über Generationen: die kluge, treue Collie-Hündin, die Kinder aus Brunnen rettet und quer durch das Land nach Hause läuft. Eine der langlebigsten Tier-Ikonen der TV-Geschichte.	初代オス犬「パル」とその子孫たちが代々演じた、賢く忠実なコリーのメス犬。井戸に落ちた子どもを救い、国を横断して家へ帰り着く物語は、テレビ史上最も息の長い動物アイコンのひとつです。
+ui	Gesundheit & Vorsorge:	健康管理・予防ケア:
+ui	Gesundheitschecks: {checks}	健康チェック: {checks}
+ui	Gesundheitsgeprüfte Elterntiere	健康検査済みの親犬
+ui	Gewaltfreie Trainerverbände	暴力を使わないトレーナー団体
+ui	Gewicht	体重
+ui	Gewicht (kg, optional):	体重（kg、任意）:
+ui	Gewicht kg	体重 kg
+ui	Gewichtskurve (kg)	体重推移 (kg)
+ui	Gewohntes Futter für alle Reisetage (Futterumstellung stresst den Magen)	旅行日数分の食べ慣れたフード（急なフード変更はお腹にストレスを与えます）
+ui	Gift-Lexikon & Schoko	毒物事典＆チョコ計算
+ui	Gift-Lexikon & Schoko-Rechner	毒物事典＆チョコレート計算機
+ui	Glauben 'die machen sich das schon aus' - das endet für Katze oder Kind gefährlich.	「犬同士で勝手に解決するだろう」と放置すること - 猫や子どもにとって極めて危険な結果を招きます。
+ui	Golden Retriever	ゴールデン・レトリーバー
+ui	Golden Retriever, Labrador, Flat Coated, Toller, Curly, Chesapeake	ゴールデン・レトリーバー、ラブラドール、フラットコーテッド、ノヴァ・スコシア・ダック・トーリング、カーリーコーテッド、チェサピーク・ベイ
+ui	Goldstandard-Suche über 'VDH Welpenvermittlung'. Vorsicht vor nicht-FCI-'Papieren' ohne echte Kontrolle.	「VDH子犬仲介（Welpenvermittlung）」を通じた検索が最も確実な基準です。実質的な管理のない非FCI系「血統書」には注意してください。
+ui	Greyhound (auch Ex-Racer Rescue)	グレーハウンド（元レーシングドッグの保護犬含む）
+ui	Groß	大型
+ui	Groß (25-45 kg)	大型 (25-45 kg)
+ui	Großbritannien	イギリス
+ui	Großbritannien & Irland (UK & Irland)	イギリス＆アイルランド（UK＆アイルランド）
+ui	Großbritannien / Australien	イギリス / オーストラリア
+ui	Große & Riesenrassen (>25 kg): Senior ab ca. 6-7 Jahren.	大型・超大型犬（25kg超）: 約6-7歳からシニア。
+ui	Große Kraft, Jagdtrieb, braucht echte Souveränität	非常に強い力、狩猟本能、真の落ち着いた統率力が必要
+ui	Großer Vorteil: Agria verzichtet meist auf das einseitige Kündigungsrecht nach einem Schadensfall.	大きなメリット: Agriaは原則として保険金請求後に保険会社側から一方的に解約する権利を行使しません。
+ui	Großes Blutbild + Nieren-/Leberwerte + Schilddrüse.	総合血液検査（血算＋腎臓・肝臓値＋甲状腺検査）。
+ui	Großpudel (Königspudel)	スタンダード・プードル
+ui	Großpudel, Deutscher Schäferhund, Leonberger, Berner, Dogge, Boxer	スタンダード・プードル、ジャーマン・シェパード、レオンベルガー、バーニーズ、グレート・デーン、ボクサー
+ui	Grund:	理由:
+ui	Grundimmunisierung 1: Staupe, Hepatitis, Parvovirose, Parainfluenza, Leptospirose	基礎免疫1回目: ジステンパー、伝染性肝炎、パルボウイルス、パラインフルエンザ、レプトスピラ症
+ui	Grundimmunisierung 2 + Tollwut (ab 12 Wochen, für Reisen 21 Tage Wartezeit!)	基礎免疫2回目＋狂犬病（生後12週以降、渡航には接種後21日の待機期間が必要！）
+ui	Grundkommandos (Basic Commands)	基本コマンド
+ui	Grundlagen, Schulen, Einzeltrainer, Methoden & ältere Hunde	基礎知識、教室、個別トレーナー、手法＆シニア犬
+ui	Größe	サイズ
+ui	Größer als gewünscht ({size})	希望サイズより大きい ({size})
+ui	Größtes Tierheim Österreichs; Hunde aller Größen, Seniorenhunde, Listenhunde-Beratung	オーストリア最大の動物保護施設。あらゆるサイズの犬、老犬、特定犬種の相談に対応
+ui	Gut (mit Hitze- und Sandmückenschutz)	良好（暑さおよびサシチョウバエ対策が必須）
+ui	Gut für Sozialisierung und Alltagstraining unter Ablenkung -- aber Qualität schwankt extrem!	社会化や周囲に刺激がある中での日常トレーニングには有効 -- ただし教室の質には非常に大きなばらつきがあります！
+ui	Gut sitzender Maulkorb (Pflicht in ÖBB, Wiener Linien, italienischen Öffis)	フィット感の良い口輪（オーストリア国鉄ÖBB、ウィーン市交通局、イタリアの公共交通機関で必須）
+ui	Gute Beratung für Stadthunde-Haltung und Wiener Hundeführschein.	都市部での犬の飼育およびウィーン犬飼育免許に関する質の高いアドバイスを提供。
+ui	Gute Verträglichkeit mit Katzen	猫との良好な相性
+ui	Gute Welpengruppe: Kleine Gruppen (max. 6 Welpen), nach Größe/Temperament getrennt, kurze Spielphasen mit Ruhe-Pausen, Trainer greift bei Mobbing sofort ein.	良いパピークラスの条件: 少人数（最大6頭）、体格・気質別にグループ分け、短い遊び時間の合間に休憩を挟み、いじめ行動があればトレーナーが即座に介入すること。
+ui	Gute Züchter geben Welpen nicht vor der 10.-12. Woche bei Kleinhunden ab.	優良ブリーダーは小型犬の場合、生後10-12週未満で子犬を引き渡すことはありません。
+ui	Gute lokale Ansprechpartner in Österreich; auf jährliche Höchstgrenze achten.	オーストリア国内に良好な窓口あり。年間補償上限額に注意すること。
+ui	Gutmütig, ruhig, wachsam ohne Aggression, liebt Kälte und Berge	温厚、穏やか、攻撃性のない警戒心、寒さと山が大好き
+ui	Gähnen (wenn nicht müde)	あくび（眠くないとき）
+ui	Günstige Vereinsbeiträge, eingezäunte Abrichteplätze.	手頃な会費、フェンスで囲われた専用訓練グラウンドあり。
+ui	HD & ED (Hüft- und Ellbogendysplasie)	股関節形成不全（HD）＆肘関節形成不全（ED）
+ui	HD, Allergien, Kälteempfindlichkeit im Winter	股関節形成不全、アレルギー、冬の寒さへの弱さ
+ui	HD, Diabetes, Nieren; leidet im Hochsommer	股関節形成不全、糖尿病、腎疾患。真夏の暑さに弱い
+ui	HD/ED, Cauda Equina, DM (Degenerative Myelopathie)	股関節／肘関節形成不全、馬尾症候群、変性性脊髄症（DM）
+ui	HD/ED, EIC, Adipositas-Neigung (Futter abwiegen!)	股関節／肘関節形成不全、運動誘発性虚脱（EIC）、肥満傾向（フードは計量すること！）
+ui	HD/ED, LPN1/2 (Polyneuropathie), Magendrehung	股関節／肘関節形成不全、LPN1/2（多発性神経障害）、胃捻転
+ui	HD/ED, PRA (Augen), Neigung zu Übergewicht & Tumoren im Alter	股関節／肘関節形成不全、進行性網膜萎縮症（PRA）、高齢期の肥満および腫瘍傾向
+ui	HD/ED-Auswertung, Augenuntersuchung, Wesenstest, EIC/PRA-Gentests	股関節／肘関節評価、眼科検査、気質テスト、EIC/PRA遺伝子検査
+ui	HD/ED-Check & Spitäler	HD/EDチェック＆動物病院
+ui	HOCH (Alltagsstress)	高い（日常的なストレス）
+ui	HOCH (Beißgefahr für Postboten & Gäste)	高い（郵便配達員や来客への咬傷リスク）
+ui	HOCH (Gefahr für Wildtiere & Straßenverkehr)	高い（野生動物および交通事故の危険）
+ui	HOCH (Lebensqualität & Beißrisiko)	高い（生活の質および咬傷リスク）
+ui	HOCH (Splittern + Aujeszky bei rohem Schwein!)	高い（骨の破片＋生豚肉でのオーエスキー病リスク！）
+ui	HOCH (Zerstörung roter Blutkörperchen)	高い（赤血球の破壊）
+ui	HOCH (bei Ausfällen innerhalb 24h zum Neuro-Spezialisten!)	高い（麻痺症状が出たら24時間以内に神経科専門医へ！）
+ui	HOCH (häufiger Grund für Bisse in der Familie)	高い（家庭内咬傷事故のよくある原因）
+ui	HOCH (lebensbedrohlich bei dunkler Schokolade)	高い（ダークチョコレートでは命に関わる）
+ui	HOCH - Sofort in die Tierklinik!	高い - 直ちに動物病院へ！
+ui	HOCH - wandert täglich tiefer ins Gewebe!	高い - 毎日組織の奥へと入り込んでいきます！
+ui	Haaren	抜け毛
+ui	Haart kaum / allergikerfreundlicher	抜け毛がほぼない／アレルギーに配慮しやすい
+ui	Haart stark im Fellwechsel; braucht täglich geistige und körperliche Auslastung	換毛期の抜け毛が激しい。毎日の知的・身体的運動の両方が必須
+ui	Hachiko	ハチ公
+ui	Haftpflicht & Krankenversicherung	賠償責任保険＆医療保険
+ui	Haftpflicht (PFLICHT in Wien/NÖ/vielen DE-Ländern)	個人賠償責任保険（ウィーン／NÖ州／ドイツの多くの州で義務）
+ui	Haftpflicht, Chip & Impfpass	賠償責任保険、マイクロチップ＆ワクチン手帳
+ui	Halbjährlicher Senior-Check	半年ごとのシニア健診
+ui	Hallo! Ich bin der PuppyCraft-Berater (mit Hund-Skill). Frag mich z.B.:\n- 'Welcher Hund passt zu einem einsamen Oldie in Wien?'\n- 'Familie mit 3 Kids und Katze - worauf achten?'\n- 'Darf mein Hund in Tokio in die U-Bahn oder ins Restaurant?'\n- 'Mein 10 kg Hund hat 40g Zartbitterschokolade gefressen!'	こんにちは！PuppyCraftアドバイザー（犬スキル搭載）です。例えばこんなことを聞いてみてください:\n- 「ウィーンのひとり暮らしのシニアに合う犬は？」\n- 「子ども3人と猫がいる家族で注意すべきことは？」\n- 「東京で犬を地下鉄やレストランに連れて行けますか？」\n- 「体重10kgの犬がビターチョコを40g食べてしまいました！」
+ui	Handbuch & Kurzanleitung (F1)...	マニュアル＆クイックガイド (F1)...
+ui	Handliche Größe & entspanntes Tempo für Senioren	手頃なサイズ＆シニアに無理のない穏やかなペース
+ui	Haus mit Garten	庭付き一戸建て
+ui	Haus mit Garten / Stadtrand	庭付き一戸建て / 郊外
+ui	Havaneser	ハバニーズ
+ui	Helligkeit	明るさ
+ui	Help	ヘルプ
+ui	Helvetia PetCare / GRAWE (Österreich-Fokus)	Helvetia PetCare / GRAWE（オーストリア中心）
+ui	Herdenschutzhunde (Livestock Guardians)	家畜護衛犬（ライブストック・ガーディアン）
+ui	Herz abhören (besonders bei Cavalier, Dackel, Pudel) & Blutdruck messen.	心臓の聴診（特にキャバリア、ダックスフンド、プードル）と血圧測定。
+ui	Herz, Nieren, Zähne & Vorsorge-Check	心臓、腎臓、歯＆予防健診
+ui	Herzerkrankungen (Aortenstenose), Tumore, leichte Kurzköpfigkeit	心疾患（大動脈弁狭窄症）、腫瘍、軽度の短頭傾向
+ui	Hinweis: Chat sendet App-Daten an {provider}.	注意: チャットはアプリ内のデータを {provider} に送信します。
+ui	Hitzschlag (Sommer / Auto)	熱中症（夏 / 車内）
+ui	Hochintelligent, gelehrig, sportlich und doch wohnungstauglich, haart nicht	極めて賢く、学習意欲が高く、運動神経抜群でありながら室内飼い向き、抜け毛なし
+ui	Hochleistungs-Schlittenhunde mit enormem Bewegungs- und Freiheitsdrang, starkem Jagdtrieb, Ausbruchstalent und lautem Heulen -- keine gemütlichen Sofa-Kuschelbären.	凄まじい運動欲求と自由への渇望、強い狩猟本能、脱走の名人、そして大きな遠吠えを持つ高性能なそり犬 -- 決して大人しいソファの抱っこ犬ではありません。
+ui	Hochspezialisierte Arbeitshunde: Bei reiner Familien-Gassirunde ohne echte Kopfarbeit entstehen oft Nervosität, Hüte-Schnappen nach Kindern/Radfahrern und Zerstörungswut.	高度に特化した作業犬: 本格的な頭脳ワークなしの普通の家庭散歩だけでは、神経質になったり、子どもや自転車の足を甘噛みしたり、破壊行動を起こしたりしがちです。
+ui	Hochspezialisierte Universitätsmedizin, 24/7 Intensivstation, MRT/CT, Kardiologie, Neurochirurgie	高度専門大学医療、24時間集中治療室、MRI/CT、循環器科、脳神経外科
+ui	Hochtriebige Leistungszucht-Linien (besonders Malinois!) gehören in erfahrene Dienst- oder Hundesport-Hände, nicht in normale Familien-Anfängerhaushalte.	作業意欲の極めて高い使役系血統（特にマリノア！）は、経験豊富な警察・軍用犬ハンドラーやドッグスポーツ上級者向けであり、一般の初心者家庭には向きません。
+ui	Hohe Futter- & Tierarztkosten, sabbert & haart stark	食費と医療費が高額、よだれと抜け毛が多い
+ui	Hohe Tierarztkosten; bei Hitze über 24 Grad extrem gefährdet	高額な医療費。気温24℃以上で極めて熱中症の危険が高まる
+ui	Hund	犬
+ui	Hund NICHT unbeaufsichtigt am offenen Zaun lassen (Sichtschutz oder doppelter Vorgarten-Zaun!). Briefkasten außen am Zaun anbringen. Bei Klingeln: Hund per Deckentraining in sicheren Nebenraum schicken, bevor die Tür aufgeht. Bei Besuchern keine Zwangs-Begrüßung.	開放型のフェンス際に犬を一人で放置しない（目隠し板や二重の前庭フェンスを設置！）。郵便受けはフェンスの外側に取り付ける。インターホンが鳴ったら玄関を開ける前にマットトレーニングで安全な別室へ誘導する。来客時の無理な挨拶はさせない。
+ui	Hund kg	犬の体重 kg
+ui	Hund schaltet auf Durchzug sobald ein Hase, Reh, Vogel, Jogger oder Radfahrer auftaucht und hetzt unkontrollierbar hinterher.	ウサギ、シカ、鳥、ジョガー、自転車が現れると一切の指示を無視し、制御不能になって追いかけ回す。
+ui	Hund-Berater Chat	犬アドバイザーチャット
+ui	Hund:	犬:
+ui	Hunde dürfen dort nicht bellen	犬がそこで吠えてはいけない
+ui	Hunde in Medien & Film	メディア＆映画の中の犬たち
+ui	Hunde in Medien, Film & Popkultur	メディア、映画＆ポップカルチャーの中の犬たち
+ui	Hunde in Trattorien und auf Terrassen meist gern gesehen; viele ausgewiesene 'Bau Beach' Hundestrände.	トラットリアやテラス席では歓迎されることが多いです。指定の犬用ビーチ「Bau Beach」も多数あります。
+ui	Hunde, Katzen, Kleintiere; aktive Vermittlung und Trainerbegleitung	犬、猫、小動物。積極的な譲渡活動とトレーナーによるサポート
+ui	Hunde-Demenz (Kognitive Dysfunktion / CCD)	犬の認知症（認知機能不全症候群 / CCD）
+ui	Hunde-Probleme ohne Beschönigung	美化なしの「犬のリアルな困りごと」
+ui	Hundeberatung & Alltag	犬の相談＆日常生活
+ui	Hundedecke (vertrauter Geruch gibt Sicherheit im Hotel)	愛用の犬用ブランケット（慣れた匂いがホテルでの安心感を与えます）
+ui	Hundeenzyklopädie (30 Rassen, Vergleich & Teddybär-Falle)	犬種百科事典（30犬種、比較＆テディベアの罠）
+ui	Hundefreundlich (Maulkorb mitführen)	犬に優しい（口輪携帯）
+ui	Hundeführschein, Sachkunde, Hundezonen & Öffis	飼育免許、適性講習、ドッグラン＆公共交通機関
+ui	Hundehalter-Haftpflicht (PFLICHT!)	犬の飼い主賠償責任保険（必須！）
+ui	Hundehalter-Haftpflicht (z.B. Allianz, Wiener Städtische, UNIQA, Generali, VHV)	犬の飼い主賠償責任保険（例: Allianz, Wiener Städtische, UNIQA, Generali, VHV）
+ui	Hunderampe fürs Auto oder Tragegeschirr (z.B. Help-Em-Up) bei Treppen nutzen.	車用の犬用スロープ、または階段用に補助ハーネス（Help-Em-Up等）を活用しましょう。
+ui	Hundeschulen & Gruppenkurse	犬のしつけ教室＆グループレッスン
+ui	Hundesteuer, §11, Sachkunde & Listenhunde	犬税、第11条許可、適性証明＆特定犬種リスト
+ui	Hundetrainer & Abrichteplätze	ドッグトレーナー＆訓練所（Abrichteplätze）
+ui	Hundezone speichern	ドッグランを保存
+ui	Hundezonen & Auslauf-Merkliste	ドッグラン＆お散歩スポットリスト
+ui	Hundezonen & Tierarzt	ドッグラン＆動物病院
+ui	Hundsi-Phototool	愛犬フォトツール
+ui	Hundsi-Tagebuch	愛犬日記
+ui	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)	愛犬日記（成長記録、体重＆日常）
+ui	Hygienisch und spülmaschinenfest	衛生的で食洗機対応
+ui	Häufig betroffen: {breeds}	好発犬種: {breeds}
+ui	Häufige Fehler: {text}	よくある失敗: {text}
+ui	Höfliche Deeskalation: 'Ich will keinen Konflikt'	礼儀正しい緊張緩和: 「争うつもりはありません」
+ui	Hüte- & Treibhunde (Herding Dogs)	牧羊犬＆牧畜犬（ハーディングドッグ）
+ui	Hütehunde, Jagdhunde, Rettungshunde, Polizei, Assistenz, Herdenschutz & Schlittenhunde	牧羊犬、猟犬、救助犬、警察犬、介助犬、家畜護衛犬＆そり犬
+ui	Hütet sonst Kinder, Autos oder Katzen! Kein Couch- oder Stadtanfängerhund	さもなければ子ども、車、猫を牧羊しようとします！ ソファ犬や都市部の初心者向けではありません
+ui	IBH / Trainieren statt Dominieren / CUM CANIS Netzwerk	IBH / Trainieren statt Dominieren / CUM CANIS ネットワーク
+ui	Ibuprofen / Paracetamol / Diclofenac (Menschen-Schmerzmittel)	イブプロフェン / アセトアミノフェン / ジクロフェナク（人間用鎮痛剤）
+ui	Ideal für Allergiker-Haushalte und Familien.	アレルギー対策が必要な家庭やファミリーに最適。
+ui	Ideal für sensible Rassen, Tierschutzhunde und Familien mit Kindern.	繊細な犬種、保護犬、子どものいる家庭に最適。
+ui	Ideal für:	最適なご家庭:
+ui	Idefix (Asterix & Obelix)	イデフィックス（アステリックス＆オベリックス）
+ui	Im Sommer Sandmücken-Prophylaxe (Leishmaniose-Schutz, z.B. Spot-on/Halsband) mit dem Tierarzt besprechen!	夏季のサシチョウバエ予防（リーシュマニア症対策のスポット薬や首輪等）について事前に獣医師と相談しましょう！
+ui	Im Sommer nur früh morgens/spät abends raus, Brustgeschirr statt Halsband. Ggf. spezialisierte Gaumensegel-/Nasenloch-OP.	夏は早朝・深夜のみ外出し、首輪ではなくハーネスを使用する。必要に応じて軟口蓋切除／鼻孔拡大の専門手術を検討。
+ui	Immer fröhlich, robust, extrem sozial mit Kindern und Hunden	いつも陽気、丈夫、子どもや他の犬に対して極めて社交的
+ui	Immer mindestens 3 Stück in jeder Jacke	どのジャケットのポケットにも常に最低3枚は入れておく
+ui	Immer zuerst Tierarzt-Check! Plötzliche Reizbarkeit bei älteren Hunden hat extrem oft versteckte Schmerzen (Arthrose, Zähne, Schilddrüse) als Ursache.	必ず最初に獣医師の診察を！ 高齢犬の急なイライラの多くは、隠れた痛み（関節炎、歯痛、甲状腺疾患）が原因です。
+ui	Impfung speichern	予防接種を保存
+ui	Impfung:	ワクチン種類:
+ui	Impfungen & Persönlicher Impfpass	予防接種＆マイワクチン手帳
+ui	Impfungen, Chip, Schliafhansel-Erstcheck, Durchfall, kleine Wunden, Blutbild, Senior-Vorsorge	予防接種、マイクロチップ、ノギの初期チェック、下痢、軽傷、血液検査、シニア健診
+ui	In Restaurants/Biergärten meist willkommen; viele Hundestrände an Nord- und Ostsee.	レストランやビアガーデンでは原則歓迎されます。北海・バルト海沿岸に多数の犬用ビーチあり。
+ui	In Skandinavien sind Hunde im Innenbereich von Restaurants meist nicht erlaubt; Außenterrassen oft möglich (vorher fragen).	スカンジナビアではレストランの屋内席は原則犬同伴不可。屋外テラス席は可能な場合が多い（事前確認を）。
+ui	In Tokio kommt der Hund fast NIRGENDS rein: Normale Restaurants, Cafés, Supermärkte, Tempelanlagen und Museen verbieten Hunde strikt. Nur wenige spezielle 'Dog Cafés' oder Outdoor-Terrassen in Vierteln wie Daikanyama/Odaiba.	東京では犬がほとんどどこにも入れません: 一般のレストラン、カフェ、スーパー、寺社仏閣、美術館は原則同伴厳禁です。代官山や台場など一部エリアの特別な「ドッグカフェ」や屋外テラス席に限られます。
+ui	In Wien gilt in allen öffentlichen Verkehrsmitteln ausnahmslos Leinen- UND Maulkorbpflicht (oder geschlossene Transportbox).	ウィーンではすべての公共交通機関において例外なくリードと口輪の着用（または密閉型キャリーケースの使用）が義務付けられています。
+ui	In Wäldern zur Brut- und Setzzeit (Frühjahr/Sommer) regionale Leinenpflicht beachten.	春から夏にかけての野生動物の繁殖・子育て期間中、森林内での地域別リード着用義務に注意すること。
+ui	In Zwischenablage kopieren	クリップボードにコピー
+ui	In deinem Bezirk / Ort	お住まいの地域／地区
+ui	Inkl. OP-/Krankenversicherung	手術／医療保険を含む
+ui	Innenstadt-Single	都心の単身者
+ui	Innenstadt-Wohnung	都心のアパート／マンション
+ui	Innenstadt-Wohnung mit Aufzug, ruhige Menschen, Tierschutz-Adoptanten	エレベーター付き都心マンション、穏やかな人、保護犬の里親
+ui	Innenstadt-Wohnung, ruhige Familien, Oldies mit Sprintmöglichkeit	都心マンション、静かな家族、思い切り走れる環境が近くにあるシニア
+ui	Innerhalb 15-60 Min: Schwäche, Taumeln, Zittern, Krämpfe, Koma.	15-60分以内に発症: 脱力、ふらつき、震え、けいれん、昏睡。
+ui	Italien (inkl. Südtirol & Strände)	イタリア（南チロル＆ビーチを含む）
+ui	Ja, ein alter Hund kann noch lernen -- aber tief eingeschliffene Verhaltensmuster umzubauen ist ungleich schwerer als bei Welpen.	はい、老犬でもまだ学習できます -- ただし長年染みついた行動パターンを作り直すのは子犬の頃よりはるかに困難です。
+ui	Jack Russell Terrier	ジャック・ラッセル・テリア
+ui	Jack Russell Terrier & Foxterrier	ジャック・ラッセル・テリア＆フォックス・テリア
+ui	Jacke anziehen, Schlüssel nehmen, sofort wieder hinsetzen - Reiz entkoppeln!	ジャケットを着て鍵を手に取ったら、そのまま外出せずすぐ椅子に座り直す - 外出サインと分離を切り離す！
+ui	Jagd-/Hüteversuche sofort freundlich umlenken - niemals unkontrolliert hinterherrennen lassen.	狩りや牧羊を試みたらすぐに優しく他の行動へ誘導する - 絶対に無制御のまま追いかけさせないこと。
+ui	Jagdhunde (Hunting Dogs)	猟犬（ハンティングドッグ）
+ui	Jagdtrieb & Leinenpöbeln	狩猟本能＆リード上の吠えかかり
+ui	Jagdtrieb & Rückruf-Versagen	狩猟本能＆呼び戻しの失敗
+ui	Jagdverhalten ist genetisch fest verankert (besonders bei Windhunden, Terriern, Jagd- und Schlittenhunden) und schüttet beim Hetzen massive Glückshormone aus.	狩猟行動は遺伝的に深く組み込まれており（特にサイトハウンド、テリア、猟犬、そり犬）、獲物を追うことで脳内に大量の快楽ホルモンが分泌されます。
+ui	Japan	日本
+ui	Japan verlangt 180 Tage Wartezeit nach Blut-Titertest und schließt Hunde aus fast allen Restaurants, Geschäften und normalen Zügen aus.	日本は血液抗体検査後180日間の待機期間を要求し、さらにほとんどの飲食店、店舗、一般の電車への犬の同伴を認めていません。
+ui	Japanisch	日本語
+ui	Japanische Urtyp-Rassen (Akita, Shiba) sind extrem loyal, aber sehr eigenständig, stolz und oft unverträglich mit fremden Hunden -- nichts für 'Will-to-Please'-Erwartungen.	日本の原始的犬種（秋田犬、柴犬）は極めて忠実ですが、独立心とプライドが非常に強く、見知らぬ犬と合わないことが多いため、「人への強い服従欲」を期待する人には向きません。
+ui	Jetzt scannen	今すぐスキャン
+ui	Junghund (4-12 Mo)	若犬 (4-12か月)
+ui	Kalender für Hundsi-Verleih (Partner, Oma & Verwandte)	愛犬お預かりカレンダー（パートナー・祖父母・親戚向け）
+ui	Kangal, Pyrenäenberghund, Maremmano, Kuvasz, Leonberger (historisch)	カンガル、ピレニアン・マウンテン・ドッグ、マレンマ、クーバース、レオンベルガー（歴史的経緯）
+ui	Katarakt, Patellaluxation; sehr robuste Kleinrasse	白内障、膝蓋骨脱臼。非常に丈夫な小型犬種
+ui	Katze(n) vorhanden	猫がいる
+ui	Katzen-Fluchtwege nach oben (Kratzbaum) + Kindergitter als hundefreie Katzenzone.	猫の高い場所への逃げ道（キャットタワー）＋犬が入らない猫専用ゾーンを作るベビーゲート。
+ui	Katzenhaft unabhängig, sehr sauber, ruhig im Haus, eigenwillig	猫のように独立的、非常に清潔好き、室内では静か、我が道を行く
+ui	Katzenverträglich	猫との相性
+ui	Kein API-Key gefunden - bitte BYOK eingeben oder Env-Key setzen.	APIキーが見つかりません - BYOKを入力するか環境変数キーを設定してください。
+ui	Kein EU-Heimtierausweis, kein Chip, keine altersgerechte Erstimpfung	EUペットパスポートなし、マイクロチップなし、月齢に応じた初回ワクチン未接種
+ui	Kein Schönreden: Ein unverträglicher Hund gehört NICHT in Hundezonen! Konsequenter gut sitzender Draht-/Baskerville-Maulkorb (positiv auftrainiert), vorausschauendes Ausweichen und professionelles Einzeltraining. Halter kleiner Hunde: Abstand halten, niemals 'Hallo sagen' zulassen.	綺麗事は言いません: 他犬と相性の悪い犬はドッグランに入れるべきではありません！ ぴったり合うワイヤー／バスカービル型口輪（ポジティブに慣らしたもの）の徹底、先読みした回避行動、およびプロの個別トレーニングが必要です。小型犬の飼い主は距離を保ち、絶対に「挨拶」をさせないこと。
+ui	Keine (sofort ab Vertragsbeginn)	なし（契約開始直後から有効）
+ui	Keine Treppen, keine Sprünge von Sofa/Auto (Rampen nutzen!), schlank halten. Bei Lähmungserscheinungen sofort in Überweisungspraxis/Tierspital (CT/MRT).	階段禁止、ソファや車からの飛び降り禁止（スロープを使用！）、スリムな体型維持。麻痺症状が出たら直ちに二次診療病院／大学動物病院（CT/MRI）へ。
+ui	Keyboard Shortcuts	キーボードショートカット
+ui	Keyboard Shortcuts...	キーボードショートカット...
+ui	Kind-Hund- & Katze-Hund-Management	子どもと犬＆猫と犬の管理
+ui	Kinder im Haushalt	同居する子ども
+ui	Kinderfreundlich	子どもとの相性
+ui	Klassisch (2-Silber)	クラシック（2音節）
+ui	Klassisch / Bodenständig	クラシック / 堅実
+ui	Klassischer Wiener Bub-Name, perfekt für Dackel & Mischlinge	ウィーン風のクラシックな男の子の名前、ダックスフンドや雑種に最適
+ui	Klein	小型
+ui	Klein (4-10 kg)	小型 (4-10 kg)
+ui	Kleine Hunde werden oft 14-17 Jahre alt (Senior ab ~9-10 J.), Riesenrassen wie Berner/Leonberger schon ab 6-7 Jahren.	小型犬は14-17歳まで生きることが多く（約9-10歳からシニア）、バーニーズやレオンベルガーなどの超大型犬は6-7歳ですでにシニア期に入ります。
+ui	Kleine Rassen (<10 kg): Senior ab ca. 9-10 Jahren.	小型犬（10kg未満）: 約9-10歳からシニア。
+ui	Kleine weiße Begleithunde (Bichon, Malteser, Westie) passen wunderbar in die Wohnung und reisen leicht mit, brauchen aber regelmäßiges Bürsten und echte Erziehung statt Dauer-Tragen.	白い小型愛玩犬（ビション、マルチーズ、ウエスティ）はマンションにぴったりで旅行にも連れ出しやすいですが、定期的なブラッシングと、抱っこばかりではなくしっかりしたしつけが必要です。
+ui	Kleiner weißer Terrier / Bichon-Typ	白い小型テリア / ビション系
+ui	Kleines Nachtlicht einschalten, wenn Sehkraft nachlässt.	視力が低下してきたら小さな常夜灯を点けておきましょう。
+ui	Kleinschrittig aufbauen, bevor die Pubertät startet.	思春期が始まる前にスモールステップで少しずつ慣らしていくこと。
+ui	Klettenhund ('Velcro Dog'), sensibel, sportlich, kurzhaarig ohne Unterwolle	ベルクロドッグ（飼い主にぴったり寄り添う犬）、繊細、運動能力が高い、アンダーコートのない短毛
+ui	Klicke ein Modell zum Auswählen:	モデルをクリックして選択:
+ui	Klinik:	動物病院:
+ui	Knautschiger Falten-Plüschwelpe.	しわしわでふわふわのぬいぐるみのような子犬。
+ui	Kognitive Dysfunktion (Hunde-Demenz)	認知機能不全症候群（犬の認知症）
+ui	Kommissar Rex	レックス（ウィーン警察犬物語／Kommissar Rex）
+ui	Kong / Schleckmatte / Kauwurzel	コング / リッキングマット / 噛む木のおもちゃ
+ui	Kontrast	コントラスト
+ui	Kopf abwenden / Blick abwenden	顔を背ける / 視線をそらす
+ui	Kopfarbeit & Rückruf	頭脳ワーク＆呼び戻し
+ui	Kopfschiefhalten, Kratzen am Ohr, braun-schwarzer Belag, süßlicher/übler Geruch.	頭を傾ける、耳を掻く、黒褐色の耳垢、甘ったるい／不快な臭い。
+ui	Kopie der Haftpflichtversicherung (oft in Italien/AT verlangt)	賠償責任保険証書のコピー（イタリア／オーストリアでは提示を求められることが多い）
+ui	Kosten realistisch einplanen: ca. 60-110 EUR pro Einzelstunde; oft reichen 3-5 gezielte Termine plus konsequentes eigenes Üben.	費用を現実的に見積もっておくこと: 個別レッスン1回あたり約60-110 EUR。多くの場合、的を絞った3-5回の指導と飼い主自身の一貫した練習で十分です。
+ui	Kosten-Rechner	費用計算機
+ui	Kosten/Monat	月額費用
+ui	Kotbeutel + Reiseapotheke (Zeckenzange, Desinfektion, Kohletabletten, Pfotensalbe)	フン回収袋＋旅行用救急セット（マダニ取り、消毒液、活性炭錠剤、肉球クリーム）
+ui	Kotbeutel + Tasche	フン回収袋＋携帯用ポーチ
+ui	Kranken- & OP-Versicherung	医療保険＆手術保険
+ui	Kranken- & OP-Versicherung (Spezialist seit 1890)	医療・手術保険（1890年創業の専門保険会社）
+ui	Kroatien (Adria / Istrien / Dalmatien)	クロアチア（アドリア海 / イストラ / ダルマチア）
+ui	Kuba / Westlicher Mittelmeerraum	キューバ / 西地中海地域
+ui	Kurz ins Nebenzimmer, Tür zu, ruhig wieder rein BEVOR der Hund fiept.	隣の部屋へ一瞬入り、ドアを閉め、犬がクンクン鳴く前に落ち着いて戻る。
+ui	Kurzanleitung	クイックガイド
+ui	Kurze Ausflüge: U-Bahn-Eingang beobachten, Kinderwagen, Regenschirm, verschiedene Untergründe.	短時間の外出練習: 地下鉄の入り口を眺める、ベビーカー、傘、さまざまな地面の感触に慣らす。
+ui	Kurze Löserunde -> viel ungestörte Schlafenszeit	短いトイレ散歩 -> 邪魔されない十分な睡眠時間
+ui	Kurze Nachtrunde, Rampe/Teppiche gegen Rutschen bereithalten	夜の短い散歩、滑り止めのスロープ／カーペットを用意しておく
+ui	Körperlich zu fordernd / schwer zu halten im Alter	体力的に負担が大きすぎる / 高齢期に抱えて運ぶのが困難
+ui	Körpersprache	ボディランゲージ
+ui	LLM & Chat-Einstellungen...	LLM＆チャット設定...
+ui	LLM & Settings	LLM＆設定
+ui	LMU Tierklinik München / FU Berlin Kleintierklinik / Tierspital Zürich (Vetsuisse)	ミュンヘン大学動物病院（LMU） / ベルリン自由大学小動物病院 / チューリッヒ大学動物病院（Vetsuisse）
+ui	Labrador Retriever	ラブラドール・レトリーバー
+ui	Labrador Retriever, Golden Retriever, Deutscher Schäferhund, Border Collie, Leonberger / Neufundländer	ラブラドール・レトリーバー、ゴールデン・レトリーバー、ジャーマン・シェパード、ボーダー・コリー、レオンベルガー／ニューファンドランド
+ui	Labrador Retriever, Golden Retriever, Großpudel, Havaneser / Bichon (Therapie)	ラブラドール・レトリーバー、ゴールデン・レトリーバー、スタンダード・プードル、ハバニーズ／ビション（セラピー犬）
+ui	Lade ein Foto von deinem Hund, passe Licht/Wärme/Drehung/Zuschnitt an und speichere es.	愛犬の写真を読み込み、明るさ／暖かみ／回転／切り抜きを調整して保存できます。
+ui	Laden	読み込む
+ui	Langes Fell braucht regelmäßiges Bürsten oder praktischen Kurzhaarschnitt	長毛種は定期的なブラッシングか実用的なサマーカットが必要
+ui	Langhaarcollie (Foto: Sheltie / Collie-Typ)	ラフ・コリー（写真: シェルティ / コリー系）
+ui	Langzeit-Auffrischung laut Herstellerbeipackzettel	製剤の添付文書に基づく長期追加接種
+ui	Lassie	名犬ラッシー
+ui	Lassie Tierversicherung (AT / DE)	Lassie ペット保険 (オーストリア / ドイツ)
+ui	Laufende Kosten pro Monat: ~{eur} EUR (Futter, Steuer, Haftpflicht, Rücklage)	月々の維持費: 約{eur} EUR（フード、犬税、賠償保険、医療積立）
+ui	Lautes Schnorcheln schon in Ruhe, Würgen, blaue Zunge bei Hitze oder Aufregung.	安静時でも大きないびき・ゼーゼーという呼吸音、吐き気、暑さや興奮で舌が青紫色（チアノーゼ）になる。
+ui	Leben rund um die Uhr selbstständig bei der Herde und verteidigen Schafe gegen Wölfe, Bären und Diebe -- ohne auf menschliche Befehle zu warten.	24時間体制で群れと共に自立して暮らし、人間の指示を待たずにオオカミ、クマ、泥棒から羊を守ります。
+ui	Lebendiger Teddybär / Löwenjunges mit Plüschfell und blauer Zunge.	青い舌を持つ、生きたテディベア／ライオンの赤ちゃんのようなふわふわ犬。
+ui	Leider kürzere Lebenserwartung (Krebs, HD/ED); hitzeempfindlich	残念ながら寿命が短め（がん、股関節・肘関節形成不全）。暑さに弱い
+ui	Leine UND Maulkorb (oder geschlossene Box)	リードと口輪の着用（または密閉型キャリーケース）
+ui	Leinenaggression (Leash Reactivity / Leinenpöbeln)	リード上の攻撃性（Leash Reactivity / リード吠え）
+ui	Leinenführigkeit: Ziehen bringt den Hund niemals vorwärts (stehen bleiben / Richtungswechsel); lockere Leine wird konsequent belohnt.	リードウォーク: リードを引っ張っても絶対に前へ進めないようにし（立ち止まる／方向転換）、緩んだリードで歩けたら一貫して褒める。
+ui	Lenken Schaf-, Ziegen- oder Rinderherden über weite Flächen durch Blickkontakt ('Auge'), blitzschnelle Manöver und enge Zusammenarbeit mit dem Schäfer.	視線（「アイ」）や俊敏な動き、羊飼いとの密接な連携によって、広大な土地で羊・ヤギ・牛の群れを誘導します。
+ui	Leonberger	レオンベルガー
+ui	Leptospirose (jährlich)	レプトスピラ症（年1回）
+ui	Lernfreudiges Training	学ぶことが大好きなトレーニング
+ui	Letzte ruhige Pipi-Runde vor dem Schlafen (Welpen brauchen 18-20h Schlaf!)	寝る前の最後の落ち着いたトイレタイム（子犬は1日18-20時間の睡眠が必要です！）
+ui	License: MIT OR Apache-2.0	ライセンス: MIT OR Apache-2.0
+ui	Lift / Erdgeschoss	エレベーター付き / 1階
+ui	Lockere Leine: Stehenbleiben wenn Zug drauf ist, jeden Blickkontakt und lockeres Laufen belohnen.	緩んだリードの練習: テンションがかかったら立ち止まり、飼い主へのアイコンタクトとゆったり歩けた瞬間を毎回褒める。
+ui	Lokal - kein API-Key erforderlich.	ローカル実行 - APIキーは不要です。
+ui	Lokal / Tierheim	地域 / 保護施設
+ui	Lokale Haustierarzt-Praxis (Allgemeinmedizin)	地域のホームドクター（一般小動物診療）
+ui	Lokale Tipps:	現地のヒント:
+ui	Loyal, mutig, arbeitswillig, starker Schutz- und Wachtrieb	忠実、勇敢、作業意欲が高い、強い防衛・番犬本能
+ui	Lustiges kurzbeiniges Plüsch-Kissen ('Queen-Hund').	ユーモラスな短足ふわふわクッション（「女王陛下の犬」）。
+ui	Lächelnde weiße Schneewolke / flauschiger Kuschelwolf.	微笑む白い雪雲／ふわふわのぬいぐるみオオカミ。
+ui	Läufer, Radfahrer, aktive Familien mit viel Zeit	ランナー、サイクリスト、十分な時間があるアクティブな家庭
+ui	Läufer/Teppiche auf Glattböden auslegen; Autorampe statt Sprung aus dem Kofferraum.	フローリングなど滑りやすい床にはカーペットやマットを敷き、車のトランクからの飛び降りにはスロープを使うこと。
+ui	Löschen	削除
+ui	Löst bis heute Schäferhund-Begeisterung aus: ein genialer Arbeitshund, der aber konsequente Führung, Kopfarbeit und viel Bewegung braucht -- kein reiner Couch-Hund.	今日まで続くシェパード人気の火付け役: 天才的な作業犬ですが、一貫したリーダーシップ、頭脳ワーク、そして十分な運動が不可欠 -- 決してただのソファ犬ではありません。
+ui	MDR1-Defekt, CEA, regelmäßig kämmen	MDR1遺伝子変異、コリーアイ異常（CEA）、定期的なブラッシングが必要
+ui	MDR1-Defekt, HD/ED, Katarakt	MDR1遺伝子変異、股関節・肘関節形成不全、白内障
+ui	MDR1-Gendefekt (Arzneimittel-Überempfindlichkeit)	MDR1遺伝子変異（薬剤過敏症）
+ui	MDR1-Gendefekt, CEA, Epilepsie	MDR1遺伝子変異、コリーアイ異常（CEA）、てんかん
+ui	MITTEL BIS HOCH	中程度から高い
+ui	MITTEL-HOCH	中程度から高い
+ui	MVD (Herzklappen), Syringomyelie - nur vom geprüften Züchter mit Herzschall!	僧帽弁閉鎖不全症（MVD）、脊髄空洞症 - 必ず心臓超音波検査済みの信頼できるブリーダーから迎えること！
+ui	Macadamianüsse	マカダミアナッツ
+ui	Magen-Darm- & Herz-Kreislauf-Symptome wahrscheinlich. Sofort Tierarzt kontaktieren (ggf. Erbrechen auslösen).	消化器症状および循環器症状が出る可能性が高いです。直ちに獣医師へ連絡してください（必要に応じて催吐処置）。
+ui	Magendrehung (NOTFALL!)	胃捻転（緊急事態！）
+ui	Magendrehung (Torsio ventriculi)	胃拡張・胃捻転症候群（Torsio ventriculi）
+ui	Magendrehung, HD, Addison-Krankheit	胃捻転、股関節形成不全、アジソン病
+ui	Magyar Vizsla	ハンガリアン・ビズラ（マジャール・ビズラ）
+ui	Malteser	マルチーズ
+ui	Management & Lösung: {text}	管理と解決策: {text}
+ui	Mangelnde Sozialisierung (Deprivationssyndrom bei Vermehrer-/Straßenhunden), Genetik oder traumatische Erlebnisse. WICHTIG: Angst schnappt oft nach vorne -- ein verängstigter Hund in der Ecke beißt aus Selbstschutz!	社会化不足（悪徳繁殖業者出身や野犬に多い遮断症候群）、遺伝、またはトラウマ体験。重要: 恐怖はしばしば前向きな攻撃（威嚇咬傷）として現れます -- 隅に追い詰められて怯えた犬は自己防衛のために噛みます！
+ui	Marley (Marley & Ich)	マーリー（マーリー 世界一おバカな犬が教えてくれたこと）
+ui	Maulkorb (bequem, hechel-fähig!)	口輪（快適で、口を開けてパンティングできるサイズのもの！）
+ui	Max	マックス
+ui	Max Größe:	最大サイズ:
+ui	Maximale Tool-Runden (6) erreicht.	ツール呼び出しの上限ラウンド数（6回）に達しました。
+ui	Medizin, Spitäler & Vers.	医療・病院・保険
+ui	Medizin, Tierspitäler & Hundeversicherung	医療、動物病院＆ペット保険
+ui	Mehr Hundsi-Werkzeuge (20+ Features für Alltag & Vorbereitung)	さらに多くの愛犬ツール（日常管理＆準備のための20以上の機能）
+ui	Mehr Tools (20+)	その他のツール (20+)
+ui	Mehrere Kennenlern-Spaziergänge vor Adoption, sehr seriöse Einschätzung (Kinder/Katzen).	譲渡前の複数回のお見合い散歩、非常に信頼性の高い気質評価（子ども・猫との相性）。
+ui	Meist nur leichte Magen-Darm-Reizung. Hund gut beobachten; bei Unsicherheit Tierarzt anrufen.	通常は軽度の胃腸刺激にとどまります。犬の様子をよく観察し、不安があれば獣医師へ電話してください。
+ui	Meldet zuverlässig jeden Besucher - in hellhörigen Mietshäusern Training nötig	すべての来客を確実に知らせます - 音が響きやすい集合住宅ではトレーニングが必要
+ui	Merkmal	特徴
+ui	Methodik	トレーニング手法
+ui	Methodik: {meth}	手法: {meth}
+ui	Mexiko	メキシコ
+ui	Min. Auslauf/Tag	1日の最低運動時間
+ui	Mind. 3-5 Mio. EUR Deckung; wichtig: Mietsachschäden & Fremdbetreuung (Partner/Oma!) einschließen.	最低300万-500万 EURの補償額を選択。重要: 賃貸住宅の損壊賠償および家族以外の一時預かり（パートナーや祖父母など！）も補償対象に含めること。
+ui	Minzöl in Spuren	微量のミントオイル
+ui	Missgeschick drinnen? Niemals schimpfen oder Nase hineindrücken! Wortlos aufwischen und Stelle mit Enzymreiniger (kein Ammoniak) entduften.	室内で粗相してしまったら？ 絶対に叱ったり鼻を押し付けたりしないで！ 無言で拭き取り、酵素系クリーナー（アンモニア不使用）で完全に消臭します。
+ui	Mit Leberwurst positiv trainieren - Pflicht für Öffis & Notfälle	レバーペースト等を使ってポジティブに慣らすこと - 公共交通機関や緊急時のために必須
+ui	Mit sauberem Wasser spülen, desinfizieren, zwischen den Zehen abpolstern, lockeren Verband + Socke, Tierarzt bei tiefem Schnitt.	清潔な水で洗い流し、消毒し、指の間をガーゼ等で保護して緩めの包帯＋靴下を履かせる。深い切り傷は動物病院へ。
+ui	Mittel	中程度
+ui	Mittel (10-25 kg)	中型 (10-25 kg)
+ui	Mittel (chronisch, früh abklären)	中程度（慢性疾患、早期の精密検査を）
+ui	Mittel (quälender Juckreiz)	中程度（強いかゆみ）
+ui	Mittel - Tierarzt anrufen!	中程度 - 獣医師に電話してください！
+ui	Mittel bis Hoch (Hitzschlag-Gefahr!)	中程度から高い（熱中症の危険！）
+ui	Mittel-Hoch (sehr schmerzhaft)	中程度-高い（非常に痛みを伴う）
+ui	Mittelmeerkrankheiten-Test (ab 6-12 Monate sinnvoll): Leishmaniose, Ehrlichiose, Babesiose, Anaplasmose, Herzwurm (Dirofilaria)	地中海地域感染症検査（6-12か月齢以降に実施推奨）: リーシュマニア症、エーリキア症、バベシア症、アナプラズマ症、フィラリア症（犬糸状虫）
+ui	Mittlere Rassen (10-25 kg): Senior ab ca. 8 Jahren.	中型犬（10-25kg）: 約8歳からシニア。
+ui	Mobile Tierärzte ermöglichen einen ruhigen Abschied zu Hause in vertrauter Umgebung.	往診専門の獣医師なら、慣れ親しんだ自宅の環境で穏やかな最期を迎えることができます。
+ui	Model:	モデル:
+ui	Moderne Ortsgruppen arbeiten über positive Verstärkung (vorher Probestunde ansehen!).	現代的な地域支部では正の強化を用いた指導を行っています（事前に見学して確認すること！）。
+ui	Modernes städtisches Tierheim für Fund- und Abgabetiere in Wien	ウィーン市の近代的な保護迷子犬・譲渡動物シェルター
+ui	Monat 4-6 (Grundsignale)	生後4-6か月（基本サイン）
+ui	Mops (bevorzugt Retromops)	パグ（レトロパグ推奨）
+ui	Mops, Französische Bulldogge, Englische Bulldogge	パグ、フレンチ・ブルドッグ、イングリッシュ・ブルドッグ
+ui	Mutig, loyal, extrem handlich (passt in Flugzeugkabine & Tokio-Tasche)	勇敢、忠実、極めてコンパクト（飛行機の機内持ち込みや東京のキャリーバッグに収まる）
+ui	Muttertier wird nicht gezeigt oder wirkt apathisch / verängstigt	母犬を見せてくれない、または母犬が無気力・怯えている
+ui	Müssen extrem nervenstark, freundlich und menschenbezogen sein. Assistenzhunde haben gesetzliche Zutrittsrechte (auch in Supermärkten, Öffis und Spitälern) -- niemals im Dienst streicheln oder ablenken!	極めて神経が図太く、友好的で人懐っこい必要があります。介助犬・盲導犬には法的な同伴権（スーパー、公共交通機関、病院内も含む）があります -- 仕事中は絶対に撫でたり気を散らしたりしないでください！
+ui	NIEMALS dem Hund einfach etwas gewaltsam wegnehmen oder beim Fressen stören! Kinder konsequent fernhalten. Über Tauschgeschäfte arbeiten (Super-Leckerli anbieten im Tausch gegen Objekt) und im Vorbeigehen Leckerlis in den Napf fallen lassen -> Nähe bedeutet Gewinn statt Verlust.	犬から無理やり物を奪ったり、食事中に邪魔したりしてはいけません！ 子どもは徹底して遠ざけること。「交換トレーニング」（対象物と引き換えに最高級のおやつを差し出す）を行い、通りすがりに食器へおやつを落とすことで「人が近づく＝奪われるのではなく得をする」と学習させます。
+ui	NOTFALL! Sofort in die Tierklinik fahren, auf dem Weg anrufen!	緊急事態！ 直ちに動物病院へ向かい、向かう途中で電話連絡してください！
+ui	Nach dem Fressen mind. 60-90 Min Ruhe! 2-3 kleinere Mahlzeiten statt 1 Riesenportion. Bei Symptomen SOFORT ins nächste 24/7-Tierspital fahren!	食後は最低60-90分の安静を確保！ 1回の大盛りではなく1日2-3回の小分け給餌に。症状が出たら直ちに最寄りの24時間対応動物病院へ直行してください！
+ui	Nach großen Kinofilmen und TV-Serien explodieren oft die Welpenkäufe genau dieser Rasse -- und Monate später landen überforderte Junghunde im Tierheim. Lass dich inspirieren, aber wähle deine Rasse immer nach deinem echten Alltag!	大ヒット映画やテレビドラマの直後はその犬種の子犬販売が急増します -- そして数か月後、手に負えなくなった若犬が保護施設に持ち込まれます。作品に憧れるのは素敵ですが、犬種選びは必ずご自身の実際の生活スタイルに基づいて行いましょう！
+ui	Nach guter Auslastung + Schleckmatte; mit Kamera prüfen ob der Hund schläft.	十分な運動＋リッキングマットの後に実施し、カメラで犬が眠っているか確認しましょう。
+ui	Nach jedem Aufwachen, Fressen und Spielen sofort ruhig zur selben Pipi-Stelle tragen.	目覚め・食後・遊びの直後は毎回落ち着いて同じトイレ場所へ抱えて連れて行く。
+ui	Nach jedem Sommerspaziergang Pfotenzwischenräume & Ohren kontrollieren, Pfotenfell kurz halten. Bei Verdacht SOFORT zum Tierarzt (nicht mit Pinzette abreißen - Rest wandert weiter!).	夏の散歩後は毎回、指の間と耳をチェックし、足裏の毛は短く保ちましょう。侵入が疑われる場合は直ちに動物病院へ（ピンセットで引きちぎらないで！ 破片がさらに奥へ進みます）。
+ui	Nach jedem großen Kino-Erfolg ('101 Dalmatiner', 'Lassie', 'Kommissar Rex') stiegen die Welpenkäufe dieser Rassen sprunghaft an -- und Monate später füllten sich die Tierheime mit überforderten Junghunden. Serien wie 'Benji' und 'Boomer' zeigten dagegen, wie großartig Tierheim-Mischlinge sind!	「101匹わんちゃん」「名犬ラッシー」「レックス」など大ヒット映画のたびに該当犬種の購入が急増し、数か月後に保護施設が飼いきれなくなった若犬で溢れました。一方、「ベンジー」や「ブーマー」などの作品は、保護施設の雑種犬がいかに素晴らしいかを教えてくれます！
+ui	Nachts Welpen in offener Box/Körbchen neben dem Bett schlafen lassen -- du hörst sofort, wenn er unruhig wird.	夜間はベッドの横に扉を開けたクレートまたはベッドを置いて寝かせる -- そわそわし始めたらすぐに気づけます。
+ui	Name positiv verknüpfen: Name sagen -> Blickkontakt -> Keks.	名前をポジティブに結びつける: 名前を呼ぶ -> アイコンタクト -> おやつ。
+ui	Name:	名前:
+ui	Namen-Finder	名前ファインダー
+ui	Nase ins Malheur drücken (zerstört Vertrauen!), 1-Stunden-Spaziergänge mit einem 10-Wochen-Welpen (Regel: ca. 5 Min pro Lebensmonat am Stück).	失敗に鼻を押し付ける（信頼関係を破壊します！）、生後10週の子犬を1時間も歩かせる（目安: 1回の連続散歩時間は月齢×約5分）。
+ui	Nasen- und Beutetrieb sind extrem ausgeprägt! Dummytraining, Fährtenarbeit und Mantrailing sind perfekte Ersatzjobs für nicht-jagende Halter.	嗅覚欲求と狩猟本能が非常に強く発達しています！ 狩猟をしない飼い主にはダミートレーニング、トラッキング、マントレイリングが最適な代替ワークになります。
+ui	Neigung zu Übergewicht, Ohrenentzündungen, Bandscheiben	肥満傾向、外耳炎、椎間板疾患
+ui	Neu: Tagebuch-Eintrag	新規: 日記エントリ
+ui	Neu: Verleih-Termin	新規: お預かり予定
+ui	Neue Impfung eintragen	新しい予防接種を登録
+ui	Neuer Tagebuch-Eintrag	新しい日記エントリ
+ui	Neufundland / UK	ニューファンドランド / 英国
+ui	Nicht für Innenstadt-Wohnungen mit Treppen oder heiße Dachgeschosse	階段のある都心マンションや暑い最上階の部屋には不向き
+ui	Nicht ganz: {expl}	もう少し: {expl}
+ui	Nicht ideal für trubelige Haushalte mit Kindern	子どものいる賑やかな家庭には最適とは言えない
+ui	Nicht selbst Erbrechen auslösen ohne Tierarzt-Anweisung! Giftrest/Verpackung einpacken und sofort in die Klinik.	獣医師の指示なしに自己判断で吐かせないでください！ 誤食した毒物やパッケージを持参して直ちに動物病院へ。
+ui	Nie im parkenden Auto lassen! Bei Taumeln/dunkelroten Schleimhäuten: Hund in Schatten, mit kühlem (nicht eiskaltem!) Wasser an Pfoten & Bauch kühlen, sofort Tierarzt.	駐車中の車内に絶対に残さないで！ ふらつきや粘膜の暗赤色化が見られたら、日陰へ移し、冷たすぎない涼しい水で足先とお腹を冷やして直ちに動物病院へ。
+ui	Niederösterreich / Bundesländer (AT)	ニーダーエスターライヒ（NÖ）州 / オーストリア各州
+ui	Niedlicher Plüschfuchs ('Hachiko' / 'Doge'-Meme).	可愛いぬいぐるみキツネのような犬（「ハチ公」/「Doge」ミーム）。
+ui	Noch kein Foto geöffnet. Klicke oben auf 'Foto öffnen...'.	まだ写真が開かれていません。上の「写真を開く...」をクリックしてください。
+ui	Nordisch	北方犬
+ui	Nordische Schlittenhunde (Husky, Malamute, Samojede) sind geborene Langstreckenläufer mit starkem Freiheitsdrang -- für Stadtwohnungen ohne enormen Sport-Einsatz völlig ungeeignet.	北方そり犬（ハスキー、マラミュート、サモエド）は強い自由への衝動を持つ生まれながらの長距離ランナーであり、膨大なスポーツ運動なしでの都市マンション暮らしにはまったく不向きです。
+ui	Normal	標準
+ui	Normales hündisches Sicherungsverhalten, oft verstärkt durch Konkurrenz im Wurf, Straßenerfahrung oder falsche 'Ich bin der Chef und nehme dir alles weg'-Übungen.	犬として自然な防衛・確保行動であり、同腹子間の競争、路上生活の経験、あるいは「自分がボスだから何でも取り上げる」といった誤った訓練によって強化されることが多いです。
+ui	Notdienst, stationäre Aufnahme, Chirurgie, Bildgebung (Röntgen/Ultraschall/CT)	救急対応、入院設備、外科手術、画像診断（レントゲン／超音波／CT）
+ui	Notfall-Kontakt:	緊急連絡先:
+ui	Notfall: {text}	緊急時: {text}
+ui	Notfälle & Überweisungen auf Maximalversorger-Niveau in DE/CH.	ドイツ・スイスにおける最高水準の救急および二次診療紹介病院。
+ui	Notiz:	メモ:
+ui	Nur Leine	リード着用必須のみ
+ui	Nur Welpen von HD/ED-geröntgten Eltern (ÖKV/VDH) kaufen! Welpen im 1. Jahr keine Treppen/hohen Sprünge zumuten, schlank halten, Physiotherapie/Hydrotherapie nutzen.	必ずHD/EDレントゲン検査済みの親犬（ÖKV/VDH）の子犬を選ぶこと！ 生後1年間は階段や高いジャンプをさせず、適正体重を保ち、理学療法／ハイドロセラピーを活用しましょう。
+ui	NÖ Hundehaltegesetz (2023-2025)	NÖ州犬飼育法 (2023-2025)
+ui	Nächste fällig:	次回予定日:
+ui	Nächtliche Unruhe, Starren gegen Wände oder Vergessen der Stubenreinheit können Anzeichen von CCD sein.	夜間の落ち着きのなさ、壁をじっと見つめる、トイレのしつけを忘れるなどは認知症（CCD）のサインかもしれません。
+ui	OFFLINE	オフライン
+ui	ONLINE ({count} Modelle)	オンライン ({count} モデル)
+ui	OP-Kosten-Versicherung	手術費用保険
+ui	OP-Schutz & Vollversicherung	手術補償＆総合医療保険
+ui	Obelix' winziger, treuer Begleiter, der in Tränen ausbricht, sobald ein Baum gefällt wird -- vermutlich der erste Umweltaktivist unter den Comic-Hunden.	オベリックスの小さくて忠実な相棒。木が一本切り倒されるたびに涙を流す、おそらくコミック界初の環境活動家犬。
+ui	Obligatorische Registrierung in AMICUS; strenge kantonale Rasseverbote (z.B. Zürich, Genf, Wallis, Freiburg).	AMICUSへの強制登録、および厳格な州別犬種禁止（チューリッヒ、ジュネーブ、ヴァレー、フリブール等）。
+ui	Offene Fontanelle, Patellaluxation, Zahnprobleme, Unterkühlung	泉門開存、膝蓋骨脱臼、歯のトラブル、低体温症
+ui	Offizielle Liste auf tierschutzqualifiziert.at - beste Empfehlung in Österreich.	tierschutzqualifiziert.at の公式認定リストがオーストリアでは最もおすすめです。
+ui	Ohne Konsequenz und Ruhelernen schnell überdreht und territorial	一貫性としつけ、および「休む練習」がないとすぐに興奮過多になり縄張り意識が強くなる
+ui	Ohren nach dem Schwimmen sanft trocknen. Keine Wattestäbchen verwenden! Tierarzt prüft Trommelfell vor Ohrentropfen.	水泳後は耳を優しく乾かしましょう。綿棒は使用禁止！ 点耳薬を使う前に獣医師に鼓膜の状態を確認してもらってください。
+ui	Ohrenentzündung (Otitis externa)	外耳炎（Otitis externa）
+ui	Ohrenentzündungen (lange Schlappohren!), PRA, Nierenerkrankung	外耳炎（長い垂れ耳！）、進行性網膜萎縮症（PRA）、腎疾患
+ui	Optik-Täuschung: {text}	見た目のギャップ: {text}
+ui	Optional / Pension	任意 / ペットホテル利用時
+ui	Ort:	場所:
+ui	Orte: {city} | Verband: {assoc}	拠点: {city} | 団体: {assoc}
+ui	Osteosarkom-Vorsorge, dünne Haut, Kälteempfindlichkeit	骨肉腫の定期検診、薄い皮膚、寒さへの弱さ
+ui	PFLICHT (UK & Irland): ISO-Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt) UND tierärztlich dokumentierte Bandwurm-Behandlung (Echinococcus / Praziquantel) 24-120 Stunden (1-5 Tage) VOR Einreise! Für Irland & Nordirland reicht der EU-Heimtierausweis; für Großbritannien zusätzlich GB-Gesundheitszeugnis (AHC) beachten. STRIKTE RASSEVERBOTE: In ganz UK (England, Wales, Schottland, Nordirland) UND Irland herrscht ein TOTALVERBOT für den gefährlichen XL Bully ('Bully XXL'), zudem in UK für Pit Bull Terrier, Japanese Tosa, Dogo Argentino & Fila Brasileiro (Einreise führt zu Beschlagnahme!). In Irland zusätzlich Maulkorb-/Kurzleinenpflicht für 11 'Restricted Breeds'.	必須条件（英国＆アイルランド）: ISOマイクロチップ、有効な狂犬病予防接種（接種後21日以上）、および入国24-120時間（1-5日）前の獣医師記録付き条虫駆除（エキノコックス／プラジクアンテル）！ アイルランド共和国および北アイルランドへはEUペットパスポートで可、グレートブリテン島へは加えて英国動物健康証明書（AHC）が必要です。厳格な犬種禁止: 英国全土（イングランド、ウェールズ、スコットランド、北アイルランド）およびアイルランドでは危険なXLブリー（「Bully XXL」）が全面禁止されており、英国ではさらにピットブル・テリア、土佐犬、ドゴ・アルヘンティーノ、フィラ・ブラジレイロも禁止されています（持ち込むと押収対象となります！）。アイルランドではさらに11の「制限犬種」に口輪・短リード着用義務があります。
+ui	PRA, Patellaluxation; regelmäßiges Scheren nötig	PRA、膝蓋骨脱臼。定期的なバリカン／トリミングが必要
+ui	PRA-DNA, Patellaluxation, HD (Großpudel), Katarakt	PRA-DNA検査、膝蓋骨脱臼、股関節形成不全（スタンダード）、白内障
+ui	Passend für Shiba Inu oder ruhige Begleiter	柴犬や落ち着いた伴侶犬にぴったり
+ui	Patellaluxation, Linsenluxation	膝蓋骨脱臼、水晶体脱臼
+ui	Patellaluxation, Tränenstein, regelmäßige Fellpflege nötig	膝蓋骨脱臼、涙やけ、定期的な被毛のお手入れが必要
+ui	Perfekt für Senioren-Begleiter oder Dackel	シニアの相棒犬やダックスフンドにぴったり
+ui	Perfekt für Stadt-Check und ruhige ältere Begleithunde.	都会生活チェックや落ち着いたシニアの伴侶犬に最適。
+ui	Personen-, Sach- und Vermögensschäden (mind. 3-10 Mio. EUR wählen!), inkl. Mietsachschäden & Fremdbetreuung.	対人・対物・純粋経済損失の賠償（最低300万-1,000万 EURを選択！）、賃貸物件損害および一時預かり中の事故を含む。
+ui	Pflegeaufwand beim Fell; braucht klare, sanfte Führung	被毛の手入れに手間がかかる。明確で優しい指導が必要
+ui	Pflicht-Core	必須コアワクチン
+ui	Pflicht-Gesundheitsuntersuchungen je Rasse (HD/ED, Augen PRA, Herz, DNA), Wurfabnahme durch Zuchtwart	犬種ごとの義務的健康検査（HD/ED、眼科PRA、心臓、DNA）、繁殖指導員による子犬審査
+ui	Pfotenverletzung / Schnitt	肉球・足先の怪我 / 切り傷
+ui	Phototool für Hundsiphotos	愛犬写真のためのフォトツール
+ui	Pipi-Wiese -> 10 Min Umwelttraining / Sozialisierung -> Schlafen	トイレ草地 -> 10分間の環境慣らし・社会化 -> 睡眠
+ui	Pipi-Wiese -> Mittagessen -> Kauartikel -> 2-3 Std Mittagsruhe	トイレ草地 -> 昼食 -> 噛むおもちゃ -> 2-3時間の昼寝
+ui	Pipi-Wiese -> kurzes Rückrufspiel -> Abendessen -> Kuscheln	トイレ草地 -> 短い呼び戻し遊び -> 夕食 -> スキンシップ
+ui	Plane Betreuungszeiten und generiere mit einem Klick einen Übergabe-Steckbrief.	お預かりスケジュールを計画し、ワンクリックで引き継ぎプロフィールを生成します。
+ui	Plötzliches heftiges Kopfschütteln nach Wiesenlauf, Niesen mit Nasenbluten, geschwollene/beleckte Stelle zwischen den Zehen, zugekniffenes Auge.	草原を走った後の突然の激しい頭振り、鼻血を伴うくしゃみ、指の間の腫れや舐め壊し、片目を細めて閉じている。
+ui	Polaroid-Rahmen	ポラロイド風フレーム
+ui	Polizei-, Zoll- & Diensthunde (Police & Detection)	警察犬・税関犬・使役犬（Police & Detection）
+ui	Port 1234 nicht aktiv ({err})	ポート1234が応答していません ({err})
+ui	Positiv / Marker- & Clickertraining (R+ / Force-Free): Belohnt erwünschtes Verhalten präzise, baut Vertrauen auf, wissenschaftlich erste Wahl besonders bei Angst & Aggression.	ポジティブ / マーカー＆クリッカー・トレーニング（R+ / フォースフリー）: 望ましい行動を的確に報酬で強化して信頼関係を築く手法。特に恐怖心や攻撃性の改善において科学的に第一選択とされています。
+ui	Potenziell tödliche Dosis! Keine Zeit verlieren, sofort Tierklinik anrufen und losfahren!	致死量に達している可能性があります！ 1分も無駄にせず直ちに動物病院へ電話し、出発してください！
+ui	Praxen, Überweisung & Tierspitäler	一般病院、二次診療＆大学動物病院
+ui	Praxis	一般動物病院
+ui	Presets:	プリセット:
+ui	Probleme (Angst & Aggression)	問題行動（恐怖心＆攻撃性）
+ui	Project Files & Docs (Skills)...	プロジェクトファイル＆ドキュメント (Skills)...
+ui	PuppyCraft Handbuch, Docs & Bundled Skills	PuppyCraft マニュアル、ドキュメント＆内蔵スキル
+ui	PuppyCraft bringt einen vollständigen stdio MCP-Server mit (Tools + Bundled Skills als MCP Resources). In Antigravity / Claude / Cursor ist kein separater API-Key nötig:	PuppyCraftには完全なstdio MCPサーバーが同梱されています（ツール＋MCPリソースとしての内蔵スキル）。Antigravity / Claude / Cursorでは別途APIキーの設定は不要です:
+ui	PuppyCraft v{ver}	PuppyCraft v{ver}
+ui	Pure-Rust ArtCraft Workstation für Hundeberatung, Enzyklopädie, Erziehung, Recht, Reisen, Hundsi-Tagebuch, Verleih-Kalender & Phototool.	犬種相談、犬種百科、しつけ、法規、旅行、愛犬日記、お預かりカレンダー＆フォトツールを備えたPure-Rust製 ArtCraft ワークステーション。
+ui	Qualifikation prüfen: In Österreich 'Tierschutzqualifizierte Hundetrainerin' (Messerli-Institut), in Deutschland §11-Erlaubnis + zertifizierte Verbände (IBH, Trainieren statt Dominieren, BHV).	資格を確認すること: オーストリアでは「動物保護認定ドッグトレーナー」（メッセリ研究所）、ドイツでは動物保護法第11条許可＋認定団体（IBH、Trainieren statt Dominieren、BHV）の資格が目安です。
+ui	Qualität vor Quantität: Umweltreize positiv kennenlernen, sanftes Maulspiel lernen.	量より質: 環境刺激をポジティブに経験させ、優しい甘噛み抑制（バイト・インヒビション）を学ばせる。
+ui	Quartalsweise	四半期ごと（3か月に1回）
+ui	Quit	終了
+ui	Rasse A	犬種 A
+ui	Rasse B	犬種 B
+ui	Rasse-Vergleich (A vs. B)	犬種比較 (A vs. B)
+ui	Rasse-in-Not Vereine (z.B. Retriever in Not, Greyhound/Galgo-Hilfe)	特定犬種レスキュー団体（例: レトリーバー・イン・ノット、グレーハウンド／ガルゴ支援団体）
+ui	Rassen: {breeds}	犬種: {breeds}
+ui	Realistische Zielsetzung: Management (Maulkorb, Distanz, Sichtschutz, feste Routinen) löst oft 70% des Alltagsrisikos sofort.	現実的な目標設定: 環境管理（口輪、距離の確保、目隠し、決まったルーティン）だけで、日常リスクの70%は即座に解決できます。
+ui	Realität: {text}	現実: {text}
+ui	Realitäts-Check: {text}	現実チェック: {text}
+ui	Recht & Impfungen	法律＆予防接種
+ui	Rechtliches & Gesetze	法律＆規則
+ui	Rechtliches (AT/DE/CH) & Impfungen	法規（AT/DE/CH）＆予防接種
+ui	Rechtzeitig mit dem Haustierarzt über Palliativplan und Notfall-Telefonnummer sprechen.	早めにかかりつけの獣医師と緩和ケア計画および緊急時の連絡先について話し合っておきましょう。
+ui	Regelmäßiger Herz-Check	定期的な心臓検診
+ui	Region: {region} | Fokus: {focus}	地域: {region} | 専門領域: {focus}
+ui	Region: {region} | Schwerpunkte: {spec}	地域: {region} | 主な診療科: {spec}
+ui	Region: {region} | Verband: {assoc}	地域: {region} | 団体: {assoc}
+ui	Reise-Packliste für den Hund	愛犬との旅行持ち物チェックリスト
+ui	Reisen (Wien / Tokio)	旅行 (ウィーン / 東京)
+ui	Reisen mit Hund	犬との旅行
+ui	Reisen mit Hund (Wien vs. Tokio & Europa)	犬との旅行（ウィーン vs 東京＆ヨーロッパ）
+ui	Reisen mit Kleinhund	小型犬との旅行
+ui	Reset Layout	レイアウトをリセット
+ui	Reset Zoom 100% (Ctrl+0)	ズームを100%にリセット (Ctrl+0)
+ui	Ressourcenverteidigung (Futter, Knochen, Sofa, Mensch)	リソース・ガーディング（フード、骨、ソファ、飼い主の独占）
+ui	Restaurants & Geschäfte:	飲食店＆ショップ:
+ui	Retry	再試行
+ui	Retteten im eisigen Schneesturm von 1925 die Stadt Nome in Alaska vor einer Diphtherie-Epidemie, indem sie das lebensrettende Serum über 1.085 km transportierten (Togo lief die gefährlichste Langstrecke, Balto die Schlussetappe).	1925年の極寒の吹雪の中、1,085kmにわたって命を救う血清をリレー輸送し、アラスカの町ノームをジフテリアの流行から救った犬たち（最も危険な長距離区間をトーゴーが、最終区間をバルトが走りました）。
+ui	Rettungs-, Lawinen- & Wasserrettungshunde (Search & Rescue)	救助犬・雪崩救助犬・水難救助犬（Search & Rescue）
+ui	Rettungshunde, Tierheime & Auslandstierschutz	保護犬、シェルター＆海外保護活動
+ui	Rettungshundestaffeln (z.B. ÖRHB, Rotes Kreuz, BRH) nehmen motivierte Privathunde mit geeignetem Wesen auf -- ein wunderbares, sinnstiftendes Hobby!	救助犬チーム（例: オーストリア救助犬連盟ÖRHB、赤十字、BRH）は、適性のある家庭犬と意欲的な飼い主をメンバーとして受け入れています -- とても意義深く素晴らしい趣味になります！
+ui	Rex war ein top ausgebildeter Filmhund aus der Tiertrainer-Schule -- echte Polizeihunde und Schäferhunde verlangen tägliche Auslastung und klare Regeln.	レックスは動物トレーナー養成学校で徹底訓練されたプロの名演技犬です -- 実際の警察犬やシェパードには毎日の十分な運動と明確なルールが求められます。
+ui	Rhodesian Ridgeback	ローデシアン・リッジバック
+ui	Richtig! {expl}	正解！ {expl}
+ui	Richtwert ca. {kcal} kcal/Tag (~{dry} g Trockenfutter ODER ~{barf} g Frischfutter/BARF). Leckerlis abziehen!	目安 約{kcal} kcal/日（ドライフード約{dry}g または 生食・手作り食約{barf}g）。おやつ分を差し引くこと！
+ui	Riese	超大型
+ui	Riesenrassen wie Bernhardiner, Leonberger & Berner Sennenhund sabbern kräftig, kosten ein Vermögen bei Futter/Tierarzt und haben leider oft nur 7-9 Jahre Lebenserwartung.	セント・バーナード、レオンベルガー、バーニーズ・マウンテン・ドッグなどの超大型犬はよだれが多く、食費や医療費が莫大にかかり、残念ながら寿命が7-9年程度にとどまることが多いです。
+ui	Riesenvorteil: Pflegestelle kennt Alltag, Stubenreinheit, Alleinbleiben und Katzenverträglichkeit!	最大のメリット: 預かりボランティアは、その犬の日常生活、トイレのしつけ、お留守番、猫との相性を実際に把握しています！
+ui	Rin Tin Tin	リン・チン・チン
+ui	Robust durch genetische Vielfalt; vorherigen Tierarztcheck einsehen	遺伝的多様性により丈夫。事前の獣医師健診記録を確認すること
+ui	Ruhe üben: Café-Decke mit Kauartikel - Nicht jeder Passant muss den Welpen streicheln!	落ち着く練習: カフェマット＋噛むおやつ - 通行人全員に子犬を撫でてもらう必要はありません！
+ui	Ruhig	穏やか・落ち着いている
+ui	Ruhige Einzelpersonen, Reisende, Stadtwohnung ohne kleine Kinder	静かな単身者、旅行好き、小さな子どものいない都会のアパート
+ui	Ruhige Haushalte (nur mit nachgewiesener Nasenlänge/Freiatmung)	静かな家庭（マズルの長さと呼吸のしやすさが証明されている個体のみ）
+ui	Ruhige Nachbarn nötig	理解のある静かな近隣環境が必要
+ui	Ruhige, bellarme Rasse	静かで無駄吠えの少ない犬種
+ui	Ruhiger Schlafplatz / Körbchen	静かな寝場所 / ベッド
+ui	Ruhiger Tierheim-Mischling (Adult)	落ち着いた保護施設の雑種犬（成犬）
+ui	Rute hoch & steif + schnelles kleines Wedeln	尻尾を高くピンと立てて小刻みに細かく振る
+ui	Rutschfeste Teppichläufer auf Parkett/Fliesen auslegen.	フローリングやタイル床には滑り止めのカーペットランナーを敷きましょう。
+ui	Räumliche Trennung am Anfang schützt alle Beteiligten.	最初のうちは空間を分けておくことが双方の安全を守ります。
+ui	Rückruf ('Hier!' / Pfeife): Das wichtigste Kommando überhaupt -- Lebensversicherung im Notfall. Immer hochwertig belohnen, niemals zum Schimpfen oder sofortigen Anleinen rufen.	呼び戻し（「おいで！」/ 笛）: 最も重要なコマンド -- 緊急時の命綱です。常に高い報酬を与え、叱るためや即座にリードを繋いで楽しみを終わらせるために呼び戻さないこと。
+ui	Rückruf-Jackpot: Besonderes Superleckerli (Leberwurst/Käse) NUR für den Rückruf.	呼び戻しジャックポット: 呼び戻し成功時だけに出す特別なおやつ（レバーペーストやチーズ）。
+ui	SEHR HOCH (Verletzungs- & Tötungsrisiko)	非常に高い（負傷および死亡リスク）
+ui	SEHR HOCH (akutes Nierenversagen!)	非常に高い（急性腎不全！）
+ui	SHP / Tollwut (alle 3 Jahre)	SHP / 狂犬病（3年ごと）
+ui	SHPPiL (16 Wochen)	SHPPiL（生後16週）
+ui	SHPPiL (8 Wochen)	SHPPiL（生後8週）
+ui	SHPPiL + Tollwut (12 Wochen)	SHPPiL＋狂犬病（生後12週）
+ui	SHPPiL + Tollwut (15 Monate)	SHPPiL＋狂犬病（生後15か月）
+ui	SKG - Schweizerische Kynologische Gesellschaft	SKG - スイス畜犬連盟
+ui	SOFORT Tierarzt anrufen (Gewicht des Hundes + Schokoladensorte + Gramm bereithalten)!	直ちに獣医師へ電話してください（犬の体重＋チョコレートの種類＋グラム数を手元に用意して）！
+ui	SOFORT Tierklinik + Packung mitnehmen!	直ちに動物病院へ＋パッケージを持参！
+ui	SOFORT zum Tierarzt / Notdienst (Erbrechen auslösen innerhalb 2h + Infusion)!	直ちに動物病院／救急診療へ（2時間以内の催吐処置＋点滴が必要）！
+ui	SOFORTIGER NOTFALL - jede Minute zählt für das Gegenmittel!	最優先の緊急事態 - 解毒剤投与まで一分一秒を争います！
+ui	Sachkunde-Quiz	飼育知識クイズ
+ui	Samojede	サモエド
+ui	Samojede & Siberian Husky	サモエド＆シベリアン・ハスキー
+ui	Sanft, anhänglich, ruhig, liebt Kuscheln und moderate Spaziergänge	優しい、甘えん坊、穏やか、抱っこと適度な散歩が大好き
+ui	Sanfte Schnüffelspiele halten das Gehirn aktiv ohne die Gelenke zu überlasten.	穏やかな嗅覚遊びは、関節に負担をかけずに脳を活性化させてくれます。
+ui	Sanfter Mini-Collie, sehr gelehrig, kinder- und katzenlieb	優しいミニ・コリー、非常に賢く覚えが早い、子どもや猫に優しい
+ui	Sanfter Riese, gelassen, familienlieb, beeindruckende Erscheinung	優しい巨人、落ち着きがある、家族思い、堂々とした佇まい
+ui	Scanne...	スキャン中...
+ui	Schliafhansel (Mäusegerste / Grannen)	ノギ（イネ科の草の穂 / シュリアフハンスル）
+ui	Schlitten- & Zughunde (Sled & Draft Dogs)	そり犬＆荷役犬（Sled & Draft Dogs）
+ui	Schläft auf dem Dach seiner Hundehütte, tippt Romane auf der Schreibmaschine und bekämpft als 'Fliegerass' den Roten Baron -- der philosophischste Beagle der Welt.	犬小屋の屋根の上で眠り、タイプライターで小説を書き、「撃墜王」としてレッド・バロンと戦う -- 世界で最も哲学的なビーグル犬。
+ui	Schnarcht, haart überraschend viel, Hitzeempfindlichkeit	いびきをかく、意外に抜け毛が多い、暑さに弱い
+ui	Schnelle Klinik-Versorgung in Wien/NÖ; vor der Fahrt IMMER kurz telefonisch ankündigen!	ウィーン／NÖ州での迅速な救急対応。来院前には必ず電話で一報を入れること！
+ui	Schokolade / Kakao (Theobromin)	チョコレート / ココア（テオブロミン）
+ui	Schokolade g	チョコレート g
+ui	Schokoladen-Notfallrechner (Theobromin)	チョコレート緊急計算機（テオブロミン）
+ui	Schon 0,1 g/kg verursacht schweren Unterzucker; 0,5 g/kg akutes Leberversagen! Oft in zuckerfreien Kaugummis, Bonbons, Backwaren, Erdnussbutter.	体重1kgあたりわずか0.1gで重度の低血糖、0.5g/kgで急性肝不全を引き起こします！ シュガーレスガム、キャンディ、焼き菓子、ピーナッツバターなどに多く含まれます。
+ui	Schon eine einzige Tablette kann bei kleinen Hunden Magenbluten und Nieren-/Leberversagen auslösen.	小型犬ではたった1錠でも胃出血や腎不全・肝不全を引き起こすことがあります。
+ui	Schont Halswirbelsäule & Luftröhre im Vergleich zum Halsband	首輪に比べて頸椎と気管への負担を軽減します
+ui	Schottland (Shetlandinseln)	スコットランド（シェトランド諸島）
+ui	Schottland / UK	スコットランド / 英国
+ui	Schreib-Aktion bestätigen: {name}	書き込み操作の確認: {name}
+ui	Schutz vor Wasserpfützen-/Nager-Bakterien (nur 12 Monate wirksam!)	水たまりやネズミ由来の細菌感染予防（免疫持続は12か月間のみ！）
+ui	Schweiz	スイス
+ui	Schwer zu tragen bei Treppen ohne Lift (Gelenke/Alter)	エレベーターなしの階段で抱えるのは困難（関節／老齢時）
+ui	Schwere Vergiftung (Herzrhythmusstörungen, Zittern). Unverzüglich Notdienst aufsuchen!	重度の中毒（不整脈、震え）。直ちに救急動物病院を受診してください！
+ui	Schwere neurologische Vergiftung durch bestimmte Antiparasitika (z.B. Ivermectin, Doramectin) oder Narkosemittel.	特定の駆虫薬（イベルメクチン、ドラメクチンなど）や麻酔薬による重篤な神経中毒。
+ui	Schwerpunkte: {spec}	専門分野: {spec}
+ui	Schwieriger Rückruf, 'Shiba Scream', mag oft keine fremden Hunde	呼び戻しが難しい、「柴スクリーム（甲高い悲鳴）」、見知らぬ犬を嫌うことが多い
+ui	Schwäche der Hinterbeine, Zittern, Fieber, Erbrechen.	後肢の脱力、震え、発熱、嘔吐。
+ui	Sehr anfängerfreundlich	非常に初心者向き
+ui	Sehr gesund und langlebig; Patellaluxation prüfen	非常に健康で長寿。膝蓋骨脱臼の確認を
+ui	Sehr gesund; dünne Haut (Wintermantel nötig!), narkoseempfindlich	非常に健康。皮膚が薄い（冬用コート必須！）、麻酔に対する感受性が高い
+ui	Sehr groß (45+ kg)	超大型 (45+ kg)
+ui	Sehr gut für Innenstadt-Wohnung geeignet	都心のアパート／マンションに非常に向いている
+ui	Sehr gut rufbar, freundlich und zeitlos	呼びやすく親しみやすい、時代を問わない定番ネーム
+ui	Sehr hundefreundlich	非常に犬に優しい
+ui	Sehr kinderfreundlich und geduldig	子どもに非常に優しく忍耐強い
+ui	Sehr klein (bis 4 kg)	超小型 (4kgまで)
+ui	Sehr stürmisch in den ersten 2 Jahren; frisst auf Spaziergängen alles	最初の2年間は非常にやんちゃ。散歩中に何でも口に入れる
+ui	Sehr transparente App-Einreichung per Foto der Tierarztrechnung.	動物病院の領収書を写真に撮ってアプリで申請でき、非常に透明性が高い。
+ui	Sehr zart gebaut - nicht ideal für stürmische Kleinkinder ohne Aufsicht	骨格が非常に華奢 - 監督なしで活発な幼児と過ごすのには不向き
+ui	Sehr zart/kälteempfindlich für raues Landleben	非常に華奢で寒さに弱く、過酷な田舎暮らしには不向き
+ui	Sehr zerbrechlich bei 3 Kindern	子ども3人の家庭には体が華奢で壊れやすい
+ui	Senden	送信
+ui	Senior	シニア
+ui	Senior / Oldie	シニア / 老犬
+ui	Senioren / Oldies, kleine Stadtwohnung, ruhige Haushalte	シニア／高齢者、コンパクトな都心マンション、静かな家庭
+ui	Seniorenhund-Pflege (für Oldies)	シニア犬のケア（老犬のために）
+ui	Sensibel und teils bellfreudig bei Aufregung	繊細で、興奮すると吠えやすい傾向がある
+ui	Seriöse Anlaufstelle in Österreich; immer auch den zuständigen Rassezuchtverein kontaktieren.	オーストリアにおける信頼できる窓口。必ず該当犬種のブリードクラブにも問い合わせること。
+ui	Seriöse Verbände, Abrichteplätze & Qualitätskriterien	信頼できる団体、訓練所＆品質基準
+ui	Seriöse Welpenaufzucht	誠実な子犬の育成環境
+ui	Seriöse Zuchtverbände (DACH)	信頼できる畜犬団体（DACH圏）
+ui	Seriöse Züchter & Red Flags	信頼できるブリーダー＆危険信号（レッドフラッグ）
+ui	Seriöse Züchter zeigen immer Muttertier und Aufzuchtort und fragen kritisch nach deinem Alltag.	誠実なブリーダーは必ず母犬と育成場所を見せ、あなたの普段の生活について厳しく質問してきます。
+ui	Seriöser Verein mit §11-Erlaubnis (DE) bzw. TRACES-Transportmeldung (EU) - keine Kofferraum-Übergaben	第11条許可（ドイツ）またはTRACES輸送登録（EU）を持つ信頼できる保護団体 - 車のトランクでの引き渡しは論外
+ui	Shar-Pei	シャー・ペイ
+ui	Shetland Sheepdog (Sheltie)	シェットランド・シープドッグ（シェルティ）
+ui	Shiba Inu	柴犬
+ui	Siberian Husky / Schlittenhund (Foto: Samojede / Nordischer Typ)	シベリアン・ハスキー / そり犬（写真: サモエド / 北方犬種）
+ui	Siberian Husky, Alaskan Malamute, Samojede, Berner Sennenhund (historischer Karrenhund)	シベリアン・ハスキー、アラスカン・マラミュート、サモエド、バーニーズ・マウンテン・ドッグ（歴史的荷車引き犬）
+ui	Sibirien / Russland	シベリア / ロシア
+ui	Sich schütteln nach Begegnung	他の犬との遭遇後にブルブルと体を振る
+ui	Sichere 10-Meter-Schleppleine am Brustgeschirr (niemals am Halsband!), gezieltes Antijagdtraining, Impulskontrolle, 'Super-Rückruf' mit Jackpot-Belohnung und artgerechte Ersatzbeschäftigung (Fährte, Dummyarbeit).	ハーネスに付けた安全な10mロングリード（絶対に首輪に付けない！）、体系的な反狩猟トレーニング、衝動コントロール、ジャックポット報酬付きの「スーパー呼び戻し」、および犬種に適した代替活動（トラッキング、ダミーワーク）。
+ui	Sicherheitsgeschirr (Panikgeschirr mit 2. Bauchgurt) + doppelte Leine in den ersten 4-8 Wochen Pflicht	ダブルバックル型パニックハーネス（2本目の腹帯付き）＋ダブルリードが最初の4-8週間は必須
+ui	Sicherheitsgeschirr (Panikgeschirr mit zweitem Bauchgurt!), Rückzugsort bieten, niemals zwingen ('er muss da durch' macht Panik schlimmer). Bei Silvester rechtzeitig Tierarzt wegen echter Angstlöser (z.B. Sileo, Imepitoin) fragen -- kein Acepromazin! Langsame Desensibilisierung mit positivem Trainer.	パニックハーネス（2本目の腹帯付き安全ハーネス！）、安心できる避難場所の確保、決して無理強いしない（「慣れさせよう」と強制するとパニックが悪化します）。大晦日の花火などには早めに獣医師へ本物の抗不安薬（シレオ、イメピトイン等）を相談すること -- アセプロマジンは不可！ ポジティブなトレーナーとゆっくり脱感作を行いましょう。
+ui	Sichtjäger: Katze im Freien wird gejagt, im Haus meist akzeptiert	視覚ハウンド: 屋外の猫は追いかけるが、室内の猫は受け入れることが多い
+ui	Sitz, Platz & Bleib: Impulskontrolle an Straßen, im Café und bei Besuch.	お座り、伏せ＆待て: 道路際、カフェ、来客時の衝動コントロール。
+ui	Skandinavien & Natur	スカンジナビア＆自然
+ui	Skandinavien (Schweden, Norwegen, Dänemark, Finnland)	スカンジナビア（スウェーデン、ノルウェー、デンマーク、フィンランド）
+ui	Snoopy (Peanuts)	スヌーピー（ピーナッツ）
+ui	Sofort 3 Stunden allein lassen oder Rückruf rufen, wenn man weiß, dass der Hund nicht kommt (verbrennt das Signal).	初日から3時間留守番させること、あるいは来ないとわかっている状況で呼び戻しの合図を出すこと（合図が効かなくなります）。
+ui	Sofort kurz Pipi-Wiese -> Frühstück -> 10 Min ruhiges Spiel -> Schlafen	すぐに短いトイレ草地 -> 朝食 -> 10分の落ち着いた遊び -> 睡眠
+ui	Speicherfehler: {err}	保存エラー: {err}
+ui	Spezial: Familie mit Kindern & Katze	特集: 子どもと猫がいる家庭
+ui	Sportler / Outdoor	スポーツ派 / アウトドア
+ui	Sportlich	スポーティ・活発
+ui	Sportliche Familien mit älteren Kindern	大きめの子どもがいるアクティブな家庭
+ui	Sportliche Menschen, Reiterhof / Almöhi	アクティブな人、乗馬クラブ / 山間部の一軒家
+ui	Sprache / Locale (7 Fleet Locales):	言語 / ロケール (7言語対応):
+ui	Spüren Drogen, Sprengstoff, Bargeld, Datenträger oder Vermisste auf und unterstützen Einsatzkräfte im Schutzdienst.	麻薬、爆発物、現金、記録メディア、行方不明者を探知・発見し、警備業務で部隊を支援します。
+ui	Staatlich geprüftes Gütesiegel (BMSGPK / Vetmeduni)	国公認の品質認証ラベル（BMSGPK / ウィーン獣医大学）
+ui	Stadt & Land (Erdgeschoss/Lift), humorvolle Menschen mit Konsequenz	都市部＆地方（1階／エレベーターあり）、一貫性を持って接するユーモアのある人
+ui	Stadtbewohner, wenn aus seriöser Freiatmungs-Zucht (besser: Retromops/Boston/Bichon)	都市住民向け（健全な呼吸が確認された繁殖犬種に限る。推奨: レトロパグ／ボストン／ビション）
+ui	Standard-Impfschema (WSAVA / StIKo Vet)	標準ワクチン接種スケジュール（WSAVA / StIKo Vet）
+ui	Stark föderal geregelt: Hundesteuer je Kommune, Niedersachsen Hundeführerschein, NRW 20/40-Regel.	連邦制により州・自治体ごとに大きく異なる: 自治体別の犬税、ニーダーザクセン州の飼育免許、NRW州の20/40ルールなど。
+ui	Starke Anspannung / Überforderung (oft bei Kinder-Umarmungen)	強い緊張 / 負荷オーバー（子どもに抱きつかれたときによく見られる）
+ui	Starker Jagd-/Hütetrieb gegenüber Katzen!	猫に対する強い狩猟・牧羊本能に注意！
+ui	Starker Nasen- & Jagdtrieb (Freilauf schwierig), lautstarkes Heulen	強い嗅覚・狩猟本能（ノーリード困難）、大きな声での遠吠え
+ui	Starker Sichtjäger - Freilauf nur in eingezäunten Zonen; oft nicht katzenfest	強い視覚ハウンド本能 - ノーリードは囲われたエリアのみ。猫との同居は難しいことが多い
+ui	Starkes Haaren	抜け毛が多い
+ui	Stationäre & ambulante Heilbehandlung, OPs, teils inkl. Haftpflicht-Kombination.	入院・外来治療、手術、プランによっては賠償責任保険とのセット補償あり。
+ui	Std. allein/Tag	1日の留守番時間
+ui	Steiermark	シュタイアーマルク州
+ui	Steifes Aufstehen nach Ruhe, 'Hasenhoppeln' beim Laufen, Unlust beim Treppensteigen oder Springen.	休息後のぎこちない立ち上がり、走る際の「ウサギ跳び（両後肢同時跳躍）」、階段やジャンプを嫌がる。
+ui	Steifes Fixieren, Bürste, tiefes Knurren, gezieltes Losstürmen auf fremde Hunde (oft gleichgeschlechtlich oder gegen deutlich kleinere Hunde).	硬直してじっと睨む、背中の毛を逆立てる、低い唸り声、見知らぬ犬（多くは同性または明らかに小型の犬）めがけて一直線に突進する。
+ui	Steigern nur wenn Stufe 4 völlig entspannt war. Welpen unter 6 Monaten max. 2-3 Std!	ステップ4が完全にリラックスできてから時間を延ばすこと。生後6か月未満の子犬は最大2-3時間まで！
+ui	Stimmung / Tag:	気分 / タグ:
+ui	Stolz, ruhig im Haus, bellt kaum, spätreif (erst mit 3 Jahren erwachsen)	誇り高い、室内では静か、あまり吠えない、晩成型（3歳でようやく精神的に成熟）
+ui	Streng gewaltfrei, wissenschaftlich fundiert, ohne Einschüchterung.	厳格に非暴力、科学的根拠に基づき、威圧を一切使わない。
+ui	Strenge Schweizer Tierschutzverordnung, Zuchtstättenkontrolle, Wesenstest	厳格なスイス動物保護令、繁殖施設の立ち入り検査、気質テスト
+ui	Strenge Wildschutz-Leinenpflicht beachten: Norwegen 1. April bis 20. August, Schweden 1. März bis 20. August (Hund muss wie an unsichtbarer Leine bei Fuß bleiben).	厳格な野生動物保護リード義務期間に注意: ノルウェーは4月1日-8月20日、スウェーデンは3月1日-8月20日（犬が見えないリードに繋がれているかのように飼い主の足元に留まらなければなりません）。
+ui	Stress abschütteln - gutes Zeichen der Entspannung danach	ストレスを振り払う動作 - その後のリラックスを示す良いサイン
+ui	Stressabbau durch Kauen und Schlecken	噛むこと・舐めることによるストレス発散
+ui	Stressabbau oder Unwohlsein in angespannter Situation	緊張した場面でのストレス発散または不快感の表現
+ui	Struppi (Milou / Snowy -- Tim und Struppi)	スノーウィ（ミルー / ストルッピ -- タンタンの冒険）
+ui	Stubenreinheit & 18-20h Schlaf	トイレトレーニング＆18-20時間の睡眠
+ui	Stubenreinheit (Housebreaking)	トイレトレーニング（ハウスブレイキング）
+ui	Stufe 1: Jacke & Schlüssel (0 Min)	ステップ1: ジャケットと鍵を持つ（0分）
+ui	Stufe 2: Zimmer-Tür (10-60 Sek)	ステップ2: 部屋のドアを閉める（10-60秒）
+ui	Stufe 3: Haustür (2-5 Min)	ステップ3: 玄関ドアを出る（2-5分）
+ui	Stufe 4: Kurzer Einkauf (15-30 Min)	ステップ4: 短時間の買い物（15-30分）
+ui	Stufe 5: Alltag (1-4 Std)	ステップ5: 日常の留守番（1-4時間）
+ui	Stundenlanges Jaulen/Bellen, Zerkratzen von Türen, Zerstören von Möbeln, Hecheln, Speicheln oder Urinieren sobald der Halter die Wohnung verlässt.	飼い主が家を出た瞬間に何時間も鳴き続ける・吠え続ける、ドアを引っ掻く、家具を破壊する、パンティング、よだれ、あるいは粗相をする。
+ui	Ständiges Pfotenlecken (braun verfärbtes Fell), wiederkehrende Ohrenentzündungen, Kratzen an Bauch/Achseln, weicher Kot.	絶え間ない足舐め（被毛が茶色く変色）、繰り返す外耳炎、お腹や脇の下を掻く、軟便。
+ui	Stöbern, Vorstehen, Schweißarbeit (Nachsuche auf verletztes Wild), Baujagd auf Fuchs/Dachs oder sanftes Apportieren aus Wasser und Dickicht.	藪の探索、ポインティング、血痕追跡（負傷した獲物の追跡）、アナグマやキツネの穴猟、または水辺や茂みからの優しい回収。
+ui	Stöbert gern im Gebüsch; Ohren regelmäßig kontrollieren	茂みの中を探検するのが大好き。耳を定期的にチェックすること
+ui	Stürmisch (wirft Kleinkinder vor Freude um), hitzeempfindlich	元気すぎて突進しがち（嬉しさのあまり幼児を押し倒してしまう）、暑さに弱い
+ui	Suche lokale Modelle und Environment-Keys...	ローカルモデルと環境変数キーをスキャン中...
+ui	Suche:	検索:
+ui	Suchen vermisste Menschen in Erdbebentrümmern, Lawinen, dichten Wäldern (Flächensuche / Mantrailing) oder retten Ertrinkende aus dem Wasser.	地震の瓦礫、雪崩、深い森の中で行方不明者を捜索（広域捜索／マントレイリング）したり、水難者を救助したりします。
+ui	Susi & Strolch (Lady and the Tramp)	わんわん物語（Lady and the Tramp）
+ui	Symptome:	症状:
+ui	Symptome: Aufgeblähter harter Bauch, erfolgloses Würgen, Unruhe, Speicheln. SOFORT Tierklinik anrufen & losfahren - jede Viertelstunde zählt!	症状: 膨らんで硬い腹部、吐けない空嘔吐、落ち着きのなさ、よだれ。直ちに動物病院へ電話し出発してください - 15分単位で生死が分かれます！
+ui	Symptome: {sym}	症状: {sym}
+ui	Südliches Afrika	南部アフリカ
+ui	TASSO (DE) / Animaldata / Heimtierdatenbank (AT) / AMICUS (CH)	TASSO（ドイツ）/ Animaldata / Heimtierdatenbank（オーストリア）/ AMICUS（スイス）
+ui	Tabuzone Hundekörbchen: Kinder dürfen den Hund dort NIEMALS stören oder umarmen.	聖域となる犬のベッド: 子どもは犬がベッドにいるときは絶対に邪魔したり抱きついたりしてはいけません。
+ui	Tagebuch-Eintrag gespeichert!	日記エントリを保存しました！
+ui	Tagesroutine:	1日のルーティン:
+ui	Tastenkürzel	キーボードショートカット
+ui	Teddybär-Falle (Chow-Chow & Co.)	テディベアの罠（チャウ・チャウなど）
+ui	Terrier (Foxterrier, Jack Russell) sind mutige, blitzgescheite Energiebündel mit enormem Jagdtrieb -- im kleinen Körper steckt ein großer Arbeitshund.	テリア（フォックス・テリア、ジャック・ラッセル）は、凄まじい狩猟本能を持つ勇敢で頭の回転が速いエネルギーの塊 -- 小さな体に大型使役犬の気質が詰まっています。
+ui	Territorial & Zaun-Management	縄張り意識＆フェンス管理
+ui	Territorialaggression ('Monster hinterm Zaun', Postbote & Besucher)	縄張り攻撃（「フェンス越しの猛犬」、郵便配達員＆来客）
+ui	Test fehlgeschlagen: {err}	テスト失敗: {err}
+ui	Teste...	テスト中...
+ui	TierQuarTier Wien	ティア・クヴァーティア・ウィーン（TierQuarTier Wien）
+ui	Tierarzt / Klinik:	獣医師 / 動物病院:
+ui	Tierarzt kontaktieren, Menge und Zeitpunkt angeben.	獣医師に連絡し、摂取量と摂取時刻を伝えてください。
+ui	Tierarzt kontaktieren.	獣医師に連絡してください。
+ui	Tierarzt- & Medikamenten-Akte	動物病院＆投薬記録
+ui	Tierheim Berlin (Tierschutzverein für Berlin)	ベルリン動物保護施設（Tierheim Berlin）
+ui	Tierheim- & Rettungshunde	保護施設の犬＆救助犬
+ui	Tierheime & Rettungshunde-Organisationen	動物保護施設＆レスキュー団体
+ui	Tierklinik Korneuburg / Tierklinik Strebersdorf / Tierklinik Aspern	コルノイブルク動物病院 / シュトレーバースドルフ動物病院 / アスペルン動物病院
+ui	Tierschutz / Mischling	動物保護 / 雑種犬
+ui	Tierschutz Austria - Tierschutzhaus Vösendorf	Tierschutz Austria - フェーゼンドルフ動物保護ハウス
+ui	Tierschutzqualifizierte Hundetrainer*innen (Messerli-Institut / Vetmeduni Wien)	動物保護認定ドッグトレーナー（メッセリ研究所 / ウィーン獣医大学）
+ui	Tierärztliche Schmerztherapie (z.B. Librela-Antikörper, NSAIDs, Physio) schenkt enorme Lebensqualität!	獣医師による疼痛管理（リブレラ抗体薬、NSAIDs、理学療法など）は生活の質を劇的に向上させます！
+ui	Titel:	タイトル:
+ui	Tobendes Rasen am Gartenzaun, Zähnefletschen gegen Passanten, Angriffe auf Briefträger, Paketboten oder Handwerker an der Haustür.	庭のフェンス沿いを猛スピードで駆け回って吠え立て、通行人に歯をむき出し、玄関で郵便配達員や宅配業者、作業員に襲いかかる。
+ui	Tokio / Japan	東京 / 日本
+ui	Tolle Natur, aber strenge Rasseverbote (DK/NO) & Einreiseregeln	豊かな自然、ただし厳格な犬種禁止（デンマーク／ノルウェー）＆入国規則に注意
+ui	Tollwutimpfung mindestens 21 Tage vor Einreise + gültiger EU-Heimtierausweis + Mikrochip	入国21日以上前の狂犬病予防接種＋有効なEUペットパスポート＋マイクロチップ
+ui	Tool	ツール
+ui	Tool-Calling im Chat aktivieren	チャットでツール呼び出しを有効にする
+ui	Tools	ツール
+ui	Toy-, Zwerg-, Klein- und Großpudel	トイ・、ミニチュア・、ミディアム・、スタンダード・プードル
+ui	Training in winzigen Schritten (erst 1 Minute, 3 Minuten, 5 Minuten...) mit Kamera überwachen. Vorher ausreichend auslasten, ruhiger Abschied ohne Drama. Während der Trainingsphase Übergangs-Betreuung (Verleih-Kalender / Sitter) nutzen, damit der Hund nie in Panik fällt.	ごく小さなステップ（最初は1分、3分、5分...）で進め、カメラで見守ること。事前に十分運動させ、大げさな別れの挨拶をせず静かに出かけること。トレーニング期間中は犬がパニックに陥らないよう一時預かり（お預かりカレンダー／シッター）を活用しましょう。
+ui	Trainingsschulen & Philosophien (Schools of Thought)	トレーニング流派＆哲学（Schools of Thought）
+ui	Trennungsstress & Zerstörungswut (Separation Anxiety)	分離不安＆破壊行動（Separation Anxiety）
+ui	Typische Anzeichen:	典型的なサイン:
+ui	Typische Probleme (HD, Schliafhansel, Allergien)	代表的なトラブル（股関節形成不全、ノギ、アレルギー）
+ui	Typische Probleme (HD, Schliafhansel, Allergien), Praxen/Tierspitäler & Haftpflicht/Gesundheit	代表的なトラブル（HD、ノギ、アレルギー）、動物病院・二次診療、賠償・医療保険
+ui	Typische Rassen: {breeds}	代表的な犬種: {breeds}
+ui	U-Bahn, JR-Züge und Shinkansen: Hunde dürfen NICHT an der Leine mitfahren! Nur komplett unsichtbar in einer geschlossenen Box/Tasche (Gesamtgewicht meist max. 10 kg inkl. Box, Kantenlänge begrenzt) + Gepäckticket.	地下鉄、JR線、新幹線: リードでの乗車は不可！ 完全に姿が見えない密閉型のキャリーケース／バッグに入れること（多くの場合ケース込み総重量10kg以下、三辺の長さ制限あり）＋手回り品切符が必要です。
+ui	UK: London Tube, Busse und Züge sehr hundefreundlich (kurze Leine, auf Rolltreppen tragen!). Eurotunnel (LeShuttle) & Autofähren mit Hund im eigenen Pkw unkompliziert. Irland: Busse/Züge teils strenger (kleine Hunde in Box, große Hunde nur in ausgewählten Zügen).	英国: ロンドン地下鉄、バス、鉄道は極めて犬に優しい（短いリード、エスカレーターでは抱っこ！）。ユーロトンネル（LeShuttle）やカーフェリーも自家用車内なら犬同伴が簡単。アイルランド: バス・鉄道はやや厳格（小型犬はキャリー、大型犬は指定列車のみ）。
+ui	USA	アメリカ合衆国
+ui	Unbedingt prüfen, ob 'Fremdhüten' (Partner, Oma, Freunde beim Hundsi-Verleih) und unangeleintes Laufen in Hundezonen gedeckt sind!	「他者による一時預かり」（愛犬お預かりカレンダーでのパートナー・祖父母・友人）やドッグランでのノーリード走行も補償対象に含まれるか必ず確認すること！
+ui	Ungarn	ハンガリー
+ui	Ungern lange allein; Erbkrankheiten erfordern seriöse Züchterauswahl	長時間の留守番が苦手。遺伝性疾患が多いため慎重なブリーダー選びが不可欠
+ui	Unterschätzter Powerhund; starker Jagdtrieb gegen Katzen/Kleintiere	甘く見られがちなパワー犬。猫や小動物に対する強い狩猟本能
+ui	Ursprünglich chinesischer Wach- und Kampfhund: sehr reserviert gegenüber Fremden, starker Schutztrieb, teils scharf gegenüber Artgenossen, zudem anfällig für Hautfalten- und Augenprobleme.	元は中国の番犬兼闘犬: 他人に対して非常に警戒心が強く、強い防衛本能を持ち、他犬に対して攻撃的になりやすいほか、皮膚の皺や眼のトラブルも起きやすい。
+ui	VDH - Verband für das Deutsche Hundewesen	VDH - ドイツ畜犬連盟
+ui	Veraltete 'Dominanz-/Alphawurf'-Mythen (aus den 1970ern): Wissenschaftlich längst widerlegt; Rudelführer-Gewalt zerstört Vertrauen und erzeugt Angstbeißen.	時代遅れの「優位性理論／アルファロール」神話（1970年代由来）: 科学的に完全に否定されています。「群れのリーダー」としての暴力は信頼を破壊し、恐怖からの咬傷を生み出します。
+ui	Verbindung testen	接続テスト
+ui	Verdächtig niedriger Preis ('Schnäppchen-Welpe' für 400 EUR ohne Papiere)	怪しいほど安い価格（血統書なしの「格安子犬」400 EURなど）
+ui	Vereinssport und Alltagskurse auf eigenen Abrichteplätzen.	専用の訓練グラウンドで行うクラブスポーツおよび日常コース。
+ui	Vergiftung	中毒
+ui	Verhaltensänderung bei älteren Hunden (Schwierig, aber machbar!)	高齢犬の行動修正（難しいが、可能！）
+ui	Verkraftet längeres Alleinsein schlecht	長時間の留守番が苦手
+ui	Verkraftet wenig Alleinsein und harte Erziehung überhaupt nicht	長時間の留守番や厳しい罰ベースのしつけにまったく耐えられない
+ui	Verleih-Kalender	お預かりカレンダー
+ui	Versicherung & Senioren	保険＆シニア犬
+ui	Versicherungs-Checkliste	保険チェックリスト
+ui	Verspielter Kindskopf bis ins Alter, extrem kinderlieb, wachsam	年を取っても遊び心あふれる万年子ども、極めて子ども好き、警戒心もある
+ui	Vertrauen aufbauen, feste Ruhezeiten, alle 2h und nach Schlaf/Spiel/Fressen kurz raus.	信頼関係を築き、決まった休息時間を確保し、2時間ごとおよび寝起き・遊び・食後に短時間外へ連れ出す。
+ui	Vetmeduni Wien - Tierspital (Universitätsklinik für Kleintiere)	ウィーン獣医大学（Vetmeduni Wien） - 付属動物病院（小動物大学病院）
+ui	Viele alte Hunde zeigen Schmerzen nicht durch Jaulen, sondern durch Rückzug oder langsames Aufstehen.	多くの老犬は痛みを鳴いて訴えるのではなく、引きこもりやゆっくりとした立ち上がりで示します。
+ui	Viele schöne Hundestrände in Istrien (Rovinj, Porec, Krk). Sandmücken- & Herzwurm-Prophylaxe wichtig.	イストラ半島（ロヴィニ、ポレッチ、クルク島）には美しい犬用ビーチが多数あり。サシチョウバエ＆フィラリア予防が重要。
+ui	Viele verschiedene Moderassen gleichzeitig im Angebot ('Massenzucht')	多種多様な流行犬種を同時に多数販売している（「大量繁殖工場」）
+ui	View	表示
+ui	View prompt	プロンプトを表示
+ui	Voll-Krankenversicherung	総合医療保険（フルカバー）
+ui	Vollmilch	ミルクチョコレート
+ui	Vom Benutzer abgelehnt.	ユーザーにより拒否されました。
+ui	Von / Bis (YYYY-MM-DD):	開始日 / 終了日 (YYYY-MM-DD):
+ui	Von Rin Tin Tin über Lassie bis Kommissar Rex -- und der wichtige Realitäts-Check	リン・チン・チンからラッシー、レックスまで -- そして大切な現実チェック
+ui	Vor Anmeldung immer eine Trainingsstunde ohne Hund zuschauen.	申し込み前には必ず犬を連れずにトレーニング風景を見学すること。
+ui	Vor Ort sehr hundefreundlich, aber strenge Einreise & Rasseverbote	現地は非常に犬に優しいが、厳格な入国規則と犬種禁止あり
+ui	Vorbeugung & Handeln:	予防と対処法:
+ui	Vorderkörpertiefstellung ('Play Bow')	プレイバウ（前肢を低く伏せてお尻を上げる姿勢）
+ui	Vorgeschichte beachten - Kennenlernen & Probespaziergänge im Tierheim nutzen	過去の経歴に配慮すること - 保護施設でのお見合いと体験散歩を活用する
+ui	Vorsorge & Gelenke	予防医療＆関節ケア
+ui	Vorsorge-Pflicht vor Narkose & Wurmkur!	麻酔および駆虫薬投与前の必須事前検査！
+ui	WARNSTUFE! Direkt vor möglichem Abschnappen - Situation sofort entschärfen!	警戒レベル！ 直後に噛みつく恐れあり - 直ちに状況を沈静化させること！
+ui	WARNUNG: Extreme Eigenständigkeit und kompromissloser Territorialschutz! In normalen Wohngebieten und Städten entstehen fast immer schwere Konflikte mit Nachbarn und Besuchern.	警告: 極めて高い独立心と妥協のない縄張り防衛本能！ 通常の住宅街や都市部では、近隣住民や来客との深刻なトラブルがほぼ確実に発生します。
+ui	WARNUNG: Woran du unseriöse Welpenhändler erkennst (Red Flags)	警告: 悪質な子犬販売業者を見抜くポイント（レッドフラッグ）
+ui	WICHTIGSTE REGEL: Niemals eine Rasse wegen eines Films oder TV-Stars wählen! Erst Alltag, Zeitbudget und Wohnsituation mit dem PuppyCraft Matcher prüfen.	最重要ルール: 映画やテレビのスター犬を理由に犬種を選んではいけません！ まずPuppyCraftマッチャーで自分の日常、確保できる時間、住環境を確認しましょう。
+ui	Wachsam, treu, kein Jagdtrieb (!), klebt an Hof und Familie	警戒心が強い、忠実、狩猟本能なし（！）、農家と家族に寄り添う
+ui	Walauge (Weißes im Auge sichtbar)	クジラ目（目の白い部分＝強膜が見えている状態）
+ui	Wann ist ein Hund 'alt'? (Größenabhängig!)	犬が「老犬（シニア）」になるのはいつ？（体格によります！）
+ui	Warnsignale schlechter Schulen: 'Die machen sich das schon aus', Leinenruck, Alphawurf, Anschreien oder 20 Hunde gleichzeitig im Chaos.	悪い教室の警戒サイン: 「犬同士で解決させよう」、リードショック、アルファロール、怒鳴りつけ、あるいは20頭が同時にカオス状態で走り回っている。
+ui	Warnung vor Kampfhunde-Rassen (AmStaff, Pitbull, StaffBull) und dem extrem überzüchteten 'XL Bully' ('Bully XXL'): neigen oft ohne jede Provokation zu tödlichen Attacken auf Kleinhunde; in UK & Irland strikt verboten.	闘犬種（アムスタッフ、ピットブル、スタッフィー）および過剰繁殖された「XLブリー（Bully XXL）」への警告: まったく挑発がなくても小型犬に対して致命的な攻撃を加える傾向があり、英国とアイルランドでは厳格に禁止されています。
+ui	Wartete fast 10 Jahre lang jeden Tag am Bahnhof Shibuya in Tokio auf sein verstorbenes Herrchen, Professor Ueno. Seine Bronzestatue ist heute der berühmteste Treffpunkt Japans.	亡くなった飼い主の上野英三郎教授を待ち続け、東京の渋谷駅で約10年間毎日通い続けた犬。その銅像は今日、日本で最も有名な待ち合わせ場所となっています。
+ui	Wartezeit: {wait}	待機期間: {wait}
+ui	Wartezeiten von 6-12 Monaten sind bei guten Züchtern normal und ein Qualitätsmerkmal.	良心的なブリーダーでは6-12か月の待機期間は普通であり、むしろ品質の証です。
+ui	Warum es passiert:	なぜ起きるのか:
+ui	Warum es schwer ist: 6 Jahre Zaun-Pöbeln oder Leinenaggression sind tausendfach eingeübte Nervenbahnen -- das verschwindet nicht in 2 Wochen.	なぜ難しいのか: 6年間のフェンス吠えやリード攻撃は何千回も反復練習された神経回路であり、2週間で消えるものではありません。
+ui	Warum ist Tokio/Japan als Reiseziel mit eigenem Hund so schwierig?	なぜ東京／日本は愛犬連れの旅行先としてこれほど難しいのですか？
+ui	Was ist bei der Einreise mit Hund in die Wiener Linien (U-Bahn/Tram) Pflicht?	ウィーン市交通局（地下鉄・路面電車）に犬を連れて乗車する際の義務は何ですか？
+ui	Wasser	水
+ui	Weintrauben & Rosinen	ブドウ＆レーズン
+ui	Welche Zutat in zuckerfreien Kaugummis ist für Hunde lebensgefährlich?	シュガーレスガムに含まれる、犬にとって命に関わる有毒成分は何ですか？
+ui	Welcher Hund passt zu dir?	あなたにぴったりの犬種は？
+ui	Welpe	子犬
+ui	Welpe (18-20h Schlaf)	子犬（18-20時間睡眠）
+ui	Welpe (bis 4 Mo)	子犬 (4か月まで)
+ui	Welpe ist gechipt mit EU-Pass	子犬にマイクロチップとEUペットパスポートがある
+ui	Welpe ist jünger als 8 Wochen (in AT/DE gesetzlich verboten!)	子犬が生後8週未満である（オーストリア／ドイツでは法律で禁止！）
+ui	Welpen auf der Hundewiese von 10 wilden Junghunden überrennen lassen (macht ängstlich oder rüpelig).	ドッグランで10頭の荒っぽい若犬に子犬を追いかけ回させること（臆病または乱暴な犬になります）。
+ui	Welpen brauchen 18-20 Stunden Schlaf pro Tag - Überdrehen ('Zoomies') heißt oft: zu wenig Ruhe!	子犬は1日18-20時間の睡眠が必要です - 異常な大興奮（「ズーミーズ／夜の運動会」）は多くの場合「睡眠・休息不足」のサインです！
+ui	Welpen können ihre Blase erst ab ca. 4-5 Monaten zuverlässig kontrollieren -- Geduld und Taktung sind alles.	子犬が膀胱を確実にコントロールできるようになるのは生後約4-5か月頃からです -- 忍耐と規則正しいタイミングがすべてです。
+ui	Welpen wachsen und verarbeiten Reize im Schlaf: 18-20 Stunden sind normal. Zu wenig Schlaf macht überdrehte 'Schnapp-Krokodile'.	子犬は眠っている間に成長し刺激を処理します: 18-20時間の睡眠が正常です。睡眠不足は落ち着きのない「噛みつきワニ」状態を生みます。
+ui	Welpen- & Junghundephasen	子犬期＆若犬期の成長段階
+ui	Welpenerziehung & Phasen	子犬のしつけ＆成長段階
+ui	Welpenerziehung & Trainer	子犬のしつけ＆トレーナー
+ui	Welpenerziehung, Hundetrainer & Abrichteplätze	子犬のしつけ、ドッグトレーナー＆訓練所
+ui	Welpenerziehung, Leinenaggression, Rückruf, Jagdkontrolle, Ruhe-Training	子犬のしつけ、リード上の攻撃性、呼び戻し、狩猟本能コントロール、落ち着く練習
+ui	Welpenkurs, Junghunde, Begleithundeprüfung (BH-VT), Sachkundenachweis, Agility	パピークラス、若犬クラス、伴侶犬試験（BH-VT）、飼育適性講習、アジリティ
+ui	Welpenschule & Sozialisierung	パピークラス＆社会化
+ui	Welpenspielgruppe, Alltagstraining, Breitensport, Rally Obedience	パピープレイグループ、日常トレーニング、ドッグスポーツ全般、ラリーオビディエンス
+ui	Welsh Corgi (Pembroke / Cardigan)	ウェルシュ・コーギー（ペンブローク / カーディガン）
+ui	Welt entdecken & Beißhemmung	世界を探検＆甘噛み抑制（バイト・インヒビション）
+ui	Wenig Haaren / Allergiker	抜け毛が少ない / アレルギー配慮
+ui	Wenig geeignet für reine Stadtwohnung	純粋な都心マンション暮らしにはあまり向かない
+ui	Wenige Milliliter reichen für tödliches Nierenversagen.	わずか数ミリリットルで致死的な急性腎不全を引き起こします。
+ui	Wenige, aber bombensicher sitzende Signale machen den Alltag entspannt und sicher.	数は少なくても確実に定着した合図があれば、日常生活は穏やかで安全になります。
+ui	Wenn dein Haustierarzt gezielt an einen Spezialisten überweist oder komplexe Diagnostik (MRT, Spezial-OP) nötig ist.	かかりつけ医が専門医へ具体的に紹介した場合、または高度な検査（MRI、特殊手術）が必要な場合。
+ui	Werkzeuge	ツール
+ui	Wesen:	性格・気質:
+ui	Whippet	ウィペット
+ui	Wie viele Stunden Schlaf braucht ein junger Welpe pro Tag?	幼い子犬は1日あたり何時間の睡眠が必要ですか？
+ui	Wien & Niederösterreich	ウィーン＆ニーダーエスターライヒ州
+ui	Wien (21. Bezirk, Veterinärplatz 1)	ウィーン（21区、Veterinärplatz 1）
+ui	Wien (22. Bezirk)	ウィーン（22区）
+ui	Wien (z.B. Prater/Floridsdorf), NÖ, Bundesländer	ウィーン（プラーター／フローリッツドルフ等）、NÖ州、オーストリア各州
+ui	Wien (Österreich)	ウィーン（オーストリア）
+ui	Wien / Niederösterreich	ウィーン / ニーダーエスターライヒ州
+ui	Wien, NÖ, OÖ, Steiermark, Tirol (100+ Plätze)	ウィーン、NÖ、OÖ、シュタイアーマルク、チロル（100か所以上の訓練所）
+ui	Wiener Linien (U-Bahn, Tram, Bus): Hunde erlaubt mit Leine UND Maulkorb (oder geschlossener Tasche). ÖBB-Züge: Maulkorb+Leine, Halbpreisticket.	ウィーン市交通局（地下鉄・トラム・バス）: リードと口輪の着用（または密閉バッグ）で同伴可。オーストリア国鉄（ÖBB）: 口輪＋リード、半額運賃。
+ui	Wienerisch / Charmant	ウィーン風 / チャーミング
+ui	Wienerisch / Imperial	ウィーン風 / 帝都風
+ui	Wienerisch / Süß	ウィーン風 / キュート
+ui	Wienerisch / Witzig	ウィーン風 / ユーモラス
+ui	Willkommen bei PuppyCraft	PuppyCraft へようこそ
+ui	Window	ウィンドウ
+ui	Winziger, niedlicher Taschen- und Comic-Hund.	小さくて可愛いポケット＆コミック犬。
+ui	Wird oft verhätschelt und dann zum Kläffer; sehr zerbrechlich für Kids	甘やかされて無駄吠え犬になりやすい。子どもと遊ぶには体が非常に華奢
+ui	Wo kommt dein Hund überall rein, und wo ist es extrem streng?	愛犬はどこまで一緒に入れるのか、そしてどこが非常に厳しいのか？
+ui	Woche 10-16 (Sozialisationsfenster)	生後10-16週（社会化期）
+ui	Woche 8-12 (Ankommen & Bindung)	生後8-12週（お迎え＆絆づくり）
+ui	Wohnort:	居住環境:
+ui	Wohnungs-Eignung	集合住宅・マンション適性
+ui	Wohnungstür schließen, kurz im Stiegenhaus warten, entspannt zurück.	玄関ドアを閉めて廊下で少し待ち、落ち着いて戻る。
+ui	Woran erkennst du einen illegalen Welpenhändler sofort?	違法な子犬販売業者を即座に見抜くサインは何ですか？
+ui	Wuscheliger bunter Traumhund mit blauen Augen.	青い瞳を持つふわふわカラフルな夢のような犬。
+ui	Wählen	選択
+ui	Wärme (Golden Glow)	暖かみ（ゴールデン・グロー）
+ui	Würdevoller Abschied & Lebensqualität	尊厳ある見送り＆生活の質（QOL）
+ui	Würdevolles Altern	尊厳ある老後
+ui	Würgen, Bauchschmerz, Verstopfung, innere Verletzungen.	吐き気、腹痛、便秘、内臓の損傷。
+ui	XL Bully ('Bully XXL'), Kampfhunde (AmStaff/Pitbull) & Rasseverbote	XLブリー（Bully XXL）、闘犬種（アムスタッフ／ピットブル）＆犬種禁止
+ui	Xylit (Birkenzucker)	キシリトール（白樺糖）
+ui	Xylit (E967) verursacht bereits in kleinsten Mengen einen massiven Insulin-Ausstoß (Unterzucker) und akutes Leberversagen.	キシリトール（E967）はごく少量でも大量のインスリン分泌（重度の低血糖）と急性肝不全を引き起こします。
+ui	Xylit / Birkenzucker (E967)	キシリトール / 白樺糖 (E967)
+ui	Y-Brustgeschirr (gut gepolstert)	Y字型ハーネス（クッション性の高いもの）
+ui	Zahnstein, Patellaluxation, Tränenkanäle	歯石、膝蓋骨脱臼、鼻涙管の詰まり
+ui	Zahnstein/Schmerzen prüfen - entzündete Zähne belasten Herz und Nieren!	歯石や歯の痛みをチェックすること - 歯周病・歯の炎症は心臓と腎臓に負担をかけます！
+ui	Zartbitter 70%+	ビターチョコレート 70%以上
+ui	Zecke entfernen	マダニを取り除く
+ui	Zeckenhaken/Pinzette direkt an der Haut ansetzen, langsam gerade herausziehen (kein Öl/Kleber!). Stelle desinfizieren.	マダニ取りフック／ピンセットを皮膚のすぐ根元に当て、ゆっくりまっすぐ引き抜く（油や接着剤は厳禁！）。その後患部を消毒する。
+ui	Zentraler Mittelmeerraum	中央地中海地域
+ui	Ziehen Schlitten oder Lasten über extreme Distanzen bei Minusgraden mit phänomenaler Ausdauer und Teamgeist.	氷点下の環境で驚異的な持久力とチームワークを発揮し、極限の距離にわたってそりや荷物を牽引します。
+ui	Zitronensäure	クエン酸
+ui	Zittern, eingeklemmte Rute, Fluchtversuche bei Silvester/Gewitter/Verkehr, Erstarren oder plötzliches Abschnappen nach vorne, wenn bedrängt.	震え、尻尾を股の間に挟む、花火・雷・交通への逃走反応、硬直、あるいは追い詰められた際の突然の噛みつき。
+ui	Zoom In (Ctrl+= / Ctrl+Wheel)	ズームイン (Ctrl+= / Ctrl+ホイール)
+ui	Zoom Out (Ctrl+- / Ctrl+Wheel)	ズームアウト (Ctrl+- / Ctrl+ホイール)
+ui	Zoom/Crop	ズーム / トリミング
+ui	Zuchtzulassungsprüfung, HD/ED-Gutachten, Zuchtwart-Kontrolle, Mindestabgabealter 8 Wochen	繁殖適性試験、HD/ED判定書、繁殖指導員の検査、最低引き渡し月齢8週
+ui	Zurücksetzen	リセット
+ui	Zwergpudel / Kleinpudel	トイ・プードル / ミニチュア・プードル
+ui	Zwiebeln, Knoblauch, Lauch, Schnittlauch	タマネギ、ニンニク、長ネギ、チャイブ
+ui	Zwingerhusten (Bordetella)	ケンネルコフ（ボルデテラ菌）
+ui	Züchter & Rettung	ブリーダー＆保護犬
+ui	Züchter & Rettungshunde	ブリーダー＆保護犬・救助犬
+ui	Züchter stellt dir KEINE Fragen zu Wohnort, Zeit und Erfahrung	ブリーダーが住環境・時間・飼育経験について一切質問してこない
+ui	Züchterübersicht & Rettungshunde (Woher nehmen?)	ブリーダー一覧＆保護犬（どこから迎える？）
+ui	Züge (SJ, Vy, DSB, VR) und Fähren (Color Line, DFDS, Stena Line) bieten eigene Tierabteile und Hundekabinen (frühzeitig buchen!).	鉄道（SJ, Vy, DSB, VR）やフェリー（Color Line, DFDS, Stena Line）には専用のペット車両や犬同伴客室があります（早めの予約を！）。
+ui	Züngeln / Lippen lecken (ohne Futter)	舌なめずり / 唇を舐める（食べ物がない状態で）
+ui	ab 1943 | Kino ('Heimweh') & Kult-TV-Serie	1943年以降 | 映画（「名犬ラッシー 家路」）＆カルト的人気テレビシリーズ
+ui	bis	まで
+ui	eingezäunt	フェンス囲いあり
+ui	leer = Env-Key nutzen (falls gesetzt)	空欄 = 環境変数キーを使用（設定されている場合）
+ui	offen	開放（囲いなし）
+ui	seit 1929 | Comic-Klassiker von Hergé	1929年以降 | エルジェによる古典コミック
+ui	seit 1950 | Comic & Zeichentrick von Charles M. Schulz	1950年以降 | チャールズ・M・シュルツによるコミック＆アニメ
+ui	seit 1965 | Französisch-belgischer Comic-Klassiker	1965年以降 | フランス＝ベルギーの古典バンド・デシネ
+ui	{fci} | Herkunft: {origin} | Lebenserwartung: {life} Jahre	{fci} | 原産国: {origin} | 平均寿命: {life}年
+ui	{min} Min	{min}分
+ui	{min} Min Auslauf/Tag	1日{min}分の運動
+ui	{score}% Match	マッチ度 {score}%
+ui	{sev} - {total} mg Theobromin gesamt ({per_kg} mg/kg)	{sev} - テオブロミン総量 {total} mg ({per_kg} mg/kg)
+ui	~{eur} EUR/Monat	約{eur} EUR/月
+ui	ÖCP - Österreichischer Club der Pudelfreunde	ÖCP - オーストリア・プードル愛好会
+ui	ÖGV - Österreichischer Gebrauchshundesport-Verband (Ortsgruppen)	ÖGV - オーストリア使役犬スポーツ連盟（地域支部）
+ui	ÖKV - Österreichischer Kynologenverband	ÖKV - オーストリア畜犬連盟
+ui	ÖKV / FCI	ÖKV / FCI
+ui	ÖKV / ÖGV	ÖKV / ÖGV
+ui	ÖKV / ÖRV	ÖKV / ÖRV
+ui	ÖRC - Österreichischer Retriever Club	ÖRC - オーストリア・レトリーバー・クラブ
+ui	ÖRV - Österreichischer Rassehundeverein (Abrichteplätze)	ÖRV - オーストリア純血犬協会（訓練所）
+ui	Öffis & Fähren verlangen Leine und mitgeführten (teils angelegten) Maulkorb.	公共交通機関およびフェリーではリード着用と口輪の携帯（場合により着用）が必要です。
+ui	Öffis & Transport:	公共交通機関＆移動:
+ui	Österreich	オーストリア
+ui	Österreich (bundesweit)	オーストリア（全国）
+ui	Über 200 Hundezonen (z.B. Prater, Donauinsel, Wienerberg): In Wiener Hundezonen gilt freies Spiel OHNE Maulkorb -- Hunde, die einen Maulkorb brauchen (Listenhunde / beißgefährliche Hunde), dürfen schlicht NICHT hinein! Kostenlose Kotbeutel-Spender ('Sackerl fürs Gackerl') stehen praktisch an jeder zweiten Straßenecke. Achtung: Schlosspark Schönbrunn & Tiergarten sind für Hunde gesperrt (Ausnahme Assistenzhunde).	200か所以上のドッグラン（プラーター、ドナウ島、ウィーナーベルク等）: ウィーンのドッグランでは口輪なしの自由な遊びが基本 -- 口輪着用義務のある犬（特定犬種／咬傷の危険がある犬）は原則として入場禁止です！ 無料のフン回収袋ディスペンサー（Sackerl fürs Gackerl）がほぼ1つおきの街角に設置されています。注意: シェーンブルン宮殿公園と動物園は犬の立ち入り禁止です（介助犬を除く）。
+ui	Über 250 Rassen über angeschlossene Mitgliedsvereine	加盟各犬種クラブを通じて250以上の犬種をカバー
+ui	Übergabe auf Parkplatz / aus Kofferraum ohne Muttertier	駐車場や車のトランクから母犬なしでの引き渡し
+ui	Übergabe auf Parkplatz, aus dem Kofferraum oder an der Autobahnraststätte -> SOFORT ABBRECHEN (illegaler Welpenhandel!)	駐車場、車のトランク、高速道路のサービスエリアでの引き渡し -> 直ちに取引を中止すること（違法な子犬密売です！）
+ui	Übergabe-Steckbrief	引き継ぎプロフィール
+ui	Übergabe-Steckbrief für Partner/Verwandte	パートナー・親戚向け引き継ぎプロフィール
+ui	Übernimmt teure Operationen (Kreuzbandriss, Magendrehung, Fremdkörper: oft 2.000-6.000 EUR).	高額な手術費（前十字靭帯断裂、胃捻転、誤飲異物除去: 多くの場合2,000-6,000 EUR）を補償します。
+ui	Überraschend fauler '45-mph Couch Potato', sanftmütig, bellt fast nie	意外にも怠け者な「時速70kmのカウチポテト」、温厚、ほとんど吠えない
+ui	Überweisungspraxen / Facharztzentren (z.B. Orthopädie, Kardiologie, Dermatologie, Augen)	二次診療病院 / 専門医療センター（整形外科、循環器科、皮膚科、眼科など）

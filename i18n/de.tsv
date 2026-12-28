@@ -15,65 +15,1282 @@
 @id	puppycraft.vet_add	Tierarztbesuch eintragen
 @id	puppycraft.parks_list	Hundezonen auflisten
 @id	puppycraft.skill_read	Integrierte Skills lesen
-ui	.into(), 	.into(), 
+ui	# Hundsi Übergabe-Steckbrief: {dog}\n\n- **Betreuer*in:** {sitter} ({rel})\n- **Zeitraum:** {start} bis {end}\n- **Fütterung:** {feed}\n- **Gassi & Besonderheiten:** {walk}\n- **Tierarzt / Notfall:** {emerg}\n\n*Hinweis: Keine Weintrauben, keine Schokolade, kein Xylit füttern!*	# Hundsi Übergabe-Steckbrief: {dog}\n\n- **Betreuer*in:** {sitter} ({rel})\n- **Zeitraum:** {start} bis {end}\n- **Fütterung:** {feed}\n- **Gassi & Besonderheiten:** {walk}\n- **Tierarzt / Notfall:** {emerg}\n\n*Hinweis: Keine Weintrauben, keine Schokolade, kein Xylit füttern!*
+ui	'Betrunkener' Gang, Erbrechen, starker Durst, dann Nierenversagen.	'Betrunkener' Gang, Erbrechen, starker Durst, dann Nierenversagen.
+ui	({size}, {min}-{max} kg, ~{eur} EUR/Monat)	({size}, {min}-{max} kg, ~{eur} EUR/Monat)
+ui	1 - 3 Monate	1 - 3 Monate
+ui	1) Lebensgefahr für kleine Hunde: Kampfhunde-Rassen wie American Staffordshire Terrier (AmStaff), Pitbull-Terrier und deren Mischlinge wurden historisch auf Hundekampf (Gameness / Artgenossen-Aggression) selektiert und fallen kleine Hunde immer wieder völlig unvermittelt und ohne jede Provokation tödlich an. Mit Kleinhund IMMER großen Abstand halten und niemals 'Hallo sagen' lassen!\n2) Was ist der 'XL Bully' ('Bully XXL')? Keine FCI-anerkannte Rasse, sondern eine extrem massige, auf Einschüchterung und enorme Beißkraft überzüchtete Variante aus American-Bully-/Pitbull-/Molosser-Linien (oft 50-65+ kg). Er wird gezielt in Gang- und kriminellen Szenen sowie von profilierungssüchtigen, verantwortungslosen Haltern als Statussymbol genutzt und war in UK/Irland überproportional an tödlichen Beißvorfällen beteiligt.\n3) Strenge gesetzliche Verbote: Vollständiges Zucht-, Verkaufs-, Weitergabe- und Einfuhrverbot für den XL Bully in England & Wales (seit 2023/2024), Schottland (2024), Nordirland (2024) sowie in der Republik Irland (Einfuhr-/Verkaufsverbot seit Okt. 2024, Besitzverbot ab Feb. 2025 ohne Ausnahmegenehmigung).\n4) DACH & EU: Auch wo 'XL Bully' nicht wörtlich im Gesetz steht, greifen Phänotyp- und Mischlingsklauseln für Pitbull/AmStaff -> Einfuhrverbote in Deutschland (bei Aufenthalt > 4 Wochen), Dänemark, Norwegen und Kroatien (ohne FCI-Papiere), sowie strikte Maulkorb-/Leinen- und Hundeführscheinpflicht in Wien und Schweizer Kantonen.\n5) Klare Empfehlung: Niemals einen 'Bully XXL' / XL Bully oder ungeprüfte Hinterhof-Bully-/Kampfhund-Mixe anschaffen.	1) Lebensgefahr für kleine Hunde: Kampfhunde-Rassen wie American Staffordshire Terrier (AmStaff), Pitbull-Terrier und deren Mischlinge wurden historisch auf Hundekampf (Gameness / Artgenossen-Aggression) selektiert und fallen kleine Hunde immer wieder völlig unvermittelt und ohne jede Provokation tödlich an. Mit Kleinhund IMMER großen Abstand halten und niemals 'Hallo sagen' lassen!\n2) Was ist der 'XL Bully' ('Bully XXL')? Keine FCI-anerkannte Rasse, sondern eine extrem massige, auf Einschüchterung und enorme Beißkraft überzüchtete Variante aus American-Bully-/Pitbull-/Molosser-Linien (oft 50-65+ kg). Er wird gezielt in Gang- und kriminellen Szenen sowie von profilierungssüchtigen, verantwortungslosen Haltern als Statussymbol genutzt und war in UK/Irland überproportional an tödlichen Beißvorfällen beteiligt.\n3) Strenge gesetzliche Verbote: Vollständiges Zucht-, Verkaufs-, Weitergabe- und Einfuhrverbot für den XL Bully in England & Wales (seit 2023/2024), Schottland (2024), Nordirland (2024) sowie in der Republik Irland (Einfuhr-/Verkaufsverbot seit Okt. 2024, Besitzverbot ab Feb. 2025 ohne Ausnahmegenehmigung).\n4) DACH & EU: Auch wo 'XL Bully' nicht wörtlich im Gesetz steht, greifen Phänotyp- und Mischlingsklauseln für Pitbull/AmStaff -> Einfuhrverbote in Deutschland (bei Aufenthalt > 4 Wochen), Dänemark, Norwegen und Kroatien (ohne FCI-Papiere), sowie strikte Maulkorb-/Leinen- und Hundeführscheinpflicht in Wien und Schweizer Kantonen.\n5) Klare Empfehlung: Niemals einen 'Bully XXL' / XL Bully oder ungeprüfte Hinterhof-Bully-/Kampfhund-Mixe anschaffen.
+ui	1) Mikrochip + Registrierung in AMICUS durch Tierarzt innerhalb 10 Tagen nach Übernahme.\n2) Kantonale Rasseverbote (z.B. Zürich Rassetypenliste II, Genf, Wallis): Haltung, Zucht und Zuzug von Pitbull, American Staffordshire, Bullterrier, StaffBull und deren Mischlingen (inkl. XL Bully / 'Bully XXL') sind verboten oder streng bewilligungspflichtig.\n3) Privathaftpflicht mit Hundedeckung dringend empfohlen/oft Pflicht.	1) Mikrochip + Registrierung in AMICUS durch Tierarzt innerhalb 10 Tagen nach Übernahme.\n2) Kantonale Rasseverbote (z.B. Zürich Rassetypenliste II, Genf, Wallis): Haltung, Zucht und Zuzug von Pitbull, American Staffordshire, Bullterrier, StaffBull und deren Mischlingen (inkl. XL Bully / 'Bully XXL') sind verboten oder streng bewilligungspflichtig.\n3) Privathaftpflicht mit Hundedeckung dringend empfohlen/oft Pflicht.
+ui	1) NÖ Sachkundenachweis (Theoriekurs 3h bei Tierarzt + Hundetrainer) innerhalb von 6 Monaten.\n2) Max. 5 Hunde pro Haushalt ohne Sonderbewilligung.\n3) Verpflichtende Haftpflichtversicherung (mind. 725.000 EUR).\n4) In Ortschaften Leinen- ODER Maulkorbpflicht; in Öffis/Veranstaltungen beides.	1) NÖ Sachkundenachweis (Theoriekurs 3h bei Tierarzt + Hundetrainer) innerhalb von 6 Monaten.\n2) Max. 5 Hunde pro Haushalt ohne Sonderbewilligung.\n3) Verpflichtende Haftpflichtversicherung (mind. 725.000 EUR).\n4) In Ortschaften Leinen- ODER Maulkorbpflicht; in Öffis/Veranstaltungen beides.
+ui	1) Seit 2019: 4-stündiger Sachkundenachweis vor Anschaffung für alle, die in den letzten 2 Jahren keinen Hund hatten.\n2) Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc.): Verpflichtender Hundeführschein mit Praxisprüfung, 0,5 Promille-Grenze, Maulkorb+Leine im öffentlichen Raum.\n3) Wiener Hundezonen: Eingezäunte Hundezonen sind für freies Spiel OHNE Leine und OHNE Maulkorb gedacht -- Hunde, die einen Maulkorb brauchen (beißgefährliche Hunde / Listenhunde mit Maulkorbpflicht), dürfen dort schlicht NICHT hinein! Halter kleiner Hunde sollten bei Kampfhunde-Rassen (z.B. AmStaff, Pitbull, XL Bully) in der Nähe besonders wachsam sein.\n4) Sackerl fürs Gackerl: In Wien stehen kostenlose Kotbeutel-Spender praktisch an jeder zweiten Straßenecke und an allen Parks/Hundezonen -- Liegenlassen kostet ab 50 EUR Organmandat.\n5) Wiener Linien (U-Bahn, Bim, Bus): Leine UND Maulkorb Pflicht (ausgenommen geschlossene Transportbox); Chip + Heimtierdatenbank binnen 1 Monat; Hundesteuer Wien ca. 72 EUR/Jahr (1. Hund), Haftpflicht mind. 725.000 EUR.	1) Seit 2019: 4-stündiger Sachkundenachweis vor Anschaffung für alle, die in den letzten 2 Jahren keinen Hund hatten.\n2) Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc.): Verpflichtender Hundeführschein mit Praxisprüfung, 0,5 Promille-Grenze, Maulkorb+Leine im öffentlichen Raum.\n3) Wiener Hundezonen: Eingezäunte Hundezonen sind für freies Spiel OHNE Leine und OHNE Maulkorb gedacht -- Hunde, die einen Maulkorb brauchen (beißgefährliche Hunde / Listenhunde mit Maulkorbpflicht), dürfen dort schlicht NICHT hinein! Halter kleiner Hunde sollten bei Kampfhunde-Rassen (z.B. AmStaff, Pitbull, XL Bully) in der Nähe besonders wachsam sein.\n4) Sackerl fürs Gackerl: In Wien stehen kostenlose Kotbeutel-Spender praktisch an jeder zweiten Straßenecke und an allen Parks/Hundezonen -- Liegenlassen kostet ab 50 EUR Organmandat.\n5) Wiener Linien (U-Bahn, Bim, Bus): Leine UND Maulkorb Pflicht (ausgenommen geschlossene Transportbox); Chip + Heimtierdatenbank binnen 1 Monat; Hundesteuer Wien ca. 72 EUR/Jahr (1. Hund), Haftpflicht mind. 725.000 EUR.
+ui	1) Tierschutz-Hundeverordnung: Mind. 2x täglich Auslauf (insg. 1h), Verbot von Stachelhalsbändern, Erziehungsgeräten mit Strom/Reiz, Ausstellungsverbot für Qualzuchten & kupierte Hunde.\n2) Niedersachsen: Verpflichtender Sachkundenachweis (Theorie vor Anschaffung + Praxis im 1. Jahr) für Ersthundehalter.\n3) NRW: Sachkundenachweis + Versicherung + Chip für Hunde > 20 kg oder > 40 cm Widerrist.\n4) Berlin/Hamburg: Leinenpflicht mit Ausnahmen/Hundeführerschein.	1) Tierschutz-Hundeverordnung: Mind. 2x täglich Auslauf (insg. 1h), Verbot von Stachelhalsbändern, Erziehungsgeräten mit Strom/Reiz, Ausstellungsverbot für Qualzuchten & kupierte Hunde.\n2) Niedersachsen: Verpflichtender Sachkundenachweis (Theorie vor Anschaffung + Praxis im 1. Jahr) für Ersthundehalter.\n3) NRW: Sachkundenachweis + Versicherung + Chip für Hunde > 20 kg oder > 40 cm Widerrist.\n4) Berlin/Hamburg: Leinenpflicht mit Ausnahmen/Hundeführerschein.
+ui	1. Berater & Match: Wohnort (Almöhi vs. Innenstadt), Familienstand (Single, Kinder, Katze), Erfahrung und Zeitbudget wählen -> Top-Rassen mit Welpen- & Erwachsenenbildern.	1. Berater & Match: Wohnort (Almöhi vs. Innenstadt), Familienstand (Single, Kinder, Katze), Erfahrung und Zeitbudget wählen -> Top-Rassen mit Welpen- & Erwachsenenbildern.
+ui	1. Ebene: Kleine Veterinärpraxis	1. Ebene: Kleine Veterinärpraxis
+ui	1. Jahres-Booster schließt Grundimmunisierung ab	1. Jahres-Booster schließt Grundimmunisierung ab
 ui	1. Lokale LLMs & Env-Keys	1. Lokale LLMs & Env-Keys
+ui	10 Min letzte Löserunde	10 Min letzte Löserunde
+ui	100% belohnungsbasiert, keine Leinenrucke, keine Schreckreize.	100% belohnungsbasiert, keine Leinenrucke, keine Schreckreize.
+ui	101 Dalmatiner, Benji & Boomer (Modehund-Warnung)	101 Dalmatiner, Benji & Boomer (Modehund-Warnung)
+ui	11 offizielle Craft-Skins, 7 Flotten-Sprachen (en/de/fr/es/ja/ko/zh), lokale LLM-Discovery (Ollama/LM Studio), BYOK & Agentic DE Coop.	11 offizielle Craft-Skins, 7 Flotten-Sprachen (en/de/fr/es/ja/ko/zh), lokale LLM-Discovery (Ollama/LM Studio), BYOK & Agentic DE Coop.
+ui	12-14 Stunden	12-14 Stunden
+ui	18 - 70 EUR/Monat	18 - 70 EUR/Monat
+ui	18-20 Stunden	18-20 Stunden
+ui	180-Tage-Titer-Vorlauf + Hunde fast überall in Öffis/Restaurants verboten	180-Tage-Titer-Vorlauf + Hunde fast überall in Öffis/Restaurants verboten
+ui	1918 als Welpe aus einem zerbombten Zwinger in Lothringen gerettet, drehte Rin Tin Tin 27 Hollywood-Filme, rettete Warner Bros. vor dem Bankrott, erhielt tausende Fanbriefe pro Woche und hat einen Stern auf dem Walk of Fame.	1918 als Welpe aus einem zerbombten Zwinger in Lothringen gerettet, drehte Rin Tin Tin 27 Hollywood-Filme, rettete Warner Bros. vor dem Bankrott, erhielt tausende Fanbriefe pro Woche und hat einen Stern auf dem Walk of Fame.
+ui	1922-1932 | Hollywood-Stummfilm & frühe Tonfilme	1922-1932 | Hollywood-Stummfilm & frühe Tonfilme
+ui	1923-1935 (Tokio) | Wahre Geschichte & Film (2009)	1923-1935 (Tokio) | Wahre Geschichte & Film (2009)
+ui	1925 (Alaska) | Wahre Geschichte & Filme ('Balto', 'Togo')	1925 (Alaska) | Wahre Geschichte & Filme ('Balto', 'Togo')
+ui	1955 | Disney-Zeichentrickklassiker	1955 | Disney-Zeichentrickklassiker
+ui	1961-1996 | Disney & TV-Serien	1961-1996 | Disney & TV-Serien
+ui	1992 | Hollywood-Familienkomödie	1992 | Hollywood-Familienkomödie
+ui	1994-2004 (Wien) | Kult-Krimiserie aus Österreich	1994-2004 (Wien) | Kult-Krimiserie aus Österreich
 ui	2. Aktiver Provider & BYOK	2. Aktiver Provider & BYOK
+ui	2. Ebene: Überweisungspraxis	2. Ebene: Überweisungspraxis
+ui	2. Enzyklopädie: 30 Rassen durchsuchen und Welpen- vs. Erwachsenen-Porträt direkt vergleichen.	2. Enzyklopädie: 30 Rassen durchsuchen und Welpen- vs. Erwachsenen-Porträt direkt vergleichen.
+ui	20 - 58 EUR/Monat	20 - 58 EUR/Monat
+ui	20 Min Mittagspause / Schnüffelrunde + Kopfarbeit	20 Min Mittagspause / Schnüffelrunde + Kopfarbeit
+ui	20 Tage (Unfälle sofort)	20 Tage (Unfälle sofort)
+ui	2008 | Buch & Kinofilm nach wahrer Geschichte	2008 | Buch & Kinofilm nach wahrer Geschichte
+ui	22 - 55 EUR/Monat	22 - 55 EUR/Monat
+ui	24/7 Notfallambulanz, Intensivstation, Chirurgie, Innere Medizin, Neurologie, Onkologie, Blutbank	24/7 Notfallambulanz, Intensivstation, Chirurgie, Innere Medizin, Neurologie, Onkologie, Blutbank
+ui	25 - 65 EUR/Monat (je nach Rasse, Alter & Selbstbehalt)	25 - 65 EUR/Monat (je nach Rasse, Alter & Selbstbehalt)
+ui	2m Führleine + 5-10m Schleppleine	2m Führleine + 5-10m Schleppleine
+ui	2x Edelstahlnapf + rutschfeste Matte	2x Edelstahlnapf + rutschfeste Matte
+ui	3 Monate (Unfälle meist 24h)	3 Monate (Unfälle meist 24h)
 ui	3. Coop mit Agentic DE (MCP)	3. Coop mit Agentic DE (MCP)
+ui	3. Ebene: Regionale Tierklinik	3. Ebene: Regionale Tierklinik
+ui	3. Ebene: Tierspital (24/7 Notdienst)	3. Ebene: Tierspital (24/7 Notdienst)
+ui	3. Ebene: Uni-Tierspital (DE / CH)	3. Ebene: Uni-Tierspital (DE / CH)
+ui	3. Züchter, Rettung, Erziehung & Senioren: FCI/ÖKV-Checkliste, Tierschutz, Trainingspläne und Pflege im Alter.	3. Züchter, Rettung, Erziehung & Senioren: FCI/ÖKV-Checkliste, Tierschutz, Trainingspläne und Pflege im Alter.
+ui	30 Min Morgenrunde + Frühstück	30 Min Morgenrunde + Frühstück
+ui	30 Tage (Unfall sofort, spezielle Gelenk-OPs teils länger)	30 Tage (Unfall sofort, spezielle Gelenk-OPs teils länger)
+ui	4. Medizin, Spitäler & Versicherung: Rasse-Krankheiten (HD, Schliafhansl, Allergien), Notfall-Spitäler (Vetmeduni Wien, Hofheim etc.) und Haftpflicht-/OP-Versicherungen.	4. Medizin, Spitäler & Versicherung: Rasse-Krankheiten (HD, Schliafhansl, Allergien), Notfall-Spitäler (Vetmeduni Wien, Hofheim etc.) und Haftpflicht-/OP-Versicherungen.
+ui	45-60 Min Hauptspaziergang (Freilauf/Schleppleine/Training) + Abendessen	45-60 Min Hauptspaziergang (Freilauf/Schleppleine/Training) + Abendessen
+ui	5 - 12 EUR/Monat (oder in Privathaftpflicht je nach Tarif)	5 - 12 EUR/Monat (oder in Privathaftpflicht je nach Tarif)
+ui	5. Recht, Impfungen & Reisen: EU-Heimtierausweis, Chippflicht, Wien vs. Tokio Regeln.	5. Recht, Impfungen & Reisen: EU-Heimtierausweis, Chippflicht, Wien vs. Tokio Regeln.
+ui	6. Hundsi-Tagebuch, Verleih-Kalender & Phototool: Gewicht, Impfungen, Sitter-Termine und Fotopresets.	6. Hundsi-Tagebuch, Verleih-Kalender & Phototool: Gewicht, Impfungen, Sitter-Termine und Fotopresets.
+ui	7. AI Berater-Chat (Ctrl+J): Fragen zu Rassen, Erziehung oder Notfällen (z.B. Schoko-Rechner) direkt mit den gebündelten Skills stellen.	7. AI Berater-Chat (Ctrl+J): Fragen zu Rassen, Erziehung oder Notfällen (z.B. Schoko-Rechner) direkt mit den gebündelten Skills stellen.
+ui	8-10 Stunden	8-10 Stunden
+ui	8-10 Wochen strikte Ausschlussdiät (z.B. Pferd/Insekt/Känguru, keine fremden Leckerlis!) oder Dermatologie-Abklärung (Cytopoint/Apoquel/Desensibilisierung).	8-10 Wochen strikte Ausschlussdiät (z.B. Pferd/Insekt/Känguru, keine fremden Leckerlis!) oder Dermatologie-Abklärung (Cytopoint/Apoquel/Desensibilisierung).
 ui	90 Grad drehen	90 Grad drehen
-ui	About PuppyCraft	About PuppyCraft
-ui	Allow once	Allow once
+ui	ACHTUNG Qualzucht-Risiko: Brachycephalie (Atemnot), Wirbelsäule, Allergien, Hitzeintoleranz	ACHTUNG Qualzucht-Risiko: Brachycephalie (Atemnot), Wirbelsäule, Allergien, Hitzeintoleranz
+ui	ACHTUNG: Standard-Mops oft Atemnot (BOAS) & Augenprobleme; nur Retro-Zucht wählen!	ACHTUNG: Standard-Mops oft Atemnot (BOAS) & Augenprobleme; nur Retro-Zucht wählen!
+ui	AKUTE LEBENSGEFAHR - SOFORT NOTDIENST!	AKUTE LEBENSGEFAHR - SOFORT NOTDIENST!
+ui	AKUTER NOTFALL - Lebensgefahr binnen Stunden!	AKUTER NOTFALL - Lebensgefahr binnen Stunden!
+ui	AMICUS, Haftpflicht, kantonale Kurse & Rasseverbote	AMICUS, Haftpflicht, kantonale Kurse & Rasseverbote
+ui	API Key (BYOK):	API-Schlüssel (BYOK):
+ui	Ab 7-8 Jahren (Riesenrassen ab 6): Blutbild, Herz abhören, Zähne und Nierenwerte prüfen lassen.	Ab 7-8 Jahren (Riesenrassen ab 6): Blutbild, Herz abhören, Zähne und Nierenwerte prüfen lassen.
+ui	Ab ca. 2 g/kg Körpergewicht.	Ab ca. 2 g/kg Körpergewicht.
+ui	Ab ca. 20 mg Theobromin/kg Körpergewicht Symptome; ab 100 mg/kg tödlich. Zartbitter/Backkakao ist 10x giftiger als Vollmilch!	Ab ca. 20 mg Theobromin/kg Körpergewicht Symptome; ab 100 mg/kg tödlich. Zartbitter/Backkakao ist 10x giftiger als Vollmilch!
+ui	Ab ca. 5 g Zwiebel/kg (roh, gekocht oder als Pulver in Essensresten!).	Ab ca. 5 g Zwiebel/kg (roh, gekocht oder als Pulver in Essensresten!).
+ui	Ab dem Seniorenalter empfiehlt sich alle 6 Monate ein geriatrischer Check beim Haustierarzt.	Ab dem Seniorenalter empfiehlt sich alle 6 Monate ein geriatrischer Check beim Haustierarzt.
+ui	Abenteuer in Europa	Abenteuer in Europa
+ui	Abgabehunde aus Familien oder Ex-Renn/Jagdhunde auf privaten Pflegestellen	Abgabehunde aus Familien oder Ex-Renn/Jagdhunde auf privaten Pflegestellen
+ui	Abgeschlossen	Abgeschlossen
+ui	About PuppyCraft	Über PuppyCraft
+ui	Abschluss Grundimmunisierung gegen maternale Antikörper-Lücke	Abschluss Grundimmunisierung gegen maternale Antikörper-Lücke
+ui	Abstand vergrößern (unter der Reizschwelle bleiben!), große Bögen laufen, Blickkontakt zum Halter hochwertig belohnen ('Zeigen & Benennen'), niemals an der Leine rucken oder anschreien (das bestätigt dem Hund nur, dass der andere Hund 'Gefahr' bedeutet).	Abstand vergrößern (unter der Reizschwelle bleiben!), große Bögen laufen, Blickkontakt zum Halter hochwertig belohnen ('Zeigen & Benennen'), niemals an der Leine rucken oder anschreien (das bestätigt dem Hund nur, dass der andere Hund 'Gefahr' bedeutet).
+ui	Abteilung Alte Hunde (Senioren-Betreuung)	Abteilung Alte Hunde (Senioren-Betreuung)
+ui	Achtung Gesetz (AT/DE): Stachelhalsbänder, Strom-/Teletakt-Geräte, Zughalsbänder ohne Stopp und Schmerzreize sind gesetzlich STRENG VERBOTEN!	Achtung Gesetz (AT/DE): Stachelhalsbänder, Strom-/Teletakt-Geräte, Zughalsbänder ohne Stopp und Schmerzreize sind gesetzlich STRENG VERBOTEN!
+ui	Achtung Teddybär-Falle: Rassen, die kuschelig aussehen, es aber NICHT sind!	Achtung Teddybär-Falle: Rassen, die kuschelig aussehen, es aber NICHT sind!
+ui	Achtung: {text}	Achtung: {text}
+ui	Adressmarke + Chip-Registrierung	Adressmarke + Chip-Registrierung
+ui	Agria Tierversicherung (AT / DE)	Agria Tierversicherung (AT / DE)
+ui	Akita Inu & Shiba Inu	Akita Inu & Shiba Inu
+ui	Akita Inu (Foto: Shiba Inu / Japan-Spitz-Verwandter)	Akita Inu (Foto: Shiba Inu / Japan-Spitz-Verwandter)
+ui	Aktive Familien mit Kindern	Aktive Familien mit Kindern
+ui	Aktive Familien mit Kindern, Allergiker, Hundesport	Aktive Familien mit Kindern, Allergiker, Hundesport
+ui	Aktive Familien mit Kindern, Anfänger, Apportier-Fans	Aktive Familien mit Kindern, Anfänger, Apportier-Fans
+ui	Aktive Outdoor-Menschen, Almöhi, erfahrene Familien	Aktive Outdoor-Menschen, Almöhi, erfahrene Familien
+ui	Alle 3 Jahre	Alle 3 Jahre
+ui	Alle 3 Monate (oder gezielte Kotuntersuchung) je nach Jagd-/Fressverhalten	Alle 3 Monate (oder gezielte Kotuntersuchung) je nach Jagd-/Fressverhalten
+ui	Alle 4 Länder: EU-Heimtierausweis, ISO-Mikrochip, gültige Tollwutimpfung (21 Tage). PFLICHT Bandwurm-Behandlung (Echinococcus / Praziquantel, 24-120h vor Einreise) für NORWEGEN und FINNLAND (Schweden und Dänemark verlangen aus der EU keine Bandwurm-Behandlung). Bei Einreise nach Norwegen am Zoll rote Spur ('Goods to declare') nutzen! STRIKTE RASSEVERBOTE: Dänemark verbietet 13 Rassen + Mischlinge (Pitbull, Tosa, AmStaff, Fila, Dogo Argentino, American Bulldog, Boerboel, Kangal, Ovcharkas, Tornjak, Sarplaninac -- inkl. XL Bully / 'Bully XXL', Beschlagnahme/Einschläferungsrisiko!); Norwegen verbietet 6 Rassen + Mischlinge (Pitbull, AmStaff, Fila, Tosa, Dogo Argentino, Tschechoslowakischer Wolfhund, inkl. XL-Bully-Phänotypen). Schweden & Finnland haben keine nationale Rasseliste.	Alle 4 Länder: EU-Heimtierausweis, ISO-Mikrochip, gültige Tollwutimpfung (21 Tage). PFLICHT Bandwurm-Behandlung (Echinococcus / Praziquantel, 24-120h vor Einreise) für NORWEGEN und FINNLAND (Schweden und Dänemark verlangen aus der EU keine Bandwurm-Behandlung). Bei Einreise nach Norwegen am Zoll rote Spur ('Goods to declare') nutzen! STRIKTE RASSEVERBOTE: Dänemark verbietet 13 Rassen + Mischlinge (Pitbull, Tosa, AmStaff, Fila, Dogo Argentino, American Bulldog, Boerboel, Kangal, Ovcharkas, Tornjak, Sarplaninac -- inkl. XL Bully / 'Bully XXL', Beschlagnahme/Einschläferungsrisiko!); Norwegen verbietet 6 Rassen + Mischlinge (Pitbull, AmStaff, Fila, Tosa, Dogo Argentino, Tschechoslowakischer Wolfhund, inkl. XL-Bully-Phänotypen). Schweden & Finnland haben keine nationale Rasseliste.
+ui	Alle 6-8 Wochen Hundefriseur einplanen	Alle 6-8 Wochen Hundefriseur einplanen
+ui	Alle FCI-Rassen in der Schweiz	Alle FCI-Rassen in der Schweiz
+ui	Alle FCI-anerkannten Rassen (Züchtervermittlung pro Rasseclub)	Alle FCI-anerkannten Rassen (Züchtervermittlung pro Rasseclub)
+ui	Alle Rassen (besonders Schlappohren & langhaarige Pfoten im Sommer in Wien/NÖ)	Alle Rassen (besonders Schlappohren & langhaarige Pfoten im Sommer in Wien/NÖ)
+ui	Alleinbleib-Trainingsplan (5 Stufen)	Alleinbleib-Trainingsplan (5 Stufen)
+ui	Alleinbleiben & Routine	Alleinbleiben & Routine
+ui	Alleinbleiben in Sekunden/Minuten aufbauen: Tür kurz schließen, reinkommen bevor der Hund jammert.	Alleinbleiben in Sekunden/Minuten aufbauen: Tür kurz schließen, reinkommen bevor der Hund jammert.
+ui	Alleinbleiben, Rückruf & Leinenführigkeit	Alleinbleiben, Rückruf & Leinenführigkeit
+ui	Allergien (Futterallergie & Umwelt-Atopie)	Allergien (Futterallergie & Umwelt-Atopie)
+ui	Allergien, Patellaluxation, Glaukom	Allergien, Patellaluxation, Glaukom
+ui	Allgemeine Sachkunde für ALLE neuen Hundehalter in NÖ + Haftpflicht + Meldepflicht bei Gemeinde.	Allgemeine Sachkunde für ALLE neuen Hundehalter in NÖ + Haftpflicht + Meldepflicht bei Gemeinde.
+ui	Allgemeiner Sachkundenachweis für Neuhundehalter; Pflicht-Hundeführschein für Listenhunde; Hundezonen ohne Maulkorb; Sackerl-Spender an fast jeder zweiten Ecke.	Allgemeiner Sachkundenachweis für Neuhundehalter; Pflicht-Hundeführschein für Listenhunde; Hundezonen ohne Maulkorb; Sackerl-Spender an fast jeder zweiten Ecke.
+ui	Allow once	Einmal erlauben
+ui	Alltag & Wiener Hundezonen	Alltag & Wiener Hundezonen
+ui	Alltag + sicheres Rückruftraining ohne Flexileinen-Unfälle	Alltag + sicheres Rückruftraining ohne Flexileinen-Unfälle
+ui	Alltags-Check: {text}	Alltags-Check: {text}
+ui	Alltagstraining, Angst-/Problemhunde, Kind-Hund, Katze-Hund, Einzeltraining	Alltagstraining, Angst-/Problemhunde, Kind-Hund, Katze-Hund, Einzeltraining
+ui	Alm/Land-Eignung	Alm/Land-Eignung
+ui	Almöhi / Alleinlage	Almöhi / Alleinlage
+ui	Almöhi / Bergbauer	Almöhi / Bergbauer
+ui	Almöhi / Bergbauer / Alleinlage	Almöhi / Bergbauer / Alleinlage
+ui	Almöhi / Bergbauer, Haus mit großem Garten, Familien auf dem Land	Almöhi / Bergbauer, Haus mit großem Garten, Familien auf dem Land
+ui	Almöhi / Haus mit Grundstück, Hundesportler mit Erfahrung	Almöhi / Haus mit Grundstück, Hundesportler mit Erfahrung
+ui	Almöhi / Hof mit Schafen, sehr sportliche erfahrene Hundesportler	Almöhi / Hof mit Schafen, sehr sportliche erfahrene Hundesportler
+ui	Almöhi / Hofhund ohne Wilderei, auch aktive Senioren auf dem Land	Almöhi / Hofhund ohne Wilderei, auch aktive Senioren auf dem Land
+ui	Almöhi / großes Grundstück, erfahrene Familien mit viel Platz	Almöhi / großes Grundstück, erfahrene Familien mit viel Platz
+ui	Almöhi / kühle Regionen, sehr aktive Familien	Almöhi / kühle Regionen, sehr aktive Familien
+ui	Alpin / Almöhi	Alpin / Almöhi
+ui	Alte Hunde (Senioren)	Alte Hunde (Senioren)
+ui	An zugfreiem, ruhigem Ort - Tabuzone für Kinder!	An zugfreiem, ruhigem Ort - Tabuzone für Kinder!
+ui	Anfänger-Anspruch	Anfänger-Anspruch
+ui	Anfänger-Schwierigkeit	Anfänger-Schwierigkeit
+ui	Angst, Artgenossen- & Leinenaggression, 'Monster hinterm Zaun', Ressourcenverteidigung & Jagdtrieb	Angst, Artgenossen- & Leinenaggression, 'Monster hinterm Zaun', Ressourcenverteidigung & Jagdtrieb
+ui	Angst, Geräuschpanik & Angstbeißen (Fearfulness)	Angst, Geräuschpanik & Angstbeißen (Fearfulness)
+ui	Angsthunde & Sicherheitsgeschirr	Angsthunde & Sicherheitsgeschirr
+ui	Anhänglich, klug, verspielt, haart nicht	Anhänglich, klug, verspielt, haart nicht
+ui	Anspruchsvolle Rasse - eher für Hundeprofis	Anspruchsvolle Rasse - eher für Hundeprofis
+ui	Anzahl Kids	Anzahl Kids
+ui	App-basierte OP- & Vollkrankenversicherung	App-basierte OP- & Vollkrankenversicherung
+ui	Arbeitsfreudig, wachsam, eng gebunden, Schutztrieb möglich	Arbeitsfreudig, wachsam, eng gebunden, Schutztrieb möglich
+ui	Arbeitshunde	Arbeitshunde
+ui	Arbeitshunde & Gebrauchshunde (Working Dogs)	Arbeitshunde & Gebrauchshunde (Working Dogs)
+ui	Arche Noah Graz	Arche Noah Graz
+ui	Artgenossen-Aggression (Dog-on-Dog Aggression)	Artgenossen-Aggression (Dog-on-Dog Aggression)
+ui	Arthrose, Hunde-Demenz (CCD), Herz/Nieren-Check, Ernährung & würdevoller Abschied	Arthrose, Hunde-Demenz (CCD), Herz/Nieren-Check, Ernährung & würdevoller Abschied
+ui	Assistenz-, Blindenführ- & Therapiehunde (Service & Therapy)	Assistenz-, Blindenführ- & Therapiehunde (Service & Therapy)
+ui	Atemwege & OP-Versicherung	Atemwege & OP-Versicherung
+ui	Auf Restaurant-Terrassen fast überall erlaubt.	Auf Restaurant-Terrassen fast überall erlaubt.
+ui	Auf Schafweiden (Public Footpaths) Hund IMMER anleinen -- Farmer dürfen frei laufende Hunde bei Gefahr für Nutztiere streng maßregeln.	Auf Schafweiden (Public Footpaths) Hund IMMER anleinen -- Farmer dürfen frei laufende Hunde bei Gefahr für Nutztiere streng maßregeln.
+ui	Aufgeblähter, trommelharter Bauch, erfolgloses Würgen (nur weißer Schaum), starke Unruhe, Hecheln, Kreislaufkollaps.	Aufgeblähter, trommelharter Bauch, erfolgloses Würgen (nur weißer Schaum), starke Unruhe, Hecheln, Kreislaufkollaps.
+ui	Aufjaulen beim Hochheben, gekrümmter Rücken, Überköten der Hinterpfoten, unsicherer Gang bis Lähmung.	Aufjaulen beim Hochheben, gekrümmter Rücken, Überköten der Hinterpfoten, unsicherer Gang bis Lähmung.
+ui	Aufregung/Anspannung - NICHT automatisch 'freundlich'!	Aufregung/Anspannung - NICHT automatisch 'freundlich'!
+ui	Aus / Nein / Deckentraining: Gefährliche Fundstücke sofort ausspucken und auf Kommando ruhig auf dem eigenen Platz warten.	Aus / Nein / Deckentraining: Gefährliche Fundstücke sofort ausspucken und auf Kommando ruhig auf dem eigenen Platz warten.
+ui	Auslauf/Tag	Auslauf/Tag
+ui	Australian Shepherd	Australian Shepherd
+ui	Australian Shepherd & Border Collie	Australian Shepherd & Border Collie
+ui	Auto / Settings...	Auto / Einstellungen...
+ui	BYOK-Key eingetragen.	BYOK-Key eingetragen.
+ui	Backkakao	Backkakao
+ui	Ballungsräume (Wien, Graz, München, Berlin, Zürich)	Ballungsräume (Wien, Graz, München, Berlin, Zürich)
+ui	Balto & Togo (Serum Run 1925)	Balto & Togo (Serum Run 1925)
+ui	Bandscheibenvorfall / Dackellähme (IVDD)	Bandscheibenvorfall / Dackellähme (IVDD)
+ui	Barmenia / HanseMerkur / Uelzener (DE & teils AT)	Barmenia / HanseMerkur / Uelzener (DE & teils AT)
+ui	Barmenia/HanseMerkur bieten starke OP- und Volltarife bis 100% Erstattung; Uelzener ist Klassiker für Mehrhundehalter.	Barmenia/HanseMerkur bieten starke OP- und Volltarife bis 100% Erstattung; Uelzener ist Klassiker für Mehrhundehalter.
+ui	Base URL:	Basis-URL:
+ui	Basis	Basis
+ui	Beagle	Beagle
+ui	Bearbeitetes Foto speichern...	Bearbeitetes Foto speichern...
+ui	Beethoven	Beethoven
+ui	Befund/Meds:	Befund/Meds:
+ui	Begleitet Reporter Tim rund um den Globus (bis zum Mond!), rettet ihn unzählige Male aus Lebensgefahr und kämpft dabei tapfer gegen seine Schwäche für Knochen und Whisky.	Begleitet Reporter Tim rund um den Globus (bis zum Mond!), rettet ihn unzählige Male aus Lebensgefahr und kämpft dabei tapfer gegen seine Schwäche für Knochen und Whisky.
+ui	Bei Verschlucken von Splittern sofort Tierarzt fragen (Sauerkraut-Trick nur nach Rücksprache).	Bei Verschlucken von Splittern sofort Tierarzt fragen (Sauerkraut-Trick nur nach Rücksprache).
+ui	Bei Welpenzähnchen: 'Autsch', Spiel 10 Sekunden unterbrechen, weiches Kauspielzeug anbieten.	Bei Welpenzähnchen: 'Autsch', Spiel 10 Sekunden unterbrechen, weiches Kauspielzeug anbieten.
+ui	Bei akuten Lebensgefahren (Magendrehung, Vergiftung, Atemnot, schwerer Unfall) oder komplexen Fällen nachts/am Wochenende.	Bei akuten Lebensgefahren (Magendrehung, Vergiftung, Atemnot, schwerer Unfall) oder komplexen Fällen nachts/am Wochenende.
+ui	Bei echten Verhaltensproblemen (Aggression, Angst, Leinenpöbeln, Besuch) ist Einzeltraining Gruppenkursen haushoch überlegen.	Bei echten Verhaltensproblemen (Aggression, Angst, Leinenpöbeln, Besuch) ist Einzeltraining Gruppenkursen haushoch überlegen.
+ui	Belgischer Schäferhund (Malinois), Deutscher Schäferhund, Riesenschnauzer, Labrador (Spürhund)	Belgischer Schäferhund (Malinois), Deutscher Schäferhund, Riesenschnauzer, Labrador (Spürhund)
+ui	Beliebt, weicher Klang, perfekt für den Rückruf	Beliebt, weicher Klang, perfekt für den Rückruf
+ui	Bellen, Knurren, in die Leine springen und Zähne fletschen sobald ein anderer Hund auftaucht -- im Freilauf oft völlig friedlich, an der Leine ein 'Monster'.	Bellen, Knurren, in die Leine springen und Zähne fletschen sobald ein anderer Hund auftaucht -- im Freilauf oft völlig friedlich, an der Leine ein 'Monster'.
+ui	Bellfreudig - Ärger mit Nachbarn möglich	Bellfreudig - Ärger mit Nachbarn möglich
+ui	Bellfreudig; Jagdtrieb gegenüber Katzen/Kaninchen; Rücken schonen	Bellfreudig; Jagdtrieb gegenüber Katzen/Kaninchen; Rücken schonen
+ui	Bellneigung	Bellneigung
 ui	Berater & Match	Berater & Match
+ui	Bereits kleine Mengen (ca. 10-30 g Trauben/kg oder noch weniger Rosinen) können tödliches Nierenversagen auslösen.	Bereits kleine Mengen (ca. 10-30 g Trauben/kg oder noch weniger Rosinen) können tödliches Nierenversagen auslösen.
+ui	Berlin / Brandenburg	Berlin / Brandenburg
+ui	Berner Sennenhund	Berner Sennenhund
+ui	Bernhardiner (Foto: Berner Sennenhund / Molosser-Typ)	Bernhardiner (Foto: Berner Sennenhund / Molosser-Typ)
+ui	Beschwichtigungssignal ('Calming Signal'): 'Ich bin gestresst / bitte Abstand'	Beschwichtigungssignal ('Calming Signal'): 'Ich bin gestresst / bitte Abstand'
+ui	Bestätigen	Bestätigen
+ui	Bestätigt	Bestätigt
 ui	Besuch speichern	Besuch speichern
+ui	Betreuer*in (Name):	Betreuer*in (Name):
+ui	Betreuung eingetragen!	Betreuung eingetragen!
 ui	Betreuung eintragen	Betreuung eintragen
-ui	Bundled Skills	Bundled Skills
+ui	Beziehung:	Beziehung:
+ui	Bichon Frisé	Bichon Frisé
+ui	Bietet auch Patenschaften und Probespaziergänge.	Bietet auch Patenschaften und Probespaziergänge.
+ui	Bilder	Bilder
+ui	Bildunterschrift:	Bildunterschrift:
+ui	Blasse Schleimhäute, Schwäche, dunkler Urin, beschleunigte Atmung (oft 1-3 Tage verzögert).	Blasse Schleimhäute, Schwäche, dunkler Urin, beschleunigte Atmung (oft 1-3 Tage verzögert).
+ui	Blutiges Erbrechen, schwarzer Kot, Bauchschmerz, Apathie.	Blutiges Erbrechen, schwarzer Kot, Bauchschmerz, Apathie.
+ui	Blüht auf Hof / Alm / im ländlichen Raum richtig auf	Blüht auf Hof / Alm / im ländlichen Raum richtig auf
+ui	Border Collie	Border Collie
+ui	Border Collie, Australian Shepherd, Sheltie, Collie, Bobtail	Border Collie, Australian Shepherd, Sheltie, Collie, Bobtail
+ui	Border Collie, Australian Shepherd, Sheltie, Welsh Corgi, Altdeutscher Hütehund	Border Collie, Australian Shepherd, Sheltie, Welsh Corgi, Altdeutscher Hütehund
+ui	Brachycephales Syndrom (BOAS / Atemnot)	Brachycephales Syndrom (BOAS / Atemnot)
+ui	Brauchen Zugsport (Canicross, Bikejöring, Dogscooting) und kühles Wetter -- bei reinen 30-Minuten-Spaziergängen völlig unterfordert.	Brauchen Zugsport (Canicross, Bikejöring, Dogscooting) und kühles Wetter -- bei reinen 30-Minuten-Spaziergängen völlig unterfordert.
+ui	Braucht Kopfarbeit, sonst erfindet er eigene Aufgaben	Braucht Kopfarbeit, sonst erfindet er eigene Aufgaben
+ui	Braucht ca. {min} Min/Tag Auslauf (mehr als angegeben)	Braucht ca. {min} Min/Tag Auslauf (mehr als angegeben)
+ui	Braucht konsequente Ausbildung; in manchen Städten/Mietwohnungen Vorbehalte	Braucht konsequente Ausbildung; in manchen Städten/Mietwohnungen Vorbehalte
+ui	Britische und irische Pubs sind legendär hundefreundlich (oft Wassernapf & Leckerlis an der Bar); in gehobenen Restaurants vorher kurz fragen.	Britische und irische Pubs sind legendär hundefreundlich (oft Wassernapf & Leckerlis an der Bar); in gehobenen Restaurants vorher kurz fragen.
+ui	Bundled Skills	Integrierte Skills
+ui	CT/MRT, Kreuzband-OP (TPLO), Herzultraschall (MVD/Cavalier), Bandscheiben-OP, Allergie-Dermatologie, ECVO-Augen	CT/MRT, Kreuzband-OP (TPLO), Herzultraschall (MVD/Cavalier), Bandscheiben-OP, Allergie-Dermatologie, ECVO-Augen
+ui	Cavalier King Charles Spaniel	Cavalier King Charles Spaniel
+ui	Charakter bereits fertig entwickelt und vom Tierheim eingeschätzt; oft sehr dankbar	Charakter bereits fertig entwickelt und vom Tierheim eingeschätzt; oft sehr dankbar
+ui	Charakterstark, witzig, mutig, eigener Kopf, starker Jagdtrieb	Charakterstark, witzig, mutig, eigener Kopf, starker Jagdtrieb
 ui	Chat (Ctrl+J)	Chat (Ctrl+J)
-ui	Command Palette... (Ctrl+K)	Command Palette... (Ctrl+K)
-ui	Ctrl+0 - Reset Zoom (100%)	Ctrl+0 - Reset Zoom (100%)
+ui	Chat Preprompt (Skills + Live Status)	Chat-Preprompt (Skills + Live-Status)
+ui	Chat-Transkripte lokal speichern (.jsonl)	Chat-Transkripte lokal speichern (.jsonl)
+ui	Chat: AN	Chat: AN
+ui	Chat: AUS	Chat: AUS
+ui	Checkliste Auslandstierschutz & Mittelmeerkrankheiten	Checkliste Auslandstierschutz & Mittelmeerkrankheiten
+ui	Chihuahua	Chihuahua
+ui	China / UK	China / UK
+ui	Chow-Chow	Chow-Chow
+ui	Clear	Leeren
+ui	Clown, extrem freundlich, kaum Jagdtrieb, haart kaum	Clown, extrem freundlich, kaum Jagdtrieb, haart kaum
+ui	Clownig, menschenbezogen, bellt kaum, mag kurze Runden	Clownig, menschenbezogen, bellt kaum, mag kurze Runden
+ui	Cocker Spaniel, Golden Retriever, Pudel, Beagle, Basset	Cocker Spaniel, Golden Retriever, Pudel, Beagle, Basset
+ui	Cockerspaniel & Straßen-Mischling	Cockerspaniel & Straßen-Mischling
+ui	Cockerspaniels sind fröhliche Familienhunde, brauchen aber gründliche Ohren- und Fellpflege und haben überraschend viel Jagd- und Stöbertrieb.	Cockerspaniels sind fröhliche Familienhunde, brauchen aber gründliche Ohren- und Fellpflege und haben überraschend viel Jagd- und Stöbertrieb.
+ui	Command Palette	Befehlspalette
+ui	Command Palette... (Ctrl+K)	Befehlspalette... (Strg+K)
+ui	Ctrl+0 - Reset Zoom (100%)	Strg+0 - Zoom auf 100% zurücksetzen
 ui	Ctrl+0 - Zoom auf 100% zurücksetzen	Ctrl+0 - Zoom auf 100% zurücksetzen
 ui	Ctrl+J - Hund-Berater Chat Dock	Ctrl+J - Hund-Berater Chat Dock
+ui	Ctrl+J - Hund-Berater Chat Dock ein-/ausblenden	Ctrl+J - Hund-Berater Chat Dock ein-/ausblenden
 ui	Ctrl+K - Command Palette	Ctrl+K - Command Palette
+ui	Ctrl+Mausrad / Ctrl+= / Ctrl+- - UI Zoom rein/raus	Ctrl+Mausrad / Ctrl+= / Ctrl+- - UI Zoom rein/raus
+ui	Ctrl+Wheel / Ctrl+= / Ctrl+- - Zoom In / Out	Strg+Mausrad / Strg+= / Strg+- - Zoom rein/raus
+ui	Ctrl+Wheel / Ctrl+= / Ctrl+- / Klick = Reset 100%	Strg+Mausrad / Strg+= / Strg+- / Klick = 100% zurücksetzen
+ui	DACH-weit (Pflegestellen)	DACH-weit (Pflegestellen)
+ui	DB Fernverkehr: Kleine Hunde in Box kostenlos, größere mit Maulkorb+Leine zum halben Fahrpreis. S-/U-Bahn regional teils ohne Maulkorb-Pflicht, Maulkorb aber immer mitführen.	DB Fernverkehr: Kleine Hunde in Box kostenlos, größere mit Maulkorb+Leine zum halben Fahrpreis. S-/U-Bahn regional teils ohne Maulkorb-Pflicht, Maulkorb aber immer mitführen.
+ui	Dackel (Baujagd), Magyar Vizsla & Deutsch Kurzhaar (Vorstehen), Labrador & Golden (Apportieren), Beagle (Meute), Terrier	Dackel (Baujagd), Magyar Vizsla & Deutsch Kurzhaar (Vorstehen), Labrador & Golden (Apportieren), Beagle (Meute), Terrier
+ui	Dackel (Teckel)	Dackel (Teckel)
+ui	Dackel, Französische Bulldogge, Beagle, Corgi	Dackel, Französische Bulldogge, Beagle, Corgi
+ui	Dackel-Rücken verträgt tägliches Treppensteigen schlecht	Dackel-Rücken verträgt tägliches Treppensteigen schlecht
+ui	Dackellähme (Bandscheibenvorfall) - keine vielen Treppen!	Dackellähme (Bandscheibenvorfall) - keine vielen Treppen!
+ui	Dalmatiner & Tierheim-Mischlinge	Dalmatiner & Tierheim-Mischlinge
+ui	Das berühmte 'Samojeden-Lächeln', freundlich zu allen, gesprächig	Das berühmte 'Samojeden-Lächeln', freundlich zu allen, gesprächig
+ui	Datum (YYYY-MM-DD):	Datum (YYYY-MM-DD):
+ui	Deckt auch Diagnostik/Medikamente - auf Wartezeiten (1-3 Monate), Rasse-Ausschlüsse und Kündigungsrecht im Schadensfall achten!	Deckt auch Diagnostik/Medikamente - auf Wartezeiten (1-3 Monate), Rasse-Ausschlüsse und Kündigungsrecht im Schadensfall achten!
+ui	Deckung: {cov}	Deckung: {cov}
+ui	Denke nach...	Denke nach...
+ui	Deny	Ablehnen
+ui	Der 'Lassie- & 101-Dalmatiner-Effekt': Filmhunde sind Profis!	Der 'Lassie- & 101-Dalmatiner-Effekt': Filmhunde sind Profis!
+ui	Der 'schlimmste Hund der Welt' -- zerlegt Sofas, fällt durch die Hundeschule, wächst mit der Familie durch Höhen und Tiefen und zeigt am Ende ehrlich und bewegend den Abschied im Alter.	Der 'schlimmste Hund der Welt' -- zerlegt Sofas, fällt durch die Hundeschule, wächst mit der Familie durch Höhen und Tiefen und zeigt am Ende ehrlich und bewegend den Abschied im Alter.
+ui	Der berühmteste Wurstsemmel-Dieb der Wiener Mordkommission (gespielt u.a. von Reginald von Ravenhorst & Rhett Butler). Weltweit in über 100 Länder verkauft und ein liebevolles Denkmal für das hundefreundliche Wien.	Der berühmteste Wurstsemmel-Dieb der Wiener Mordkommission (gespielt u.a. von Reginald von Ravenhorst & Rhett Butler). Weltweit in über 100 Länder verkauft und ein liebevolles Denkmal für das hundefreundliche Wien.
+ui	Der klassische 'Lassie-Effekt': Collies & Shelties sind sensibel, klug und recht bellfreudig -- Film-Tricks entstehen durch jahrelanges Profi-Training, nicht von selbst.	Der klassische 'Lassie-Effekt': Collies & Shelties sind sensibel, klug und recht bellfreudig -- Film-Tricks entstehen durch jahrelanges Profi-Training, nicht von selbst.
+ui	Dermoid Sinus, HD/ED, Schilddrüse	Dermoid Sinus, HD/ED, Schilddrüse
+ui	Desinfektion, Verbandsmaterial, Kohletabletten (nach Tierarztrücksprache)	Desinfektion, Verbandsmaterial, Kohletabletten (nach Tierarztrücksprache)
+ui	Detailansicht	Detailansicht
+ui	Deutscher Boxer	Deutscher Boxer
+ui	Deutscher Mittelspitz	Deutscher Mittelspitz
+ui	Deutscher Schäferhund	Deutscher Schäferhund
+ui	Deutscher Schäferhund, Golden/Labrador Retriever, Berner Sennenhund, Leonberger, Boxer	Deutscher Schäferhund, Golden/Labrador Retriever, Berner Sennenhund, Leonberger, Boxer
+ui	Deutschland	Deutschland
+ui	Deutschland & Schweiz	Deutschland & Schweiz
+ui	Deutschland (Bund & Länder)	Deutschland (Bund & Länder)
+ui	Deutschland (bundesweit)	Deutschland (bundesweit)
+ui	Deutschland (z.B. München, Berlin, Nordsee)	Deutschland (z.B. München, Berlin, Nordsee)
+ui	Deutschland, Österreich, Schweiz	Deutschland, Österreich, Schweiz
+ui	Die HHHHHMM-Skala hilft objektiv zu bewerten: Hurt (Schmerz), Hunger, Hydration, Hygiene, Happiness, Mobility, More good days than bad.	Die HHHHHMM-Skala hilft objektiv zu bewerten: Hurt (Schmerz), Hunger, Hydration, Hygiene, Happiness, Mobility, More good days than bad.
+ui	Die Hundewelt streitet heftig über Methoden -- was die moderne Verhaltensforschung wirklich sagt:	Die Hundewelt streitet heftig über Methoden -- was die moderne Verhaltensforschung wirklich sagt:
+ui	Die Leine verhindert natürliche Hundekommunikation (Bogen laufen, Ausweichen). Dazu kommen Frust ('ich will hin!'), Unsicherheit und oft unbewusste Anspannung des Halters am anderen Ende der Leine.	Die Leine verhindert natürliche Hundekommunikation (Bogen laufen, Ausweichen). Dazu kommen Frust ('ich will hin!'), Unsicherheit und oft unbewusste Anspannung des Halters am anderen Ende der Leine.
+ui	Die vornehme Cockerspaniel-Dame Susi verliebt sich in den charmanten Streuner Strolch -- die Spaghetti-Szene bei 'Tony's' gehört zu den ikonischsten Momenten der Filmgeschichte.	Die vornehme Cockerspaniel-Dame Susi verliebt sich in den charmanten Streuner Strolch -- die Spaghetti-Szene bei 'Tony's' gehört zu den ikonischsten Momenten der Filmgeschichte.
+ui	Direktadoption vs. Pflegestelle: Für Familien mit Kindern oder Katzen IMMER Hund von einer DACH-Pflegestelle wählen!	Direktadoption vs. Pflegestelle: Für Familien mit Kindern oder Katzen IMMER Hund von einer DACH-Pflegestelle wählen!
+ui	Dosis: {dose}	Dosis: {dose}
+ui	Drahthaar-Foxterrier (Foto: Jack Russell Terrier)	Drahthaar-Foxterrier (Foto: Jack Russell Terrier)
+ui	Draußen beim Lösen sofort ruhig loben + Leckerli ('Party feiern').	Draußen beim Lösen sofort ruhig loben + Leckerli ('Party feiern').
+ui	Draußen ruhig loben + Mini-Leckerli; drinnen kommentarlos wegwischen (kein Schimpfen!).	Draußen ruhig loben + Mini-Leckerli; drinnen kommentarlos wegwischen (kein Schimpfen!).
+ui	Drinnen ein ruhiger Couch-Dekorations-Hund, draußen ein 55 km/h Sprinter	Drinnen ein ruhiger Couch-Dekorations-Hund, draußen ein 55 km/h Sprinter
+ui	Du	Du
 ui	Dunkel (~50%)	Dunkel (~50%)
+ui	EU-Heimtierausweis (inkl. Chipnummer, aktueller Tollwutimpfung & ggf. Titertest)	EU-Heimtierausweis (inkl. Chipnummer, aktueller Tollwutimpfung & ggf. Titertest)
+ui	EU-Heimtierausweis, Chip, Tollwutimpfung. RASSEVERBOTE: Italien hat die nationale Rasseliste 2009 abgeschafft (volle Halterhaftung gilt stattdessen); im öffentlichen Raum sind Leine (max. 1,5 m) und mitgeführter Maulkorb für alle Hunde Pflicht.	EU-Heimtierausweis, Chip, Tollwutimpfung. RASSEVERBOTE: Italien hat die nationale Rasseliste 2009 abgeschafft (volle Halterhaftung gilt stattdessen); im öffentlichen Raum sind Leine (max. 1,5 m) und mitgeführter Maulkorb für alle Hunde Pflicht.
+ui	EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES EINFUHRVERBOT (HundVerbrEinfG): Pitbull-Terrier, American Staffordshire-Terrier, Staffordshire-Bullterrier, Bullterrier UND deren Kreuzungen (inkl. XL Bully / 'Bully XXL' Phänotypen!) dürfen NICHT dauerhaft eingeführt werden (nur max. 4 Wochen Urlaub mit strengen Landes-Auflagen wie Maulkorb/Leine!).	EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES EINFUHRVERBOT (HundVerbrEinfG): Pitbull-Terrier, American Staffordshire-Terrier, Staffordshire-Bullterrier, Bullterrier UND deren Kreuzungen (inkl. XL Bully / 'Bully XXL' Phänotypen!) dürfen NICHT dauerhaft eingeführt werden (nur max. 4 Wochen Urlaub mit strengen Landes-Auflagen wie Maulkorb/Leine!).
+ui	EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES RASSEVERBOT: Pitbull-Terrier sowie Bullterrier-/Staffordshire-/XL-Bully-Mischlinge OHNE offizielle FCI-Ahnentafel haben striktes Einreise- und Durchreiseverbot! (FCI-registrierte AmStaff/StaffBull/Bullterrier nur mit Original-Papieren + Maulkorb).	EU-Heimtierausweis, Chip, gültige Tollwutimpfung. STRENGES RASSEVERBOT: Pitbull-Terrier sowie Bullterrier-/Staffordshire-/XL-Bully-Mischlinge OHNE offizielle FCI-Ahnentafel haben striktes Einreise- und Durchreiseverbot! (FCI-registrierte AmStaff/StaffBull/Bullterrier nur mit Original-Papieren + Maulkorb).
+ui	EU-Heimtierausweis, Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt bei Erstimpfung). RASSELISTEN-HINWEIS: Für Wiener Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc. sowie XL-Bully-/Pitbull-Mixe) gelten überall im öffentlichen Raum strenge Maulkorb- UND Leinenpflicht (auch für Touristen!).	EU-Heimtierausweis, Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt bei Erstimpfung). RASSELISTEN-HINWEIS: Für Wiener Listenhunde (Bullterrier, Staff, AmStaff, Pitbull, Rottweiler, Dogo Argentino, Tosa Inu, Mastiff etc. sowie XL-Bully-/Pitbull-Mixe) gelten überall im öffentlichen Raum strenge Maulkorb- UND Leinenpflicht (auch für Touristen!).
+ui	EXTREM HOCH	EXTREM HOCH
+ui	EXTREM HOCH (akute Lebensgefahr!)	EXTREM HOCH (akute Lebensgefahr!)
+ui	EXTREM HOCH (schmeckt leider süß!)	EXTREM HOCH (schmeckt leider süß!)
+ui	EXTREM STRENG (min. 7 Monate Vorlauf!): 1) ISO-Mikrochip, 2) 2x Tollwutimpfung, 3) Blut-Titertest (FAVN) in anerkanntem Labor, 4) danach 180 TAGE Wartezeit vor Einreise! Sonst bis zu 180 Tage Quarantäne am Flughafen Narita/Haneda. Kein nationales Rasseverbot, aber einzelne Präfekturen regeln 'Tokutei-Ken' (Tosa, Pitbull, Rottweiler, Mastiff) streng.	EXTREM STRENG (min. 7 Monate Vorlauf!): 1) ISO-Mikrochip, 2) 2x Tollwutimpfung, 3) Blut-Titertest (FAVN) in anerkanntem Labor, 4) danach 180 TAGE Wartezeit vor Einreise! Sonst bis zu 180 Tage Quarantäne am Flughafen Narita/Haneda. Kein nationales Rasseverbot, aber einzelne Präfekturen regeln 'Tokutei-Ken' (Tosa, Pitbull, Rottweiler, Mastiff) streng.
+ui	EXTREM UNKUSCHELIG für Fremde! Der Chow-Chow ist ein stolzer, katzenartig-distanzierter, stark territorialer Wachhund mit niedrigem 'Will-to-Please'. Er hasst ungefragtes Umarmen/Knuddeln, misstraut Fremden und kann bei Bedrängung ernsthaft zubeißen -- keinesfalls ein Kinder-Kuschelhund!	EXTREM UNKUSCHELIG für Fremde! Der Chow-Chow ist ein stolzer, katzenartig-distanzierter, stark territorialer Wachhund mit niedrigem 'Will-to-Please'. Er hasst ungefragtes Umarmen/Knuddeln, misstraut Fremden und kann bei Bedrängung ernsthaft zubeißen -- keinesfalls ein Kinder-Kuschelhund!
+ui	Echte Beagles sind freundliche Meutehunde, aber verfressen und extrem nasengesteuert: Ohne Schleppleine und Rückruftraining verschwinden sie blitzschnell auf einer Fährte.	Echte Beagles sind freundliche Meutehunde, aber verfressen und extrem nasengesteuert: Ohne Schleppleine und Rückruftraining verschwinden sie blitzschnell auf einer Fährte.
+ui	Echte Panik (kein 'Trotz' und keine 'Rache'!). Hunde sind hochsoziale Rudeltiere; plötzliches Alleinlassen überfordert besonders Welpen und Tierheimhunde massiv.	Echte Panik (kein 'Trotz' und keine 'Rache'!). Hunde sind hochsoziale Rudeltiere; plötzliches Alleinlassen überfordert besonders Welpen und Tierheimhunde massiv.
+ui	Edit	Bearbeiten
+ui	Eigenständige japanische Urtyp-Rassen: sehr stolz, oft unverträglich mit fremden Hunden, mögen kein aufdringliches Durchknuddeln und sind schwer ohne Leine zu führen.	Eigenständige japanische Urtyp-Rassen: sehr stolz, oft unverträglich mit fremden Hunden, mögen kein aufdringliches Durchknuddeln und sind schwer ohne Leine zu führen.
+ui	Ein knallharter, durchsetzungsstarker Rinder-Treibhund! Neigt bei Unterforderung zum Hackenzwicken (auch bei rennenden Kindern), ist bellfreudig und sehr dickköpfig.	Ein knallharter, durchsetzungsstarker Rinder-Treibhund! Neigt bei Unterforderung zum Hackenzwicken (auch bei rennenden Kindern), ist bellfreudig und sehr dickköpfig.
+ui	Ein tollpatschiger, 85 kg schwerer Familien-Bernhardiner, der das Haus der Familie Newton auf den Kopf stellt und die Herzen der Kinder im Sturm erobert.	Ein tollpatschiger, 85 kg schwerer Familien-Bernhardiner, der das Haus der Familie Newton auf den Kopf stellt und die Herzen der Kinder im Sturm erobert.
+ui	Eindeutige Spielaufforderung: 'Alles was folgt ist Spaß!'	Eindeutige Spielaufforderung: 'Alles was folgt ist Spaß!'
+ui	Eines der größten Tierheime Europas; detaillierte Charakterprofile	Eines der größten Tierheime Europas; detaillierte Charakterprofile
+ui	Einfrieren ('Freeze') + starrer Blick	Einfrieren ('Freeze') + starrer Blick
+ui	Eingezäunt	Eingezäunt
+ui	Einmaligen MDR1-Gentest machen und Ergebnis im EU-Heimtierausweis + Sitter-Steckbrief vermerken!	Einmaligen MDR1-Gentest machen und Ergebnis im EU-Heimtierausweis + Sitter-Steckbrief vermerken!
+ui	Einreisebestimmungen:	Einreisebestimmungen:
+ui	Einsame Oldies (älterer Hund!), Familien mit Katze (katzengetestet!), Ersthundehalter	Einsame Oldies (älterer Hund!), Familien mit Katze (katzengetestet!), Ersthundehalter
+ui	Einsame Oldies / Senioren, Innenstadt-Wohnung, ruhige Familien	Einsame Oldies / Senioren, Innenstadt-Wohnung, ruhige Familien
+ui	Einsame Oldies, Allergiker-freundlich, Innenstadt-Wohnung, Familien	Einsame Oldies, Allergiker-freundlich, Innenstadt-Wohnung, Familien
 ui	Einsamer Oldie	Einsamer Oldie
 ui	Einstellungen speichern	Einstellungen speichern
 ui	Einstellungen: Darstellung, Skins, Sprache & LLM	Einstellungen: Darstellung, Skins, Sprache & LLM
 ui	Eintrag speichern	Eintrag speichern
+ui	Einzeltrainer (One-on-One Trainers)	Einzeltrainer (One-on-One Trainers)
+ui	Eleganter Allrounder, hochintelligent, kaum Haarausfall, sensibel	Eleganter Allrounder, hochintelligent, kaum Haarausfall, sensibel
+ui	Empfohlen jährlich	Empfohlen jährlich
+ui	Empfohlener Notfall-Puffer (Tierklinik): {eur} EUR	Empfohlener Notfall-Puffer (Tierklinik): {eur} EUR
+ui	Energie	Energie
+ui	Energiebündel im Kleinformat, furchtlos, schlau, jagdpassionierter Terrier	Energiebündel im Kleinformat, furchtlos, schlau, jagdpassionierter Terrier
+ui	English Cocker Spaniel	English Cocker Spaniel
+ui	Enorm intelligent und arbeitsgeil -- brauchen im Privathaushalt gezielte Kopfarbeit (Agility, Obedience, Tricks, Nasenarbeit) UND gelernte Ruhephasen, sonst hüten sie Autos, Jogger oder Kinder.	Enorm intelligent und arbeitsgeil -- brauchen im Privathaushalt gezielte Kopfarbeit (Agility, Obedience, Tricks, Nasenarbeit) UND gelernte Ruhephasen, sonst hüten sie Autos, Jogger oder Kinder.
+ui	Entspannte Abendrunde (kein Ballhetzen!) -> leicht verdauliches Abendessen	Entspannte Abendrunde (kein Ballhetzen!) -> leicht verdauliches Abendessen
+ui	Entwurmung / Kotprobe	Entwurmung / Kotprobe
+ui	Env-Key automatisch erkannt (leer lassen ok).	Env-Key automatisch erkannt (leer lassen ok).
+ui	Environment API-Keys:	Environment API-Keys:
+ui	Enzyklopädie	Enzyklopädie
 ui	Enzyklopädie (30 Rassen)	Enzyklopädie (30 Rassen)
+ui	Er fragt nach deiner Wohnsituation	Er fragt nach deiner Wohnsituation
+ui	Erbrechen, Durchfall, Unruhe, Hecheln, Herzrasen, Zittern, Krampfanfälle (oft nach 2-6 Stunden).	Erbrechen, Durchfall, Unruhe, Hecheln, Herzrasen, Zittern, Krampfanfälle (oft nach 2-6 Stunden).
+ui	Erbrechen, Lethargie, Bauchschmerzen, verminderter/ausbleibender Urinabsatz.	Erbrechen, Lethargie, Bauchschmerzen, verminderter/ausbleibender Urinabsatz.
+ui	Erfahrene Einzelpersonen/Paare, die keinen 'Will-to-please'-Hund wollen	Erfahrene Einzelpersonen/Paare, die keinen 'Will-to-please'-Hund wollen
+ui	Erfahrene, ruhige aber konsequente Menschen mit Platz	Erfahrene, ruhige aber konsequente Menschen mit Platz
+ui	Erfrischend realistisches Porträt eines jungen Labradors: Junghunde sind chaotisch, fressen alles an und kosten Nerven, bevor sie die ruhigen Traumhunde werden.	Erfrischend realistisches Porträt eines jungen Labradors: Junghunde sind chaotisch, fressen alles an und kosten Nerven, bevor sie die ruhigen Traumhunde werden.
+ui	Erledigt	Erledigt
+ui	Erstarren über dem Napf, tiefes Knurren, Lefzen hochziehen oder Schnappen, wenn sich Mensch oder Kind Futter, Kauknochen, Spielzeug oder Liegeplatz nähern.	Erstarren über dem Napf, tiefes Knurren, Lefzen hochziehen oder Schnappen, wenn sich Mensch oder Kind Futter, Kauknochen, Spielzeug oder Liegeplatz nähern.
+ui	Erstattung bis 4-facher GOT-Satz, Vorsorgebudget (Impfung/Zahnstein) im Top-Tarif, Rabatt für abgeschlossene App-Kurse.	Erstattung bis 4-facher GOT-Satz, Vorsorgebudget (Impfung/Zahnstein) im Top-Tarif, Rabatt für abgeschlossene App-Kurse.
+ui	Erstausstattung	Erstausstattung
+ui	Erstausstattung (einmalig): ~{eur} EUR	Erstausstattung (einmalig): ~{eur} EUR
 ui	Erste Hilfe	Erste Hilfe
+ui	Erste-Hilfe-Set + Zeckenzange	Erste-Hilfe-Set + Zeckenzange
+ui	Ersthundebesitzer	Ersthundebesitzer
+ui	Erwachsen	Erwachsen
+ui	Erziehung & Trainer	Erziehung & Trainer
+ui	Es gibt dort kein Hundefutter	Es gibt dort kein Hundefutter
+ui	Europa & UK -- Warnung: XL Bully ('Bully XXL') & Kampfhunde-Rassen	Europa & UK -- Warnung: XL Bully ('Bully XXL') & Kampfhunde-Rassen
+ui	Extra System-Hinweis:	Extra System-Hinweis:
+ui	Extrem hundefreundlich (Paradies)	Extrem hundefreundlich (Paradies)
+ui	Extrem intelligent, reaktionsschnell, braucht echte Aufgabe & Ruhe-Training	Extrem intelligent, reaktionsschnell, braucht echte Aufgabe & Ruhe-Training
+ui	Extrem restriktiv & aufwendig	Extrem restriktiv & aufwendig
+ui	Extrem selbstbelohnendes Verhalten! Der Hund brüllt den Postboten an -- der Postbote geht nach 10 Sekunden weg -> der Hund lernt jeden Tag: 'Mein Ausrasten hat den Eindringling erfolgreich vertrieben!'	Extrem selbstbelohnendes Verhalten! Der Hund brüllt den Postboten an -- der Postbote geht nach 10 Sekunden weg -> der Hund lernt jeden Tag: 'Mein Ausrasten hat den Eindringling erfolgreich vertrieben!'
+ui	Extremes Haaren und viel Bellen/Singen; nicht gern allein	Extremes Haaren und viel Bellen/Singen; nicht gern allein
 ui	F1 - Handbuch & Kurzanleitung	F1 - Handbuch & Kurzanleitung
+ui	F1 - Handbuch & Kurzanleitung öffnen/schließen	F1 - Handbuch & Kurzanleitung öffnen/schließen
+ui	FCI / SKG	FCI / SKG
+ui	FCI / VDH	FCI / VDH
+ui	FCI / ÖKV	FCI / ÖKV
+ui	FCI 1 (Hütehunde)	FCI 1 (Hütehunde)
+ui	FCI 1 (Schäferhunde)	FCI 1 (Schäferhunde)
+ui	FCI 10 (Windhunde)	FCI 10 (Windhunde)
+ui	FCI 2 (Molossoide)	FCI 2 (Molossoide)
+ui	FCI 2 (Sennenhunde)	FCI 2 (Sennenhunde)
+ui	FCI 3 (Terrier)	FCI 3 (Terrier)
+ui	FCI 4 (Dachshunde)	FCI 4 (Dachshunde)
+ui	FCI 5 (Nordische Schlittenhunde)	FCI 5 (Nordische Schlittenhunde)
+ui	FCI 5 (Spitze & Urtyp)	FCI 5 (Spitze & Urtyp)
+ui	FCI 5 (Spitze)	FCI 5 (Spitze)
+ui	FCI 6 (Laufhunde)	FCI 6 (Laufhunde)
+ui	FCI 6 (Schweißhunde)	FCI 6 (Schweißhunde)
+ui	FCI 7 (Vorstehhunde)	FCI 7 (Vorstehhunde)
+ui	FCI 8 (Apportierhunde)	FCI 8 (Apportierhunde)
+ui	FCI 8 (Stöberhunde)	FCI 8 (Stöberhunde)
+ui	FCI 9 (Gesellschaftshunde)	FCI 9 (Gesellschaftshunde)
+ui	Fair & klar begrenzt ('Balanced' im modernen Sinn): Belohnung als Basis plus ruhiges, faires Management und klare Grenzen -- OHNE Schmerz, Angst oder Gewalt.	Fair & klar begrenzt ('Balanced' im modernen Sinn): Belohnung als Basis plus ruhiges, faires Management und klare Grenzen -- OHNE Schmerz, Angst oder Gewalt.
+ui	Faltbarer Wassernapf + ausreichend Trinkwasser für unterwegs	Faltbarer Wassernapf + ausreichend Trinkwasser für unterwegs
 ui	Familie mit 3 Kids & Katze	Familie mit 3 Kids & Katze
+ui	Familien mit Kindern & Katze, Ersthundebesitzer, Therapie-/Familienhund	Familien mit Kindern & Katze, Ersthundebesitzer, Therapie-/Familienhund
+ui	Familien mit Kindern & Katze, Senioren, Ersthundebesitzer, Innenstadt	Familien mit Kindern & Katze, Senioren, Ersthundebesitzer, Innenstadt
+ui	Familien mit Kindern & Katze, aktive Senioren, Agility-Einsteiger	Familien mit Kindern & Katze, aktive Senioren, Agility-Einsteiger
+ui	Familien mit Kindern, aktive Oldies, Stadt & Land	Familien mit Kindern, aktive Oldies, Stadt & Land
+ui	Familien-, Wohnort- & Alltagsmatching (von Einsamer Oldie bis Almöhi)	Familien-, Wohnort- & Alltagsmatching (von Einsamer Oldie bis Almöhi)
+ui	Fast alle Cafés, Beisln, Heurige und Gastgärten heißen Hunde herzlich willkommen (oft gibt es sofort ein Wasserschüsserl). Lebensmittelgeschäfte (Supermärkte) sind aus Hygienegründen tabu; Einkaufszentren oft erlaubt.	Fast alle Cafés, Beisln, Heurige und Gastgärten heißen Hunde herzlich willkommen (oft gibt es sofort ein Wasserschüsserl). Lebensmittelgeschäfte (Supermärkte) sind aus Hygienegründen tabu; Einkaufszentren oft erlaubt.
+ui	Fast alle: Familien mit Kids & Katze, aktive Senioren, Stadt & Land	Fast alle: Familien mit Kids & Katze, aktive Senioren, Stadt & Land
+ui	Faustregel: Alle 2 Stunden raus UND sofort nach jedem Schlafen, Fressen, Trinken und Spielen.	Faustregel: Alle 2 Stunden raus UND sofort nach jedem Schlafen, Fressen, Trinken und Spielen.
+ui	Fehler beim Laden: {err}	Fehler beim Laden: {err}
+ui	Fehler: {err}	Fehler: {err}
+ui	Feste Routinen beibehalten, nachts kleines Nachtlicht, sanfte Nasenarbeit hält das Gehirn fit.	Feste Routinen beibehalten, nachts kleines Nachtlicht, sanfte Nasenarbeit hält das Gehirn fit.
+ui	Feste Tagesabläufe und Möbel nicht ständig umstellen.	Feste Tagesabläufe und Möbel nicht ständig umstellen.
+ui	File	Datei
+ui	Findet dort statt, wo das Problem wirklich auftritt: bei dir zu Hause, am Gartenzaun oder auf deiner normalen Gassi-Runde.	Findet dort statt, wo das Problem wirklich auftritt: bei dir zu Hause, am Gartenzaun oder auf deiner normalen Gassi-Runde.
+ui	Finger weg von Trainern mit Stachelhalsband, Leinenruck, Alphawurf oder Wasserflasche!	Finger weg von Trainern mit Stachelhalsband, Leinenruck, Alphawurf oder Wasserflasche!
+ui	Flauschiges Fell und niedliche Gesichter täuschen Anfänger oft: Rassen wie der Chow-Chow, Akita, Shar-Pei oder Corgi wirken wie Plüschtiere, sind im Wesen aber distanziert, territorial oder anspruchsvolle Arbeitshunde.	Flauschiges Fell und niedliche Gesichter täuschen Anfänger oft: Rassen wie der Chow-Chow, Akita, Shar-Pei oder Corgi wirken wie Plüschtiere, sind im Wesen aber distanziert, territorial oder anspruchsvolle Arbeitshunde.
+ui	Flexible Bausteine (OP, Heilbehandlung, Medikamente, Physio), lebenslange Deckung ohne Kündigung im Alter.	Flexible Bausteine (OP, Heilbehandlung, Medikamente, Physio), lebenslange Deckung ohne Kündigung im Alter.
+ui	Folgekurse: Junghundekurs (Pubertät!), Alltagstraining in der Stadt, Begleithundeprüfung (BH/VT).	Folgekurse: Junghundekurs (Pubertät!), Alltagstraining in der Stadt, Begleithundeprüfung (BH/VT).
+ui	Fortgeschritten	Fortgeschritten
+ui	Foto geladen.	Foto geladen.
+ui	Foto öffnen...	Foto öffnen...
+ui	Frage zum Hund, Rasse, Erziehung, Tokio/Wien...	Frage zum Hund, Rasse, Erziehung, Tokio/Wien...
+ui	Frankreich	Frankreich
+ui	Frankreich / Belgien	Frankreich / Belgien
+ui	Frankreich / Deutschland	Frankreich / Deutschland
+ui	Französische Bulldogge	Französische Bulldogge
+ui	Französische Bulldogge, Westie, Golden/Labrador, Boxer, Schäferhund, Shar Pei	Französische Bulldogge, Westie, Golden/Labrador, Boxer, Schäferhund, Shar Pei
+ui	Freundlich, geduldig, menschenbezogen, leicht erziehbar, liebt Wasser	Freundlich, geduldig, menschenbezogen, leicht erziehbar, liebt Wasser
+ui	Frostschutzmittel (Ethylenglykol)	Frostschutzmittel (Ethylenglykol)
+ui	Fröhlich, unkompliziert, haart kaum, verspielt aber anpassungsfähig	Fröhlich, unkompliziert, haart kaum, verspielt aber anpassungsfähig
+ui	Fröhlich, verfressen, extrem sozial, arbeitsfreudig	Fröhlich, verfressen, extrem sozial, arbeitsfreudig
+ui	Fröhlich, wedelnd, verschmust, handliche Mittelgröße	Fröhlich, wedelnd, verschmust, handliche Mittelgröße
+ui	Früh abschließen (am besten als Welpe), denn Vorerkrankungen werden bei jedem Anbieter ausgeschlossen!	Früh abschließen (am besten als Welpe), denn Vorerkrankungen werden bei jedem Anbieter ausgeschlossen!
+ui	Furchtlose Baujagdhunde mit riesigem Ego und Jagdtrieb: Im kleinen Körper steckt ein kompromissloser Arbeitshund, der klare Führung braucht.	Furchtlose Baujagdhunde mit riesigem Ego und Jagdtrieb: Im kleinen Körper steckt ein kompromissloser Arbeitshund, der klare Führung braucht.
 ui	Futter- & Kostenrechner	Futter- & Kostenrechner
+ui	Futter-Rechner	Futter-Rechner
+ui	Futter: {text}	Futter: {text}
+ui	Fähren (Jadrolinija): Hunde auf Außendecks mit Leine & Maulkorb; Busse teils restriktiv.	Fähren (Jadrolinija): Hunde auf Außendecks mit Leine & Maulkorb; Busse teils restriktiv.
+ui	Führen blinde Menschen sicher durch den Verkehr, warnen Diabetiker vor Unterzuckerung oder Epileptiker vor Anfällen, begleiten PTBS-Betroffene und besuchen Schulen & Altenheime.	Führen blinde Menschen sicher durch den Verkehr, warnen Diabetiker vor Unterzuckerung oder Epileptiker vor Anfällen, begleiten PTBS-Betroffene und besuchen Schulen & Altenheime.
+ui	Für 90% aller Routine- und Alltagsprobleme. Persönliche Beziehung zum Haustierarzt spart Stress und Geld!	Für 90% aller Routine- und Alltagsprobleme. Persönliche Beziehung zum Haustierarzt spart Stress und Geld!
+ui	Für Hundeschule, Hundepension oder Ausstellungen	Für Hundeschule, Hundepension oder Ausstellungen
+ui	Für Samojeden, Shelties oder selbstbewusste Hündinnen	Für Samojeden, Shelties oder selbstbewusste Hündinnen
+ui	Für Urlaub mit Hund ist Japan/Tokio meist ungeeignet - lieber gute Betreuung über den PuppyCraft Verleih-Kalender in der Heimat organisieren!	Für Urlaub mit Hund ist Japan/Tokio meist ungeeignet - lieber gute Betreuung über den PuppyCraft Verleih-Kalender in der Heimat organisieren!
+ui	Für echte Berg- und Hofhunde	Für echte Berg- und Hofhunde
+ui	Für elegante Hundedamen mit eigenem Kopf	Für elegante Hundedamen mit eigenem Kopf
+ui	Für energiegeladene Welpen	Für energiegeladene Welpen
+ui	Für gemütliche Rüden oder Sennenhunde	Für gemütliche Rüden oder Sennenhunde
+ui	Für große Hirten- und Berghunde	Für große Hirten- und Berghunde
+ui	Für kleine goldene oder lockige Wirbelwinde	Für kleine goldene oder lockige Wirbelwinde
+ui	Fütterung:	Fütterung:
+ui	Ganz Österreich (inkl. Wien, Graz, Linz, Salzburg, Alm/Land)	Ganz Österreich (inkl. Wien, Graz, Linz, Salzburg, Alm/Land)
+ui	Gar nichts bei kleinen Hunden	Gar nichts bei kleinen Hunden
+ui	Gassi-Hinweise:	Gassi-Hinweise:
+ui	Gassi: {text}	Gassi: {text}
+ui	Gegenkonditionierung: Reiz (z.B. fremder Hund in 30 m Abstand) Schritt für Schritt neu mit Ruhe und Futter verknüpfen -- Monate statt Tage einplanen!	Gegenkonditionierung: Reiz (z.B. fremder Hund in 30 m Abstand) Schritt für Schritt neu mit Ruhe und Futter verknüpfen -- Monate statt Tage einplanen!
+ui	Geimpft: {given} | Nächste fällig: {due}	Geimpft: {given} | Nächste fällig: {due}
+ui	Gekochte Geflügel-/Schweineknochen	Gekochte Geflügel-/Schweineknochen
+ui	Gekochte Knochen splittern messerscharf; rohes Schweinefleisch kann das tödliche Aujeszky-Virus übertragen.	Gekochte Knochen splittern messerscharf; rohes Schweinefleisch kann das tödliche Aujeszky-Virus übertragen.
+ui	Gelenke & Rutschfestigkeit	Gelenke & Rutschfestigkeit
+ui	Gelenke, Arthrose & Mobilität	Gelenke, Arthrose & Mobilität
+ui	Gelenkschutz & Komfort	Gelenkschutz & Komfort
+ui	Gemini Modelle:	Gemini Modelle:
+ui	Gemütlich	Gemütlich
+ui	Gemütlich, charmant, friedlich mit Kindern & Katzen	Gemütlich, charmant, friedlich mit Kindern & Katzen
+ui	Gemütliche Schnüffelrunde (20 Min, weicher Untergrund) -> Frühstück + Gelenkzusatz	Gemütliche Schnüffelrunde (20 Min, weicher Untergrund) -> Frühstück + Gelenkzusatz
+ui	Genetische Veranlagung (besonders bei Kampfhunde-Rassen wie AmStaff/Pitbull/XL Bully sowie manchen Terrier- und Urtyp-Rassen), schlechte Erfahrungen oder Ressourcenkonkurrenz.	Genetische Veranlagung (besonders bei Kampfhunde-Rassen wie AmStaff/Pitbull/XL Bully sowie manchen Terrier- und Urtyp-Rassen), schlechte Erfahrungen oder Ressourcenkonkurrenz.
+ui	Geplant	Geplant
+ui	Geprüfte Autobox / Crash-getestetes Sicherheitsgeschirr für die Fahrt	Geprüfte Autobox / Crash-getestetes Sicherheitsgeschirr für die Fahrt
+ui	Geprüfte Transportbox / Autogurt	Geprüfte Transportbox / Autogurt
+ui	Gering (beobachten)	Gering (beobachten)
+ui	Geruchstausch in den ersten Tagen; ruhiges Betrachten der Katze beim Hund hochwertig belohnen.	Geruchstausch in den ersten Tagen; ruhiges Betrachten der Katze beim Hund hochwertig belohnen.
+ui	Gesetzliche Ladungssicherung im Auto	Gesetzliche Ladungssicherung im Auto
+ui	Gespeichert (ID {id})	Gespeichert (ID {id})
+ui	Gespeichert.	Gespeichert.
+ui	Gespeichert: {path}	Gespeichert: {path}
 ui	Gespeicherte Hundsi-Galerie	Gespeicherte Hundsi-Galerie
 ui	Gespeicherte Impfungen	Gespeicherte Impfungen
+ui	Gespielt von Rüde 'Pal' und seinen Nachkommen über Generationen: die kluge, treue Collie-Hündin, die Kinder aus Brunnen rettet und quer durch das Land nach Hause läuft. Eine der langlebigsten Tier-Ikonen der TV-Geschichte.	Gespielt von Rüde 'Pal' und seinen Nachkommen über Generationen: die kluge, treue Collie-Hündin, die Kinder aus Brunnen rettet und quer durch das Land nach Hause läuft. Eine der langlebigsten Tier-Ikonen der TV-Geschichte.
+ui	Gesundheit & Vorsorge:	Gesundheit & Vorsorge:
+ui	Gesundheitschecks: {checks}	Gesundheitschecks: {checks}
+ui	Gesundheitsgeprüfte Elterntiere	Gesundheitsgeprüfte Elterntiere
+ui	Gewaltfreie Trainerverbände	Gewaltfreie Trainerverbände
+ui	Gewicht	Gewicht
+ui	Gewicht (kg, optional):	Gewicht (kg, optional):
+ui	Gewicht kg	Gewicht kg
 ui	Gewichtskurve (kg)	Gewichtskurve (kg)
+ui	Gewohntes Futter für alle Reisetage (Futterumstellung stresst den Magen)	Gewohntes Futter für alle Reisetage (Futterumstellung stresst den Magen)
+ui	Gift-Lexikon & Schoko	Gift-Lexikon & Schoko
 ui	Gift-Lexikon & Schoko-Rechner	Gift-Lexikon & Schoko-Rechner
+ui	Glauben 'die machen sich das schon aus' - das endet für Katze oder Kind gefährlich.	Glauben 'die machen sich das schon aus' - das endet für Katze oder Kind gefährlich.
+ui	Golden Retriever	Golden Retriever
+ui	Golden Retriever, Labrador, Flat Coated, Toller, Curly, Chesapeake	Golden Retriever, Labrador, Flat Coated, Toller, Curly, Chesapeake
+ui	Goldstandard-Suche über 'VDH Welpenvermittlung'. Vorsicht vor nicht-FCI-'Papieren' ohne echte Kontrolle.	Goldstandard-Suche über 'VDH Welpenvermittlung'. Vorsicht vor nicht-FCI-'Papieren' ohne echte Kontrolle.
+ui	Greyhound (auch Ex-Racer Rescue)	Greyhound (auch Ex-Racer Rescue)
+ui	Groß	Groß
+ui	Groß (25-45 kg)	Groß (25-45 kg)
+ui	Großbritannien	Großbritannien
+ui	Großbritannien & Irland (UK & Irland)	Großbritannien & Irland (UK & Irland)
+ui	Großbritannien / Australien	Großbritannien / Australien
+ui	Große & Riesenrassen (>25 kg): Senior ab ca. 6-7 Jahren.	Große & Riesenrassen (>25 kg): Senior ab ca. 6-7 Jahren.
+ui	Große Kraft, Jagdtrieb, braucht echte Souveränität	Große Kraft, Jagdtrieb, braucht echte Souveränität
+ui	Großer Vorteil: Agria verzichtet meist auf das einseitige Kündigungsrecht nach einem Schadensfall.	Großer Vorteil: Agria verzichtet meist auf das einseitige Kündigungsrecht nach einem Schadensfall.
+ui	Großes Blutbild + Nieren-/Leberwerte + Schilddrüse.	Großes Blutbild + Nieren-/Leberwerte + Schilddrüse.
+ui	Großpudel (Königspudel)	Großpudel (Königspudel)
+ui	Großpudel, Deutscher Schäferhund, Leonberger, Berner, Dogge, Boxer	Großpudel, Deutscher Schäferhund, Leonberger, Berner, Dogge, Boxer
+ui	Grund:	Grund:
+ui	Grundimmunisierung 1: Staupe, Hepatitis, Parvovirose, Parainfluenza, Leptospirose	Grundimmunisierung 1: Staupe, Hepatitis, Parvovirose, Parainfluenza, Leptospirose
+ui	Grundimmunisierung 2 + Tollwut (ab 12 Wochen, für Reisen 21 Tage Wartezeit!)	Grundimmunisierung 2 + Tollwut (ab 12 Wochen, für Reisen 21 Tage Wartezeit!)
+ui	Grundkommandos (Basic Commands)	Grundkommandos (Basic Commands)
+ui	Grundlagen, Schulen, Einzeltrainer, Methoden & ältere Hunde	Grundlagen, Schulen, Einzeltrainer, Methoden & ältere Hunde
+ui	Größe	Größe
+ui	Größer als gewünscht ({size})	Größer als gewünscht ({size})
+ui	Größtes Tierheim Österreichs; Hunde aller Größen, Seniorenhunde, Listenhunde-Beratung	Größtes Tierheim Österreichs; Hunde aller Größen, Seniorenhunde, Listenhunde-Beratung
+ui	Gut (mit Hitze- und Sandmückenschutz)	Gut (mit Hitze- und Sandmückenschutz)
+ui	Gut für Sozialisierung und Alltagstraining unter Ablenkung -- aber Qualität schwankt extrem!	Gut für Sozialisierung und Alltagstraining unter Ablenkung -- aber Qualität schwankt extrem!
+ui	Gut sitzender Maulkorb (Pflicht in ÖBB, Wiener Linien, italienischen Öffis)	Gut sitzender Maulkorb (Pflicht in ÖBB, Wiener Linien, italienischen Öffis)
+ui	Gute Beratung für Stadthunde-Haltung und Wiener Hundeführschein.	Gute Beratung für Stadthunde-Haltung und Wiener Hundeführschein.
+ui	Gute Verträglichkeit mit Katzen	Gute Verträglichkeit mit Katzen
+ui	Gute Welpengruppe: Kleine Gruppen (max. 6 Welpen), nach Größe/Temperament getrennt, kurze Spielphasen mit Ruhe-Pausen, Trainer greift bei Mobbing sofort ein.	Gute Welpengruppe: Kleine Gruppen (max. 6 Welpen), nach Größe/Temperament getrennt, kurze Spielphasen mit Ruhe-Pausen, Trainer greift bei Mobbing sofort ein.
+ui	Gute Züchter geben Welpen nicht vor der 10.-12. Woche bei Kleinhunden ab.	Gute Züchter geben Welpen nicht vor der 10.-12. Woche bei Kleinhunden ab.
+ui	Gute lokale Ansprechpartner in Österreich; auf jährliche Höchstgrenze achten.	Gute lokale Ansprechpartner in Österreich; auf jährliche Höchstgrenze achten.
+ui	Gutmütig, ruhig, wachsam ohne Aggression, liebt Kälte und Berge	Gutmütig, ruhig, wachsam ohne Aggression, liebt Kälte und Berge
+ui	Gähnen (wenn nicht müde)	Gähnen (wenn nicht müde)
+ui	Günstige Vereinsbeiträge, eingezäunte Abrichteplätze.	Günstige Vereinsbeiträge, eingezäunte Abrichteplätze.
+ui	HD & ED (Hüft- und Ellbogendysplasie)	HD & ED (Hüft- und Ellbogendysplasie)
+ui	HD, Allergien, Kälteempfindlichkeit im Winter	HD, Allergien, Kälteempfindlichkeit im Winter
+ui	HD, Diabetes, Nieren; leidet im Hochsommer	HD, Diabetes, Nieren; leidet im Hochsommer
+ui	HD/ED, Cauda Equina, DM (Degenerative Myelopathie)	HD/ED, Cauda Equina, DM (Degenerative Myelopathie)
+ui	HD/ED, EIC, Adipositas-Neigung (Futter abwiegen!)	HD/ED, EIC, Adipositas-Neigung (Futter abwiegen!)
+ui	HD/ED, LPN1/2 (Polyneuropathie), Magendrehung	HD/ED, LPN1/2 (Polyneuropathie), Magendrehung
+ui	HD/ED, PRA (Augen), Neigung zu Übergewicht & Tumoren im Alter	HD/ED, PRA (Augen), Neigung zu Übergewicht & Tumoren im Alter
+ui	HD/ED-Auswertung, Augenuntersuchung, Wesenstest, EIC/PRA-Gentests	HD/ED-Auswertung, Augenuntersuchung, Wesenstest, EIC/PRA-Gentests
+ui	HD/ED-Check & Spitäler	HD/ED-Check & Spitäler
+ui	HOCH (Alltagsstress)	HOCH (Alltagsstress)
+ui	HOCH (Beißgefahr für Postboten & Gäste)	HOCH (Beißgefahr für Postboten & Gäste)
+ui	HOCH (Gefahr für Wildtiere & Straßenverkehr)	HOCH (Gefahr für Wildtiere & Straßenverkehr)
+ui	HOCH (Lebensqualität & Beißrisiko)	HOCH (Lebensqualität & Beißrisiko)
+ui	HOCH (Splittern + Aujeszky bei rohem Schwein!)	HOCH (Splittern + Aujeszky bei rohem Schwein!)
+ui	HOCH (Zerstörung roter Blutkörperchen)	HOCH (Zerstörung roter Blutkörperchen)
+ui	HOCH (bei Ausfällen innerhalb 24h zum Neuro-Spezialisten!)	HOCH (bei Ausfällen innerhalb 24h zum Neuro-Spezialisten!)
+ui	HOCH (häufiger Grund für Bisse in der Familie)	HOCH (häufiger Grund für Bisse in der Familie)
+ui	HOCH (lebensbedrohlich bei dunkler Schokolade)	HOCH (lebensbedrohlich bei dunkler Schokolade)
+ui	HOCH - Sofort in die Tierklinik!	HOCH - Sofort in die Tierklinik!
+ui	HOCH - wandert täglich tiefer ins Gewebe!	HOCH - wandert täglich tiefer ins Gewebe!
+ui	Haaren	Haaren
+ui	Haart kaum / allergikerfreundlicher	Haart kaum / allergikerfreundlicher
+ui	Haart stark im Fellwechsel; braucht täglich geistige und körperliche Auslastung	Haart stark im Fellwechsel; braucht täglich geistige und körperliche Auslastung
+ui	Hachiko	Hachiko
+ui	Haftpflicht & Krankenversicherung	Haftpflicht & Krankenversicherung
+ui	Haftpflicht (PFLICHT in Wien/NÖ/vielen DE-Ländern)	Haftpflicht (PFLICHT in Wien/NÖ/vielen DE-Ländern)
+ui	Haftpflicht, Chip & Impfpass	Haftpflicht, Chip & Impfpass
+ui	Halbjährlicher Senior-Check	Halbjährlicher Senior-Check
+ui	Hallo! Ich bin der PuppyCraft-Berater (mit Hund-Skill). Frag mich z.B.:\n- 'Welcher Hund passt zu einem einsamen Oldie in Wien?'\n- 'Familie mit 3 Kids und Katze - worauf achten?'\n- 'Darf mein Hund in Tokio in die U-Bahn oder ins Restaurant?'\n- 'Mein 10 kg Hund hat 40g Zartbitterschokolade gefressen!'	Hallo! Ich bin der PuppyCraft-Berater (mit Hund-Skill). Frag mich z.B.:\n- 'Welcher Hund passt zu einem einsamen Oldie in Wien?'\n- 'Familie mit 3 Kids und Katze - worauf achten?'\n- 'Darf mein Hund in Tokio in die U-Bahn oder ins Restaurant?'\n- 'Mein 10 kg Hund hat 40g Zartbitterschokolade gefressen!'
+ui	Handbuch & Kurzanleitung (F1)...	Handbuch & Kurzanleitung (F1)...
+ui	Handliche Größe & entspanntes Tempo für Senioren	Handliche Größe & entspanntes Tempo für Senioren
+ui	Haus mit Garten	Haus mit Garten
+ui	Haus mit Garten / Stadtrand	Haus mit Garten / Stadtrand
+ui	Havaneser	Havaneser
+ui	Helligkeit	Helligkeit
+ui	Help	Hilfe
+ui	Helvetia PetCare / GRAWE (Österreich-Fokus)	Helvetia PetCare / GRAWE (Österreich-Fokus)
+ui	Herdenschutzhunde (Livestock Guardians)	Herdenschutzhunde (Livestock Guardians)
+ui	Herz abhören (besonders bei Cavalier, Dackel, Pudel) & Blutdruck messen.	Herz abhören (besonders bei Cavalier, Dackel, Pudel) & Blutdruck messen.
+ui	Herz, Nieren, Zähne & Vorsorge-Check	Herz, Nieren, Zähne & Vorsorge-Check
+ui	Herzerkrankungen (Aortenstenose), Tumore, leichte Kurzköpfigkeit	Herzerkrankungen (Aortenstenose), Tumore, leichte Kurzköpfigkeit
+ui	Hinweis: Chat sendet App-Daten an {provider}.	Hinweis: Chat sendet App-Daten an {provider}.
+ui	Hitzschlag (Sommer / Auto)	Hitzschlag (Sommer / Auto)
+ui	Hochintelligent, gelehrig, sportlich und doch wohnungstauglich, haart nicht	Hochintelligent, gelehrig, sportlich und doch wohnungstauglich, haart nicht
+ui	Hochleistungs-Schlittenhunde mit enormem Bewegungs- und Freiheitsdrang, starkem Jagdtrieb, Ausbruchstalent und lautem Heulen -- keine gemütlichen Sofa-Kuschelbären.	Hochleistungs-Schlittenhunde mit enormem Bewegungs- und Freiheitsdrang, starkem Jagdtrieb, Ausbruchstalent und lautem Heulen -- keine gemütlichen Sofa-Kuschelbären.
+ui	Hochspezialisierte Arbeitshunde: Bei reiner Familien-Gassirunde ohne echte Kopfarbeit entstehen oft Nervosität, Hüte-Schnappen nach Kindern/Radfahrern und Zerstörungswut.	Hochspezialisierte Arbeitshunde: Bei reiner Familien-Gassirunde ohne echte Kopfarbeit entstehen oft Nervosität, Hüte-Schnappen nach Kindern/Radfahrern und Zerstörungswut.
+ui	Hochspezialisierte Universitätsmedizin, 24/7 Intensivstation, MRT/CT, Kardiologie, Neurochirurgie	Hochspezialisierte Universitätsmedizin, 24/7 Intensivstation, MRT/CT, Kardiologie, Neurochirurgie
+ui	Hochtriebige Leistungszucht-Linien (besonders Malinois!) gehören in erfahrene Dienst- oder Hundesport-Hände, nicht in normale Familien-Anfängerhaushalte.	Hochtriebige Leistungszucht-Linien (besonders Malinois!) gehören in erfahrene Dienst- oder Hundesport-Hände, nicht in normale Familien-Anfängerhaushalte.
+ui	Hohe Futter- & Tierarztkosten, sabbert & haart stark	Hohe Futter- & Tierarztkosten, sabbert & haart stark
+ui	Hohe Tierarztkosten; bei Hitze über 24 Grad extrem gefährdet	Hohe Tierarztkosten; bei Hitze über 24 Grad extrem gefährdet
+ui	Hund	Hund
+ui	Hund NICHT unbeaufsichtigt am offenen Zaun lassen (Sichtschutz oder doppelter Vorgarten-Zaun!). Briefkasten außen am Zaun anbringen. Bei Klingeln: Hund per Deckentraining in sicheren Nebenraum schicken, bevor die Tür aufgeht. Bei Besuchern keine Zwangs-Begrüßung.	Hund NICHT unbeaufsichtigt am offenen Zaun lassen (Sichtschutz oder doppelter Vorgarten-Zaun!). Briefkasten außen am Zaun anbringen. Bei Klingeln: Hund per Deckentraining in sicheren Nebenraum schicken, bevor die Tür aufgeht. Bei Besuchern keine Zwangs-Begrüßung.
+ui	Hund kg	Hund kg
+ui	Hund schaltet auf Durchzug sobald ein Hase, Reh, Vogel, Jogger oder Radfahrer auftaucht und hetzt unkontrollierbar hinterher.	Hund schaltet auf Durchzug sobald ein Hase, Reh, Vogel, Jogger oder Radfahrer auftaucht und hetzt unkontrollierbar hinterher.
 ui	Hund-Berater Chat	Hund-Berater Chat
+ui	Hund:	Hund:
+ui	Hunde dürfen dort nicht bellen	Hunde dürfen dort nicht bellen
+ui	Hunde in Medien & Film	Hunde in Medien & Film
+ui	Hunde in Medien, Film & Popkultur	Hunde in Medien, Film & Popkultur
+ui	Hunde in Trattorien und auf Terrassen meist gern gesehen; viele ausgewiesene 'Bau Beach' Hundestrände.	Hunde in Trattorien und auf Terrassen meist gern gesehen; viele ausgewiesene 'Bau Beach' Hundestrände.
+ui	Hunde, Katzen, Kleintiere; aktive Vermittlung und Trainerbegleitung	Hunde, Katzen, Kleintiere; aktive Vermittlung und Trainerbegleitung
+ui	Hunde-Demenz (Kognitive Dysfunktion / CCD)	Hunde-Demenz (Kognitive Dysfunktion / CCD)
+ui	Hunde-Probleme ohne Beschönigung	Hunde-Probleme ohne Beschönigung
+ui	Hundeberatung & Alltag	Hundeberatung & Alltag
+ui	Hundedecke (vertrauter Geruch gibt Sicherheit im Hotel)	Hundedecke (vertrauter Geruch gibt Sicherheit im Hotel)
+ui	Hundeenzyklopädie (30 Rassen, Vergleich & Teddybär-Falle)	Hundeenzyklopädie (30 Rassen, Vergleich & Teddybär-Falle)
+ui	Hundefreundlich (Maulkorb mitführen)	Hundefreundlich (Maulkorb mitführen)
+ui	Hundeführschein, Sachkunde, Hundezonen & Öffis	Hundeführschein, Sachkunde, Hundezonen & Öffis
+ui	Hundehalter-Haftpflicht (PFLICHT!)	Hundehalter-Haftpflicht (PFLICHT!)
+ui	Hundehalter-Haftpflicht (z.B. Allianz, Wiener Städtische, UNIQA, Generali, VHV)	Hundehalter-Haftpflicht (z.B. Allianz, Wiener Städtische, UNIQA, Generali, VHV)
+ui	Hunderampe fürs Auto oder Tragegeschirr (z.B. Help-Em-Up) bei Treppen nutzen.	Hunderampe fürs Auto oder Tragegeschirr (z.B. Help-Em-Up) bei Treppen nutzen.
+ui	Hundeschulen & Gruppenkurse	Hundeschulen & Gruppenkurse
+ui	Hundesteuer, §11, Sachkunde & Listenhunde	Hundesteuer, §11, Sachkunde & Listenhunde
+ui	Hundetrainer & Abrichteplätze	Hundetrainer & Abrichteplätze
 ui	Hundezone speichern	Hundezone speichern
+ui	Hundezonen & Auslauf-Merkliste	Hundezonen & Auslauf-Merkliste
+ui	Hundezonen & Tierarzt	Hundezonen & Tierarzt
+ui	Hundsi-Phototool	Hundsi-Phototool
+ui	Hundsi-Tagebuch	Hundsi-Tagebuch
 ui	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)	Hundsi-Tagebuch (Meilensteine, Gewicht & Alltag)
+ui	Hygienisch und spülmaschinenfest	Hygienisch und spülmaschinenfest
+ui	Häufig betroffen: {breeds}	Häufig betroffen: {breeds}
+ui	Häufige Fehler: {text}	Häufige Fehler: {text}
+ui	Höfliche Deeskalation: 'Ich will keinen Konflikt'	Höfliche Deeskalation: 'Ich will keinen Konflikt'
+ui	Hüte- & Treibhunde (Herding Dogs)	Hüte- & Treibhunde (Herding Dogs)
+ui	Hütehunde, Jagdhunde, Rettungshunde, Polizei, Assistenz, Herdenschutz & Schlittenhunde	Hütehunde, Jagdhunde, Rettungshunde, Polizei, Assistenz, Herdenschutz & Schlittenhunde
+ui	Hütet sonst Kinder, Autos oder Katzen! Kein Couch- oder Stadtanfängerhund	Hütet sonst Kinder, Autos oder Katzen! Kein Couch- oder Stadtanfängerhund
+ui	IBH / Trainieren statt Dominieren / CUM CANIS Netzwerk	IBH / Trainieren statt Dominieren / CUM CANIS Netzwerk
+ui	Ibuprofen / Paracetamol / Diclofenac (Menschen-Schmerzmittel)	Ibuprofen / Paracetamol / Diclofenac (Menschen-Schmerzmittel)
+ui	Ideal für Allergiker-Haushalte und Familien.	Ideal für Allergiker-Haushalte und Familien.
+ui	Ideal für sensible Rassen, Tierschutzhunde und Familien mit Kindern.	Ideal für sensible Rassen, Tierschutzhunde und Familien mit Kindern.
+ui	Ideal für:	Ideal für:
+ui	Idefix (Asterix & Obelix)	Idefix (Asterix & Obelix)
+ui	Im Sommer Sandmücken-Prophylaxe (Leishmaniose-Schutz, z.B. Spot-on/Halsband) mit dem Tierarzt besprechen!	Im Sommer Sandmücken-Prophylaxe (Leishmaniose-Schutz, z.B. Spot-on/Halsband) mit dem Tierarzt besprechen!
+ui	Im Sommer nur früh morgens/spät abends raus, Brustgeschirr statt Halsband. Ggf. spezialisierte Gaumensegel-/Nasenloch-OP.	Im Sommer nur früh morgens/spät abends raus, Brustgeschirr statt Halsband. Ggf. spezialisierte Gaumensegel-/Nasenloch-OP.
+ui	Immer fröhlich, robust, extrem sozial mit Kindern und Hunden	Immer fröhlich, robust, extrem sozial mit Kindern und Hunden
+ui	Immer mindestens 3 Stück in jeder Jacke	Immer mindestens 3 Stück in jeder Jacke
+ui	Immer zuerst Tierarzt-Check! Plötzliche Reizbarkeit bei älteren Hunden hat extrem oft versteckte Schmerzen (Arthrose, Zähne, Schilddrüse) als Ursache.	Immer zuerst Tierarzt-Check! Plötzliche Reizbarkeit bei älteren Hunden hat extrem oft versteckte Schmerzen (Arthrose, Zähne, Schilddrüse) als Ursache.
 ui	Impfung speichern	Impfung speichern
+ui	Impfung:	Impfung:
+ui	Impfungen & Persönlicher Impfpass	Impfungen & Persönlicher Impfpass
+ui	Impfungen, Chip, Schliafhansel-Erstcheck, Durchfall, kleine Wunden, Blutbild, Senior-Vorsorge	Impfungen, Chip, Schliafhansel-Erstcheck, Durchfall, kleine Wunden, Blutbild, Senior-Vorsorge
+ui	In Restaurants/Biergärten meist willkommen; viele Hundestrände an Nord- und Ostsee.	In Restaurants/Biergärten meist willkommen; viele Hundestrände an Nord- und Ostsee.
+ui	In Skandinavien sind Hunde im Innenbereich von Restaurants meist nicht erlaubt; Außenterrassen oft möglich (vorher fragen).	In Skandinavien sind Hunde im Innenbereich von Restaurants meist nicht erlaubt; Außenterrassen oft möglich (vorher fragen).
+ui	In Tokio kommt der Hund fast NIRGENDS rein: Normale Restaurants, Cafés, Supermärkte, Tempelanlagen und Museen verbieten Hunde strikt. Nur wenige spezielle 'Dog Cafés' oder Outdoor-Terrassen in Vierteln wie Daikanyama/Odaiba.	In Tokio kommt der Hund fast NIRGENDS rein: Normale Restaurants, Cafés, Supermärkte, Tempelanlagen und Museen verbieten Hunde strikt. Nur wenige spezielle 'Dog Cafés' oder Outdoor-Terrassen in Vierteln wie Daikanyama/Odaiba.
+ui	In Wien gilt in allen öffentlichen Verkehrsmitteln ausnahmslos Leinen- UND Maulkorbpflicht (oder geschlossene Transportbox).	In Wien gilt in allen öffentlichen Verkehrsmitteln ausnahmslos Leinen- UND Maulkorbpflicht (oder geschlossene Transportbox).
+ui	In Wäldern zur Brut- und Setzzeit (Frühjahr/Sommer) regionale Leinenpflicht beachten.	In Wäldern zur Brut- und Setzzeit (Frühjahr/Sommer) regionale Leinenpflicht beachten.
 ui	In Zwischenablage kopieren	In Zwischenablage kopieren
+ui	In deinem Bezirk / Ort	In deinem Bezirk / Ort
+ui	Inkl. OP-/Krankenversicherung	Inkl. OP-/Krankenversicherung
+ui	Innenstadt-Single	Innenstadt-Single
+ui	Innenstadt-Wohnung	Innenstadt-Wohnung
+ui	Innenstadt-Wohnung mit Aufzug, ruhige Menschen, Tierschutz-Adoptanten	Innenstadt-Wohnung mit Aufzug, ruhige Menschen, Tierschutz-Adoptanten
+ui	Innenstadt-Wohnung, ruhige Familien, Oldies mit Sprintmöglichkeit	Innenstadt-Wohnung, ruhige Familien, Oldies mit Sprintmöglichkeit
+ui	Innerhalb 15-60 Min: Schwäche, Taumeln, Zittern, Krämpfe, Koma.	Innerhalb 15-60 Min: Schwäche, Taumeln, Zittern, Krämpfe, Koma.
+ui	Italien (inkl. Südtirol & Strände)	Italien (inkl. Südtirol & Strände)
+ui	Ja, ein alter Hund kann noch lernen -- aber tief eingeschliffene Verhaltensmuster umzubauen ist ungleich schwerer als bei Welpen.	Ja, ein alter Hund kann noch lernen -- aber tief eingeschliffene Verhaltensmuster umzubauen ist ungleich schwerer als bei Welpen.
+ui	Jack Russell Terrier	Jack Russell Terrier
+ui	Jack Russell Terrier & Foxterrier	Jack Russell Terrier & Foxterrier
+ui	Jacke anziehen, Schlüssel nehmen, sofort wieder hinsetzen - Reiz entkoppeln!	Jacke anziehen, Schlüssel nehmen, sofort wieder hinsetzen - Reiz entkoppeln!
+ui	Jagd-/Hüteversuche sofort freundlich umlenken - niemals unkontrolliert hinterherrennen lassen.	Jagd-/Hüteversuche sofort freundlich umlenken - niemals unkontrolliert hinterherrennen lassen.
+ui	Jagdhunde (Hunting Dogs)	Jagdhunde (Hunting Dogs)
+ui	Jagdtrieb & Leinenpöbeln	Jagdtrieb & Leinenpöbeln
+ui	Jagdtrieb & Rückruf-Versagen	Jagdtrieb & Rückruf-Versagen
+ui	Jagdverhalten ist genetisch fest verankert (besonders bei Windhunden, Terriern, Jagd- und Schlittenhunden) und schüttet beim Hetzen massive Glückshormone aus.	Jagdverhalten ist genetisch fest verankert (besonders bei Windhunden, Terriern, Jagd- und Schlittenhunden) und schüttet beim Hetzen massive Glückshormone aus.
+ui	Japan	Japan
+ui	Japan verlangt 180 Tage Wartezeit nach Blut-Titertest und schließt Hunde aus fast allen Restaurants, Geschäften und normalen Zügen aus.	Japan verlangt 180 Tage Wartezeit nach Blut-Titertest und schließt Hunde aus fast allen Restaurants, Geschäften und normalen Zügen aus.
+ui	Japanisch	Japanisch
+ui	Japanische Urtyp-Rassen (Akita, Shiba) sind extrem loyal, aber sehr eigenständig, stolz und oft unverträglich mit fremden Hunden -- nichts für 'Will-to-Please'-Erwartungen.	Japanische Urtyp-Rassen (Akita, Shiba) sind extrem loyal, aber sehr eigenständig, stolz und oft unverträglich mit fremden Hunden -- nichts für 'Will-to-Please'-Erwartungen.
+ui	Jetzt scannen	Jetzt scannen
+ui	Junghund (4-12 Mo)	Junghund (4-12 Mo)
+ui	Kalender für Hundsi-Verleih (Partner, Oma & Verwandte)	Kalender für Hundsi-Verleih (Partner, Oma & Verwandte)
+ui	Kangal, Pyrenäenberghund, Maremmano, Kuvasz, Leonberger (historisch)	Kangal, Pyrenäenberghund, Maremmano, Kuvasz, Leonberger (historisch)
+ui	Katarakt, Patellaluxation; sehr robuste Kleinrasse	Katarakt, Patellaluxation; sehr robuste Kleinrasse
 ui	Katze(n) vorhanden	Katze(n) vorhanden
+ui	Katzen-Fluchtwege nach oben (Kratzbaum) + Kindergitter als hundefreie Katzenzone.	Katzen-Fluchtwege nach oben (Kratzbaum) + Kindergitter als hundefreie Katzenzone.
+ui	Katzenhaft unabhängig, sehr sauber, ruhig im Haus, eigenwillig	Katzenhaft unabhängig, sehr sauber, ruhig im Haus, eigenwillig
+ui	Katzenverträglich	Katzenverträglich
+ui	Kein API-Key gefunden - bitte BYOK eingeben oder Env-Key setzen.	Kein API-Key gefunden - bitte BYOK eingeben oder Env-Key setzen.
+ui	Kein EU-Heimtierausweis, kein Chip, keine altersgerechte Erstimpfung	Kein EU-Heimtierausweis, kein Chip, keine altersgerechte Erstimpfung
+ui	Kein Schönreden: Ein unverträglicher Hund gehört NICHT in Hundezonen! Konsequenter gut sitzender Draht-/Baskerville-Maulkorb (positiv auftrainiert), vorausschauendes Ausweichen und professionelles Einzeltraining. Halter kleiner Hunde: Abstand halten, niemals 'Hallo sagen' zulassen.	Kein Schönreden: Ein unverträglicher Hund gehört NICHT in Hundezonen! Konsequenter gut sitzender Draht-/Baskerville-Maulkorb (positiv auftrainiert), vorausschauendes Ausweichen und professionelles Einzeltraining. Halter kleiner Hunde: Abstand halten, niemals 'Hallo sagen' zulassen.
+ui	Keine (sofort ab Vertragsbeginn)	Keine (sofort ab Vertragsbeginn)
+ui	Keine Treppen, keine Sprünge von Sofa/Auto (Rampen nutzen!), schlank halten. Bei Lähmungserscheinungen sofort in Überweisungspraxis/Tierspital (CT/MRT).	Keine Treppen, keine Sprünge von Sofa/Auto (Rampen nutzen!), schlank halten. Bei Lähmungserscheinungen sofort in Überweisungspraxis/Tierspital (CT/MRT).
+ui	Keyboard Shortcuts	Tastenkürzel
+ui	Keyboard Shortcuts...	Tastenkürzel...
+ui	Kind-Hund- & Katze-Hund-Management	Kind-Hund- & Katze-Hund-Management
 ui	Kinder im Haushalt	Kinder im Haushalt
-ui	LLM & Settings	LLM & Settings
-ui	License: MIT OR Apache-2.0	License: MIT OR Apache-2.0
+ui	Kinderfreundlich	Kinderfreundlich
+ui	Klassisch (2-Silber)	Klassisch (2-Silber)
+ui	Klassisch / Bodenständig	Klassisch / Bodenständig
+ui	Klassischer Wiener Bub-Name, perfekt für Dackel & Mischlinge	Klassischer Wiener Bub-Name, perfekt für Dackel & Mischlinge
+ui	Klein	Klein
+ui	Klein (4-10 kg)	Klein (4-10 kg)
+ui	Kleine Hunde werden oft 14-17 Jahre alt (Senior ab ~9-10 J.), Riesenrassen wie Berner/Leonberger schon ab 6-7 Jahren.	Kleine Hunde werden oft 14-17 Jahre alt (Senior ab ~9-10 J.), Riesenrassen wie Berner/Leonberger schon ab 6-7 Jahren.
+ui	Kleine Rassen (<10 kg): Senior ab ca. 9-10 Jahren.	Kleine Rassen (<10 kg): Senior ab ca. 9-10 Jahren.
+ui	Kleine weiße Begleithunde (Bichon, Malteser, Westie) passen wunderbar in die Wohnung und reisen leicht mit, brauchen aber regelmäßiges Bürsten und echte Erziehung statt Dauer-Tragen.	Kleine weiße Begleithunde (Bichon, Malteser, Westie) passen wunderbar in die Wohnung und reisen leicht mit, brauchen aber regelmäßiges Bürsten und echte Erziehung statt Dauer-Tragen.
+ui	Kleiner weißer Terrier / Bichon-Typ	Kleiner weißer Terrier / Bichon-Typ
+ui	Kleines Nachtlicht einschalten, wenn Sehkraft nachlässt.	Kleines Nachtlicht einschalten, wenn Sehkraft nachlässt.
+ui	Kleinschrittig aufbauen, bevor die Pubertät startet.	Kleinschrittig aufbauen, bevor die Pubertät startet.
+ui	Klettenhund ('Velcro Dog'), sensibel, sportlich, kurzhaarig ohne Unterwolle	Klettenhund ('Velcro Dog'), sensibel, sportlich, kurzhaarig ohne Unterwolle
+ui	Klicke ein Modell zum Auswählen:	Klicke ein Modell zum Auswählen:
+ui	Klinik:	Klinik:
+ui	Knautschiger Falten-Plüschwelpe.	Knautschiger Falten-Plüschwelpe.
+ui	Kognitive Dysfunktion (Hunde-Demenz)	Kognitive Dysfunktion (Hunde-Demenz)
+ui	Kommissar Rex	Kommissar Rex
+ui	Kong / Schleckmatte / Kauwurzel	Kong / Schleckmatte / Kauwurzel
+ui	Kontrast	Kontrast
+ui	Kopf abwenden / Blick abwenden	Kopf abwenden / Blick abwenden
+ui	Kopfarbeit & Rückruf	Kopfarbeit & Rückruf
+ui	Kopfschiefhalten, Kratzen am Ohr, braun-schwarzer Belag, süßlicher/übler Geruch.	Kopfschiefhalten, Kratzen am Ohr, braun-schwarzer Belag, süßlicher/übler Geruch.
+ui	Kopie der Haftpflichtversicherung (oft in Italien/AT verlangt)	Kopie der Haftpflichtversicherung (oft in Italien/AT verlangt)
+ui	Kosten realistisch einplanen: ca. 60-110 EUR pro Einzelstunde; oft reichen 3-5 gezielte Termine plus konsequentes eigenes Üben.	Kosten realistisch einplanen: ca. 60-110 EUR pro Einzelstunde; oft reichen 3-5 gezielte Termine plus konsequentes eigenes Üben.
+ui	Kosten-Rechner	Kosten-Rechner
+ui	Kosten/Monat	Kosten/Monat
+ui	Kotbeutel + Reiseapotheke (Zeckenzange, Desinfektion, Kohletabletten, Pfotensalbe)	Kotbeutel + Reiseapotheke (Zeckenzange, Desinfektion, Kohletabletten, Pfotensalbe)
+ui	Kotbeutel + Tasche	Kotbeutel + Tasche
+ui	Kranken- & OP-Versicherung	Kranken- & OP-Versicherung
+ui	Kranken- & OP-Versicherung (Spezialist seit 1890)	Kranken- & OP-Versicherung (Spezialist seit 1890)
+ui	Kroatien (Adria / Istrien / Dalmatien)	Kroatien (Adria / Istrien / Dalmatien)
+ui	Kuba / Westlicher Mittelmeerraum	Kuba / Westlicher Mittelmeerraum
+ui	Kurz ins Nebenzimmer, Tür zu, ruhig wieder rein BEVOR der Hund fiept.	Kurz ins Nebenzimmer, Tür zu, ruhig wieder rein BEVOR der Hund fiept.
+ui	Kurzanleitung	Kurzanleitung
+ui	Kurze Ausflüge: U-Bahn-Eingang beobachten, Kinderwagen, Regenschirm, verschiedene Untergründe.	Kurze Ausflüge: U-Bahn-Eingang beobachten, Kinderwagen, Regenschirm, verschiedene Untergründe.
+ui	Kurze Löserunde -> viel ungestörte Schlafenszeit	Kurze Löserunde -> viel ungestörte Schlafenszeit
+ui	Kurze Nachtrunde, Rampe/Teppiche gegen Rutschen bereithalten	Kurze Nachtrunde, Rampe/Teppiche gegen Rutschen bereithalten
+ui	Körperlich zu fordernd / schwer zu halten im Alter	Körperlich zu fordernd / schwer zu halten im Alter
+ui	Körpersprache	Körpersprache
+ui	LLM & Chat-Einstellungen...	LLM & Chat-Einstellungen...
+ui	LLM & Settings	LLM & Einstellungen
+ui	LMU Tierklinik München / FU Berlin Kleintierklinik / Tierspital Zürich (Vetsuisse)	LMU Tierklinik München / FU Berlin Kleintierklinik / Tierspital Zürich (Vetsuisse)
+ui	Labrador Retriever	Labrador Retriever
+ui	Labrador Retriever, Golden Retriever, Deutscher Schäferhund, Border Collie, Leonberger / Neufundländer	Labrador Retriever, Golden Retriever, Deutscher Schäferhund, Border Collie, Leonberger / Neufundländer
+ui	Labrador Retriever, Golden Retriever, Großpudel, Havaneser / Bichon (Therapie)	Labrador Retriever, Golden Retriever, Großpudel, Havaneser / Bichon (Therapie)
+ui	Lade ein Foto von deinem Hund, passe Licht/Wärme/Drehung/Zuschnitt an und speichere es.	Lade ein Foto von deinem Hund, passe Licht/Wärme/Drehung/Zuschnitt an und speichere es.
+ui	Laden	Laden
+ui	Langes Fell braucht regelmäßiges Bürsten oder praktischen Kurzhaarschnitt	Langes Fell braucht regelmäßiges Bürsten oder praktischen Kurzhaarschnitt
+ui	Langhaarcollie (Foto: Sheltie / Collie-Typ)	Langhaarcollie (Foto: Sheltie / Collie-Typ)
+ui	Langzeit-Auffrischung laut Herstellerbeipackzettel	Langzeit-Auffrischung laut Herstellerbeipackzettel
+ui	Lassie	Lassie
+ui	Lassie Tierversicherung (AT / DE)	Lassie Tierversicherung (AT / DE)
+ui	Laufende Kosten pro Monat: ~{eur} EUR (Futter, Steuer, Haftpflicht, Rücklage)	Laufende Kosten pro Monat: ~{eur} EUR (Futter, Steuer, Haftpflicht, Rücklage)
+ui	Lautes Schnorcheln schon in Ruhe, Würgen, blaue Zunge bei Hitze oder Aufregung.	Lautes Schnorcheln schon in Ruhe, Würgen, blaue Zunge bei Hitze oder Aufregung.
+ui	Leben rund um die Uhr selbstständig bei der Herde und verteidigen Schafe gegen Wölfe, Bären und Diebe -- ohne auf menschliche Befehle zu warten.	Leben rund um die Uhr selbstständig bei der Herde und verteidigen Schafe gegen Wölfe, Bären und Diebe -- ohne auf menschliche Befehle zu warten.
+ui	Lebendiger Teddybär / Löwenjunges mit Plüschfell und blauer Zunge.	Lebendiger Teddybär / Löwenjunges mit Plüschfell und blauer Zunge.
+ui	Leider kürzere Lebenserwartung (Krebs, HD/ED); hitzeempfindlich	Leider kürzere Lebenserwartung (Krebs, HD/ED); hitzeempfindlich
+ui	Leine UND Maulkorb (oder geschlossene Box)	Leine UND Maulkorb (oder geschlossene Box)
+ui	Leinenaggression (Leash Reactivity / Leinenpöbeln)	Leinenaggression (Leash Reactivity / Leinenpöbeln)
+ui	Leinenführigkeit: Ziehen bringt den Hund niemals vorwärts (stehen bleiben / Richtungswechsel); lockere Leine wird konsequent belohnt.	Leinenführigkeit: Ziehen bringt den Hund niemals vorwärts (stehen bleiben / Richtungswechsel); lockere Leine wird konsequent belohnt.
+ui	Lenken Schaf-, Ziegen- oder Rinderherden über weite Flächen durch Blickkontakt ('Auge'), blitzschnelle Manöver und enge Zusammenarbeit mit dem Schäfer.	Lenken Schaf-, Ziegen- oder Rinderherden über weite Flächen durch Blickkontakt ('Auge'), blitzschnelle Manöver und enge Zusammenarbeit mit dem Schäfer.
+ui	Leonberger	Leonberger
+ui	Leptospirose (jährlich)	Leptospirose (jährlich)
+ui	Lernfreudiges Training	Lernfreudiges Training
+ui	Letzte ruhige Pipi-Runde vor dem Schlafen (Welpen brauchen 18-20h Schlaf!)	Letzte ruhige Pipi-Runde vor dem Schlafen (Welpen brauchen 18-20h Schlaf!)
+ui	License: MIT OR Apache-2.0	Lizenz: MIT ODER Apache-2.0
+ui	Lift / Erdgeschoss	Lift / Erdgeschoss
+ui	Lockere Leine: Stehenbleiben wenn Zug drauf ist, jeden Blickkontakt und lockeres Laufen belohnen.	Lockere Leine: Stehenbleiben wenn Zug drauf ist, jeden Blickkontakt und lockeres Laufen belohnen.
+ui	Lokal - kein API-Key erforderlich.	Lokal - kein API-Key erforderlich.
+ui	Lokal / Tierheim	Lokal / Tierheim
+ui	Lokale Haustierarzt-Praxis (Allgemeinmedizin)	Lokale Haustierarzt-Praxis (Allgemeinmedizin)
+ui	Lokale Tipps:	Lokale Tipps:
+ui	Loyal, mutig, arbeitswillig, starker Schutz- und Wachtrieb	Loyal, mutig, arbeitswillig, starker Schutz- und Wachtrieb
+ui	Lustiges kurzbeiniges Plüsch-Kissen ('Queen-Hund').	Lustiges kurzbeiniges Plüsch-Kissen ('Queen-Hund').
+ui	Lächelnde weiße Schneewolke / flauschiger Kuschelwolf.	Lächelnde weiße Schneewolke / flauschiger Kuschelwolf.
+ui	Läufer, Radfahrer, aktive Familien mit viel Zeit	Läufer, Radfahrer, aktive Familien mit viel Zeit
+ui	Läufer/Teppiche auf Glattböden auslegen; Autorampe statt Sprung aus dem Kofferraum.	Läufer/Teppiche auf Glattböden auslegen; Autorampe statt Sprung aus dem Kofferraum.
+ui	Löschen	Löschen
+ui	Löst bis heute Schäferhund-Begeisterung aus: ein genialer Arbeitshund, der aber konsequente Führung, Kopfarbeit und viel Bewegung braucht -- kein reiner Couch-Hund.	Löst bis heute Schäferhund-Begeisterung aus: ein genialer Arbeitshund, der aber konsequente Führung, Kopfarbeit und viel Bewegung braucht -- kein reiner Couch-Hund.
+ui	MDR1-Defekt, CEA, regelmäßig kämmen	MDR1-Defekt, CEA, regelmäßig kämmen
+ui	MDR1-Defekt, HD/ED, Katarakt	MDR1-Defekt, HD/ED, Katarakt
+ui	MDR1-Gendefekt (Arzneimittel-Überempfindlichkeit)	MDR1-Gendefekt (Arzneimittel-Überempfindlichkeit)
+ui	MDR1-Gendefekt, CEA, Epilepsie	MDR1-Gendefekt, CEA, Epilepsie
+ui	MITTEL BIS HOCH	MITTEL BIS HOCH
+ui	MITTEL-HOCH	MITTEL-HOCH
+ui	MVD (Herzklappen), Syringomyelie - nur vom geprüften Züchter mit Herzschall!	MVD (Herzklappen), Syringomyelie - nur vom geprüften Züchter mit Herzschall!
+ui	Macadamianüsse	Macadamianüsse
+ui	Magen-Darm- & Herz-Kreislauf-Symptome wahrscheinlich. Sofort Tierarzt kontaktieren (ggf. Erbrechen auslösen).	Magen-Darm- & Herz-Kreislauf-Symptome wahrscheinlich. Sofort Tierarzt kontaktieren (ggf. Erbrechen auslösen).
+ui	Magendrehung (NOTFALL!)	Magendrehung (NOTFALL!)
+ui	Magendrehung (Torsio ventriculi)	Magendrehung (Torsio ventriculi)
+ui	Magendrehung, HD, Addison-Krankheit	Magendrehung, HD, Addison-Krankheit
+ui	Magyar Vizsla	Magyar Vizsla
+ui	Malteser	Malteser
+ui	Management & Lösung: {text}	Management & Lösung: {text}
+ui	Mangelnde Sozialisierung (Deprivationssyndrom bei Vermehrer-/Straßenhunden), Genetik oder traumatische Erlebnisse. WICHTIG: Angst schnappt oft nach vorne -- ein verängstigter Hund in der Ecke beißt aus Selbstschutz!	Mangelnde Sozialisierung (Deprivationssyndrom bei Vermehrer-/Straßenhunden), Genetik oder traumatische Erlebnisse. WICHTIG: Angst schnappt oft nach vorne -- ein verängstigter Hund in der Ecke beißt aus Selbstschutz!
+ui	Marley (Marley & Ich)	Marley (Marley & Ich)
+ui	Maulkorb (bequem, hechel-fähig!)	Maulkorb (bequem, hechel-fähig!)
+ui	Max	Max
+ui	Max Größe:	Max Größe:
+ui	Maximale Tool-Runden (6) erreicht.	Maximale Tool-Runden (6) erreicht.
+ui	Medizin, Spitäler & Vers.	Medizin, Spitäler & Vers.
+ui	Medizin, Tierspitäler & Hundeversicherung	Medizin, Tierspitäler & Hundeversicherung
+ui	Mehr Hundsi-Werkzeuge (20+ Features für Alltag & Vorbereitung)	Mehr Hundsi-Werkzeuge (20+ Features für Alltag & Vorbereitung)
+ui	Mehr Tools (20+)	Mehr Tools (20+)
+ui	Mehrere Kennenlern-Spaziergänge vor Adoption, sehr seriöse Einschätzung (Kinder/Katzen).	Mehrere Kennenlern-Spaziergänge vor Adoption, sehr seriöse Einschätzung (Kinder/Katzen).
+ui	Meist nur leichte Magen-Darm-Reizung. Hund gut beobachten; bei Unsicherheit Tierarzt anrufen.	Meist nur leichte Magen-Darm-Reizung. Hund gut beobachten; bei Unsicherheit Tierarzt anrufen.
+ui	Meldet zuverlässig jeden Besucher - in hellhörigen Mietshäusern Training nötig	Meldet zuverlässig jeden Besucher - in hellhörigen Mietshäusern Training nötig
+ui	Merkmal	Merkmal
+ui	Methodik	Methodik
+ui	Methodik: {meth}	Methodik: {meth}
+ui	Mexiko	Mexiko
+ui	Min. Auslauf/Tag	Min. Auslauf/Tag
+ui	Mind. 3-5 Mio. EUR Deckung; wichtig: Mietsachschäden & Fremdbetreuung (Partner/Oma!) einschließen.	Mind. 3-5 Mio. EUR Deckung; wichtig: Mietsachschäden & Fremdbetreuung (Partner/Oma!) einschließen.
+ui	Minzöl in Spuren	Minzöl in Spuren
+ui	Missgeschick drinnen? Niemals schimpfen oder Nase hineindrücken! Wortlos aufwischen und Stelle mit Enzymreiniger (kein Ammoniak) entduften.	Missgeschick drinnen? Niemals schimpfen oder Nase hineindrücken! Wortlos aufwischen und Stelle mit Enzymreiniger (kein Ammoniak) entduften.
+ui	Mit Leberwurst positiv trainieren - Pflicht für Öffis & Notfälle	Mit Leberwurst positiv trainieren - Pflicht für Öffis & Notfälle
+ui	Mit sauberem Wasser spülen, desinfizieren, zwischen den Zehen abpolstern, lockeren Verband + Socke, Tierarzt bei tiefem Schnitt.	Mit sauberem Wasser spülen, desinfizieren, zwischen den Zehen abpolstern, lockeren Verband + Socke, Tierarzt bei tiefem Schnitt.
+ui	Mittel	Mittel
+ui	Mittel (10-25 kg)	Mittel (10-25 kg)
+ui	Mittel (chronisch, früh abklären)	Mittel (chronisch, früh abklären)
+ui	Mittel (quälender Juckreiz)	Mittel (quälender Juckreiz)
+ui	Mittel - Tierarzt anrufen!	Mittel - Tierarzt anrufen!
+ui	Mittel bis Hoch (Hitzschlag-Gefahr!)	Mittel bis Hoch (Hitzschlag-Gefahr!)
+ui	Mittel-Hoch (sehr schmerzhaft)	Mittel-Hoch (sehr schmerzhaft)
+ui	Mittelmeerkrankheiten-Test (ab 6-12 Monate sinnvoll): Leishmaniose, Ehrlichiose, Babesiose, Anaplasmose, Herzwurm (Dirofilaria)	Mittelmeerkrankheiten-Test (ab 6-12 Monate sinnvoll): Leishmaniose, Ehrlichiose, Babesiose, Anaplasmose, Herzwurm (Dirofilaria)
+ui	Mittlere Rassen (10-25 kg): Senior ab ca. 8 Jahren.	Mittlere Rassen (10-25 kg): Senior ab ca. 8 Jahren.
+ui	Mobile Tierärzte ermöglichen einen ruhigen Abschied zu Hause in vertrauter Umgebung.	Mobile Tierärzte ermöglichen einen ruhigen Abschied zu Hause in vertrauter Umgebung.
+ui	Model:	Modell:
+ui	Moderne Ortsgruppen arbeiten über positive Verstärkung (vorher Probestunde ansehen!).	Moderne Ortsgruppen arbeiten über positive Verstärkung (vorher Probestunde ansehen!).
+ui	Modernes städtisches Tierheim für Fund- und Abgabetiere in Wien	Modernes städtisches Tierheim für Fund- und Abgabetiere in Wien
+ui	Monat 4-6 (Grundsignale)	Monat 4-6 (Grundsignale)
+ui	Mops (bevorzugt Retromops)	Mops (bevorzugt Retromops)
+ui	Mops, Französische Bulldogge, Englische Bulldogge	Mops, Französische Bulldogge, Englische Bulldogge
+ui	Mutig, loyal, extrem handlich (passt in Flugzeugkabine & Tokio-Tasche)	Mutig, loyal, extrem handlich (passt in Flugzeugkabine & Tokio-Tasche)
+ui	Muttertier wird nicht gezeigt oder wirkt apathisch / verängstigt	Muttertier wird nicht gezeigt oder wirkt apathisch / verängstigt
+ui	Müssen extrem nervenstark, freundlich und menschenbezogen sein. Assistenzhunde haben gesetzliche Zutrittsrechte (auch in Supermärkten, Öffis und Spitälern) -- niemals im Dienst streicheln oder ablenken!	Müssen extrem nervenstark, freundlich und menschenbezogen sein. Assistenzhunde haben gesetzliche Zutrittsrechte (auch in Supermärkten, Öffis und Spitälern) -- niemals im Dienst streicheln oder ablenken!
+ui	NIEMALS dem Hund einfach etwas gewaltsam wegnehmen oder beim Fressen stören! Kinder konsequent fernhalten. Über Tauschgeschäfte arbeiten (Super-Leckerli anbieten im Tausch gegen Objekt) und im Vorbeigehen Leckerlis in den Napf fallen lassen -> Nähe bedeutet Gewinn statt Verlust.	NIEMALS dem Hund einfach etwas gewaltsam wegnehmen oder beim Fressen stören! Kinder konsequent fernhalten. Über Tauschgeschäfte arbeiten (Super-Leckerli anbieten im Tausch gegen Objekt) und im Vorbeigehen Leckerlis in den Napf fallen lassen -> Nähe bedeutet Gewinn statt Verlust.
+ui	NOTFALL! Sofort in die Tierklinik fahren, auf dem Weg anrufen!	NOTFALL! Sofort in die Tierklinik fahren, auf dem Weg anrufen!
+ui	Nach dem Fressen mind. 60-90 Min Ruhe! 2-3 kleinere Mahlzeiten statt 1 Riesenportion. Bei Symptomen SOFORT ins nächste 24/7-Tierspital fahren!	Nach dem Fressen mind. 60-90 Min Ruhe! 2-3 kleinere Mahlzeiten statt 1 Riesenportion. Bei Symptomen SOFORT ins nächste 24/7-Tierspital fahren!
+ui	Nach großen Kinofilmen und TV-Serien explodieren oft die Welpenkäufe genau dieser Rasse -- und Monate später landen überforderte Junghunde im Tierheim. Lass dich inspirieren, aber wähle deine Rasse immer nach deinem echten Alltag!	Nach großen Kinofilmen und TV-Serien explodieren oft die Welpenkäufe genau dieser Rasse -- und Monate später landen überforderte Junghunde im Tierheim. Lass dich inspirieren, aber wähle deine Rasse immer nach deinem echten Alltag!
+ui	Nach guter Auslastung + Schleckmatte; mit Kamera prüfen ob der Hund schläft.	Nach guter Auslastung + Schleckmatte; mit Kamera prüfen ob der Hund schläft.
+ui	Nach jedem Aufwachen, Fressen und Spielen sofort ruhig zur selben Pipi-Stelle tragen.	Nach jedem Aufwachen, Fressen und Spielen sofort ruhig zur selben Pipi-Stelle tragen.
+ui	Nach jedem Sommerspaziergang Pfotenzwischenräume & Ohren kontrollieren, Pfotenfell kurz halten. Bei Verdacht SOFORT zum Tierarzt (nicht mit Pinzette abreißen - Rest wandert weiter!).	Nach jedem Sommerspaziergang Pfotenzwischenräume & Ohren kontrollieren, Pfotenfell kurz halten. Bei Verdacht SOFORT zum Tierarzt (nicht mit Pinzette abreißen - Rest wandert weiter!).
+ui	Nach jedem großen Kino-Erfolg ('101 Dalmatiner', 'Lassie', 'Kommissar Rex') stiegen die Welpenkäufe dieser Rassen sprunghaft an -- und Monate später füllten sich die Tierheime mit überforderten Junghunden. Serien wie 'Benji' und 'Boomer' zeigten dagegen, wie großartig Tierheim-Mischlinge sind!	Nach jedem großen Kino-Erfolg ('101 Dalmatiner', 'Lassie', 'Kommissar Rex') stiegen die Welpenkäufe dieser Rassen sprunghaft an -- und Monate später füllten sich die Tierheime mit überforderten Junghunden. Serien wie 'Benji' und 'Boomer' zeigten dagegen, wie großartig Tierheim-Mischlinge sind!
+ui	Nachts Welpen in offener Box/Körbchen neben dem Bett schlafen lassen -- du hörst sofort, wenn er unruhig wird.	Nachts Welpen in offener Box/Körbchen neben dem Bett schlafen lassen -- du hörst sofort, wenn er unruhig wird.
+ui	Name positiv verknüpfen: Name sagen -> Blickkontakt -> Keks.	Name positiv verknüpfen: Name sagen -> Blickkontakt -> Keks.
+ui	Name:	Name:
+ui	Namen-Finder	Namen-Finder
+ui	Nase ins Malheur drücken (zerstört Vertrauen!), 1-Stunden-Spaziergänge mit einem 10-Wochen-Welpen (Regel: ca. 5 Min pro Lebensmonat am Stück).	Nase ins Malheur drücken (zerstört Vertrauen!), 1-Stunden-Spaziergänge mit einem 10-Wochen-Welpen (Regel: ca. 5 Min pro Lebensmonat am Stück).
+ui	Nasen- und Beutetrieb sind extrem ausgeprägt! Dummytraining, Fährtenarbeit und Mantrailing sind perfekte Ersatzjobs für nicht-jagende Halter.	Nasen- und Beutetrieb sind extrem ausgeprägt! Dummytraining, Fährtenarbeit und Mantrailing sind perfekte Ersatzjobs für nicht-jagende Halter.
+ui	Neigung zu Übergewicht, Ohrenentzündungen, Bandscheiben	Neigung zu Übergewicht, Ohrenentzündungen, Bandscheiben
 ui	Neu: Tagebuch-Eintrag	Neu: Tagebuch-Eintrag
 ui	Neu: Verleih-Termin	Neu: Verleih-Termin
 ui	Neue Impfung eintragen	Neue Impfung eintragen
 ui	Neuer Tagebuch-Eintrag	Neuer Tagebuch-Eintrag
+ui	Neufundland / UK	Neufundland / UK
+ui	Nicht für Innenstadt-Wohnungen mit Treppen oder heiße Dachgeschosse	Nicht für Innenstadt-Wohnungen mit Treppen oder heiße Dachgeschosse
+ui	Nicht ganz: {expl}	Nicht ganz: {expl}
+ui	Nicht ideal für trubelige Haushalte mit Kindern	Nicht ideal für trubelige Haushalte mit Kindern
+ui	Nicht selbst Erbrechen auslösen ohne Tierarzt-Anweisung! Giftrest/Verpackung einpacken und sofort in die Klinik.	Nicht selbst Erbrechen auslösen ohne Tierarzt-Anweisung! Giftrest/Verpackung einpacken und sofort in die Klinik.
+ui	Nie im parkenden Auto lassen! Bei Taumeln/dunkelroten Schleimhäuten: Hund in Schatten, mit kühlem (nicht eiskaltem!) Wasser an Pfoten & Bauch kühlen, sofort Tierarzt.	Nie im parkenden Auto lassen! Bei Taumeln/dunkelroten Schleimhäuten: Hund in Schatten, mit kühlem (nicht eiskaltem!) Wasser an Pfoten & Bauch kühlen, sofort Tierarzt.
+ui	Niederösterreich / Bundesländer (AT)	Niederösterreich / Bundesländer (AT)
+ui	Niedlicher Plüschfuchs ('Hachiko' / 'Doge'-Meme).	Niedlicher Plüschfuchs ('Hachiko' / 'Doge'-Meme).
+ui	Noch kein Foto geöffnet. Klicke oben auf 'Foto öffnen...'.	Noch kein Foto geöffnet. Klicke oben auf 'Foto öffnen...'.
+ui	Nordisch	Nordisch
+ui	Nordische Schlittenhunde (Husky, Malamute, Samojede) sind geborene Langstreckenläufer mit starkem Freiheitsdrang -- für Stadtwohnungen ohne enormen Sport-Einsatz völlig ungeeignet.	Nordische Schlittenhunde (Husky, Malamute, Samojede) sind geborene Langstreckenläufer mit starkem Freiheitsdrang -- für Stadtwohnungen ohne enormen Sport-Einsatz völlig ungeeignet.
+ui	Normal	Normal
+ui	Normales hündisches Sicherungsverhalten, oft verstärkt durch Konkurrenz im Wurf, Straßenerfahrung oder falsche 'Ich bin der Chef und nehme dir alles weg'-Übungen.	Normales hündisches Sicherungsverhalten, oft verstärkt durch Konkurrenz im Wurf, Straßenerfahrung oder falsche 'Ich bin der Chef und nehme dir alles weg'-Übungen.
+ui	Notdienst, stationäre Aufnahme, Chirurgie, Bildgebung (Röntgen/Ultraschall/CT)	Notdienst, stationäre Aufnahme, Chirurgie, Bildgebung (Röntgen/Ultraschall/CT)
+ui	Notfall-Kontakt:	Notfall-Kontakt:
+ui	Notfall: {text}	Notfall: {text}
+ui	Notfälle & Überweisungen auf Maximalversorger-Niveau in DE/CH.	Notfälle & Überweisungen auf Maximalversorger-Niveau in DE/CH.
+ui	Notiz:	Notiz:
+ui	Nur Leine	Nur Leine
+ui	Nur Welpen von HD/ED-geröntgten Eltern (ÖKV/VDH) kaufen! Welpen im 1. Jahr keine Treppen/hohen Sprünge zumuten, schlank halten, Physiotherapie/Hydrotherapie nutzen.	Nur Welpen von HD/ED-geröntgten Eltern (ÖKV/VDH) kaufen! Welpen im 1. Jahr keine Treppen/hohen Sprünge zumuten, schlank halten, Physiotherapie/Hydrotherapie nutzen.
+ui	NÖ Hundehaltegesetz (2023-2025)	NÖ Hundehaltegesetz (2023-2025)
+ui	Nächste fällig:	Nächste fällig:
+ui	Nächtliche Unruhe, Starren gegen Wände oder Vergessen der Stubenreinheit können Anzeichen von CCD sein.	Nächtliche Unruhe, Starren gegen Wände oder Vergessen der Stubenreinheit können Anzeichen von CCD sein.
+ui	OFFLINE	OFFLINE
+ui	ONLINE ({count} Modelle)	ONLINE ({count} Modelle)
+ui	OP-Kosten-Versicherung	OP-Kosten-Versicherung
+ui	OP-Schutz & Vollversicherung	OP-Schutz & Vollversicherung
+ui	Obelix' winziger, treuer Begleiter, der in Tränen ausbricht, sobald ein Baum gefällt wird -- vermutlich der erste Umweltaktivist unter den Comic-Hunden.	Obelix' winziger, treuer Begleiter, der in Tränen ausbricht, sobald ein Baum gefällt wird -- vermutlich der erste Umweltaktivist unter den Comic-Hunden.
+ui	Obligatorische Registrierung in AMICUS; strenge kantonale Rasseverbote (z.B. Zürich, Genf, Wallis, Freiburg).	Obligatorische Registrierung in AMICUS; strenge kantonale Rasseverbote (z.B. Zürich, Genf, Wallis, Freiburg).
+ui	Offene Fontanelle, Patellaluxation, Zahnprobleme, Unterkühlung	Offene Fontanelle, Patellaluxation, Zahnprobleme, Unterkühlung
+ui	Offizielle Liste auf tierschutzqualifiziert.at - beste Empfehlung in Österreich.	Offizielle Liste auf tierschutzqualifiziert.at - beste Empfehlung in Österreich.
+ui	Ohne Konsequenz und Ruhelernen schnell überdreht und territorial	Ohne Konsequenz und Ruhelernen schnell überdreht und territorial
+ui	Ohren nach dem Schwimmen sanft trocknen. Keine Wattestäbchen verwenden! Tierarzt prüft Trommelfell vor Ohrentropfen.	Ohren nach dem Schwimmen sanft trocknen. Keine Wattestäbchen verwenden! Tierarzt prüft Trommelfell vor Ohrentropfen.
+ui	Ohrenentzündung (Otitis externa)	Ohrenentzündung (Otitis externa)
+ui	Ohrenentzündungen (lange Schlappohren!), PRA, Nierenerkrankung	Ohrenentzündungen (lange Schlappohren!), PRA, Nierenerkrankung
+ui	Optik-Täuschung: {text}	Optik-Täuschung: {text}
+ui	Optional / Pension	Optional / Pension
+ui	Ort:	Ort:
+ui	Orte: {city} | Verband: {assoc}	Orte: {city} | Verband: {assoc}
+ui	Osteosarkom-Vorsorge, dünne Haut, Kälteempfindlichkeit	Osteosarkom-Vorsorge, dünne Haut, Kälteempfindlichkeit
+ui	PFLICHT (UK & Irland): ISO-Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt) UND tierärztlich dokumentierte Bandwurm-Behandlung (Echinococcus / Praziquantel) 24-120 Stunden (1-5 Tage) VOR Einreise! Für Irland & Nordirland reicht der EU-Heimtierausweis; für Großbritannien zusätzlich GB-Gesundheitszeugnis (AHC) beachten. STRIKTE RASSEVERBOTE: In ganz UK (England, Wales, Schottland, Nordirland) UND Irland herrscht ein TOTALVERBOT für den gefährlichen XL Bully ('Bully XXL'), zudem in UK für Pit Bull Terrier, Japanese Tosa, Dogo Argentino & Fila Brasileiro (Einreise führt zu Beschlagnahme!). In Irland zusätzlich Maulkorb-/Kurzleinenpflicht für 11 'Restricted Breeds'.	PFLICHT (UK & Irland): ISO-Mikrochip, gültige Tollwutimpfung (mind. 21 Tage alt) UND tierärztlich dokumentierte Bandwurm-Behandlung (Echinococcus / Praziquantel) 24-120 Stunden (1-5 Tage) VOR Einreise! Für Irland & Nordirland reicht der EU-Heimtierausweis; für Großbritannien zusätzlich GB-Gesundheitszeugnis (AHC) beachten. STRIKTE RASSEVERBOTE: In ganz UK (England, Wales, Schottland, Nordirland) UND Irland herrscht ein TOTALVERBOT für den gefährlichen XL Bully ('Bully XXL'), zudem in UK für Pit Bull Terrier, Japanese Tosa, Dogo Argentino & Fila Brasileiro (Einreise führt zu Beschlagnahme!). In Irland zusätzlich Maulkorb-/Kurzleinenpflicht für 11 'Restricted Breeds'.
+ui	PRA, Patellaluxation; regelmäßiges Scheren nötig	PRA, Patellaluxation; regelmäßiges Scheren nötig
+ui	PRA-DNA, Patellaluxation, HD (Großpudel), Katarakt	PRA-DNA, Patellaluxation, HD (Großpudel), Katarakt
+ui	Passend für Shiba Inu oder ruhige Begleiter	Passend für Shiba Inu oder ruhige Begleiter
+ui	Patellaluxation, Linsenluxation	Patellaluxation, Linsenluxation
+ui	Patellaluxation, Tränenstein, regelmäßige Fellpflege nötig	Patellaluxation, Tränenstein, regelmäßige Fellpflege nötig
+ui	Perfekt für Senioren-Begleiter oder Dackel	Perfekt für Senioren-Begleiter oder Dackel
+ui	Perfekt für Stadt-Check und ruhige ältere Begleithunde.	Perfekt für Stadt-Check und ruhige ältere Begleithunde.
+ui	Personen-, Sach- und Vermögensschäden (mind. 3-10 Mio. EUR wählen!), inkl. Mietsachschäden & Fremdbetreuung.	Personen-, Sach- und Vermögensschäden (mind. 3-10 Mio. EUR wählen!), inkl. Mietsachschäden & Fremdbetreuung.
+ui	Pflegeaufwand beim Fell; braucht klare, sanfte Führung	Pflegeaufwand beim Fell; braucht klare, sanfte Führung
+ui	Pflicht-Core	Pflicht-Core
+ui	Pflicht-Gesundheitsuntersuchungen je Rasse (HD/ED, Augen PRA, Herz, DNA), Wurfabnahme durch Zuchtwart	Pflicht-Gesundheitsuntersuchungen je Rasse (HD/ED, Augen PRA, Herz, DNA), Wurfabnahme durch Zuchtwart
+ui	Pfotenverletzung / Schnitt	Pfotenverletzung / Schnitt
 ui	Phototool für Hundsiphotos	Phototool für Hundsiphotos
+ui	Pipi-Wiese -> 10 Min Umwelttraining / Sozialisierung -> Schlafen	Pipi-Wiese -> 10 Min Umwelttraining / Sozialisierung -> Schlafen
+ui	Pipi-Wiese -> Mittagessen -> Kauartikel -> 2-3 Std Mittagsruhe	Pipi-Wiese -> Mittagessen -> Kauartikel -> 2-3 Std Mittagsruhe
+ui	Pipi-Wiese -> kurzes Rückrufspiel -> Abendessen -> Kuscheln	Pipi-Wiese -> kurzes Rückrufspiel -> Abendessen -> Kuscheln
+ui	Plane Betreuungszeiten und generiere mit einem Klick einen Übergabe-Steckbrief.	Plane Betreuungszeiten und generiere mit einem Klick einen Übergabe-Steckbrief.
+ui	Plötzliches heftiges Kopfschütteln nach Wiesenlauf, Niesen mit Nasenbluten, geschwollene/beleckte Stelle zwischen den Zehen, zugekniffenes Auge.	Plötzliches heftiges Kopfschütteln nach Wiesenlauf, Niesen mit Nasenbluten, geschwollene/beleckte Stelle zwischen den Zehen, zugekniffenes Auge.
+ui	Polaroid-Rahmen	Polaroid-Rahmen
+ui	Polizei-, Zoll- & Diensthunde (Police & Detection)	Polizei-, Zoll- & Diensthunde (Police & Detection)
+ui	Port 1234 nicht aktiv ({err})	Port 1234 nicht aktiv ({err})
+ui	Positiv / Marker- & Clickertraining (R+ / Force-Free): Belohnt erwünschtes Verhalten präzise, baut Vertrauen auf, wissenschaftlich erste Wahl besonders bei Angst & Aggression.	Positiv / Marker- & Clickertraining (R+ / Force-Free): Belohnt erwünschtes Verhalten präzise, baut Vertrauen auf, wissenschaftlich erste Wahl besonders bei Angst & Aggression.
+ui	Potenziell tödliche Dosis! Keine Zeit verlieren, sofort Tierklinik anrufen und losfahren!	Potenziell tödliche Dosis! Keine Zeit verlieren, sofort Tierklinik anrufen und losfahren!
+ui	Praxen, Überweisung & Tierspitäler	Praxen, Überweisung & Tierspitäler
+ui	Praxis	Praxis
+ui	Presets:	Presets:
+ui	Probleme (Angst & Aggression)	Probleme (Angst & Aggression)
+ui	Project Files & Docs (Skills)...	Projektdateien & Doku (Skills)...
+ui	PuppyCraft Handbuch, Docs & Bundled Skills	PuppyCraft Handbuch, Docs & Bundled Skills
+ui	PuppyCraft bringt einen vollständigen stdio MCP-Server mit (Tools + Bundled Skills als MCP Resources). In Antigravity / Claude / Cursor ist kein separater API-Key nötig:	PuppyCraft bringt einen vollständigen stdio MCP-Server mit (Tools + Bundled Skills als MCP Resources). In Antigravity / Claude / Cursor ist kein separater API-Key nötig:
+ui	PuppyCraft v{ver}	PuppyCraft v{ver}
+ui	Pure-Rust ArtCraft Workstation für Hundeberatung, Enzyklopädie, Erziehung, Recht, Reisen, Hundsi-Tagebuch, Verleih-Kalender & Phototool.	Pure-Rust ArtCraft Workstation für Hundeberatung, Enzyklopädie, Erziehung, Recht, Reisen, Hundsi-Tagebuch, Verleih-Kalender & Phototool.
+ui	Qualifikation prüfen: In Österreich 'Tierschutzqualifizierte Hundetrainerin' (Messerli-Institut), in Deutschland §11-Erlaubnis + zertifizierte Verbände (IBH, Trainieren statt Dominieren, BHV).	Qualifikation prüfen: In Österreich 'Tierschutzqualifizierte Hundetrainerin' (Messerli-Institut), in Deutschland §11-Erlaubnis + zertifizierte Verbände (IBH, Trainieren statt Dominieren, BHV).
+ui	Qualität vor Quantität: Umweltreize positiv kennenlernen, sanftes Maulspiel lernen.	Qualität vor Quantität: Umweltreize positiv kennenlernen, sanftes Maulspiel lernen.
+ui	Quartalsweise	Quartalsweise
+ui	Quit	Beenden
 ui	Rasse A	Rasse A
 ui	Rasse B	Rasse B
+ui	Rasse-Vergleich (A vs. B)	Rasse-Vergleich (A vs. B)
+ui	Rasse-in-Not Vereine (z.B. Retriever in Not, Greyhound/Galgo-Hilfe)	Rasse-in-Not Vereine (z.B. Retriever in Not, Greyhound/Galgo-Hilfe)
+ui	Rassen: {breeds}	Rassen: {breeds}
+ui	Realistische Zielsetzung: Management (Maulkorb, Distanz, Sichtschutz, feste Routinen) löst oft 70% des Alltagsrisikos sofort.	Realistische Zielsetzung: Management (Maulkorb, Distanz, Sichtschutz, feste Routinen) löst oft 70% des Alltagsrisikos sofort.
+ui	Realität: {text}	Realität: {text}
+ui	Realitäts-Check: {text}	Realitäts-Check: {text}
 ui	Recht & Impfungen	Recht & Impfungen
 ui	Rechtliches & Gesetze	Rechtliches & Gesetze
-ui	Reset Layout	Reset Layout
-ui	Reset Zoom 100% (Ctrl+0)	Reset Zoom 100% (Ctrl+0)
+ui	Rechtliches (AT/DE/CH) & Impfungen	Rechtliches (AT/DE/CH) & Impfungen
+ui	Rechtzeitig mit dem Haustierarzt über Palliativplan und Notfall-Telefonnummer sprechen.	Rechtzeitig mit dem Haustierarzt über Palliativplan und Notfall-Telefonnummer sprechen.
+ui	Regelmäßiger Herz-Check	Regelmäßiger Herz-Check
+ui	Region: {region} | Fokus: {focus}	Region: {region} | Fokus: {focus}
+ui	Region: {region} | Schwerpunkte: {spec}	Region: {region} | Schwerpunkte: {spec}
+ui	Region: {region} | Verband: {assoc}	Region: {region} | Verband: {assoc}
+ui	Reise-Packliste für den Hund	Reise-Packliste für den Hund
+ui	Reisen (Wien / Tokio)	Reisen (Wien / Tokio)
+ui	Reisen mit Hund	Reisen mit Hund
+ui	Reisen mit Hund (Wien vs. Tokio & Europa)	Reisen mit Hund (Wien vs. Tokio & Europa)
+ui	Reisen mit Kleinhund	Reisen mit Kleinhund
+ui	Reset Layout	Layout zurücksetzen
+ui	Reset Zoom 100% (Ctrl+0)	Zoom 100% zurücksetzen (Strg+0)
+ui	Ressourcenverteidigung (Futter, Knochen, Sofa, Mensch)	Ressourcenverteidigung (Futter, Knochen, Sofa, Mensch)
+ui	Restaurants & Geschäfte:	Restaurants & Geschäfte:
+ui	Retry	Erneut versuchen
+ui	Retteten im eisigen Schneesturm von 1925 die Stadt Nome in Alaska vor einer Diphtherie-Epidemie, indem sie das lebensrettende Serum über 1.085 km transportierten (Togo lief die gefährlichste Langstrecke, Balto die Schlussetappe).	Retteten im eisigen Schneesturm von 1925 die Stadt Nome in Alaska vor einer Diphtherie-Epidemie, indem sie das lebensrettende Serum über 1.085 km transportierten (Togo lief die gefährlichste Langstrecke, Balto die Schlussetappe).
+ui	Rettungs-, Lawinen- & Wasserrettungshunde (Search & Rescue)	Rettungs-, Lawinen- & Wasserrettungshunde (Search & Rescue)
+ui	Rettungshunde, Tierheime & Auslandstierschutz	Rettungshunde, Tierheime & Auslandstierschutz
+ui	Rettungshundestaffeln (z.B. ÖRHB, Rotes Kreuz, BRH) nehmen motivierte Privathunde mit geeignetem Wesen auf -- ein wunderbares, sinnstiftendes Hobby!	Rettungshundestaffeln (z.B. ÖRHB, Rotes Kreuz, BRH) nehmen motivierte Privathunde mit geeignetem Wesen auf -- ein wunderbares, sinnstiftendes Hobby!
+ui	Rex war ein top ausgebildeter Filmhund aus der Tiertrainer-Schule -- echte Polizeihunde und Schäferhunde verlangen tägliche Auslastung und klare Regeln.	Rex war ein top ausgebildeter Filmhund aus der Tiertrainer-Schule -- echte Polizeihunde und Schäferhunde verlangen tägliche Auslastung und klare Regeln.
+ui	Rhodesian Ridgeback	Rhodesian Ridgeback
+ui	Richtig! {expl}	Richtig! {expl}
+ui	Richtwert ca. {kcal} kcal/Tag (~{dry} g Trockenfutter ODER ~{barf} g Frischfutter/BARF). Leckerlis abziehen!	Richtwert ca. {kcal} kcal/Tag (~{dry} g Trockenfutter ODER ~{barf} g Frischfutter/BARF). Leckerlis abziehen!
+ui	Riese	Riese
+ui	Riesenrassen wie Bernhardiner, Leonberger & Berner Sennenhund sabbern kräftig, kosten ein Vermögen bei Futter/Tierarzt und haben leider oft nur 7-9 Jahre Lebenserwartung.	Riesenrassen wie Bernhardiner, Leonberger & Berner Sennenhund sabbern kräftig, kosten ein Vermögen bei Futter/Tierarzt und haben leider oft nur 7-9 Jahre Lebenserwartung.
+ui	Riesenvorteil: Pflegestelle kennt Alltag, Stubenreinheit, Alleinbleiben und Katzenverträglichkeit!	Riesenvorteil: Pflegestelle kennt Alltag, Stubenreinheit, Alleinbleiben und Katzenverträglichkeit!
+ui	Rin Tin Tin	Rin Tin Tin
+ui	Robust durch genetische Vielfalt; vorherigen Tierarztcheck einsehen	Robust durch genetische Vielfalt; vorherigen Tierarztcheck einsehen
+ui	Ruhe üben: Café-Decke mit Kauartikel - Nicht jeder Passant muss den Welpen streicheln!	Ruhe üben: Café-Decke mit Kauartikel - Nicht jeder Passant muss den Welpen streicheln!
+ui	Ruhig	Ruhig
+ui	Ruhige Einzelpersonen, Reisende, Stadtwohnung ohne kleine Kinder	Ruhige Einzelpersonen, Reisende, Stadtwohnung ohne kleine Kinder
+ui	Ruhige Haushalte (nur mit nachgewiesener Nasenlänge/Freiatmung)	Ruhige Haushalte (nur mit nachgewiesener Nasenlänge/Freiatmung)
+ui	Ruhige Nachbarn nötig	Ruhige Nachbarn nötig
+ui	Ruhige, bellarme Rasse	Ruhige, bellarme Rasse
+ui	Ruhiger Schlafplatz / Körbchen	Ruhiger Schlafplatz / Körbchen
+ui	Ruhiger Tierheim-Mischling (Adult)	Ruhiger Tierheim-Mischling (Adult)
+ui	Rute hoch & steif + schnelles kleines Wedeln	Rute hoch & steif + schnelles kleines Wedeln
+ui	Rutschfeste Teppichläufer auf Parkett/Fliesen auslegen.	Rutschfeste Teppichläufer auf Parkett/Fliesen auslegen.
+ui	Räumliche Trennung am Anfang schützt alle Beteiligten.	Räumliche Trennung am Anfang schützt alle Beteiligten.
+ui	Rückruf ('Hier!' / Pfeife): Das wichtigste Kommando überhaupt -- Lebensversicherung im Notfall. Immer hochwertig belohnen, niemals zum Schimpfen oder sofortigen Anleinen rufen.	Rückruf ('Hier!' / Pfeife): Das wichtigste Kommando überhaupt -- Lebensversicherung im Notfall. Immer hochwertig belohnen, niemals zum Schimpfen oder sofortigen Anleinen rufen.
+ui	Rückruf-Jackpot: Besonderes Superleckerli (Leberwurst/Käse) NUR für den Rückruf.	Rückruf-Jackpot: Besonderes Superleckerli (Leberwurst/Käse) NUR für den Rückruf.
+ui	SEHR HOCH (Verletzungs- & Tötungsrisiko)	SEHR HOCH (Verletzungs- & Tötungsrisiko)
+ui	SEHR HOCH (akutes Nierenversagen!)	SEHR HOCH (akutes Nierenversagen!)
+ui	SHP / Tollwut (alle 3 Jahre)	SHP / Tollwut (alle 3 Jahre)
+ui	SHPPiL (16 Wochen)	SHPPiL (16 Wochen)
+ui	SHPPiL (8 Wochen)	SHPPiL (8 Wochen)
+ui	SHPPiL + Tollwut (12 Wochen)	SHPPiL + Tollwut (12 Wochen)
+ui	SHPPiL + Tollwut (15 Monate)	SHPPiL + Tollwut (15 Monate)
+ui	SKG - Schweizerische Kynologische Gesellschaft	SKG - Schweizerische Kynologische Gesellschaft
+ui	SOFORT Tierarzt anrufen (Gewicht des Hundes + Schokoladensorte + Gramm bereithalten)!	SOFORT Tierarzt anrufen (Gewicht des Hundes + Schokoladensorte + Gramm bereithalten)!
+ui	SOFORT Tierklinik + Packung mitnehmen!	SOFORT Tierklinik + Packung mitnehmen!
+ui	SOFORT zum Tierarzt / Notdienst (Erbrechen auslösen innerhalb 2h + Infusion)!	SOFORT zum Tierarzt / Notdienst (Erbrechen auslösen innerhalb 2h + Infusion)!
+ui	SOFORTIGER NOTFALL - jede Minute zählt für das Gegenmittel!	SOFORTIGER NOTFALL - jede Minute zählt für das Gegenmittel!
+ui	Sachkunde-Quiz	Sachkunde-Quiz
+ui	Samojede	Samojede
+ui	Samojede & Siberian Husky	Samojede & Siberian Husky
+ui	Sanft, anhänglich, ruhig, liebt Kuscheln und moderate Spaziergänge	Sanft, anhänglich, ruhig, liebt Kuscheln und moderate Spaziergänge
+ui	Sanfte Schnüffelspiele halten das Gehirn aktiv ohne die Gelenke zu überlasten.	Sanfte Schnüffelspiele halten das Gehirn aktiv ohne die Gelenke zu überlasten.
+ui	Sanfter Mini-Collie, sehr gelehrig, kinder- und katzenlieb	Sanfter Mini-Collie, sehr gelehrig, kinder- und katzenlieb
+ui	Sanfter Riese, gelassen, familienlieb, beeindruckende Erscheinung	Sanfter Riese, gelassen, familienlieb, beeindruckende Erscheinung
+ui	Scanne...	Scanne...
+ui	Schliafhansel (Mäusegerste / Grannen)	Schliafhansel (Mäusegerste / Grannen)
+ui	Schlitten- & Zughunde (Sled & Draft Dogs)	Schlitten- & Zughunde (Sled & Draft Dogs)
+ui	Schläft auf dem Dach seiner Hundehütte, tippt Romane auf der Schreibmaschine und bekämpft als 'Fliegerass' den Roten Baron -- der philosophischste Beagle der Welt.	Schläft auf dem Dach seiner Hundehütte, tippt Romane auf der Schreibmaschine und bekämpft als 'Fliegerass' den Roten Baron -- der philosophischste Beagle der Welt.
+ui	Schnarcht, haart überraschend viel, Hitzeempfindlichkeit	Schnarcht, haart überraschend viel, Hitzeempfindlichkeit
+ui	Schnelle Klinik-Versorgung in Wien/NÖ; vor der Fahrt IMMER kurz telefonisch ankündigen!	Schnelle Klinik-Versorgung in Wien/NÖ; vor der Fahrt IMMER kurz telefonisch ankündigen!
+ui	Schokolade / Kakao (Theobromin)	Schokolade / Kakao (Theobromin)
+ui	Schokolade g	Schokolade g
 ui	Schokoladen-Notfallrechner (Theobromin)	Schokoladen-Notfallrechner (Theobromin)
+ui	Schon 0,1 g/kg verursacht schweren Unterzucker; 0,5 g/kg akutes Leberversagen! Oft in zuckerfreien Kaugummis, Bonbons, Backwaren, Erdnussbutter.	Schon 0,1 g/kg verursacht schweren Unterzucker; 0,5 g/kg akutes Leberversagen! Oft in zuckerfreien Kaugummis, Bonbons, Backwaren, Erdnussbutter.
+ui	Schon eine einzige Tablette kann bei kleinen Hunden Magenbluten und Nieren-/Leberversagen auslösen.	Schon eine einzige Tablette kann bei kleinen Hunden Magenbluten und Nieren-/Leberversagen auslösen.
+ui	Schont Halswirbelsäule & Luftröhre im Vergleich zum Halsband	Schont Halswirbelsäule & Luftröhre im Vergleich zum Halsband
+ui	Schottland (Shetlandinseln)	Schottland (Shetlandinseln)
+ui	Schottland / UK	Schottland / UK
+ui	Schreib-Aktion bestätigen: {name}	Schreib-Aktion bestätigen: {name}
+ui	Schutz vor Wasserpfützen-/Nager-Bakterien (nur 12 Monate wirksam!)	Schutz vor Wasserpfützen-/Nager-Bakterien (nur 12 Monate wirksam!)
+ui	Schweiz	Schweiz
+ui	Schwer zu tragen bei Treppen ohne Lift (Gelenke/Alter)	Schwer zu tragen bei Treppen ohne Lift (Gelenke/Alter)
+ui	Schwere Vergiftung (Herzrhythmusstörungen, Zittern). Unverzüglich Notdienst aufsuchen!	Schwere Vergiftung (Herzrhythmusstörungen, Zittern). Unverzüglich Notdienst aufsuchen!
+ui	Schwere neurologische Vergiftung durch bestimmte Antiparasitika (z.B. Ivermectin, Doramectin) oder Narkosemittel.	Schwere neurologische Vergiftung durch bestimmte Antiparasitika (z.B. Ivermectin, Doramectin) oder Narkosemittel.
+ui	Schwerpunkte: {spec}	Schwerpunkte: {spec}
+ui	Schwieriger Rückruf, 'Shiba Scream', mag oft keine fremden Hunde	Schwieriger Rückruf, 'Shiba Scream', mag oft keine fremden Hunde
+ui	Schwäche der Hinterbeine, Zittern, Fieber, Erbrechen.	Schwäche der Hinterbeine, Zittern, Fieber, Erbrechen.
+ui	Sehr anfängerfreundlich	Sehr anfängerfreundlich
+ui	Sehr gesund und langlebig; Patellaluxation prüfen	Sehr gesund und langlebig; Patellaluxation prüfen
+ui	Sehr gesund; dünne Haut (Wintermantel nötig!), narkoseempfindlich	Sehr gesund; dünne Haut (Wintermantel nötig!), narkoseempfindlich
+ui	Sehr groß (45+ kg)	Sehr groß (45+ kg)
+ui	Sehr gut für Innenstadt-Wohnung geeignet	Sehr gut für Innenstadt-Wohnung geeignet
+ui	Sehr gut rufbar, freundlich und zeitlos	Sehr gut rufbar, freundlich und zeitlos
+ui	Sehr hundefreundlich	Sehr hundefreundlich
+ui	Sehr kinderfreundlich und geduldig	Sehr kinderfreundlich und geduldig
+ui	Sehr klein (bis 4 kg)	Sehr klein (bis 4 kg)
+ui	Sehr stürmisch in den ersten 2 Jahren; frisst auf Spaziergängen alles	Sehr stürmisch in den ersten 2 Jahren; frisst auf Spaziergängen alles
+ui	Sehr transparente App-Einreichung per Foto der Tierarztrechnung.	Sehr transparente App-Einreichung per Foto der Tierarztrechnung.
+ui	Sehr zart gebaut - nicht ideal für stürmische Kleinkinder ohne Aufsicht	Sehr zart gebaut - nicht ideal für stürmische Kleinkinder ohne Aufsicht
+ui	Sehr zart/kälteempfindlich für raues Landleben	Sehr zart/kälteempfindlich für raues Landleben
+ui	Sehr zerbrechlich bei 3 Kindern	Sehr zerbrechlich bei 3 Kindern
+ui	Senden	Senden
+ui	Senior	Senior
+ui	Senior / Oldie	Senior / Oldie
+ui	Senioren / Oldies, kleine Stadtwohnung, ruhige Haushalte	Senioren / Oldies, kleine Stadtwohnung, ruhige Haushalte
+ui	Seniorenhund-Pflege (für Oldies)	Seniorenhund-Pflege (für Oldies)
+ui	Sensibel und teils bellfreudig bei Aufregung	Sensibel und teils bellfreudig bei Aufregung
+ui	Seriöse Anlaufstelle in Österreich; immer auch den zuständigen Rassezuchtverein kontaktieren.	Seriöse Anlaufstelle in Österreich; immer auch den zuständigen Rassezuchtverein kontaktieren.
+ui	Seriöse Verbände, Abrichteplätze & Qualitätskriterien	Seriöse Verbände, Abrichteplätze & Qualitätskriterien
+ui	Seriöse Welpenaufzucht	Seriöse Welpenaufzucht
+ui	Seriöse Zuchtverbände (DACH)	Seriöse Zuchtverbände (DACH)
+ui	Seriöse Züchter & Red Flags	Seriöse Züchter & Red Flags
+ui	Seriöse Züchter zeigen immer Muttertier und Aufzuchtort und fragen kritisch nach deinem Alltag.	Seriöse Züchter zeigen immer Muttertier und Aufzuchtort und fragen kritisch nach deinem Alltag.
+ui	Seriöser Verein mit §11-Erlaubnis (DE) bzw. TRACES-Transportmeldung (EU) - keine Kofferraum-Übergaben	Seriöser Verein mit §11-Erlaubnis (DE) bzw. TRACES-Transportmeldung (EU) - keine Kofferraum-Übergaben
+ui	Shar-Pei	Shar-Pei
+ui	Shetland Sheepdog (Sheltie)	Shetland Sheepdog (Sheltie)
+ui	Shiba Inu	Shiba Inu
+ui	Siberian Husky / Schlittenhund (Foto: Samojede / Nordischer Typ)	Siberian Husky / Schlittenhund (Foto: Samojede / Nordischer Typ)
+ui	Siberian Husky, Alaskan Malamute, Samojede, Berner Sennenhund (historischer Karrenhund)	Siberian Husky, Alaskan Malamute, Samojede, Berner Sennenhund (historischer Karrenhund)
+ui	Sibirien / Russland	Sibirien / Russland
+ui	Sich schütteln nach Begegnung	Sich schütteln nach Begegnung
+ui	Sichere 10-Meter-Schleppleine am Brustgeschirr (niemals am Halsband!), gezieltes Antijagdtraining, Impulskontrolle, 'Super-Rückruf' mit Jackpot-Belohnung und artgerechte Ersatzbeschäftigung (Fährte, Dummyarbeit).	Sichere 10-Meter-Schleppleine am Brustgeschirr (niemals am Halsband!), gezieltes Antijagdtraining, Impulskontrolle, 'Super-Rückruf' mit Jackpot-Belohnung und artgerechte Ersatzbeschäftigung (Fährte, Dummyarbeit).
+ui	Sicherheitsgeschirr (Panikgeschirr mit 2. Bauchgurt) + doppelte Leine in den ersten 4-8 Wochen Pflicht	Sicherheitsgeschirr (Panikgeschirr mit 2. Bauchgurt) + doppelte Leine in den ersten 4-8 Wochen Pflicht
+ui	Sicherheitsgeschirr (Panikgeschirr mit zweitem Bauchgurt!), Rückzugsort bieten, niemals zwingen ('er muss da durch' macht Panik schlimmer). Bei Silvester rechtzeitig Tierarzt wegen echter Angstlöser (z.B. Sileo, Imepitoin) fragen -- kein Acepromazin! Langsame Desensibilisierung mit positivem Trainer.	Sicherheitsgeschirr (Panikgeschirr mit zweitem Bauchgurt!), Rückzugsort bieten, niemals zwingen ('er muss da durch' macht Panik schlimmer). Bei Silvester rechtzeitig Tierarzt wegen echter Angstlöser (z.B. Sileo, Imepitoin) fragen -- kein Acepromazin! Langsame Desensibilisierung mit positivem Trainer.
+ui	Sichtjäger: Katze im Freien wird gejagt, im Haus meist akzeptiert	Sichtjäger: Katze im Freien wird gejagt, im Haus meist akzeptiert
+ui	Sitz, Platz & Bleib: Impulskontrolle an Straßen, im Café und bei Besuch.	Sitz, Platz & Bleib: Impulskontrolle an Straßen, im Café und bei Besuch.
+ui	Skandinavien & Natur	Skandinavien & Natur
+ui	Skandinavien (Schweden, Norwegen, Dänemark, Finnland)	Skandinavien (Schweden, Norwegen, Dänemark, Finnland)
+ui	Snoopy (Peanuts)	Snoopy (Peanuts)
+ui	Sofort 3 Stunden allein lassen oder Rückruf rufen, wenn man weiß, dass der Hund nicht kommt (verbrennt das Signal).	Sofort 3 Stunden allein lassen oder Rückruf rufen, wenn man weiß, dass der Hund nicht kommt (verbrennt das Signal).
+ui	Sofort kurz Pipi-Wiese -> Frühstück -> 10 Min ruhiges Spiel -> Schlafen	Sofort kurz Pipi-Wiese -> Frühstück -> 10 Min ruhiges Spiel -> Schlafen
+ui	Speicherfehler: {err}	Speicherfehler: {err}
+ui	Spezial: Familie mit Kindern & Katze	Spezial: Familie mit Kindern & Katze
+ui	Sportler / Outdoor	Sportler / Outdoor
+ui	Sportlich	Sportlich
+ui	Sportliche Familien mit älteren Kindern	Sportliche Familien mit älteren Kindern
+ui	Sportliche Menschen, Reiterhof / Almöhi	Sportliche Menschen, Reiterhof / Almöhi
+ui	Sprache / Locale (7 Fleet Locales):	Sprache / Locale (7 Fleet Locales):
+ui	Spüren Drogen, Sprengstoff, Bargeld, Datenträger oder Vermisste auf und unterstützen Einsatzkräfte im Schutzdienst.	Spüren Drogen, Sprengstoff, Bargeld, Datenträger oder Vermisste auf und unterstützen Einsatzkräfte im Schutzdienst.
+ui	Staatlich geprüftes Gütesiegel (BMSGPK / Vetmeduni)	Staatlich geprüftes Gütesiegel (BMSGPK / Vetmeduni)
+ui	Stadt & Land (Erdgeschoss/Lift), humorvolle Menschen mit Konsequenz	Stadt & Land (Erdgeschoss/Lift), humorvolle Menschen mit Konsequenz
+ui	Stadtbewohner, wenn aus seriöser Freiatmungs-Zucht (besser: Retromops/Boston/Bichon)	Stadtbewohner, wenn aus seriöser Freiatmungs-Zucht (besser: Retromops/Boston/Bichon)
+ui	Standard-Impfschema (WSAVA / StIKo Vet)	Standard-Impfschema (WSAVA / StIKo Vet)
+ui	Stark föderal geregelt: Hundesteuer je Kommune, Niedersachsen Hundeführerschein, NRW 20/40-Regel.	Stark föderal geregelt: Hundesteuer je Kommune, Niedersachsen Hundeführerschein, NRW 20/40-Regel.
+ui	Starke Anspannung / Überforderung (oft bei Kinder-Umarmungen)	Starke Anspannung / Überforderung (oft bei Kinder-Umarmungen)
+ui	Starker Jagd-/Hütetrieb gegenüber Katzen!	Starker Jagd-/Hütetrieb gegenüber Katzen!
+ui	Starker Nasen- & Jagdtrieb (Freilauf schwierig), lautstarkes Heulen	Starker Nasen- & Jagdtrieb (Freilauf schwierig), lautstarkes Heulen
+ui	Starker Sichtjäger - Freilauf nur in eingezäunten Zonen; oft nicht katzenfest	Starker Sichtjäger - Freilauf nur in eingezäunten Zonen; oft nicht katzenfest
+ui	Starkes Haaren	Starkes Haaren
+ui	Stationäre & ambulante Heilbehandlung, OPs, teils inkl. Haftpflicht-Kombination.	Stationäre & ambulante Heilbehandlung, OPs, teils inkl. Haftpflicht-Kombination.
+ui	Std. allein/Tag	Std. allein/Tag
+ui	Steiermark	Steiermark
+ui	Steifes Aufstehen nach Ruhe, 'Hasenhoppeln' beim Laufen, Unlust beim Treppensteigen oder Springen.	Steifes Aufstehen nach Ruhe, 'Hasenhoppeln' beim Laufen, Unlust beim Treppensteigen oder Springen.
+ui	Steifes Fixieren, Bürste, tiefes Knurren, gezieltes Losstürmen auf fremde Hunde (oft gleichgeschlechtlich oder gegen deutlich kleinere Hunde).	Steifes Fixieren, Bürste, tiefes Knurren, gezieltes Losstürmen auf fremde Hunde (oft gleichgeschlechtlich oder gegen deutlich kleinere Hunde).
+ui	Steigern nur wenn Stufe 4 völlig entspannt war. Welpen unter 6 Monaten max. 2-3 Std!	Steigern nur wenn Stufe 4 völlig entspannt war. Welpen unter 6 Monaten max. 2-3 Std!
+ui	Stimmung / Tag:	Stimmung / Tag:
+ui	Stolz, ruhig im Haus, bellt kaum, spätreif (erst mit 3 Jahren erwachsen)	Stolz, ruhig im Haus, bellt kaum, spätreif (erst mit 3 Jahren erwachsen)
+ui	Streng gewaltfrei, wissenschaftlich fundiert, ohne Einschüchterung.	Streng gewaltfrei, wissenschaftlich fundiert, ohne Einschüchterung.
+ui	Strenge Schweizer Tierschutzverordnung, Zuchtstättenkontrolle, Wesenstest	Strenge Schweizer Tierschutzverordnung, Zuchtstättenkontrolle, Wesenstest
+ui	Strenge Wildschutz-Leinenpflicht beachten: Norwegen 1. April bis 20. August, Schweden 1. März bis 20. August (Hund muss wie an unsichtbarer Leine bei Fuß bleiben).	Strenge Wildschutz-Leinenpflicht beachten: Norwegen 1. April bis 20. August, Schweden 1. März bis 20. August (Hund muss wie an unsichtbarer Leine bei Fuß bleiben).
+ui	Stress abschütteln - gutes Zeichen der Entspannung danach	Stress abschütteln - gutes Zeichen der Entspannung danach
+ui	Stressabbau durch Kauen und Schlecken	Stressabbau durch Kauen und Schlecken
+ui	Stressabbau oder Unwohlsein in angespannter Situation	Stressabbau oder Unwohlsein in angespannter Situation
+ui	Struppi (Milou / Snowy -- Tim und Struppi)	Struppi (Milou / Snowy -- Tim und Struppi)
+ui	Stubenreinheit & 18-20h Schlaf	Stubenreinheit & 18-20h Schlaf
+ui	Stubenreinheit (Housebreaking)	Stubenreinheit (Housebreaking)
+ui	Stufe 1: Jacke & Schlüssel (0 Min)	Stufe 1: Jacke & Schlüssel (0 Min)
+ui	Stufe 2: Zimmer-Tür (10-60 Sek)	Stufe 2: Zimmer-Tür (10-60 Sek)
+ui	Stufe 3: Haustür (2-5 Min)	Stufe 3: Haustür (2-5 Min)
+ui	Stufe 4: Kurzer Einkauf (15-30 Min)	Stufe 4: Kurzer Einkauf (15-30 Min)
+ui	Stufe 5: Alltag (1-4 Std)	Stufe 5: Alltag (1-4 Std)
+ui	Stundenlanges Jaulen/Bellen, Zerkratzen von Türen, Zerstören von Möbeln, Hecheln, Speicheln oder Urinieren sobald der Halter die Wohnung verlässt.	Stundenlanges Jaulen/Bellen, Zerkratzen von Türen, Zerstören von Möbeln, Hecheln, Speicheln oder Urinieren sobald der Halter die Wohnung verlässt.
+ui	Ständiges Pfotenlecken (braun verfärbtes Fell), wiederkehrende Ohrenentzündungen, Kratzen an Bauch/Achseln, weicher Kot.	Ständiges Pfotenlecken (braun verfärbtes Fell), wiederkehrende Ohrenentzündungen, Kratzen an Bauch/Achseln, weicher Kot.
+ui	Stöbern, Vorstehen, Schweißarbeit (Nachsuche auf verletztes Wild), Baujagd auf Fuchs/Dachs oder sanftes Apportieren aus Wasser und Dickicht.	Stöbern, Vorstehen, Schweißarbeit (Nachsuche auf verletztes Wild), Baujagd auf Fuchs/Dachs oder sanftes Apportieren aus Wasser und Dickicht.
+ui	Stöbert gern im Gebüsch; Ohren regelmäßig kontrollieren	Stöbert gern im Gebüsch; Ohren regelmäßig kontrollieren
+ui	Stürmisch (wirft Kleinkinder vor Freude um), hitzeempfindlich	Stürmisch (wirft Kleinkinder vor Freude um), hitzeempfindlich
+ui	Suche lokale Modelle und Environment-Keys...	Suche lokale Modelle und Environment-Keys...
+ui	Suche:	Suche:
+ui	Suchen vermisste Menschen in Erdbebentrümmern, Lawinen, dichten Wäldern (Flächensuche / Mantrailing) oder retten Ertrinkende aus dem Wasser.	Suchen vermisste Menschen in Erdbebentrümmern, Lawinen, dichten Wäldern (Flächensuche / Mantrailing) oder retten Ertrinkende aus dem Wasser.
+ui	Susi & Strolch (Lady and the Tramp)	Susi & Strolch (Lady and the Tramp)
+ui	Symptome:	Symptome:
+ui	Symptome: Aufgeblähter harter Bauch, erfolgloses Würgen, Unruhe, Speicheln. SOFORT Tierklinik anrufen & losfahren - jede Viertelstunde zählt!	Symptome: Aufgeblähter harter Bauch, erfolgloses Würgen, Unruhe, Speicheln. SOFORT Tierklinik anrufen & losfahren - jede Viertelstunde zählt!
+ui	Symptome: {sym}	Symptome: {sym}
+ui	Südliches Afrika	Südliches Afrika
+ui	TASSO (DE) / Animaldata / Heimtierdatenbank (AT) / AMICUS (CH)	TASSO (DE) / Animaldata / Heimtierdatenbank (AT) / AMICUS (CH)
+ui	Tabuzone Hundekörbchen: Kinder dürfen den Hund dort NIEMALS stören oder umarmen.	Tabuzone Hundekörbchen: Kinder dürfen den Hund dort NIEMALS stören oder umarmen.
+ui	Tagebuch-Eintrag gespeichert!	Tagebuch-Eintrag gespeichert!
+ui	Tagesroutine:	Tagesroutine:
+ui	Tastenkürzel	Tastenkürzel
+ui	Teddybär-Falle (Chow-Chow & Co.)	Teddybär-Falle (Chow-Chow & Co.)
+ui	Terrier (Foxterrier, Jack Russell) sind mutige, blitzgescheite Energiebündel mit enormem Jagdtrieb -- im kleinen Körper steckt ein großer Arbeitshund.	Terrier (Foxterrier, Jack Russell) sind mutige, blitzgescheite Energiebündel mit enormem Jagdtrieb -- im kleinen Körper steckt ein großer Arbeitshund.
+ui	Territorial & Zaun-Management	Territorial & Zaun-Management
+ui	Territorialaggression ('Monster hinterm Zaun', Postbote & Besucher)	Territorialaggression ('Monster hinterm Zaun', Postbote & Besucher)
+ui	Test fehlgeschlagen: {err}	Test fehlgeschlagen: {err}
+ui	Teste...	Teste...
+ui	TierQuarTier Wien	TierQuarTier Wien
+ui	Tierarzt / Klinik:	Tierarzt / Klinik:
+ui	Tierarzt kontaktieren, Menge und Zeitpunkt angeben.	Tierarzt kontaktieren, Menge und Zeitpunkt angeben.
+ui	Tierarzt kontaktieren.	Tierarzt kontaktieren.
+ui	Tierarzt- & Medikamenten-Akte	Tierarzt- & Medikamenten-Akte
+ui	Tierheim Berlin (Tierschutzverein für Berlin)	Tierheim Berlin (Tierschutzverein für Berlin)
+ui	Tierheim- & Rettungshunde	Tierheim- & Rettungshunde
+ui	Tierheime & Rettungshunde-Organisationen	Tierheime & Rettungshunde-Organisationen
+ui	Tierklinik Korneuburg / Tierklinik Strebersdorf / Tierklinik Aspern	Tierklinik Korneuburg / Tierklinik Strebersdorf / Tierklinik Aspern
+ui	Tierschutz / Mischling	Tierschutz / Mischling
+ui	Tierschutz Austria - Tierschutzhaus Vösendorf	Tierschutz Austria - Tierschutzhaus Vösendorf
+ui	Tierschutzqualifizierte Hundetrainer*innen (Messerli-Institut / Vetmeduni Wien)	Tierschutzqualifizierte Hundetrainer*innen (Messerli-Institut / Vetmeduni Wien)
+ui	Tierärztliche Schmerztherapie (z.B. Librela-Antikörper, NSAIDs, Physio) schenkt enorme Lebensqualität!	Tierärztliche Schmerztherapie (z.B. Librela-Antikörper, NSAIDs, Physio) schenkt enorme Lebensqualität!
+ui	Titel:	Titel:
+ui	Tobendes Rasen am Gartenzaun, Zähnefletschen gegen Passanten, Angriffe auf Briefträger, Paketboten oder Handwerker an der Haustür.	Tobendes Rasen am Gartenzaun, Zähnefletschen gegen Passanten, Angriffe auf Briefträger, Paketboten oder Handwerker an der Haustür.
+ui	Tokio / Japan	Tokio / Japan
+ui	Tolle Natur, aber strenge Rasseverbote (DK/NO) & Einreiseregeln	Tolle Natur, aber strenge Rasseverbote (DK/NO) & Einreiseregeln
+ui	Tollwutimpfung mindestens 21 Tage vor Einreise + gültiger EU-Heimtierausweis + Mikrochip	Tollwutimpfung mindestens 21 Tage vor Einreise + gültiger EU-Heimtierausweis + Mikrochip
+ui	Tool	Tool
 ui	Tool-Calling im Chat aktivieren	Tool-Calling im Chat aktivieren
-ui	View prompt	View prompt
+ui	Tools	Werkzeuge
+ui	Toy-, Zwerg-, Klein- und Großpudel	Toy-, Zwerg-, Klein- und Großpudel
+ui	Training in winzigen Schritten (erst 1 Minute, 3 Minuten, 5 Minuten...) mit Kamera überwachen. Vorher ausreichend auslasten, ruhiger Abschied ohne Drama. Während der Trainingsphase Übergangs-Betreuung (Verleih-Kalender / Sitter) nutzen, damit der Hund nie in Panik fällt.	Training in winzigen Schritten (erst 1 Minute, 3 Minuten, 5 Minuten...) mit Kamera überwachen. Vorher ausreichend auslasten, ruhiger Abschied ohne Drama. Während der Trainingsphase Übergangs-Betreuung (Verleih-Kalender / Sitter) nutzen, damit der Hund nie in Panik fällt.
+ui	Trainingsschulen & Philosophien (Schools of Thought)	Trainingsschulen & Philosophien (Schools of Thought)
+ui	Trennungsstress & Zerstörungswut (Separation Anxiety)	Trennungsstress & Zerstörungswut (Separation Anxiety)
+ui	Typische Anzeichen:	Typische Anzeichen:
+ui	Typische Probleme (HD, Schliafhansel, Allergien)	Typische Probleme (HD, Schliafhansel, Allergien)
+ui	Typische Probleme (HD, Schliafhansel, Allergien), Praxen/Tierspitäler & Haftpflicht/Gesundheit	Typische Probleme (HD, Schliafhansel, Allergien), Praxen/Tierspitäler & Haftpflicht/Gesundheit
+ui	Typische Rassen: {breeds}	Typische Rassen: {breeds}
+ui	U-Bahn, JR-Züge und Shinkansen: Hunde dürfen NICHT an der Leine mitfahren! Nur komplett unsichtbar in einer geschlossenen Box/Tasche (Gesamtgewicht meist max. 10 kg inkl. Box, Kantenlänge begrenzt) + Gepäckticket.	U-Bahn, JR-Züge und Shinkansen: Hunde dürfen NICHT an der Leine mitfahren! Nur komplett unsichtbar in einer geschlossenen Box/Tasche (Gesamtgewicht meist max. 10 kg inkl. Box, Kantenlänge begrenzt) + Gepäckticket.
+ui	UK: London Tube, Busse und Züge sehr hundefreundlich (kurze Leine, auf Rolltreppen tragen!). Eurotunnel (LeShuttle) & Autofähren mit Hund im eigenen Pkw unkompliziert. Irland: Busse/Züge teils strenger (kleine Hunde in Box, große Hunde nur in ausgewählten Zügen).	UK: London Tube, Busse und Züge sehr hundefreundlich (kurze Leine, auf Rolltreppen tragen!). Eurotunnel (LeShuttle) & Autofähren mit Hund im eigenen Pkw unkompliziert. Irland: Busse/Züge teils strenger (kleine Hunde in Box, große Hunde nur in ausgewählten Zügen).
+ui	USA	USA
+ui	Unbedingt prüfen, ob 'Fremdhüten' (Partner, Oma, Freunde beim Hundsi-Verleih) und unangeleintes Laufen in Hundezonen gedeckt sind!	Unbedingt prüfen, ob 'Fremdhüten' (Partner, Oma, Freunde beim Hundsi-Verleih) und unangeleintes Laufen in Hundezonen gedeckt sind!
+ui	Ungarn	Ungarn
+ui	Ungern lange allein; Erbkrankheiten erfordern seriöse Züchterauswahl	Ungern lange allein; Erbkrankheiten erfordern seriöse Züchterauswahl
+ui	Unterschätzter Powerhund; starker Jagdtrieb gegen Katzen/Kleintiere	Unterschätzter Powerhund; starker Jagdtrieb gegen Katzen/Kleintiere
+ui	Ursprünglich chinesischer Wach- und Kampfhund: sehr reserviert gegenüber Fremden, starker Schutztrieb, teils scharf gegenüber Artgenossen, zudem anfällig für Hautfalten- und Augenprobleme.	Ursprünglich chinesischer Wach- und Kampfhund: sehr reserviert gegenüber Fremden, starker Schutztrieb, teils scharf gegenüber Artgenossen, zudem anfällig für Hautfalten- und Augenprobleme.
+ui	VDH - Verband für das Deutsche Hundewesen	VDH - Verband für das Deutsche Hundewesen
+ui	Veraltete 'Dominanz-/Alphawurf'-Mythen (aus den 1970ern): Wissenschaftlich längst widerlegt; Rudelführer-Gewalt zerstört Vertrauen und erzeugt Angstbeißen.	Veraltete 'Dominanz-/Alphawurf'-Mythen (aus den 1970ern): Wissenschaftlich längst widerlegt; Rudelführer-Gewalt zerstört Vertrauen und erzeugt Angstbeißen.
+ui	Verbindung testen	Verbindung testen
+ui	Verdächtig niedriger Preis ('Schnäppchen-Welpe' für 400 EUR ohne Papiere)	Verdächtig niedriger Preis ('Schnäppchen-Welpe' für 400 EUR ohne Papiere)
+ui	Vereinssport und Alltagskurse auf eigenen Abrichteplätzen.	Vereinssport und Alltagskurse auf eigenen Abrichteplätzen.
+ui	Vergiftung	Vergiftung
+ui	Verhaltensänderung bei älteren Hunden (Schwierig, aber machbar!)	Verhaltensänderung bei älteren Hunden (Schwierig, aber machbar!)
+ui	Verkraftet längeres Alleinsein schlecht	Verkraftet längeres Alleinsein schlecht
+ui	Verkraftet wenig Alleinsein und harte Erziehung überhaupt nicht	Verkraftet wenig Alleinsein und harte Erziehung überhaupt nicht
+ui	Verleih-Kalender	Verleih-Kalender
+ui	Versicherung & Senioren	Versicherung & Senioren
+ui	Versicherungs-Checkliste	Versicherungs-Checkliste
+ui	Verspielter Kindskopf bis ins Alter, extrem kinderlieb, wachsam	Verspielter Kindskopf bis ins Alter, extrem kinderlieb, wachsam
+ui	Vertrauen aufbauen, feste Ruhezeiten, alle 2h und nach Schlaf/Spiel/Fressen kurz raus.	Vertrauen aufbauen, feste Ruhezeiten, alle 2h und nach Schlaf/Spiel/Fressen kurz raus.
+ui	Vetmeduni Wien - Tierspital (Universitätsklinik für Kleintiere)	Vetmeduni Wien - Tierspital (Universitätsklinik für Kleintiere)
+ui	Viele alte Hunde zeigen Schmerzen nicht durch Jaulen, sondern durch Rückzug oder langsames Aufstehen.	Viele alte Hunde zeigen Schmerzen nicht durch Jaulen, sondern durch Rückzug oder langsames Aufstehen.
+ui	Viele schöne Hundestrände in Istrien (Rovinj, Porec, Krk). Sandmücken- & Herzwurm-Prophylaxe wichtig.	Viele schöne Hundestrände in Istrien (Rovinj, Porec, Krk). Sandmücken- & Herzwurm-Prophylaxe wichtig.
+ui	Viele verschiedene Moderassen gleichzeitig im Angebot ('Massenzucht')	Viele verschiedene Moderassen gleichzeitig im Angebot ('Massenzucht')
+ui	View	Ansicht
+ui	View prompt	Prompt anzeigen
+ui	Voll-Krankenversicherung	Voll-Krankenversicherung
+ui	Vollmilch	Vollmilch
+ui	Vom Benutzer abgelehnt.	Vom Benutzer abgelehnt.
+ui	Von / Bis (YYYY-MM-DD):	Von / Bis (YYYY-MM-DD):
+ui	Von Rin Tin Tin über Lassie bis Kommissar Rex -- und der wichtige Realitäts-Check	Von Rin Tin Tin über Lassie bis Kommissar Rex -- und der wichtige Realitäts-Check
+ui	Vor Anmeldung immer eine Trainingsstunde ohne Hund zuschauen.	Vor Anmeldung immer eine Trainingsstunde ohne Hund zuschauen.
+ui	Vor Ort sehr hundefreundlich, aber strenge Einreise & Rasseverbote	Vor Ort sehr hundefreundlich, aber strenge Einreise & Rasseverbote
+ui	Vorbeugung & Handeln:	Vorbeugung & Handeln:
+ui	Vorderkörpertiefstellung ('Play Bow')	Vorderkörpertiefstellung ('Play Bow')
+ui	Vorgeschichte beachten - Kennenlernen & Probespaziergänge im Tierheim nutzen	Vorgeschichte beachten - Kennenlernen & Probespaziergänge im Tierheim nutzen
+ui	Vorsorge & Gelenke	Vorsorge & Gelenke
+ui	Vorsorge-Pflicht vor Narkose & Wurmkur!	Vorsorge-Pflicht vor Narkose & Wurmkur!
+ui	WARNSTUFE! Direkt vor möglichem Abschnappen - Situation sofort entschärfen!	WARNSTUFE! Direkt vor möglichem Abschnappen - Situation sofort entschärfen!
+ui	WARNUNG: Extreme Eigenständigkeit und kompromissloser Territorialschutz! In normalen Wohngebieten und Städten entstehen fast immer schwere Konflikte mit Nachbarn und Besuchern.	WARNUNG: Extreme Eigenständigkeit und kompromissloser Territorialschutz! In normalen Wohngebieten und Städten entstehen fast immer schwere Konflikte mit Nachbarn und Besuchern.
+ui	WARNUNG: Woran du unseriöse Welpenhändler erkennst (Red Flags)	WARNUNG: Woran du unseriöse Welpenhändler erkennst (Red Flags)
+ui	WICHTIGSTE REGEL: Niemals eine Rasse wegen eines Films oder TV-Stars wählen! Erst Alltag, Zeitbudget und Wohnsituation mit dem PuppyCraft Matcher prüfen.	WICHTIGSTE REGEL: Niemals eine Rasse wegen eines Films oder TV-Stars wählen! Erst Alltag, Zeitbudget und Wohnsituation mit dem PuppyCraft Matcher prüfen.
+ui	Wachsam, treu, kein Jagdtrieb (!), klebt an Hof und Familie	Wachsam, treu, kein Jagdtrieb (!), klebt an Hof und Familie
+ui	Walauge (Weißes im Auge sichtbar)	Walauge (Weißes im Auge sichtbar)
+ui	Wann ist ein Hund 'alt'? (Größenabhängig!)	Wann ist ein Hund 'alt'? (Größenabhängig!)
+ui	Warnsignale schlechter Schulen: 'Die machen sich das schon aus', Leinenruck, Alphawurf, Anschreien oder 20 Hunde gleichzeitig im Chaos.	Warnsignale schlechter Schulen: 'Die machen sich das schon aus', Leinenruck, Alphawurf, Anschreien oder 20 Hunde gleichzeitig im Chaos.
+ui	Warnung vor Kampfhunde-Rassen (AmStaff, Pitbull, StaffBull) und dem extrem überzüchteten 'XL Bully' ('Bully XXL'): neigen oft ohne jede Provokation zu tödlichen Attacken auf Kleinhunde; in UK & Irland strikt verboten.	Warnung vor Kampfhunde-Rassen (AmStaff, Pitbull, StaffBull) und dem extrem überzüchteten 'XL Bully' ('Bully XXL'): neigen oft ohne jede Provokation zu tödlichen Attacken auf Kleinhunde; in UK & Irland strikt verboten.
+ui	Wartete fast 10 Jahre lang jeden Tag am Bahnhof Shibuya in Tokio auf sein verstorbenes Herrchen, Professor Ueno. Seine Bronzestatue ist heute der berühmteste Treffpunkt Japans.	Wartete fast 10 Jahre lang jeden Tag am Bahnhof Shibuya in Tokio auf sein verstorbenes Herrchen, Professor Ueno. Seine Bronzestatue ist heute der berühmteste Treffpunkt Japans.
+ui	Wartezeit: {wait}	Wartezeit: {wait}
+ui	Wartezeiten von 6-12 Monaten sind bei guten Züchtern normal und ein Qualitätsmerkmal.	Wartezeiten von 6-12 Monaten sind bei guten Züchtern normal und ein Qualitätsmerkmal.
+ui	Warum es passiert:	Warum es passiert:
+ui	Warum es schwer ist: 6 Jahre Zaun-Pöbeln oder Leinenaggression sind tausendfach eingeübte Nervenbahnen -- das verschwindet nicht in 2 Wochen.	Warum es schwer ist: 6 Jahre Zaun-Pöbeln oder Leinenaggression sind tausendfach eingeübte Nervenbahnen -- das verschwindet nicht in 2 Wochen.
+ui	Warum ist Tokio/Japan als Reiseziel mit eigenem Hund so schwierig?	Warum ist Tokio/Japan als Reiseziel mit eigenem Hund so schwierig?
+ui	Was ist bei der Einreise mit Hund in die Wiener Linien (U-Bahn/Tram) Pflicht?	Was ist bei der Einreise mit Hund in die Wiener Linien (U-Bahn/Tram) Pflicht?
+ui	Wasser	Wasser
+ui	Weintrauben & Rosinen	Weintrauben & Rosinen
+ui	Welche Zutat in zuckerfreien Kaugummis ist für Hunde lebensgefährlich?	Welche Zutat in zuckerfreien Kaugummis ist für Hunde lebensgefährlich?
+ui	Welcher Hund passt zu dir?	Welcher Hund passt zu dir?
+ui	Welpe	Welpe
+ui	Welpe (18-20h Schlaf)	Welpe (18-20h Schlaf)
 ui	Welpe (bis 4 Mo)	Welpe (bis 4 Mo)
+ui	Welpe ist gechipt mit EU-Pass	Welpe ist gechipt mit EU-Pass
+ui	Welpe ist jünger als 8 Wochen (in AT/DE gesetzlich verboten!)	Welpe ist jünger als 8 Wochen (in AT/DE gesetzlich verboten!)
+ui	Welpen auf der Hundewiese von 10 wilden Junghunden überrennen lassen (macht ängstlich oder rüpelig).	Welpen auf der Hundewiese von 10 wilden Junghunden überrennen lassen (macht ängstlich oder rüpelig).
+ui	Welpen brauchen 18-20 Stunden Schlaf pro Tag - Überdrehen ('Zoomies') heißt oft: zu wenig Ruhe!	Welpen brauchen 18-20 Stunden Schlaf pro Tag - Überdrehen ('Zoomies') heißt oft: zu wenig Ruhe!
+ui	Welpen können ihre Blase erst ab ca. 4-5 Monaten zuverlässig kontrollieren -- Geduld und Taktung sind alles.	Welpen können ihre Blase erst ab ca. 4-5 Monaten zuverlässig kontrollieren -- Geduld und Taktung sind alles.
+ui	Welpen wachsen und verarbeiten Reize im Schlaf: 18-20 Stunden sind normal. Zu wenig Schlaf macht überdrehte 'Schnapp-Krokodile'.	Welpen wachsen und verarbeiten Reize im Schlaf: 18-20 Stunden sind normal. Zu wenig Schlaf macht überdrehte 'Schnapp-Krokodile'.
+ui	Welpen- & Junghundephasen	Welpen- & Junghundephasen
 ui	Welpenerziehung & Phasen	Welpenerziehung & Phasen
 ui	Welpenerziehung & Trainer	Welpenerziehung & Trainer
 ui	Welpenerziehung, Hundetrainer & Abrichteplätze	Welpenerziehung, Hundetrainer & Abrichteplätze
+ui	Welpenerziehung, Leinenaggression, Rückruf, Jagdkontrolle, Ruhe-Training	Welpenerziehung, Leinenaggression, Rückruf, Jagdkontrolle, Ruhe-Training
+ui	Welpenkurs, Junghunde, Begleithundeprüfung (BH-VT), Sachkundenachweis, Agility	Welpenkurs, Junghunde, Begleithundeprüfung (BH-VT), Sachkundenachweis, Agility
+ui	Welpenschule & Sozialisierung	Welpenschule & Sozialisierung
+ui	Welpenspielgruppe, Alltagstraining, Breitensport, Rally Obedience	Welpenspielgruppe, Alltagstraining, Breitensport, Rally Obedience
+ui	Welsh Corgi (Pembroke / Cardigan)	Welsh Corgi (Pembroke / Cardigan)
+ui	Welt entdecken & Beißhemmung	Welt entdecken & Beißhemmung
+ui	Wenig Haaren / Allergiker	Wenig Haaren / Allergiker
+ui	Wenig geeignet für reine Stadtwohnung	Wenig geeignet für reine Stadtwohnung
+ui	Wenige Milliliter reichen für tödliches Nierenversagen.	Wenige Milliliter reichen für tödliches Nierenversagen.
+ui	Wenige, aber bombensicher sitzende Signale machen den Alltag entspannt und sicher.	Wenige, aber bombensicher sitzende Signale machen den Alltag entspannt und sicher.
+ui	Wenn dein Haustierarzt gezielt an einen Spezialisten überweist oder komplexe Diagnostik (MRT, Spezial-OP) nötig ist.	Wenn dein Haustierarzt gezielt an einen Spezialisten überweist oder komplexe Diagnostik (MRT, Spezial-OP) nötig ist.
+ui	Werkzeuge	Werkzeuge
+ui	Wesen:	Wesen:
+ui	Whippet	Whippet
+ui	Wie viele Stunden Schlaf braucht ein junger Welpe pro Tag?	Wie viele Stunden Schlaf braucht ein junger Welpe pro Tag?
+ui	Wien & Niederösterreich	Wien & Niederösterreich
+ui	Wien (21. Bezirk, Veterinärplatz 1)	Wien (21. Bezirk, Veterinärplatz 1)
+ui	Wien (22. Bezirk)	Wien (22. Bezirk)
+ui	Wien (z.B. Prater/Floridsdorf), NÖ, Bundesländer	Wien (z.B. Prater/Floridsdorf), NÖ, Bundesländer
+ui	Wien (Österreich)	Wien (Österreich)
+ui	Wien / Niederösterreich	Wien / Niederösterreich
+ui	Wien, NÖ, OÖ, Steiermark, Tirol (100+ Plätze)	Wien, NÖ, OÖ, Steiermark, Tirol (100+ Plätze)
+ui	Wiener Linien (U-Bahn, Tram, Bus): Hunde erlaubt mit Leine UND Maulkorb (oder geschlossener Tasche). ÖBB-Züge: Maulkorb+Leine, Halbpreisticket.	Wiener Linien (U-Bahn, Tram, Bus): Hunde erlaubt mit Leine UND Maulkorb (oder geschlossener Tasche). ÖBB-Züge: Maulkorb+Leine, Halbpreisticket.
+ui	Wienerisch / Charmant	Wienerisch / Charmant
+ui	Wienerisch / Imperial	Wienerisch / Imperial
+ui	Wienerisch / Süß	Wienerisch / Süß
+ui	Wienerisch / Witzig	Wienerisch / Witzig
 ui	Willkommen bei PuppyCraft	Willkommen bei PuppyCraft
+ui	Window	Fenster
+ui	Winziger, niedlicher Taschen- und Comic-Hund.	Winziger, niedlicher Taschen- und Comic-Hund.
+ui	Wird oft verhätschelt und dann zum Kläffer; sehr zerbrechlich für Kids	Wird oft verhätschelt und dann zum Kläffer; sehr zerbrechlich für Kids
+ui	Wo kommt dein Hund überall rein, und wo ist es extrem streng?	Wo kommt dein Hund überall rein, und wo ist es extrem streng?
+ui	Woche 10-16 (Sozialisationsfenster)	Woche 10-16 (Sozialisationsfenster)
+ui	Woche 8-12 (Ankommen & Bindung)	Woche 8-12 (Ankommen & Bindung)
+ui	Wohnort:	Wohnort:
+ui	Wohnungs-Eignung	Wohnungs-Eignung
+ui	Wohnungstür schließen, kurz im Stiegenhaus warten, entspannt zurück.	Wohnungstür schließen, kurz im Stiegenhaus warten, entspannt zurück.
+ui	Woran erkennst du einen illegalen Welpenhändler sofort?	Woran erkennst du einen illegalen Welpenhändler sofort?
+ui	Wuscheliger bunter Traumhund mit blauen Augen.	Wuscheliger bunter Traumhund mit blauen Augen.
+ui	Wählen	Wählen
+ui	Wärme (Golden Glow)	Wärme (Golden Glow)
+ui	Würdevoller Abschied & Lebensqualität	Würdevoller Abschied & Lebensqualität
+ui	Würdevolles Altern	Würdevolles Altern
+ui	Würgen, Bauchschmerz, Verstopfung, innere Verletzungen.	Würgen, Bauchschmerz, Verstopfung, innere Verletzungen.
+ui	XL Bully ('Bully XXL'), Kampfhunde (AmStaff/Pitbull) & Rasseverbote	XL Bully ('Bully XXL'), Kampfhunde (AmStaff/Pitbull) & Rasseverbote
+ui	Xylit (Birkenzucker)	Xylit (Birkenzucker)
+ui	Xylit (E967) verursacht bereits in kleinsten Mengen einen massiven Insulin-Ausstoß (Unterzucker) und akutes Leberversagen.	Xylit (E967) verursacht bereits in kleinsten Mengen einen massiven Insulin-Ausstoß (Unterzucker) und akutes Leberversagen.
+ui	Xylit / Birkenzucker (E967)	Xylit / Birkenzucker (E967)
+ui	Y-Brustgeschirr (gut gepolstert)	Y-Brustgeschirr (gut gepolstert)
+ui	Zahnstein, Patellaluxation, Tränenkanäle	Zahnstein, Patellaluxation, Tränenkanäle
+ui	Zahnstein/Schmerzen prüfen - entzündete Zähne belasten Herz und Nieren!	Zahnstein/Schmerzen prüfen - entzündete Zähne belasten Herz und Nieren!
 ui	Zartbitter 70%+	Zartbitter 70%+
+ui	Zecke entfernen	Zecke entfernen
+ui	Zeckenhaken/Pinzette direkt an der Haut ansetzen, langsam gerade herausziehen (kein Öl/Kleber!). Stelle desinfizieren.	Zeckenhaken/Pinzette direkt an der Haut ansetzen, langsam gerade herausziehen (kein Öl/Kleber!). Stelle desinfizieren.
+ui	Zentraler Mittelmeerraum	Zentraler Mittelmeerraum
+ui	Ziehen Schlitten oder Lasten über extreme Distanzen bei Minusgraden mit phänomenaler Ausdauer und Teamgeist.	Ziehen Schlitten oder Lasten über extreme Distanzen bei Minusgraden mit phänomenaler Ausdauer und Teamgeist.
+ui	Zitronensäure	Zitronensäure
+ui	Zittern, eingeklemmte Rute, Fluchtversuche bei Silvester/Gewitter/Verkehr, Erstarren oder plötzliches Abschnappen nach vorne, wenn bedrängt.	Zittern, eingeklemmte Rute, Fluchtversuche bei Silvester/Gewitter/Verkehr, Erstarren oder plötzliches Abschnappen nach vorne, wenn bedrängt.
+ui	Zoom In (Ctrl+= / Ctrl+Wheel)	Vergrößern (Strg+= / Strg+Mausrad)
+ui	Zoom Out (Ctrl+- / Ctrl+Wheel)	Verkleinern (Strg+- / Strg+Mausrad)
+ui	Zoom/Crop	Zoom/Crop
+ui	Zuchtzulassungsprüfung, HD/ED-Gutachten, Zuchtwart-Kontrolle, Mindestabgabealter 8 Wochen	Zuchtzulassungsprüfung, HD/ED-Gutachten, Zuchtwart-Kontrolle, Mindestabgabealter 8 Wochen
+ui	Zurücksetzen	Zurücksetzen
+ui	Zwergpudel / Kleinpudel	Zwergpudel / Kleinpudel
+ui	Zwiebeln, Knoblauch, Lauch, Schnittlauch	Zwiebeln, Knoblauch, Lauch, Schnittlauch
+ui	Zwingerhusten (Bordetella)	Zwingerhusten (Bordetella)
+ui	Züchter & Rettung	Züchter & Rettung
 ui	Züchter & Rettungshunde	Züchter & Rettungshunde
+ui	Züchter stellt dir KEINE Fragen zu Wohnort, Zeit und Erfahrung	Züchter stellt dir KEINE Fragen zu Wohnort, Zeit und Erfahrung
 ui	Züchterübersicht & Rettungshunde (Woher nehmen?)	Züchterübersicht & Rettungshunde (Woher nehmen?)
+ui	Züge (SJ, Vy, DSB, VR) und Fähren (Color Line, DFDS, Stena Line) bieten eigene Tierabteile und Hundekabinen (frühzeitig buchen!).	Züge (SJ, Vy, DSB, VR) und Fähren (Color Line, DFDS, Stena Line) bieten eigene Tierabteile und Hundekabinen (frühzeitig buchen!).
+ui	Züngeln / Lippen lecken (ohne Futter)	Züngeln / Lippen lecken (ohne Futter)
+ui	ab 1943 | Kino ('Heimweh') & Kult-TV-Serie	ab 1943 | Kino ('Heimweh') & Kult-TV-Serie
+ui	bis	bis
+ui	eingezäunt	eingezäunt
+ui	leer = Env-Key nutzen (falls gesetzt)	leer = Env-Key nutzen (falls gesetzt)
+ui	offen	offen
+ui	seit 1929 | Comic-Klassiker von Hergé	seit 1929 | Comic-Klassiker von Hergé
+ui	seit 1950 | Comic & Zeichentrick von Charles M. Schulz	seit 1950 | Comic & Zeichentrick von Charles M. Schulz
+ui	seit 1965 | Französisch-belgischer Comic-Klassiker	seit 1965 | Französisch-belgischer Comic-Klassiker
+ui	{fci} | Herkunft: {origin} | Lebenserwartung: {life} Jahre	{fci} | Herkunft: {origin} | Lebenserwartung: {life} Jahre
+ui	{min} Min	{min} Min
+ui	{min} Min Auslauf/Tag	{min} Min Auslauf/Tag
+ui	{score}% Match	{score}% Match
+ui	{sev} - {total} mg Theobromin gesamt ({per_kg} mg/kg)	{sev} - {total} mg Theobromin gesamt ({per_kg} mg/kg)
+ui	~{eur} EUR/Monat	~{eur} EUR/Monat
+ui	ÖCP - Österreichischer Club der Pudelfreunde	ÖCP - Österreichischer Club der Pudelfreunde
+ui	ÖGV - Österreichischer Gebrauchshundesport-Verband (Ortsgruppen)	ÖGV - Österreichischer Gebrauchshundesport-Verband (Ortsgruppen)
+ui	ÖKV - Österreichischer Kynologenverband	ÖKV - Österreichischer Kynologenverband
+ui	ÖKV / FCI	ÖKV / FCI
+ui	ÖKV / ÖGV	ÖKV / ÖGV
+ui	ÖKV / ÖRV	ÖKV / ÖRV
+ui	ÖRC - Österreichischer Retriever Club	ÖRC - Österreichischer Retriever Club
+ui	ÖRV - Österreichischer Rassehundeverein (Abrichteplätze)	ÖRV - Österreichischer Rassehundeverein (Abrichteplätze)
+ui	Öffis & Fähren verlangen Leine und mitgeführten (teils angelegten) Maulkorb.	Öffis & Fähren verlangen Leine und mitgeführten (teils angelegten) Maulkorb.
+ui	Öffis & Transport:	Öffis & Transport:
+ui	Österreich	Österreich
+ui	Österreich (bundesweit)	Österreich (bundesweit)
+ui	Über 200 Hundezonen (z.B. Prater, Donauinsel, Wienerberg): In Wiener Hundezonen gilt freies Spiel OHNE Maulkorb -- Hunde, die einen Maulkorb brauchen (Listenhunde / beißgefährliche Hunde), dürfen schlicht NICHT hinein! Kostenlose Kotbeutel-Spender ('Sackerl fürs Gackerl') stehen praktisch an jeder zweiten Straßenecke. Achtung: Schlosspark Schönbrunn & Tiergarten sind für Hunde gesperrt (Ausnahme Assistenzhunde).	Über 200 Hundezonen (z.B. Prater, Donauinsel, Wienerberg): In Wiener Hundezonen gilt freies Spiel OHNE Maulkorb -- Hunde, die einen Maulkorb brauchen (Listenhunde / beißgefährliche Hunde), dürfen schlicht NICHT hinein! Kostenlose Kotbeutel-Spender ('Sackerl fürs Gackerl') stehen praktisch an jeder zweiten Straßenecke. Achtung: Schlosspark Schönbrunn & Tiergarten sind für Hunde gesperrt (Ausnahme Assistenzhunde).
+ui	Über 250 Rassen über angeschlossene Mitgliedsvereine	Über 250 Rassen über angeschlossene Mitgliedsvereine
+ui	Übergabe auf Parkplatz / aus Kofferraum ohne Muttertier	Übergabe auf Parkplatz / aus Kofferraum ohne Muttertier
+ui	Übergabe auf Parkplatz, aus dem Kofferraum oder an der Autobahnraststätte -> SOFORT ABBRECHEN (illegaler Welpenhandel!)	Übergabe auf Parkplatz, aus dem Kofferraum oder an der Autobahnraststätte -> SOFORT ABBRECHEN (illegaler Welpenhandel!)
+ui	Übergabe-Steckbrief	Übergabe-Steckbrief
+ui	Übergabe-Steckbrief für Partner/Verwandte	Übergabe-Steckbrief für Partner/Verwandte
+ui	Übernimmt teure Operationen (Kreuzbandriss, Magendrehung, Fremdkörper: oft 2.000-6.000 EUR).	Übernimmt teure Operationen (Kreuzbandriss, Magendrehung, Fremdkörper: oft 2.000-6.000 EUR).
+ui	Überraschend fauler '45-mph Couch Potato', sanftmütig, bellt fast nie	Überraschend fauler '45-mph Couch Potato', sanftmütig, bellt fast nie
+ui	Überweisungspraxen / Facharztzentren (z.B. Orthopädie, Kardiologie, Dermatologie, Augen)	Überweisungspraxen / Facharztzentren (z.B. Orthopädie, Kardiologie, Dermatologie, Augen)
