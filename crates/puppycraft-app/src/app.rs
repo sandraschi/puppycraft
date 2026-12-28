@@ -89,11 +89,13 @@ impl PuppyCraftApp {
     pub fn new(_cc: &eframe::CreationContext<'_>) -> Self {
         let store = match PuppyStore::open_default() {
             Ok(s) => Arc::new(s),
-            Err(_) => {
-                // Fallback in-memory if disk path is unwritable
-                #[allow(clippy::unwrap_used)]
-                Arc::new(PuppyStore::open_in_memory().unwrap_or_else(|_| unreachable!()))
-            }
+            Err(_) => match PuppyStore::open_in_memory() {
+                Ok(mem) => Arc::new(mem),
+                Err(e) => {
+                    eprintln!("Fatal: unable to open SQLite store: {e}");
+                    std::process::exit(1);
+                }
+            },
         };
         let chat = ChatDockState::from_store(&store);
         Self {

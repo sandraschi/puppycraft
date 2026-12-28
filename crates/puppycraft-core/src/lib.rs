@@ -201,4 +201,140 @@ mod tests {
         }
         Ok(())
     }
+
+    #[test]
+    fn travel_splits_uk_ireland_and_scandinavia_with_breed_bans() {
+        let dests = crate::knowledge::travel_destinations();
+        assert!(!dests.iter().any(|d| d.id == "norwegen-uk"));
+        let uk_ie = dests.iter().find(|d| d.id == "uk-irland");
+        let scand = dests.iter().find(|d| d.id == "skandinavien");
+        assert!(uk_ie.is_some());
+        assert!(scand.is_some());
+        if let Some(u) = uk_ie {
+            assert!(u.entry_requirements.contains("XL Bully"));
+            assert!(u.entry_requirements.contains("Bandwurm"));
+        }
+        if let Some(s) = scand {
+            assert!(s.entry_requirements.contains("Dänemark"));
+            assert!(s.entry_requirements.contains("NORWEGEN"));
+        }
+    }
+
+    #[test]
+    fn vienna_legal_and_travel_cover_hundezone_and_poo_bags() {
+        let rules = crate::knowledge::legal_rules();
+        let vienna = rules.iter().find(|r| r.region.contains("Wien"));
+        assert!(vienna.is_some());
+        if let Some(v) = vienna {
+            assert!(v.details.contains("OHNE Maulkorb"));
+            assert!(v.details.contains("Sackerl"));
+        }
+        let bully = rules.iter().find(|r| r.topic.contains("XL Bully"));
+        assert!(bully.is_some());
+        if let Some(b) = bully {
+            assert!(b.details.contains("AmStaff"));
+            assert!(b.details.contains("Bully XXL"));
+        }
+    }
+
+    #[test]
+    fn encyclopedia_has_thirty_breeds_with_valid_ranges() {
+        let breeds = all_breeds();
+        assert_eq!(breeds.len(), 30);
+        assert!(breeds
+            .iter()
+            .all(|b| !b.id.is_empty() && b.weight_kg_min <= b.weight_kg_max));
+    }
+
+    #[test]
+    fn senior_medical_insurance_and_clinics_are_populated() {
+        assert!(!crate::knowledge::senior_dog_sections().is_empty());
+        assert!(!crate::knowledge::medical_problems().is_empty());
+        assert!(!crate::knowledge::vet_clinics().is_empty());
+        assert!(!crate::knowledge::insurance_providers().is_empty());
+    }
+
+    #[test]
+    fn llm_default_config_never_hardcodes_model() {
+        let cfg = crate::llm::LlmConfig::default();
+        assert!(cfg.model.is_empty());
+    }
+
+    #[test]
+    fn dispatch_breed_info_and_toxic_check_work() -> Result<(), Box<dyn std::error::Error>> {
+        let store = PuppyStore::open_in_memory()?;
+        let golden = dispatch_tool(&store, "puppycraft_breed_info", &json!({"query": "Golden"}))?;
+        assert!(golden.to_string().contains("Golden Retriever"));
+        let tox = dispatch_tool(
+            &store,
+            "puppycraft_toxic_check",
+            &json!({"substance": "Schokolade", "dog_weight_kg": 10.0, "chocolate_grams": 80.0, "cocoa_type": "dark_70"}),
+        )?;
+        assert!(tox.to_string().contains("mg_per_kg"));
+        Ok(())
+    }
+
+    #[test]
+    fn dispatch_diary_and_calendar_tools_roundtrip() -> Result<(), Box<dyn std::error::Error>> {
+        let store = PuppyStore::open_in_memory()?;
+        let _ = dispatch_tool(
+            &store,
+            "puppycraft_diary_add",
+            &json!({"dog_name": "Beppo", "title": "Prater", "note": "Super brav"}),
+        )?;
+        let list = dispatch_tool(&store, "puppycraft_diary_list", &json!({"limit": 5}))?;
+        assert!(list.to_string().contains("Prater"));
+        let _ = dispatch_tool(
+            &store,
+            "puppycraft_calendar_add",
+            &json!({"sitter_name": "Oma", "start_date": "2026-12-30", "end_date": "2026-12-31"}),
+        )?;
+        let cal = dispatch_tool(&store, "puppycraft_calendar_list", &json!({}))?;
+        assert!(cal.to_string().contains("Oma"));
+        Ok(())
+    }
+
+    #[test]
+    fn dispatch_vaccine_vet_and_parks_tools_work() -> Result<(), Box<dyn std::error::Error>> {
+        let store = PuppyStore::open_in_memory()?;
+        let _ = dispatch_tool(
+            &store,
+            "puppycraft_vaccine_add",
+            &json!({"vaccine_name": "Tollwut", "date_given": "2026-12-01", "next_due": "2029-12-01"}),
+        )?;
+        let vax = dispatch_tool(&store, "puppycraft_vaccine_list", &json!({}))?;
+        assert!(vax.to_string().contains("Tollwut"));
+        let _ = dispatch_tool(
+            &store,
+            "puppycraft_vet_add",
+            &json!({"reason": "Jahrescheck", "cost_eur": 85.0}),
+        )?;
+        let vets = dispatch_tool(&store, "puppycraft_vet_list", &json!({}))?;
+        assert!(vets.to_string().contains("Jahrescheck"));
+        let parks = dispatch_tool(&store, "puppycraft_parks_list", &json!({}))?;
+        assert!(parks.is_object() || parks.is_array());
+        Ok(())
+    }
+
+    #[test]
+    fn dispatch_legal_and_travel_filter_by_region() -> Result<(), Box<dyn std::error::Error>> {
+        let store = PuppyStore::open_in_memory()?;
+        let wien = dispatch_tool(
+            &store,
+            "puppycraft_travel_guide",
+            &json!({"destination": "Wien"}),
+        )?;
+        assert!(wien.to_string().contains("Wien"));
+        let legal = dispatch_tool(&store, "puppycraft_legal_guide", &json!({"region": "Wien"}))?;
+        assert!(legal.to_string().contains("Hundeführschein"));
+        Ok(())
+    }
+
+    #[test]
+    fn dispatch_skill_read_lists_and_reads_skills() -> Result<(), Box<dyn std::error::Error>> {
+        let store = PuppyStore::open_in_memory()?;
+        let listed = dispatch_tool(&store, "puppycraft_skill_read", &json!({}))?;
+        assert!(listed.to_string().contains("puppycraft"));
+        Ok(())
+    }
 }

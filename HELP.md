@@ -17,13 +17,15 @@ a chat grounded in bundled skills.
 
 ## Functions
 
-- **Breed encyclopedia and matcher** (30 breeds).
-- **Legal and travel guides** for cities and countries.
+- **Breed encyclopedia and matcher** (30 breeds with puppy and adult portraits, resizable detail split, A-vs-B comparison, and the Cuddly-Looking Trap / Teddybär-Falle tab for Chow-Chow, Akita, Shar-Pei, Corgi, and working breeds).
+- **Dogs in Media & Film** (Rin Tin Tin, Lassie, Kommissar Rex, Hachiko, Beethoven, Snoopy, Idefix, Struppi, Marley, Balto & Togo, plus the Lassie / 101 Dalmatians effect warning).
+- **Legal and travel guides** for Vienna (Hundezonen without muzzles, free poo bag dispensers, Sachkunde/Hundeführschein), Germany, Switzerland, Italy, Croatia, UK & Ireland, Scandinavia, and Japan -- including breed bans and the XL Bully ("Bully XXL") & fighting-dog safety warning.
+- **Senior dogs, medical problems, vet clinics/hospitals & insurance** (HD, Schliafhansel, allergies, liability & health coverage).
 - **Toxic check**: is this food or plant dangerous for a dog?
-- **Diary, sitter calendar, vaccination and vet records** in a local database.
+- **Diary, sitter calendar, vaccination and vet records** in a local SQLite database.
 - **Photo studio** for simple local image edits.
 - **Dog parks** list.
-- **Chat** (Ctrl+J) grounded in the bundled skills.
+- **Chat** (`Ctrl+J`) grounded in the bundled skills, plus **LLM & Settings** (`Ctrl+,`) with live Ollama/LM Studio discovery and cloud BYOK.
 
 ## Usage (GUI, CLI & MCP)
 
@@ -65,7 +67,10 @@ calendar, vaccine and vet tools, plus the skills as `skill://` resources.
 
 ## Planned Extensions
 
-No roadmap file in this repo (as of 2026-12-13).
+Tracked in [docs/gaps.md](docs/gaps.md) (as of 2026-12-28):
+
+- Migrate remaining inline German UI literals in `puppycraft-app` to full `craft-i18n` `@id` lookups for bilingual EN/DE switching.
+- Add headless egui UI snapshot tests and coverage reporting once `cargo-llvm-cov` is installed.
 
 ## Other Crafts
 

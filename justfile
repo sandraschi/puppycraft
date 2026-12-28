@@ -26,3 +26,6 @@ mcp:
 smoke:
     cargo run -p puppycraft-mcp -- status --json
     cargo run -p puppycraft-mcp -- skills list --json
+
+gates:
+    uv run python D:\Dev\repos\mcp-central-docs\scripts\craft-gates.py all --app-root .
