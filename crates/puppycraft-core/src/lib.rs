@@ -118,6 +118,11 @@ mod tests {
         let store = PuppyStore::open_in_memory()?;
         let st = dispatch_tool(&store, "puppycraft_status", &json!({}))?;
         assert_eq!(st["breeds_count"], all_breeds().len());
+        let media = crate::knowledge::media_dogs();
+        assert!(media.len() >= 12);
+        assert!(media.iter().any(|m| m.name.contains("Rin Tin Tin")));
+        assert!(media.iter().any(|m| m.name.contains("Lassie")));
+        assert!(media.iter().any(|m| m.name.contains("Kommissar Rex")));
 
         let tokio = dispatch_tool(
             &store,

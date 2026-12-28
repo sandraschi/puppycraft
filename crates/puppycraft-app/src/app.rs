@@ -1,7 +1,9 @@
 use crate::chat_dock::ChatDockState;
 use crate::settings_view::{ui_settings, SettingsState};
 use crate::theme::{apply_theme, draw_paw_emblem, palette, pill_badge};
-use crate::views_advisor::{ui_breeders_and_rescue, ui_encyclopedia, ui_matcher, AdvisorState};
+use crate::views_advisor::{
+    ui_breeders_and_rescue, ui_dogs_in_media, ui_encyclopedia, ui_matcher, AdvisorState,
+};
 use crate::views_care::{
     ui_legal_and_vaccines, ui_medical_and_insurance, ui_senior_dogs, ui_training_and_trainers,
     ui_travel, CareState,
@@ -24,6 +26,7 @@ pub enum ActiveView {
     MedicalAndInsurance,
     LegalAndVaccines,
     Travel,
+    DogsInMedia,
     Diary,
     Calendar,
     PhotoTool,
@@ -42,6 +45,7 @@ impl ActiveView {
             Self::MedicalAndInsurance => "Medizin, Spitäler & Vers.",
             Self::LegalAndVaccines => "Recht & Impfungen",
             Self::Travel => "Reisen mit Hund",
+            Self::DogsInMedia => "Hunde in Medien & Film",
             Self::Diary => "Hundsi-Tagebuch",
             Self::Calendar => "Verleih-Kalender",
             Self::PhotoTool => "Hundsi-Phototool",
@@ -379,6 +383,7 @@ impl eframe::App for PuppyCraftApp {
                     ActiveView::MedicalAndInsurance,
                     ActiveView::LegalAndVaccines,
                     ActiveView::Travel,
+                    ActiveView::DogsInMedia,
                     ActiveView::Diary,
                     ActiveView::Calendar,
                     ActiveView::PhotoTool,
@@ -412,11 +417,21 @@ impl eframe::App for PuppyCraftApp {
             ActiveView::Matcher => ui_matcher(ui, &mut self.advisor),
             ActiveView::Encyclopedia => ui_encyclopedia(ui, &mut self.advisor),
             ActiveView::BreedersAndRescue => ui_breeders_and_rescue(ui, &mut self.advisor),
-            ActiveView::TrainingAndTrainers => ui_training_and_trainers(ui, &mut self.care),
-            ActiveView::SeniorDogs => ui_senior_dogs(ui),
-            ActiveView::MedicalAndInsurance => ui_medical_and_insurance(ui, &mut self.care),
-            ActiveView::LegalAndVaccines => ui_legal_and_vaccines(ui, &mut self.care, &self.store),
-            ActiveView::Travel => ui_travel(ui),
+            ActiveView::TrainingAndTrainers => {
+                ui_training_and_trainers(ui, &mut self.care, &mut self.advisor.portrait_cache)
+            }
+            ActiveView::SeniorDogs => ui_senior_dogs(ui, &mut self.advisor.portrait_cache),
+            ActiveView::MedicalAndInsurance => {
+                ui_medical_and_insurance(ui, &mut self.care, &mut self.advisor.portrait_cache)
+            }
+            ActiveView::LegalAndVaccines => ui_legal_and_vaccines(
+                ui,
+                &mut self.care,
+                &self.store,
+                &mut self.advisor.portrait_cache,
+            ),
+            ActiveView::Travel => ui_travel(ui, &mut self.advisor.portrait_cache),
+            ActiveView::DogsInMedia => ui_dogs_in_media(ui, &mut self.advisor),
             ActiveView::Diary => ui_diary(ui, &mut self.life, &self.store),
             ActiveView::Calendar => ui_calendar(ui, &mut self.life, &self.store),
             ActiveView::PhotoTool => ui_photo_tool(ui, &mut self.life, &self.store),

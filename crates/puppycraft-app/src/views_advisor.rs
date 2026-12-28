@@ -2,11 +2,13 @@ use crate::theme::{card_frame, draw_breed_portrait, hero_header, palette, pill_b
 use egui::{Color32, ColorImage, RichText, ScrollArea, TextureHandle, TextureOptions, Ui};
 use puppycraft_core::encyclopedia::{all_breeds, match_breeds};
 use puppycraft_core::knowledge::{
-    breeder_red_flags, breeders, rescue_foreign_checklist, rescue_orgs,
+    breeder_red_flags, breeders, media_dogs, rescue_foreign_checklist, rescue_orgs,
 };
 use puppycraft_core::models::{Breed, DogSize, LivingType, MatchProfile};
 use std::collections::HashMap;
 use std::path::PathBuf;
+
+pub type PortraitCache = HashMap<String, (Option<TextureHandle>, Option<TextureHandle>)>;
 
 fn load_breed_texture(ctx: &egui::Context, breed_id: &str, suffix: &str) -> Option<TextureHandle> {
     let fname = format!("{breed_id}_{suffix}.jpg");
@@ -36,15 +38,79 @@ fn load_breed_texture(ctx: &egui::Context, breed_id: &str, suffix: &str) -> Opti
     None
 }
 
+fn fit_aspect_size(tex: &TextureHandle, max_w: f32, max_h: f32) -> egui::Vec2 {
+    let nat = tex.size_vec2();
+    if nat.x <= 1.0 || nat.y <= 1.0 {
+        return egui::vec2(max_w, max_h);
+    }
+    let scale = (max_w / nat.x).min(max_h / nat.y);
+    egui::vec2((nat.x * scale).round(), (nat.y * scale).round())
+}
+
+pub fn render_breed_photo_card(
+    ui: &mut Ui,
+    cache: &mut PortraitCache,
+    breed_id: &str,
+    is_puppy: bool,
+    max_w: f32,
+    max_h: f32,
+    caption: Option<&str>,
+) {
+    let dark = ui.visuals().dark_mode;
+    let (pup_tex, adu_tex) = cache
+        .entry(breed_id.to_string())
+        .or_insert_with(|| {
+            let ctx = ui.ctx();
+            (
+                load_breed_texture(ctx, breed_id, "puppy"),
+                load_breed_texture(ctx, breed_id, "adult"),
+            )
+        })
+        .clone();
+    let tex_opt = if is_puppy { pup_tex } else { adu_tex };
+    if let Some(tex) = tex_opt {
+        let sz = fit_aspect_size(&tex, max_w, max_h);
+        card_frame(ui, dark).show(ui, |ui| {
+            ui.vertical(|ui| {
+                ui.add(egui::Image::new((tex.id(), tex.size_vec2())).fit_to_exact_size(sz));
+                if let Some(cap) = caption {
+                    ui.label(RichText::new(cap).small().weak());
+                }
+            });
+        });
+    } else {
+        draw_breed_portrait(ui, dark, breed_id, is_puppy);
+    }
+}
+
+pub fn render_photo_banner(
+    ui: &mut Ui,
+    cache: &mut PortraitCache,
+    items: &[(&str, bool, &str)],
+    max_w: f32,
+    max_h: f32,
+) {
+    ui.horizontal_wrapped(|ui| {
+        for (idx, (breed_id, is_puppy, caption)) in items.iter().enumerate() {
+            if idx > 0 {
+                ui.add_space(10.0);
+            }
+            render_breed_photo_card(ui, cache, breed_id, *is_puppy, max_w, max_h, Some(caption));
+        }
+    });
+    ui.add_space(6.0);
+}
+
 pub struct AdvisorState {
     pub profile: MatchProfile,
     pub breed_query: String,
+    pub media_query: String,
     pub selected_breed_id: String,
     pub compare_mode: bool,
     pub compare_a: String,
     pub compare_b: String,
     pub show_rescue_tab: bool,
-    pub portrait_cache: HashMap<String, (Option<TextureHandle>, Option<TextureHandle>)>,
+    pub portrait_cache: PortraitCache,
 }
 
 impl Default for AdvisorState {
@@ -52,6 +118,7 @@ impl Default for AdvisorState {
         Self {
             profile: MatchProfile::preset("family_kids_cat"),
             breed_query: String::new(),
+            media_query: String::new(),
             selected_breed_id: "golden-retriever".into(),
             compare_mode: false,
             compare_a: "golden-retriever".into(),
@@ -163,37 +230,51 @@ pub fn ui_matcher(ui: &mut Ui, st: &mut AdvisorState) {
             };
             card_frame(ui, dark).show(ui, |ui| {
                 ui.horizontal(|ui| {
-                    pill_badge(
+                    render_breed_photo_card(
                         ui,
-                        &format!("{}% Match", r.score),
-                        score_color,
-                        Color32::WHITE,
+                        &mut st.portrait_cache,
+                        &r.breed.id,
+                        false,
+                        185.0,
+                        138.0,
+                        None,
                     );
-                    ui.label(
-                        RichText::new(&r.breed.name_de)
-                            .strong()
-                            .size(16.0)
-                            .color(pal.text_primary),
-                    );
-                    ui.label(
-                        RichText::new(format!(
-                            "({}, {}-{} kg, ~{} EUR/Monat)",
-                            r.breed.size.label_de(),
-                            r.breed.weight_kg_min,
-                            r.breed.weight_kg_max,
-                            r.breed.monthly_cost_eur
-                        ))
-                        .color(pal.text_muted),
-                    );
+                    ui.add_space(10.0);
+                    ui.vertical(|ui| {
+                        ui.horizontal_wrapped(|ui| {
+                            pill_badge(
+                                ui,
+                                &format!("{}% Match", r.score),
+                                score_color,
+                                Color32::WHITE,
+                            );
+                            ui.label(
+                                RichText::new(&r.breed.name_de)
+                                    .strong()
+                                    .size(16.0)
+                                    .color(pal.text_primary),
+                            );
+                            ui.label(
+                                RichText::new(format!(
+                                    "({}, {}-{} kg, ~{} EUR/Monat)",
+                                    r.breed.size.label_de(),
+                                    r.breed.weight_kg_min,
+                                    r.breed.weight_kg_max,
+                                    r.breed.monthly_cost_eur
+                                ))
+                                .color(pal.text_muted),
+                            );
+                        });
+                        ui.add_space(3.0);
+                        ui.label(&r.breed.temperament);
+                        for p in &r.pros {
+                            ui.colored_label(pal.good, format!("+ {p}"));
+                        }
+                        for w in &r.warnings {
+                            ui.colored_label(pal.warn, format!("! {w}"));
+                        }
+                    });
                 });
-                ui.add_space(3.0);
-                ui.label(&r.breed.temperament);
-                for p in &r.pros {
-                    ui.colored_label(pal.good, format!("+ {p}"));
-                }
-                for w in &r.warnings {
-                    ui.colored_label(pal.warn, format!("! {w}"));
-                }
             });
             ui.add_space(4.0);
         }
@@ -357,57 +438,26 @@ pub fn ui_encyclopedia(ui: &mut Ui, st: &mut AdvisorState) {
                             .color(pal.text_muted),
                         );
                         ui.add_space(6.0);
-                        let (pup_tex, adu_tex) = st
-                            .portrait_cache
-                            .entry(b.id.clone())
-                            .or_insert_with(|| {
-                                let ctx = ui.ctx();
-                                (
-                                    load_breed_texture(ctx, &b.id, "puppy"),
-                                    load_breed_texture(ctx, &b.id, "adult"),
-                                )
-                            })
-                            .clone();
-                        let fit_photo = |tex: &TextureHandle| -> egui::Vec2 {
-                            let nat = tex.size_vec2();
-                            let max_w = 180.0_f32;
-                            let max_h = 135.0_f32;
-                            if nat.x <= 1.0 || nat.y <= 1.0 {
-                                return egui::vec2(148.0, 112.0);
-                            }
-                            let scale = (max_w / nat.x).min(max_h / nat.y);
-                            egui::vec2((nat.x * scale).round(), (nat.y * scale).round())
-                        };
                         ui.horizontal_wrapped(|ui| {
-                            if let Some(tex) = pup_tex {
-                                let sz = fit_photo(&tex);
-                                card_frame(ui, dark).show(ui, |ui| {
-                                    ui.vertical(|ui| {
-                                        ui.add(
-                                            egui::Image::new((tex.id(), tex.size_vec2()))
-                                                .fit_to_exact_size(sz),
-                                        );
-                                        ui.label(RichText::new("Welpe").small().weak());
-                                    });
-                                });
-                            } else {
-                                draw_breed_portrait(ui, dark, &b.id, true);
-                            }
-                            ui.add_space(10.0);
-                            if let Some(tex) = adu_tex {
-                                let sz = fit_photo(&tex);
-                                card_frame(ui, dark).show(ui, |ui| {
-                                    ui.vertical(|ui| {
-                                        ui.add(
-                                            egui::Image::new((tex.id(), tex.size_vec2()))
-                                                .fit_to_exact_size(sz),
-                                        );
-                                        ui.label(RichText::new("Erwachsen").small().weak());
-                                    });
-                                });
-                            } else {
-                                draw_breed_portrait(ui, dark, &b.id, false);
-                            }
+                            render_breed_photo_card(
+                                ui,
+                                &mut st.portrait_cache,
+                                &b.id,
+                                true,
+                                280.0,
+                                210.0,
+                                Some("Welpe"),
+                            );
+                            ui.add_space(12.0);
+                            render_breed_photo_card(
+                                ui,
+                                &mut st.portrait_cache,
+                                &b.id,
+                                false,
+                                280.0,
+                                210.0,
+                                Some("Erwachsen"),
+                            );
                         });
                         ui.add_space(6.0);
                         ui.horizontal_wrapped(|ui| {
@@ -462,6 +512,17 @@ pub fn ui_encyclopedia(ui: &mut Ui, st: &mut AdvisorState) {
 
 pub fn ui_breeders_and_rescue(ui: &mut Ui, st: &mut AdvisorState) {
     ui.heading("Züchterübersicht & Rettungshunde (Woher nehmen?)");
+    render_photo_banner(
+        ui,
+        &mut st.portrait_cache,
+        &[
+            ("golden-retriever", true, "Seriöse Welpenaufzucht"),
+            ("mischling-tierheim", false, "Tierheim- & Rettungshunde"),
+            ("berner-sennenhund", true, "Gesundheitsgeprüfte Elterntiere"),
+        ],
+        240.0,
+        175.0,
+    );
     ui.horizontal(|ui| {
         ui.selectable_value(
             &mut st.show_rescue_tab,
@@ -528,6 +589,77 @@ pub fn ui_breeders_and_rescue(ui: &mut Ui, st: &mut AdvisorState) {
             for item in rescue_foreign_checklist() {
                 ui.label(format!("• {item}"));
             }
+        }
+    });
+}
+
+pub fn ui_dogs_in_media(ui: &mut Ui, st: &mut AdvisorState) {
+    let dark = ui.visuals().dark_mode;
+    let pal = palette(dark);
+    hero_header(
+        ui,
+        dark,
+        "Hunde in Medien, Film & Popkultur",
+        "Von Rin Tin Tin über Lassie bis Kommissar Rex -- und der wichtige Realitäts-Check",
+    );
+
+    card_frame(ui, dark).show(ui, |ui| {
+        ui.colored_label(
+            pal.warn,
+            RichText::new("Der 'Lassie- & 101-Dalmatiner-Effekt': Filmhunde sind Profis!")
+                .strong(),
+        );
+        ui.label("Nach großen Kinofilmen und TV-Serien explodieren oft die Welpenkäufe genau dieser Rasse -- und Monate später landen überforderte Junghunde im Tierheim. Lass dich inspirieren, aber wähle deine Rasse immer nach deinem echten Alltag!");
+    });
+    ui.add_space(6.0);
+
+    ui.horizontal(|ui| {
+        ui.label("Suche:");
+        ui.text_edit_singleline(&mut st.media_query);
+    });
+    ui.separator();
+
+    let q = st.media_query.trim().to_lowercase();
+    ScrollArea::vertical().show(ui, |ui| {
+        for dog in media_dogs() {
+            if !q.is_empty()
+                && !dog.name.to_lowercase().contains(&q)
+                && !dog.breed_label.to_lowercase().contains(&q)
+                && !dog.story.to_lowercase().contains(&q)
+            {
+                continue;
+            }
+            card_frame(ui, dark).show(ui, |ui| {
+                ui.horizontal(|ui| {
+                    render_breed_photo_card(
+                        ui,
+                        &mut st.portrait_cache,
+                        &dog.photo_breed_id,
+                        false,
+                        250.0,
+                        185.0,
+                        Some(&dog.breed_label),
+                    );
+                    ui.add_space(12.0);
+                    ui.vertical(|ui| {
+                        ui.label(
+                            RichText::new(&dog.name)
+                                .strong()
+                                .size(17.5)
+                                .color(pal.text_primary),
+                        );
+                        ui.label(RichText::new(&dog.era_and_medium).color(pal.accent));
+                        ui.add_space(4.0);
+                        ui.label(&dog.story);
+                        ui.add_space(4.0);
+                        ui.colored_label(
+                            pal.warn,
+                            format!("Realitäts-Check: {}", dog.reality_check),
+                        );
+                    });
+                });
+            });
+            ui.add_space(6.0);
         }
     });
 }

@@ -1,4 +1,5 @@
 use crate::theme::{card_frame, hero_header, palette, pill_badge};
+use crate::views_advisor::{render_photo_banner, PortraitCache};
 use egui::{Color32, RichText, ScrollArea, Ui};
 use puppycraft_core::knowledge::{
     insurance_providers, legal_rules, medical_problems, senior_dog_sections, trainers,
@@ -45,8 +46,19 @@ impl Default for CareState {
     }
 }
 
-pub fn ui_training_and_trainers(ui: &mut Ui, st: &mut CareState) {
+pub fn ui_training_and_trainers(ui: &mut Ui, st: &mut CareState, cache: &mut PortraitCache) {
     ui.heading("Welpenerziehung, Hundetrainer & Abrichteplätze");
+    render_photo_banner(
+        ui,
+        cache,
+        &[
+            ("grosspudel", false, "Lernfreudiges Training"),
+            ("vizsla", true, "Welpenschule & Sozialisierung"),
+            ("border-collie", false, "Kopfarbeit & Rückruf"),
+        ],
+        235.0,
+        170.0,
+    );
     ui.horizontal(|ui| {
         ui.selectable_value(&mut st.show_trainers_tab, false, "Welpenerziehung & Phasen");
         ui.selectable_value(
@@ -97,8 +109,23 @@ pub fn ui_training_and_trainers(ui: &mut Ui, st: &mut CareState) {
     });
 }
 
-pub fn ui_legal_and_vaccines(ui: &mut Ui, st: &mut CareState, store: &Arc<PuppyStore>) {
+pub fn ui_legal_and_vaccines(
+    ui: &mut Ui,
+    st: &mut CareState,
+    store: &Arc<PuppyStore>,
+    cache: &mut PortraitCache,
+) {
     ui.heading("Rechtliches (AT/DE/CH) & Impfungen");
+    render_photo_banner(
+        ui,
+        cache,
+        &[
+            ("dackel", false, "Alltag & Wiener Hundezonen"),
+            ("beagle", false, "Haftpflicht, Chip & Impfpass"),
+        ],
+        235.0,
+        170.0,
+    );
     ui.horizontal(|ui| {
         ui.selectable_value(&mut st.show_vaccines_tab, false, "Rechtliches & Gesetze");
         ui.selectable_value(
@@ -194,7 +221,7 @@ pub fn ui_legal_and_vaccines(ui: &mut Ui, st: &mut CareState, store: &Arc<PuppyS
     });
 }
 
-pub fn ui_travel(ui: &mut Ui) {
+pub fn ui_travel(ui: &mut Ui, cache: &mut PortraitCache) {
     let dark = ui.visuals().dark_mode;
     let pal = palette(dark);
     hero_header(
@@ -202,6 +229,17 @@ pub fn ui_travel(ui: &mut Ui) {
         dark,
         "Reisen mit Hund (Wien vs. Tokio & Europa)",
         "Wo kommt dein Hund überall rein, und wo ist es extrem streng?",
+    );
+    render_photo_banner(
+        ui,
+        cache,
+        &[
+            ("australian-shepherd", false, "Abenteuer in Europa"),
+            ("havaneser", false, "Reisen mit Kleinhund"),
+            ("samojede", false, "Skandinavien & Natur"),
+        ],
+        235.0,
+        170.0,
     );
 
     ScrollArea::vertical().show(ui, |ui| {
@@ -251,7 +289,7 @@ pub fn ui_travel(ui: &mut Ui) {
     });
 }
 
-pub fn ui_senior_dogs(ui: &mut Ui) {
+pub fn ui_senior_dogs(ui: &mut Ui, cache: &mut PortraitCache) {
     let dark = ui.visuals().dark_mode;
     let pal = palette(dark);
     hero_header(
@@ -259,6 +297,17 @@ pub fn ui_senior_dogs(ui: &mut Ui) {
         dark,
         "Abteilung Alte Hunde (Senioren-Betreuung)",
         "Arthrose, Hunde-Demenz (CCD), Herz/Nieren-Check, Ernährung & würdevoller Abschied",
+    );
+    render_photo_banner(
+        ui,
+        cache,
+        &[
+            ("golden-retriever", false, "Würdevolles Altern"),
+            ("leonberger", false, "Gelenkschutz & Komfort"),
+            ("cavalier-king-charles", false, "Regelmäßiger Herz-Check"),
+        ],
+        235.0,
+        170.0,
     );
 
     ScrollArea::vertical().show(ui, |ui| {
@@ -281,7 +330,7 @@ pub fn ui_senior_dogs(ui: &mut Ui) {
     });
 }
 
-pub fn ui_medical_and_insurance(ui: &mut Ui, st: &mut CareState) {
+pub fn ui_medical_and_insurance(ui: &mut Ui, st: &mut CareState, cache: &mut PortraitCache) {
     let dark = ui.visuals().dark_mode;
     let pal = palette(dark);
     hero_header(
@@ -289,6 +338,21 @@ pub fn ui_medical_and_insurance(ui: &mut Ui, st: &mut CareState) {
         dark,
         "Medizin, Tierspitäler & Hundeversicherung",
         "Typische Probleme (HD, Schliafhansel, Allergien), Praxen/Tierspitäler & Haftpflicht/Gesundheit",
+    );
+    render_photo_banner(
+        ui,
+        cache,
+        &[
+            ("labrador-retriever", false, "Vorsorge & Gelenke"),
+            ("deutscher-schaeferhund", false, "HD/ED-Check & Spitäler"),
+            (
+                "franzoesische-bulldogge",
+                false,
+                "Atemwege & OP-Versicherung",
+            ),
+        ],
+        235.0,
+        170.0,
     );
 
     ui.horizontal_wrapped(|ui| {
