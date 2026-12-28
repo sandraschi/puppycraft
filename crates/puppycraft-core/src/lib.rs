@@ -123,6 +123,9 @@ mod tests {
         assert!(media.iter().any(|m| m.name.contains("Rin Tin Tin")));
         assert!(media.iter().any(|m| m.name.contains("Lassie")));
         assert!(media.iter().any(|m| m.name.contains("Kommissar Rex")));
+        let traps = crate::knowledge::cuddly_trap_breeds();
+        assert!(traps.len() >= 7);
+        assert!(traps.iter().any(|t| t.breed_name.contains("Chow-Chow")));
 
         let tokio = dispatch_tool(
             &store,

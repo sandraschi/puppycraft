@@ -1103,3 +1103,58 @@ pub fn media_dogs() -> Vec<MediaDog> {
         },
     ]
 }
+
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+pub struct CuddlyTrapBreed {
+    pub breed_name: String,
+    pub looks_like: String,
+    pub reality: String,
+    pub photo_breed_id: String,
+}
+
+pub fn cuddly_trap_breeds() -> Vec<CuddlyTrapBreed> {
+    vec![
+        CuddlyTrapBreed {
+            breed_name: "Chow-Chow".into(),
+            looks_like: "Lebendiger Teddybär / Löwenjunges mit Plüschfell und blauer Zunge.".into(),
+            reality: "EXTREM UNKUSCHELIG für Fremde! Der Chow-Chow ist ein stolzer, katzenartig-distanzierter, stark territorialer Wachhund mit niedrigem 'Will-to-Please'. Er hasst ungefragtes Umarmen/Knuddeln, misstraut Fremden und kann bei Bedrängung ernsthaft zubeißen -- keinesfalls ein Kinder-Kuschelhund!".into(),
+            photo_breed_id: "samojede".into(),
+        },
+        CuddlyTrapBreed {
+            breed_name: "Akita Inu & Shiba Inu".into(),
+            looks_like: "Niedlicher Plüschfuchs ('Hachiko' / 'Doge'-Meme).".into(),
+            reality: "Eigenständige japanische Urtyp-Rassen: sehr stolz, oft unverträglich mit fremden Hunden, mögen kein aufdringliches Durchknuddeln und sind schwer ohne Leine zu führen.".into(),
+            photo_breed_id: "shiba-inu".into(),
+        },
+        CuddlyTrapBreed {
+            breed_name: "Shar-Pei".into(),
+            looks_like: "Knautschiger Falten-Plüschwelpe.".into(),
+            reality: "Ursprünglich chinesischer Wach- und Kampfhund: sehr reserviert gegenüber Fremden, starker Schutztrieb, teils scharf gegenüber Artgenossen, zudem anfällig für Hautfalten- und Augenprobleme.".into(),
+            photo_breed_id: "boxer".into(),
+        },
+        CuddlyTrapBreed {
+            breed_name: "Samojede & Siberian Husky".into(),
+            looks_like: "Lächelnde weiße Schneewolke / flauschiger Kuschelwolf.".into(),
+            reality: "Hochleistungs-Schlittenhunde mit enormem Bewegungs- und Freiheitsdrang, starkem Jagdtrieb, Ausbruchstalent und lautem Heulen -- keine gemütlichen Sofa-Kuschelbären.".into(),
+            photo_breed_id: "samojede".into(),
+        },
+        CuddlyTrapBreed {
+            breed_name: "Welsh Corgi (Pembroke / Cardigan)".into(),
+            looks_like: "Lustiges kurzbeiniges Plüsch-Kissen ('Queen-Hund').".into(),
+            reality: "Ein knallharter, durchsetzungsstarker Rinder-Treibhund! Neigt bei Unterforderung zum Hackenzwicken (auch bei rennenden Kindern), ist bellfreudig und sehr dickköpfig.".into(),
+            photo_breed_id: "dackel".into(),
+        },
+        CuddlyTrapBreed {
+            breed_name: "Australian Shepherd & Border Collie".into(),
+            looks_like: "Wuscheliger bunter Traumhund mit blauen Augen.".into(),
+            reality: "Hochspezialisierte Arbeitshunde: Bei reiner Familien-Gassirunde ohne echte Kopfarbeit entstehen oft Nervosität, Hüte-Schnappen nach Kindern/Radfahrern und Zerstörungswut.".into(),
+            photo_breed_id: "australian-shepherd".into(),
+        },
+        CuddlyTrapBreed {
+            breed_name: "Jack Russell Terrier & Foxterrier".into(),
+            looks_like: "Winziger, niedlicher Taschen- und Comic-Hund.".into(),
+            reality: "Furchtlose Baujagdhunde mit riesigem Ego und Jagdtrieb: Im kleinen Körper steckt ein kompromissloser Arbeitshund, der klare Führung braucht.".into(),
+            photo_breed_id: "jack-russell".into(),
+        },
+    ]
+}

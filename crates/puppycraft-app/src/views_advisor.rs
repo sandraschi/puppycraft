@@ -2,7 +2,8 @@ use crate::theme::{card_frame, draw_breed_portrait, hero_header, palette, pill_b
 use egui::{Color32, ColorImage, RichText, ScrollArea, TextureHandle, TextureOptions, Ui};
 use puppycraft_core::encyclopedia::{all_breeds, match_breeds};
 use puppycraft_core::knowledge::{
-    breeder_red_flags, breeders, media_dogs, rescue_foreign_checklist, rescue_orgs,
+    breeder_red_flags, breeders, cuddly_trap_breeds, media_dogs, rescue_foreign_checklist,
+    rescue_orgs,
 };
 use puppycraft_core::models::{Breed, DogSize, LivingType, MatchProfile};
 use std::collections::HashMap;
@@ -101,12 +102,19 @@ pub fn render_photo_banner(
     ui.add_space(6.0);
 }
 
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum EncyclopediaTab {
+    Detail,
+    Compare,
+    CuddlyTrap,
+}
+
 pub struct AdvisorState {
     pub profile: MatchProfile,
     pub breed_query: String,
     pub media_query: String,
     pub selected_breed_id: String,
-    pub compare_mode: bool,
+    pub enc_tab: EncyclopediaTab,
     pub compare_a: String,
     pub compare_b: String,
     pub show_rescue_tab: bool,
@@ -120,7 +128,7 @@ impl Default for AdvisorState {
             breed_query: String::new(),
             media_query: String::new(),
             selected_breed_id: "golden-retriever".into(),
-            compare_mode: false,
+            enc_tab: EncyclopediaTab::Detail,
             compare_a: "golden-retriever".into(),
             compare_b: "cavalier-king-charles".into(),
             show_rescue_tab: false,
@@ -282,16 +290,75 @@ pub fn ui_matcher(ui: &mut Ui, st: &mut AdvisorState) {
 }
 
 pub fn ui_encyclopedia(ui: &mut Ui, st: &mut AdvisorState) {
-    ui.heading("Hundeenzyklopädie (30 Rassen + Rasse-Vergleich)");
-    ui.horizontal(|ui| {
+    let dark = ui.visuals().dark_mode;
+    let pal = palette(dark);
+    ui.heading("Hundeenzyklopädie (30 Rassen, Vergleich & Teddybär-Falle)");
+    ui.horizontal_wrapped(|ui| {
         ui.label("Suche:");
         ui.text_edit_singleline(&mut st.breed_query);
-        ui.selectable_value(&mut st.compare_mode, false, "Detailansicht");
-        ui.selectable_value(&mut st.compare_mode, true, "Rasse-Vergleich (A vs. B)");
+        ui.selectable_value(&mut st.enc_tab, EncyclopediaTab::Detail, "Detailansicht");
+        ui.selectable_value(
+            &mut st.enc_tab,
+            EncyclopediaTab::Compare,
+            "Rasse-Vergleich (A vs. B)",
+        );
+        ui.selectable_value(
+            &mut st.enc_tab,
+            EncyclopediaTab::CuddlyTrap,
+            "Teddybär-Falle (Chow-Chow & Co.)",
+        );
     });
 
+    if st.enc_tab == EncyclopediaTab::CuddlyTrap {
+        ui.separator();
+        card_frame(ui, dark).show(ui, |ui| {
+            ui.colored_label(
+                pal.warn,
+                RichText::new("Achtung Teddybär-Falle: Rassen, die kuschelig aussehen, es aber NICHT sind!")
+                    .strong()
+                    .size(15.5),
+            );
+            ui.label("Flauschiges Fell und niedliche Gesichter täuschen Anfänger oft: Rassen wie der Chow-Chow, Akita, Shar-Pei oder Corgi wirken wie Plüschtiere, sind im Wesen aber distanziert, territorial oder anspruchsvolle Arbeitshunde.");
+        });
+        ui.add_space(6.0);
+        ScrollArea::vertical().show(ui, |ui| {
+            for trap in cuddly_trap_breeds() {
+                card_frame(ui, dark).show(ui, |ui| {
+                    ui.horizontal(|ui| {
+                        render_breed_photo_card(
+                            ui,
+                            &mut st.portrait_cache,
+                            &trap.photo_breed_id,
+                            false,
+                            210.0,
+                            155.0,
+                            None,
+                        );
+                        ui.add_space(12.0);
+                        ui.vertical(|ui| {
+                            ui.label(
+                                RichText::new(&trap.breed_name)
+                                    .strong()
+                                    .size(16.5)
+                                    .color(pal.text_primary),
+                            );
+                            ui.label(
+                                RichText::new(format!("Optik-Täuschung: {}", trap.looks_like))
+                                    .color(pal.accent),
+                            );
+                            ui.add_space(3.0);
+                            ui.colored_label(pal.warn, format!("Realität: {}", trap.reality));
+                        });
+                    });
+                });
+                ui.add_space(5.0);
+            }
+        });
+        return;
+    }
+
     let breeds = all_breeds();
-    if st.compare_mode {
+    if st.enc_tab == EncyclopediaTab::Compare {
         ui.separator();
         ui.horizontal(|ui| {
             egui::ComboBox::from_label("Rasse A")
