@@ -321,10 +321,13 @@ pub fn ui_encyclopedia(ui: &mut Ui, st: &mut AdvisorState) {
         })
         .collect();
 
-    ui.columns(2, |cols| {
-        ScrollArea::vertical()
-            .id_salt("enc_list")
-            .show(&mut cols[0], |ui| {
+    egui::Panel::left("enc_breed_list")
+        .resizable(true)
+        .default_size(260.0)
+        .min_size(170.0)
+        .max_size(480.0)
+        .show(ui, |ui| {
+            ScrollArea::vertical().id_salt("enc_list").show(ui, |ui| {
                 for b in &filtered {
                     let sel = st.selected_breed_id == b.id;
                     if ui
@@ -335,10 +338,12 @@ pub fn ui_encyclopedia(ui: &mut Ui, st: &mut AdvisorState) {
                     }
                 }
             });
+        });
 
-        ScrollArea::vertical()
-            .id_salt("enc_detail")
-            .show(&mut cols[1], |ui| {
+    egui::CentralPanel::default()
+        .frame(egui::Frame::NONE)
+        .show(ui, |ui| {
+            ScrollArea::vertical().id_salt("enc_detail").show(ui, |ui| {
                 let dark = ui.visuals().dark_mode;
                 let pal = palette(dark);
                 if let Some(b) = breeds.iter().find(|x| x.id == st.selected_breed_id) {
@@ -363,14 +368,24 @@ pub fn ui_encyclopedia(ui: &mut Ui, st: &mut AdvisorState) {
                                 )
                             })
                             .clone();
-                        ui.horizontal(|ui| {
+                        let fit_photo = |tex: &TextureHandle| -> egui::Vec2 {
+                            let nat = tex.size_vec2();
+                            let max_w = 180.0_f32;
+                            let max_h = 135.0_f32;
+                            if nat.x <= 1.0 || nat.y <= 1.0 {
+                                return egui::vec2(148.0, 112.0);
+                            }
+                            let scale = (max_w / nat.x).min(max_h / nat.y);
+                            egui::vec2((nat.x * scale).round(), (nat.y * scale).round())
+                        };
+                        ui.horizontal_wrapped(|ui| {
                             if let Some(tex) = pup_tex {
+                                let sz = fit_photo(&tex);
                                 card_frame(ui, dark).show(ui, |ui| {
-                                    ui.vertical_centered(|ui| {
+                                    ui.vertical(|ui| {
                                         ui.add(
-                                            egui::Image::new((tex.id(), egui::vec2(148.0, 112.0)))
-                                                .maintain_aspect_ratio(true)
-                                                .fit_to_exact_size(egui::vec2(148.0, 112.0)),
+                                            egui::Image::new((tex.id(), tex.size_vec2()))
+                                                .fit_to_exact_size(sz),
                                         );
                                         ui.label(RichText::new("Welpe").small().weak());
                                     });
@@ -378,13 +393,14 @@ pub fn ui_encyclopedia(ui: &mut Ui, st: &mut AdvisorState) {
                             } else {
                                 draw_breed_portrait(ui, dark, &b.id, true);
                             }
+                            ui.add_space(10.0);
                             if let Some(tex) = adu_tex {
+                                let sz = fit_photo(&tex);
                                 card_frame(ui, dark).show(ui, |ui| {
-                                    ui.vertical_centered(|ui| {
+                                    ui.vertical(|ui| {
                                         ui.add(
-                                            egui::Image::new((tex.id(), egui::vec2(148.0, 112.0)))
-                                                .maintain_aspect_ratio(true)
-                                                .fit_to_exact_size(egui::vec2(148.0, 112.0)),
+                                            egui::Image::new((tex.id(), tex.size_vec2()))
+                                                .fit_to_exact_size(sz),
                                         );
                                         ui.label(RichText::new("Erwachsen").small().weak());
                                     });
@@ -441,7 +457,7 @@ pub fn ui_encyclopedia(ui: &mut Ui, st: &mut AdvisorState) {
                     });
                 }
             });
-    });
+        });
 }
 
 pub fn ui_breeders_and_rescue(ui: &mut Ui, st: &mut AdvisorState) {
