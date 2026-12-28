@@ -2,6 +2,7 @@ use egui::{Color32, CornerRadius, Frame, Margin, Pos2, RichText, Stroke, Ui, Vec
 
 #[derive(Clone, Copy)]
 pub struct Palette {
+    #[allow(dead_code)]
     pub bg_canvas: Color32,
     pub bg_card: Color32,
     pub bg_card_alt: Color32,
@@ -47,6 +48,7 @@ pub fn palette(dark: bool) -> Palette {
     }
 }
 
+#[allow(dead_code)]
 pub fn apply_theme(ctx: &egui::Context, dark: bool) {
     let pal = palette(dark);
     let theme = if dark {

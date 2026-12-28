@@ -2,7 +2,7 @@
 name = "puppycraft"
 crate_ui = "puppycraft-app"
 key_model = "english"
-locales_offered = ["en", "de"]
+locales_offered = ["en", "de", "fr", "es", "ja", "ko", "zh"]
 coverage_floor = 80
 
 [skip]
