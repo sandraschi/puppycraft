@@ -11,8 +11,22 @@ use std::path::PathBuf;
 
 pub type PortraitCache = HashMap<String, (Option<TextureHandle>, Option<TextureHandle>)>;
 
+include!(concat!(env!("OUT_DIR"), "/embedded_breeds.rs"));
+
 fn load_breed_texture(ctx: &egui::Context, breed_id: &str, suffix: &str) -> Option<TextureHandle> {
     let fname = format!("{breed_id}_{suffix}.jpg");
+    if let Some(bytes) = embedded_breed_bytes(&fname) {
+        if let Ok(img) = image::load_from_memory(bytes) {
+            let rgba = img.to_rgba8();
+            let size = [rgba.width() as usize, rgba.height() as usize];
+            let color = ColorImage::from_rgba_unmultiplied(size, rgba.as_raw());
+            return Some(ctx.load_texture(
+                format!("puppy_{breed_id}_{suffix}"),
+                color,
+                TextureOptions::LINEAR,
+            ));
+        }
+    }
     let mut candidates = vec![
         PathBuf::from("assets/breeds").join(&fname),
         PathBuf::from(env!("CARGO_MANIFEST_DIR"))

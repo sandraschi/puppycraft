@@ -7,6 +7,21 @@
 
 **Local-first dog acquisition advisor, 30-breed encyclopedia, care and travel hub, and AI chat workstation in pure Rust.** Built for prospective and current dog owners with breed matching, training, DACH/EU legal and travel guidance (e.g. Vienna vs. Tokyo), vaccination tracking, photo studio, dog diary, sitter calendar, and skill-grounded AI chat.
 
+**Last reviewed:** 2026-12-28
+
+## Feature Matrix
+
+| Area | Status | Notes |
+|---|---|---|
+| 30-breed encyclopedia, matcher & 60 embedded breed photos | Implemented | Puppy + adult photos compiled into standalone `.exe`, resizable detail split, A-vs-B compare, Cuddly-Looking Trap (Chow-Chow & Co.) |
+| Dogs in Media & Film + Working Dogs + Behavior Problems | Implemented | 12 iconic media dogs (Rin Tin Tin to Lassie to Kommissar Rex), 7 working dog roles, 7 candid behavior problems |
+| Training, Senior Dogs, Medical, Clinics & Insurance | Implemented | Housebreaking, commands, schools, 1-on-1 trainers, older-dog behavior, HD/Schliafhansel/allergies, liability & health insurers |
+| DACH/EU Legal, Breed Bans & Travel Guide | Implemented | Vienna Hundezonen/poo bags, XL Bully ("Bully XXL") & fighting-dog warnings, UK & Ireland vs. Scandinavia, Germany, Switzerland, Italy, Croatia, Japan |
+| SQLite Diary, Sitter Calendar, Vaccines, Vet Log & Photo Studio | Implemented | Persisted in `PUPPYCRAFT_DATA`, 16 MCP tools + CLI |
+| Live LLM Discovery, Settings (`Ctrl+,`) & Skill Chat (`Ctrl+J`) | Implemented | Ollama/LM Studio discovery, Gemini/OpenAI-Compat/Anthropic BYOK, 2 bundled skills (`skill://`) |
+| Craft Quality Gates (`craft-gates.py all`) & i18n Catalogs | Implemented | 6/6 gates passing, 60 attributed assets in `ATTRIBUTION.md`, `en`/`de`/`en-XA`/`ar-XB` catalogs |
+| Full bilingual EN/DE live UI switching & headless GUI tests | Planned | Tier 2 milestone (see [docs/gaps.md](docs/gaps.md)) |
+
 ## Features
 
 - **30-Breed Encyclopedia & Matcher**: Interactive breed matching (including presets like `--preset oldie`) and detailed breed profiles.
